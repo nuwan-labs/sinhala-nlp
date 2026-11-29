@@ -1,0 +1,6 @@
+fold 0 done (220s, 7.3s/epoch)
+fold 1 done (427s, 6.9s/epoch)
+fold 2 done (620s, 6.4s/epoch)
+fold 3 done (786s, 5.5s/epoch)
+fold 4 done (968s, 6.0s/epoch)
+wrote /home/user/sinhala-nlp/research/out/extractions.jsonl

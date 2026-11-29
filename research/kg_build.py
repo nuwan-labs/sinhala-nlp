@@ -10,7 +10,7 @@ expected precision measured on the held-out test set (RQ3), so consumers can
 filter by confidence.
 
 Graph:
-  (:Formula {name, page, number, prep_type, dose_text, dose_grams})
+  (:Formula {name, page, number, prep_type, dose_text, dose_min, dose_max, dose_unit})
   (:Ingredient {surface, variants, category, in_reference_list, sanskrit,
                 latin, powo_accepted, powo_lsid})
   (:Indication {norm, variants, closed_core, sanskrit, icd11_tm2})
@@ -69,6 +69,30 @@ def norm_ingredient(surface: str) -> str:
     return " ".join(toks)
 
 
+_NUM = r"(\d+(?:\s*\.\s*\d+)?)"
+DOSE_PATTERNS = [  # (regex, unit, multiplier to g or ml)
+    (r"මි\s*[:.]?\s*ග්‍රෑ(?:ම්)?\s*:?\s*" + _NUM + r"(?:\s*-\s*" + _NUM + ")?", "g", 0.001),
+    (r"මි\s*[:.]?\s*ලි[ී]?\s*:?\s*" + _NUM + r"(?:\s*-\s*" + _NUM + ")?", "ml", 1.0),
+    (r"ග්‍රෑම්ස්?\s*:?\s*" + _NUM + r"(?:\s*-\s*(?:ග්‍රෑම්\s*)?" + _NUM + ")?", "g", 1.0),
+    (r"ග්‍රෑ\s*:\s*" + _NUM + r"(?:\s*-\s*" + _NUM + ")?", "g", 1.0),
+]
+
+
+def metric_dose(text: str):
+    """The Pharmacopoeia prints a metric equivalent beside most traditional
+    doses, e.g. '( මි : ග්‍රෑ : 125 - 250 )', '( ග්‍රෑම් 5 - 10 )', '( මි : ලී : 15 - 30 )'.
+    Returns {min, max, unit} in g or ml from the first such annotation."""
+    t = C.nfc(text or "")
+    for rx, unit, mult in DOSE_PATTERNS:
+        m = re.search(rx, t)
+        if m:
+            a = float(m.group(1).replace(" ", ""))
+            b = float(m.group(2).replace(" ", "")) if m.group(2) else a
+            lo, hi = sorted((a * mult, b * mult))
+            return {"min": round(lo, 4), "max": round(hi, 4), "unit": unit}
+    return None
+
+
 def prep_type(name: str):
     for k, v in PREP_TYPES:
         if k in name:
@@ -99,13 +123,6 @@ def main():
     icd = {C.nfc(v["sinhala_surface"]): (k, v.get("tm2_code"), v.get("tm2_title_en"))
            for k, v in json.load(open(C.DATA / "lexicons" / "indication_icd11_tm2.json")).items()
            if v.get("sinhala_surface")}
-    sys.path.insert(0, str(C.ROOT / "knowledge_graph"))
-    try:
-        from dosage import load_units
-        units = load_units(C.DATA / "lexicons" / "unit_equivalences.json")
-    except Exception:
-        units = None
-
     nodes, edges = {}, []
     variants = defaultdict(Counter)
 
@@ -149,15 +166,12 @@ def main():
             ents = ext[fid]["entities"]
             method = "model"
         method_count[method] += 1
-        dose = None
-        if units and r["dosage"]:
-            try:
-                dose = units.to_grams(r["dosage"]).get("grams")
-            except Exception:
-                dose = None
+        dose = metric_dose(r["dosage"])
         nodes["form:" + fid] = {"id": "form:" + fid, "type": "Formula", "name": r["name"], "page": r["page"],
                                 "number": r["number"], "prep_type": prep_type(r["name"]),
-                                "dose_text": r["dosage"] or None, "dose_grams": dose, "entity_source": method}
+                                "dose_text": r["dosage"] or None,
+                                "dose_min": dose and dose["min"], "dose_max": dose and dose["max"],
+                                "dose_unit": dose and dose["unit"], "entity_source": method}
         seen = set()
         for e in ents:
             if e["field"] == "name":
@@ -180,8 +194,9 @@ def main():
     C.write_jsonl(KG / "nodes.jsonl", nodes.values())
     C.write_jsonl(KG / "edges.jsonl", edges)
     # Turtle
-    def iri(x):
-        return "<" + NS + re.sub(r"[^\w\-]", "_", x, flags=re.UNICODE) + ">"
+    from urllib.parse import quote
+    def iri(x):   # percent-encoded: unique and valid for any Sinhala string
+        return "<" + NS + quote(x, safe="") + ">"
     def lit(v):
         return json.dumps(v, ensure_ascii=False) if isinstance(v, str) else str(v).lower() if isinstance(v, bool) else str(v)
     with open(KG / "kg.ttl", "w", encoding="utf-8") as f:
@@ -207,7 +222,9 @@ def main():
                         "sanskrit_derived": sum(n["sanskrit"] for n in ings)},
         "indications": {"closed_core": sum(n["closed_core"] for n in inds),
                         "with_icd11_tm2": sum(1 for n in inds if n["icd11_tm2"])},
-        "formulas_with_dose_grams": sum(1 for n in nodes.values() if n["type"] == "Formula" and n.get("dose_grams")),
+        "formulas_with_dosage_text": sum(1 for n in nodes.values() if n["type"] == "Formula" and n.get("dose_text")),
+        "formulas_with_metric_dose": dict(Counter(n["dose_unit"] for n in nodes.values()
+                                                  if n["type"] == "Formula" and n.get("dose_unit"))),
         "top_ingredients": [(n["surface"], n["n_formulas"]) for n in sorted(ings, key=lambda n: -n["n_formulas"])[:15]],
         "top_indications": [(n["norm"], n["n_formulas"]) for n in sorted(inds, key=lambda n: -n["n_formulas"])[:15]],
         "expected_precision": prec,

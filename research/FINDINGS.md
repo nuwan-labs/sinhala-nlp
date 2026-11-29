@@ -289,6 +289,27 @@ label). The errors are vernacular homographs of Monier-Williams words and s/ś s
 variants. Errors this rare cannot hide a meaningful interaction. The resolver cannot see the Tamil or Arabic strata.
 And the test set is 60 formulas.
 
+## Deliverable 6: knowledge graph v2
+
+All 701 formulas were extracted with cross-fitting: each formula is predicted by a model that
+never saw it, so per-formula quality matches the held-out estimate. The 140 gold formulas use
+their gold annotation.
+
+The graph (`research/kg/`) has 701 formulas, 3267
+ingredients and 1608 indications, and 15725 edges:
+- CONTAINS 10175
+- TREATS 3855
+- USES_IN_PREPARATION 850
+- TAKEN_WITH 655
+- MENTIONS 190
+
+Every edge carries provenance and the expected precision of its method (model: ING
+0.90, IND 0.78).
+External links: 38 ingredients link to POWO/IPNI and 35
+indications to ICD-11 TM2. Metric dose ranges were parsed for
+90 formulas. Limitations are listed in
+`research/kg/README.md`; the main one is shallow ingredient normalisation.
+
 ## Compute used
 
 GPU work used about 20 Colab compute units in total: the T4 pilots, the L4 for RQ2 and RQ3, and
@@ -299,7 +320,7 @@ runs collected to git every 5 minutes. All run outputs (RQ3, RQ4) are committed 
 
 ## Next steps
 
-1. **Human check of the gold set** (`annotation/REVIEW_gold_claude_A.md`, `REVIEW_gold_claude_TEST.md`) and a second annotator for Gwet's AC1. This is the main validity risk: every gold number above rests on a single annotator, Claude.
-2. Spot-check about 50 etymology labels before relying on RQ4's split.
-3. Run the RQ3 model over all 701 formulas and rebuild the knowledge graph (deliverable 6).
-4. Write the dissertation from this file.
+1. Gold QA pass done (`annotation_qa.py` plus a 12-formula re-read; no corrections needed). Still needed: a **human check of the gold set** (`annotation/REVIEW_gold_claude_A.md`, `REVIEW_gold_claude_TEST.md`) and a second annotator for Gwet's AC1. This is the main validity risk: every gold number above rests on a single annotator, Claude.
+2. ~~Spot-check etymology labels~~: done, 94% (`annotation/etymology_spotcheck.md`); human confirmation pending.
+3. ~~Run the RQ3 model over all 701 formulas and rebuild the knowledge graph~~: done (deliverable 6).
+4. Link ingredient variants to materia-medica entries (better node normalisation), then write the dissertation from this file.
