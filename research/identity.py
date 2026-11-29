@@ -50,6 +50,46 @@ def _get(url, params):
     return None
 
 
+SPARQL = """SELECT ?s ?item ?taxon ?rank ?powo ?ipni ?wfo ?en ?p31 WHERE {
+  VALUES ?s { %s }
+  ?item rdfs:label|skos:altLabel ?s .
+  OPTIONAL { ?item wdt:P225 ?taxon } OPTIONAL { ?item wdt:P105 ?rank } OPTIONAL { ?item wdt:P5037 ?powo }
+  OPTIONAL { ?item wdt:P961 ?ipni } OPTIONAL { ?item wdt:P7715 ?wfo } OPTIONAL { ?item wdt:P31 ?p31 }
+  OPTIONAL { ?item rdfs:label ?en FILTER(LANG(?en) = "en") } }"""
+
+
+def fetch_sparql():
+    """Bulk alternative to per-name search (the search API rate-limits anonymous clients)."""
+    cache = json.load(open(CACHE)) if CACHE.exists() else {}
+    cache.setdefault("sparql", {})
+    ings, _ = top_ingredients()
+    names = sorted({C.nfc(v) for x in ings for v in [x["surface"]] + x.get("variants", [])} - set(cache["sparql"]))
+    for i in range(0, len(names), 150):
+        b = names[i:i + 150]
+        vals = " ".join('"%s"@si' % n.replace('"', '') for n in b)
+        for k in range(4):
+            r = requests.post("https://query.wikidata.org/sparql", data={"query": SPARQL % vals, "format": "json"},
+                              headers=H, timeout=120)
+            if r.status_code == 200:
+                break
+            time.sleep(10 * (k + 1))
+        rows = r.json()["results"]["bindings"] if r.status_code == 200 else []
+        for n in b:
+            cache["sparql"][n] = []
+        for x in rows:
+            g = lambda k: x[k]["value"].rsplit("/", 1)[-1] if k in x else None
+            rec = {"qid": g("item"), "taxon": x.get("taxon", {}).get("value"), "rank": g("rank"), "powo": g("powo"),
+                   "ipni": g("ipni"), "wfo": g("wfo"), "en": x.get("en", {}).get("value"), "p31": g("p31")}
+            n = C.nfc(x["s"]["value"])
+            if rec not in cache["sparql"].setdefault(n, []):
+                cache["sparql"][n].append(rec)
+        print("sparql", i + len(b), len(names), r.status_code, flush=True)
+        json.dump(cache, open(CACHE, "w"), ensure_ascii=False)
+        time.sleep(3)
+    hit = sum(1 for v in cache["sparql"].values() if v)
+    print("names with a Wikidata item:", hit, "/", len(cache["sparql"]))
+
+
 def fetch():
     cache = json.load(open(CACHE)) if CACHE.exists() else {"search": {}, "wiki": {}, "ent": {}}
     ings, _ = top_ingredients()
@@ -104,4 +144,4 @@ def fetch():
 
 
 if __name__ == "__main__":
-    {"fetch": fetch}[sys.argv[1]]()
+    {"fetch": fetch, "sparql": fetch_sparql}[sys.argv[1]]()
