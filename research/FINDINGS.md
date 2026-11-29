@@ -99,26 +99,73 @@ formulas with no rare words itself favours restriction.
 It is **not** restricted in syllable-level productivity, so it is reported by measure, as the
 proposal specifies.
 
-## Distant supervision quality (against the gold set)
+## Distant supervision: diagnosis and repair (pilot, T4)
 
-Gold: 80 formulas (8,370 tokens), annotated by Claude, blind to the distant labels, and pending
-the author's check. In the regions where the distant labeller claims a label, token accuracy is
-0.923.
+**Pilot v1** trained one BiLSTM per segmentation (word, akshara, BPE-4000, byte) on the 621
+non-gold formulas and evaluated it on the 80 gold formulas at checkpoint epochs:
 
-| entity-level F | home field | other fields | whole formula |
+| | silver F (vs distant labels) | gold F | gold F, out-of-list unseen |
 |---|---|---|---|
-| ING | 0.903 (P 0.92, R 0.89) | 0.691 (P 0.53) | 0.809 |
-| IND | 0.803 | 0.600 (n = 3) | 0.688 (R 0.61) |
+| best epoch (3–5) | 0.84–0.89 | ~0.70 | ~0.40 |
+| epoch 40 | 0.92 | 0.63–0.65 | 0.34 |
 
-Where the distant labels go wrong:
-- boundaries absorb quantifiers and particles (`සියලු`, `විශේෂයෙන්`, `ආදියට`)
-- adjacent ingredients merge where OCR dropped a comma
-- the "away from home" lexicon matches pick up size-measures (`ඔළිඳ ඇට ප්‍රමාණ`) and formula names
-- prose inside constituent lists becomes "ingredients"
-- 25% of gold indications (112 of 451) sit in prose clauses that the labeller leaves unlabelled, which is why recall over the whole formula is only 0.61
+Silver F kept rising while gold F **fell** after epoch 5: the model was memorising label noise.
+A field-by-field breakdown located the cause:
+- In the home fields the model was fine: ING in constituents P 0.87 / R 0.89; IND in indication P 0.71 / R 0.77.
+- In prose it fired indiscriminately: ING precision in preparation text was **0.16** (378 predicted vs 139 gold).
 
-This is the noise the PU-style masking in `ner_data.py` is meant to absorb, and it bounds what a
-distantly supervised model can reach on gold.
+This was a positive-unlabelled failure of the label design. Outside the home fields every
+unmatched token was masked, so prose carried no negatives at all.
+
+**Repairs.** Each follows from the guidelines written before any model was scored, or from a
+generic data-driven criterion; none was tuned against a model score.
+1. Corpus-wide negatives: word types that never occur inside any distant entity and are in no reference list are labelled `O` in unlabelled regions.
+2. Guideline span rules: quantifiers, particles and the patient group are trimmed from IND spans; ING mentions stop at units and verbs; prose constituent lines are left unlabelled; formula names are `O`.
+3. The reference list loses function-word homographs. The data-driven rule — used ≥ 10× outside constituent lists and > 5× more often there than inside — removed `වේ` "is", `තලා` "crushing" and `උණ` "fever"; three ambiguous entries were removed by hand with stated reasons.
+4. Lexicon matches absorb following preparation-form nouns (`යුෂ`, `ස්වරස`, `කෂාය` …) and skip size measures (`ඔළිඳ ඇට … ප්‍රමාණ`).
+
+| distant labels vs gold (labelled regions) | before | after |
+|---|---|---|
+| ING F (all / home / away) | 0.874 / 0.903 / 0.691 | **0.907 / 0.927 / 0.791** |
+| IND F (home) | 0.803 | **0.896** |
+| share of tokens labelled; token accuracy | 69%; 0.923 | **85%; 0.955** |
+
+**Pilot v2** used the repaired labels. Dev-gold micro-F at the plateau:
+
+| segmentation | gold micro-F | gold F, out-of-list unseen |
+|---|---|---|
+| word | 0.842 (epoch 30) | 0.653 |
+| akshara | 0.849 (epoch 20) | 0.647 |
+| BPE-4000 | 0.847 (epoch 40) | 0.644 |
+| byte | 0.829 (epoch 40, still rising) | 0.623 |
+
+Learning curves now rise and plateau around epochs 20–30, with no late collapse.
+Segmentations differ by about 0.01–0.02. That is small enough that RQ2 must be judged against
+seed noise, so the protocol below uses seeds.
+
+The pilot also fixed two engineering defects:
+- sequences were truncated at 6,000 units, while byte-level formulas reach 8,831 bytes; formulas are now split into windows at word boundaries
+- there was no length bucketing or mixed precision; the T4 now trains at 0.3–2 s per epoch
+
+## Evaluation protocol (fixed after the pilot)
+
+The 80 gold formulas informed the label repairs above, so they became the **dev** set. A fresh
+**test** set was then sampled and annotated blind:
+- 60 formulas (6,404 tokens; 1,128 ING and 301 IND entities)
+- disjoint from dev and stratified by page
+- excluded from all training and all decisions
+
+| | train | evaluate on | seeds |
+|---|---|---|---|
+| RQ2 (27 segmentations) | 561 formulas (excluding dev and test) | dev gold | 3 |
+| RQ3 (adopted representation) | 641 formulas (excluding test) | test gold, once | 5 |
+| RQ4 (4 encoders) | 641 formulas (excluding test) | test gold, once | 3 |
+
+The epoch budget of 30 was pre-registered from the pilot plateau. RQ2 also records epochs 20
+and 40, but only as a sensitivity check.
+
+The CPU smoke test of the protocol code printed scores from a 2-epoch throwaway model on the
+test set. No decision was made from them, and the reported runs use the test set exactly once.
 
 ## Still to run (GPU)
 
