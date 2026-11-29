@@ -47,8 +47,43 @@ def gov_docs():
     return _blocks(t.split())
 
 
+COMMONS = C.DATA / "baselines" / "commons"
+
+
+@lru_cache(maxsize=None)
+def _commons_blocks(name):
+    """sinhala-commons sentences (no document structure) shuffled with a fixed
+    seed, capped at WIKI_TOKEN_CAP tokens, and cut into 400-token blocks.
+    Blocks of unrelated sentences are more topically mixed than real documents,
+    which can only make these baselines look *less* restricted."""
+    if name == "health":
+        sents = json.load(open(COMMONS / "minuri_by_register.json", encoding="utf-8"))["Health"]
+    else:
+        import pandas as pd
+        d = pd.read_parquet(COMMONS / "web" / "test-sanitized_crawl-00000.parquet")
+        sents = d.loc[d.register == "web", "text"].tolist()
+    order = C.rng(2).permutation(len(sents))
+    toks = []
+    for i in order:
+        toks += C.tokenize(sents[i])
+        if len(toks) >= WIKI_TOKEN_CAP:
+            break
+    return _blocks(toks)
+
+
+def commons_web_docs():
+    return _commons_blocks("web")
+
+
+def commons_health_docs():
+    return _commons_blocks("health")
+
+
 BASELINES = {"wiki": wiki_docs, "news": news_docs, "gov": gov_docs}
 PRIMARY = ("wiki", "news")
+# robustness baselines from heymeowcat/sinhala-commons (added after the RQ1 run;
+# reported separately in out/rq1_commons.json, verdicts on PRIMARY unchanged)
+EXTRA = {"commons_web": commons_web_docs, "commons_health": commons_health_docs}
 
 
 def sentences(docs):
