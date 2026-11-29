@@ -74,7 +74,7 @@ _NUM = r"(\d+(?:\s*\.\s*\d+)?)"
 DOSE_PATTERNS = [  # (regex, unit, multiplier to g or ml)
     (r"මි\s*[:.]?\s*ග්‍රෑ(?:ම්)?\s*:?\s*" + _NUM + r"(?:\s*-\s*" + _NUM + ")?", "g", 0.001),
     (r"මි\s*[:.]?\s*ලි[ී]?\s*:?\s*" + _NUM + r"(?:\s*-\s*" + _NUM + ")?", "ml", 1.0),
-    (r"ග්‍රෑම්ස්?\s*:?\s*" + _NUM + r"(?:\s*-\s*(?:ග්‍රෑම්\s*)?" + _NUM + ")?", "g", 1.0),
+    (r"ග්‍රෑම්(?:ස්)?\s*:?\s*" + _NUM + r"(?:\s*-\s*(?:ග්‍රෑම්\s*)?" + _NUM + ")?", "g", 1.0),
     (r"ග්‍රෑ\s*:\s*" + _NUM + r"(?:\s*-\s*" + _NUM + ")?", "g", 1.0),
 ]
 
@@ -188,8 +188,13 @@ def main():
     canon = build_map(ing_counts)
     C.dump(canon, KG / "ingredient_map.json")
 
+    from .quantity import attach as attach_qty
     for fid, r in rows.items():
         ents, method = per_formula[fid]
+        d = ner[fid]
+        qty = attach_qty(d["tokens"], d["fields"],
+                         [(e["start"], e["end"]) for e in ents if e["type"] == "ING" and "start" in e],
+                         r["preparation"])
         dose = metric_dose(r["dosage"])
         nodes["form:" + fid] = {"id": "form:" + fid, "type": "Formula", "name": r["name"], "page": r["page"],
                                 "number": r["number"], "prep_type": prep_type(r["name"]),
@@ -209,6 +214,9 @@ def main():
                 etype = EDGE_FOR_FIELD.get(e["field"], "MENTIONS")
                 extra = {"part": cm["part"] or None, "processing": cm["processing"] or None,
                          "match": cm["method"]}
+                q = qty.get((e.get("start"), e.get("end")))
+                if q and etype == "CONTAINS":
+                    extra["quantity"] = q
             else:
                 tgts, im = indication_nodes(e["surface"])
                 for tgt in tgts:
@@ -289,6 +297,10 @@ def main():
                         "treats_to_canonical": sum(1 for e in edges if e["type"] == "TREATS" and nodes[e["dst"]]["canonical"]),
                         "treats_reaching_icd11": sum(1 for e in edges if e["type"] == "TREATS" and nodes[e["dst"]]["icd11_tm2"]),
                         "by_match": dict(Counter(e.get("match") for e in edges if e["type"] == "TREATS"))},
+        "contains_with_quantity": dict(Counter((e.get("quantity") or {}).get("basis") for e in edges
+                                               if e["type"] == "CONTAINS")),
+        "contains_with_metric_amount": sum(1 for e in edges if e["type"] == "CONTAINS"
+                                           and (e.get("quantity") or {}).get("metric") is not None),
         "formulas_with_dosage_text": sum(1 for n in nodes.values() if n["type"] == "Formula" and n.get("dose_text")),
         "formulas_with_metric_dose": dict(Counter(n["dose_unit"] for n in nodes.values()
                                                   if n["type"] == "Formula" and n.get("dose_unit"))),

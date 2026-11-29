@@ -7619,6 +7619,9 @@
     kg:number 1 ;
     kg:prep_type "cūrṇa" ;
     kg:dose_text "කලං 1/2 - 1 දක්වා දීම මැනවි . ( ග්‍රෑම් 2.5 - ග්‍රෑම් 5 )" ;
+    kg:dose_min 2.5 ;
+    kg:dose_max 5.0 ;
+    kg:dose_unit "g" ;
     kg:entity_source "model" .
 <https://github.com/nuwan-labs/sinhala-nlp/kg#ind%3A~%E0%B6%86%E0%B6%B8%E0%B7%80%E0%B7%8F%E0%B6%AD%E0%B6%BB%E0%B7%94%E0%B6%A2%E0%B7%8F> a kg:Indication ;
     kg:norm "ආමවාතරුජා" ;
@@ -7762,6 +7765,9 @@
     kg:number 3 ;
     kg:prep_type "cūrṇa" ;
     kg:dose_text "වරකට මංචාඩි 5 බැගින් . ( ග්‍රෑම් 1.25 )" ;
+    kg:dose_min 1.25 ;
+    kg:dose_max 1.25 ;
+    kg:dose_unit "g" ;
     kg:entity_source "model" .
 <https://github.com/nuwan-labs/sinhala-nlp/kg#ing%3A%E0%B6%9A%E0%B6%BD> a kg:Ingredient ;
     kg:surface "කල" ;
@@ -7823,6 +7829,9 @@
     kg:number 4 ;
     kg:prep_type "cūrṇa" ;
     kg:dose_text "කලං 1 / 2 - 1 දක්වා වේ . ( ග්‍රෑම් 2.5 - ග්‍රෑම් 5 )" ;
+    kg:dose_min 2.5 ;
+    kg:dose_max 5.0 ;
+    kg:dose_unit "g" ;
     kg:entity_source "model" .
 <https://github.com/nuwan-labs/sinhala-nlp/kg#ind%3A~%E0%B7%83%E0%B7%99%E0%B6%B8> a kg:Indication ;
     kg:norm "සෙම" ;
@@ -7849,6 +7858,9 @@
     kg:number 5 ;
     kg:prep_type "cūrṇa" ;
     kg:dose_text "කලං 1 / 2 සිට 1 දක්වා යෝග්‍ය පරිදි සුදුසු අවස්ථාවට යොදන්නේ ය . ( ග්‍රෑම් 2.5 - ග්‍රෑම් 5 ) . කරාබු වැනි සුගන්ධ ද්‍රව්‍ය තද අව්වෙන් වේලීම නො මැනවි ." ;
+    kg:dose_min 2.5 ;
+    kg:dose_max 5.0 ;
+    kg:dose_unit "g" ;
     kg:entity_source "model" .
 <https://github.com/nuwan-labs/sinhala-nlp/kg#ing%3A%E0%B6%AD%E0%B7%90%E0%B6%B9%E0%B7%92%E0%B6%BD%E0%B7%92> a kg:Ingredient ;
     kg:surface "තැඹිලි" ;
@@ -7903,6 +7915,9 @@
     kg:number 6 ;
     kg:prep_type "cūrṇa" ;
     kg:dose_text "කලං 0 1/2 -1 දක්වා වේ . ( ග්‍රෑම් 2.5 - ග්‍රෑම් 5 )" ;
+    kg:dose_min 2.5 ;
+    kg:dose_max 5.0 ;
+    kg:dose_unit "g" ;
     kg:entity_source "model" .
 <https://github.com/nuwan-labs/sinhala-nlp/kg#ing%3A%E0%B6%A0%E0%B7%8F%E0%B6%AD%E0%B7%94%E0%B6%BB%E0%B7%8A%E0%B6%A2%E0%B7%8F%E0%B6%AD> a kg:Ingredient ;
     kg:surface "චාතුර්ජාත" ;
@@ -7996,6 +8011,9 @@
     kg:number 7 ;
     kg:prep_type "cūrṇa" ;
     kg:dose_text "කලං 1/2 - 1 දක්වා යෙදේ . ( ග්‍රෑම් 2.5 - ග්‍රෑම් 5 )" ;
+    kg:dose_min 2.5 ;
+    kg:dose_max 5.0 ;
+    kg:dose_unit "g" ;
     kg:entity_source "model" .
 <https://github.com/nuwan-labs/sinhala-nlp/kg#form%3AF0226> a kg:Formula ;
     kg:name "එලාදි චූර්ණය ( I )" ;
@@ -8003,6 +8021,9 @@
     kg:number 8 ;
     kg:prep_type "cūrṇa" ;
     kg:dose_text "කලං 1 යි . ( ග්‍රෑම් 5 යි ) ." ;
+    kg:dose_min 5.0 ;
+    kg:dose_max 5.0 ;
+    kg:dose_unit "g" ;
     kg:entity_source "model" .
 <https://github.com/nuwan-labs/sinhala-nlp/kg#ind%3A%E0%B6%BB%E0%B7%8F%E0%B6%A2%E0%B6%BA%E0%B6%9A%E0%B7%8A%E0%B7%82%E0%B7%8A%E0%B6%B8> a kg:Indication ;
     kg:norm "රාජයක්ෂ්ම" ;
@@ -8030,6 +8051,9 @@
     kg:number 9 ;
     kg:prep_type "cūrṇa" ;
     kg:dose_text "කලං · 1 යි . ( ග්‍රෑම් 5 යි ) ." ;
+    kg:dose_min 5.0 ;
+    kg:dose_max 5.0 ;
+    kg:dose_unit "g" ;
     kg:entity_source "model" .
 <https://github.com/nuwan-labs/sinhala-nlp/kg#ind%3A~%E0%B6%9A%E0%B6%B1%E0%B7%8A%E0%B6%A8> a kg:Indication ;
     kg:norm "කණ්ඨ" ;
@@ -8043,6 +8067,9 @@
     kg:number 10 ;
     kg:prep_type "cūrṇa" ;
     kg:dose_text "කල 1/2 - 1 දක්වා වේ . ( ග්‍රෑම් 2.5 - ග්‍රෑම් 5 )" ;
+    kg:dose_min 2.5 ;
+    kg:dose_max 5.0 ;
+    kg:dose_unit "g" ;
     kg:entity_source "model" .
 <https://github.com/nuwan-labs/sinhala-nlp/kg#ing%3A%E0%B6%B6%E0%B6%AF%E0%B6%BB> a kg:Ingredient ;
     kg:surface "බදර" ;
@@ -8098,6 +8125,9 @@
     kg:number 12 ;
     kg:prep_type "cūrṇa" ;
     kg:dose_text "ශාණ 1 කි . ( ග්‍රෑම් 4 යි ) ." ;
+    kg:dose_min 4.0 ;
+    kg:dose_max 4.0 ;
+    kg:dose_unit "g" ;
     kg:entity_source "model" .
 <https://github.com/nuwan-labs/sinhala-nlp/kg#ing%3A%E0%B6%9A%E0%B7%94%E0%B6%B9%E0%B7%94%E0%B6%9A%E0%B7%8A%E0%B6%B4%E0%B7%8F%E0%B6%AD%E0%B7%94> a kg:Ingredient ;
     kg:surface "කුඹුක්පාතු" ;
@@ -8119,6 +8149,9 @@
     kg:number 13 ;
     kg:prep_type "cūrṇa" ;
     kg:dose_text "කලං 0 2 -1 දක්වා වේ . ( ග්‍රෑම් 2.5 - ග්‍රෑම් 5 )" ;
+    kg:dose_min 2.5 ;
+    kg:dose_max 5.0 ;
+    kg:dose_unit "g" ;
     kg:entity_source "model" .
 <https://github.com/nuwan-labs/sinhala-nlp/kg#ing%3A%E0%B6%9A%E0%B6%9A%E0%B7%94%E0%B7%85%E0%B7%94%E0%B7%83%E0%B7%94%E0%B6%9F%E0%B7%94> a kg:Ingredient ;
     kg:surface "කකුළුසුඟු" ;
@@ -8134,8 +8167,8 @@
     kg:number 14 ;
     kg:prep_type "cūrṇa" ;
     kg:dose_text "කලං 2 -1 ( ග්‍රෑ : 2.5 -ග්‍රෑම් 5 ) දක්වා වේ . යෝග්‍ය පරිදි සුදුසු අවස්ථාවට යොදන්නේ ය ." ;
-    kg:dose_min 2.5 ;
-    kg:dose_max 2.5 ;
+    kg:dose_min 5.0 ;
+    kg:dose_max 5.0 ;
     kg:dose_unit "g" ;
     kg:entity_source "model" .
 <https://github.com/nuwan-labs/sinhala-nlp/kg#ing%3A%E0%B6%A0%E0%B7%92%E0%B6%AD%E0%B7%8A%E2%80%8D%E0%B6%BB%E0%B6%9A> a kg:Ingredient ;
@@ -8190,6 +8223,9 @@
     kg:number 15 ;
     kg:prep_type "cūrṇa" ;
     kg:dose_text "කලං 1 බැගින් උණු දියෙන් වළදන්නේ ය . ( ග්‍රෑම් 5 ) . කර්පූරාදි චූර්ණය . ( II ) වරකට කලං 1 ( ග්‍රෑම් 5 ) බැගින් උණු දියෙන් දිනකට තුන්වරකි ." ;
+    kg:dose_min 5.0 ;
+    kg:dose_max 5.0 ;
+    kg:dose_unit "g" ;
     kg:entity_source "model" .
 <https://github.com/nuwan-labs/sinhala-nlp/kg#ing%3A%E0%B6%9A%E0%B6%B4%E0%B7%94%E0%B6%BB%E0%B7%94> a kg:Ingredient ;
     kg:surface "කපුරු" ;
@@ -8319,6 +8355,9 @@
     kg:number 17 ;
     kg:prep_type "cūrṇa" ;
     kg:dose_text "මාෂක 4 යි . ( ග්‍රෑම් 4 යි . ) ." ;
+    kg:dose_min 4.0 ;
+    kg:dose_max 4.0 ;
+    kg:dose_unit "g" ;
     kg:entity_source "gold" .
 <https://github.com/nuwan-labs/sinhala-nlp/kg#ing%3A%E0%B6%9A%E0%B7%94%E0%B6%A7%E0%B6%A2> a kg:Ingredient ;
     kg:surface "කුටජ" ;
@@ -8362,6 +8401,9 @@
     kg:number 18 ;
     kg:prep_type "cūrṇa" ;
     kg:dose_text "ග්‍රෑම් 5-6 දක්වා - උදේ සවස මී පැණි එළඟිතෙල් සමග ." ;
+    kg:dose_min 5.0 ;
+    kg:dose_max 6.0 ;
+    kg:dose_unit "g" ;
     kg:entity_source "gold" .
 <https://github.com/nuwan-labs/sinhala-nlp/kg#ing%3A%E0%B6%B8%E0%B6%AF%20%E0%B6%8B%E0%B6%AB%E0%B7%94%E0%B7%83%E0%B7%94%E0%B6%B8%E0%B7%8A%20%E0%B6%A2%E0%B6%BD%E0%B6%BA> a kg:Ingredient ;
     kg:surface "මද උණුසුම් ජලය" ;
@@ -8393,6 +8435,9 @@
     kg:number 19 ;
     kg:prep_type "cūrṇa" ;
     kg:dose_text "මාෂක 2 යි . ( ග්‍රෑම් 2 යි . )" ;
+    kg:dose_min 2.0 ;
+    kg:dose_max 2.0 ;
+    kg:dose_unit "g" ;
     kg:entity_source "gold" .
 <https://github.com/nuwan-labs/sinhala-nlp/kg#ing%3A%E0%B6%AD%E0%B6%BD%E0%B7%92%E0%B7%83%E0%B7%8A> a kg:Ingredient ;
     kg:surface "තලිස්" ;
@@ -8476,6 +8521,9 @@
     kg:page 230 ;
     kg:number 22 ;
     kg:dose_text "මංචාඩි 5 -10 දක්වා . ( ග්‍රෑම් 1.25 -ග්‍රෑම් 2.5 යි . )" ;
+    kg:dose_min 1.25 ;
+    kg:dose_max 2.5 ;
+    kg:dose_unit "g" ;
     kg:entity_source "model" .
 <https://github.com/nuwan-labs/sinhala-nlp/kg#ind%3A~%E0%B6%B4%E0%B7%8F%E0%B6%A0%E0%B6%9A> a kg:Indication ;
     kg:norm "පාචක" ;
@@ -8514,6 +8562,9 @@
     kg:number 23 ;
     kg:prep_type "cūrṇa" ;
     kg:dose_text "කලං 0 2 -1 දක්වා . ( ග්‍රෑම් 2.5 -5 )" ;
+    kg:dose_min 2.5 ;
+    kg:dose_max 5.0 ;
+    kg:dose_unit "g" ;
     kg:entity_source "model" .
 <https://github.com/nuwan-labs/sinhala-nlp/kg#ing%3A%E0%B6%B4%E0%B7%90%E0%B6%AB%E0%B7%92> a kg:Ingredient ;
     kg:surface "පැණි" ;
@@ -8527,6 +8578,9 @@
     kg:number 24 ;
     kg:prep_type "cūrṇa" ;
     kg:dose_text "මාෂ 1 -3 ( ග්‍රෑම් 1 -3 ) දක්වා යෝග්‍ය පරිදි සුදුසු අවස්ථාවට යෙදිය යුතු යි ." ;
+    kg:dose_min 1.0 ;
+    kg:dose_max 3.0 ;
+    kg:dose_unit "g" ;
     kg:entity_source "model" .
 <https://github.com/nuwan-labs/sinhala-nlp/kg#ind%3A~%E0%B6%9A%E0%B7%8F%E0%B6%A9%E0%B7%92%E0%B7%80%E0%B6%AD%E0%B7%94%E0%B6%BB%E0%B7%83%E0%B6%B8%E0%B6%9C> a kg:Indication ;
     kg:norm "කාඩි වතුර සමග" ;
@@ -8540,6 +8594,9 @@
     kg:number 25 ;
     kg:prep_type "cūrṇa" ;
     kg:dose_text "මාෂක 1 -3 ( ග්‍රෑම් 1 -3 ) දක්වා වේ . බාලකයනට රක්තිකා 3 -6 ( ග්‍රෑම් .375 - 750 ) දක්වා වේ ." ;
+    kg:dose_min 1.0 ;
+    kg:dose_max 3.0 ;
+    kg:dose_unit "g" ;
     kg:entity_source "model" .
 <https://github.com/nuwan-labs/sinhala-nlp/kg#ind%3A~%E0%B6%9A%E0%B6%B4%E0%B7%92%E0%B6%AD%E0%B7%8A%E0%B6%AE%E0%B7%8F%E0%B7%81%E0%B7%8A%E0%B6%A7%E0%B6%9A%E0%B6%A0%E0%B7%94%E0%B6%BB%E0%B7%8A%E0%B6%B1%E0%B6%BA%E0%B7%99%E0%B6%9C%E0%B7%94%E0%B6%B1%E0%B7%80%E0%B6%BD> a kg:Indication ;
     kg:norm "කපිත්ථාෂ්ටක චූර්ණයේ ගුණවල" ;
@@ -8573,6 +8630,9 @@
     kg:number 26 ;
     kg:prep_type "cūrṇa" ;
     kg:dose_text "මංචාඩි 10 -20 දක්වා වේ . ( ග්‍රෑම් 2.5 -ග්‍රෑම් 5 යි . )" ;
+    kg:dose_min 2.5 ;
+    kg:dose_max 5.0 ;
+    kg:dose_unit "g" ;
     kg:entity_source "gold" .
 <https://github.com/nuwan-labs/sinhala-nlp/kg#ing%3A%E0%B6%AF%E0%B7%8F%E0%B6%A9%E0%B7%92%E0%B6%B8> a kg:Ingredient ;
     kg:surface "දාඩිම" ;
@@ -8605,6 +8665,9 @@
     kg:number 27 ;
     kg:prep_type "cūrṇa" ;
     kg:dose_text "කලං 10 2 සිට 2 දක්වා වේ . ( ග්‍රෑම් 2.5 -ග්‍රෑම් 10 )" ;
+    kg:dose_min 2.5 ;
+    kg:dose_max 10.0 ;
+    kg:dose_unit "g" ;
     kg:entity_source "model" .
 <https://github.com/nuwan-labs/sinhala-nlp/kg#ing%3A%E0%B7%83%E0%B7%93%E0%B6%B1%E0%B7%92%20%E0%B7%83%E0%B7%99%E0%B6%B1%E0%B7%99%E0%B7%84%E0%B7%99%E0%B6%9A%E0%B7%9C%E0%B7%85> a kg:Ingredient ;
     kg:surface "සීනි සෙනෙහෙකොළ" ;
@@ -8619,6 +8682,9 @@
     kg:number 28 ;
     kg:prep_type "cūrṇa" ;
     kg:dose_text "කර්ෂ 1 කි . ( ග්‍රෑම් 15 යි . )" ;
+    kg:dose_min 15.0 ;
+    kg:dose_max 15.0 ;
+    kg:dose_unit "g" ;
     kg:entity_source "model" .
 <https://github.com/nuwan-labs/sinhala-nlp/kg#ing%3A%E0%B6%9C%E0%B7%9C%E0%B6%9A%E0%B7%8A%E0%B7%82%E0%B7%94%E0%B6%BB%E0%B6%B6%E0%B7%93%E0%B6%A2> a kg:Ingredient ;
     kg:surface "ගොක්ෂුරබීජ" ;
@@ -8694,6 +8760,9 @@
     kg:number 29 ;
     kg:prep_type "cūrṇa" ;
     kg:dose_text "මංචාඩි 10 -30 ( ග්‍රෑම් 2.5 -7.5 ) දක්වා යෝග්‍ය පරිදි සුදුසු අවස්ථාවට යෙදිය යුතු යි ." ;
+    kg:dose_min 2.5 ;
+    kg:dose_max 7.5 ;
+    kg:dose_unit "g" ;
     kg:entity_source "model" .
 <https://github.com/nuwan-labs/sinhala-nlp/kg#ind%3A~%E0%B6%8B%E0%B6%AF%E0%B6%BB%E0%B6%BB%E0%B7%9C%E0%B6%9C%E0%B6%BA%E0%B6%A7%E0%B7%81%E0%B7%8A%E0%B6%BB%E0%B7%99%E0%B7%81%E0%B7%8A%E0%B6%A8> a kg:Indication ;
     kg:norm "උදර රෝගයට ශ්‍රේෂ්ඨ" ;
@@ -8811,6 +8880,9 @@
     kg:number 30 ;
     kg:prep_type "cūrṇa" ;
     kg:dose_text "මාෂ 2 -4 දක්වා , ( ග්‍රෑම් 2 -4 යි . )" ;
+    kg:dose_min 2.0 ;
+    kg:dose_max 4.0 ;
+    kg:dose_unit "g" ;
     kg:entity_source "model" .
 <https://github.com/nuwan-labs/sinhala-nlp/kg#ing%3A%E0%B6%B4%E0%B7%8A%E2%80%8D%E0%B6%BB%E0%B6%AD%E0%B7%8A%E2%80%8D%E0%B6%BA%E0%B7%99%E0%B6%9A%E0%B7%80> a kg:Ingredient ;
     kg:surface "ප්‍රත්‍යෙකව" ;
@@ -8920,6 +8992,9 @@
     kg:number 31 ;
     kg:prep_type "cūrṇa" ;
     kg:dose_text "කලං 2 -1 දක්වා යෝග්‍ය වේ . ( ග්‍රෑම් 2.5 -5 දක්වා )" ;
+    kg:dose_min 2.5 ;
+    kg:dose_max 5.0 ;
+    kg:dose_unit "g" ;
     kg:entity_source "model" .
 <https://github.com/nuwan-labs/sinhala-nlp/kg#ing%3A%E0%B6%AD%E0%B7%8A%E2%80%8D%E0%B6%BB%E0%B7%92%E0%B7%80%E0%B7%98%E0%B6%AD%E0%B7%8A> a kg:Ingredient ;
     kg:surface "ත්‍රිවෘත්" ;
@@ -8951,6 +9026,9 @@
     kg:number 32 ;
     kg:prep_type "cūrṇa" ;
     kg:dose_text "කලං 1 යි . ( ග්‍රෑම් 5 යි . )" ;
+    kg:dose_min 5.0 ;
+    kg:dose_max 5.0 ;
+    kg:dose_unit "g" ;
     kg:entity_source "model" .
 <https://github.com/nuwan-labs/sinhala-nlp/kg#ing%3A%E0%B6%9A%E0%B7%8F%E0%B6%A9%E0%B7%92> a kg:Ingredient ;
     kg:surface "කාඩි" ;
@@ -8982,6 +9060,9 @@
     kg:number 33 ;
     kg:prep_type "cūrṇa" ;
     kg:dose_text "මංචාඩි 10 -20 ( ග්‍රෑම් 2.5 -5 ) දක්වා යෝග්‍ය පරිදි සුදුසු අනුපානයෙන් දිය යුතු ය . ඵාණ්ට කෂාය ලෙස ද යෙදිය හැකි ය ." ;
+    kg:dose_min 2.5 ;
+    kg:dose_max 5.0 ;
+    kg:dose_unit "g" ;
     kg:entity_source "model" .
 <https://github.com/nuwan-labs/sinhala-nlp/kg#ing%3A%E0%B6%B8%E0%B7%96%E0%B6%BB%E0%B7%8A%E0%B7%80%E0%B7%8F> a kg:Ingredient ;
     kg:surface "මූර්වා" ;
@@ -9003,6 +9084,9 @@
     kg:number 34 ;
     kg:prep_type "cūrṇa" ;
     kg:dose_text "මදට 10 -20 ( ග්‍රෑම් 2.5 -5 ) දක්වා වේ ." ;
+    kg:dose_min 2.5 ;
+    kg:dose_max 5.0 ;
+    kg:dose_unit "g" ;
     kg:entity_source "model" .
 <https://github.com/nuwan-labs/sinhala-nlp/kg#ing%3A%E0%B7%83%E0%B7%92%E0%B7%80%E0%B6%82%E0%B6%9C%E0%B7%94%E0%B6%BB%E0%B7%94> a kg:Ingredient ;
     kg:surface "සිවංගුරු" ;
@@ -9122,6 +9206,9 @@
     kg:number 35 ;
     kg:prep_type "cūrṇa" ;
     kg:dose_text "මදටිය 5 -10 දක්වා වේ . ( ග්‍රෑම් 1.25 -2.5 )" ;
+    kg:dose_min 1.25 ;
+    kg:dose_max 2.5 ;
+    kg:dose_unit "g" ;
     kg:entity_source "model" .
 <https://github.com/nuwan-labs/sinhala-nlp/kg#ind%3A~%E0%B6%86%E0%B6%B8%E0%B6%AF%E0%B7%9C%E0%B7%81> a kg:Indication ;
     kg:norm "ආමදෝෂ" ;
@@ -9163,6 +9250,9 @@
     kg:number 36 ;
     kg:prep_type "cūrṇa" ;
     kg:dose_text "වරකට මාෂ 1 යි . ( ග්‍රෑම් 1 යි . )" ;
+    kg:dose_min 1.0 ;
+    kg:dose_max 1.0 ;
+    kg:dose_unit "g" ;
     kg:entity_source "gold" .
 <https://github.com/nuwan-labs/sinhala-nlp/kg#ind%3A~%E0%B6%B6%E0%B6%A9%E0%B6%BB%E0%B7%94%E0%B6%A2%E0%B7%8F> a kg:Indication ;
     kg:norm "බඩ රුජා" ;
@@ -9190,6 +9280,9 @@
     kg:number 37 ;
     kg:prep_type "cūrṇa" ;
     kg:dose_text "කලං 2 -1 දක්වා වේ . ( ග්‍රෑම් 2.5 - ග්‍රෑම් 5 )" ;
+    kg:dose_min 2.5 ;
+    kg:dose_max 5.0 ;
+    kg:dose_unit "g" ;
     kg:entity_source "model" .
 <https://github.com/nuwan-labs/sinhala-nlp/kg#form%3AF0256> a kg:Formula ;
     kg:name "මහානිම්බ චූර්ණය" ;
@@ -9197,6 +9290,9 @@
     kg:number 38 ;
     kg:prep_type "cūrṇa" ;
     kg:dose_text "කලං 1 යි . ( ග්‍රෑම් 5 )" ;
+    kg:dose_min 5.0 ;
+    kg:dose_max 5.0 ;
+    kg:dose_unit "g" ;
     kg:entity_source "model" .
 <https://github.com/nuwan-labs/sinhala-nlp/kg#ind%3A~%E0%B7%83%E0%B6%B4%E0%B7%8A%E0%B6%AD%E0%B7%80%E0%B7%92%E0%B6%B0%E0%B6%9A%E0%B7%94%E0%B7%81%E0%B7%8A%E0%B6%A8> a kg:Indication ;
     kg:norm "සප්තවිධ කුෂ්ඨ" ;
@@ -9218,6 +9314,9 @@
     kg:number 39 ;
     kg:prep_type "cūrṇa" ;
     kg:dose_text "කර්ෂ 1 යි . ( ග්‍රෑම් 15 යි . )" ;
+    kg:dose_min 15.0 ;
+    kg:dose_max 15.0 ;
+    kg:dose_unit "g" ;
     kg:entity_source "model" .
 <https://github.com/nuwan-labs/sinhala-nlp/kg#ing%3A%E0%B6%B6%E0%B7%8A%E2%80%8D%E0%B6%BB%E0%B7%84%E0%B7%8A%E0%B6%B8> a kg:Ingredient ;
     kg:surface "බ්‍රහ්ම" ;
@@ -9261,6 +9360,9 @@
     kg:number 40 ;
     kg:prep_type "cūrṇa" ;
     kg:dose_text "වේලකට කලං 1 2 සිට 3 දක්වා වේ . ( ග්‍රෑම් 7.5 -ග්‍රෑම් 15 )" ;
+    kg:dose_min 7.5 ;
+    kg:dose_max 15.0 ;
+    kg:dose_unit "g" ;
     kg:entity_source "model" .
 <https://github.com/nuwan-labs/sinhala-nlp/kg#ind%3A~%E0%B6%BB%E0%B6%9A%E0%B7%8A%E0%B6%AD%E0%B6%B4%E0%B7%8A%E0%B6%BB%E0%B6%AF%E0%B6%BB%E0%B6%AF%E0%B7%8F%E0%B7%84> a kg:Indication ;
     kg:norm "රක්තප්‍රදර දාහ" ;
@@ -9310,6 +9412,9 @@
     kg:number 41 ;
     kg:prep_type "cūrṇa" ;
     kg:dose_text "කලං 0 2 -1 දක්වා ය ( ග්‍රෑම් 2.5 - ග්‍රෑම් 5 )" ;
+    kg:dose_min 2.5 ;
+    kg:dose_max 5.0 ;
+    kg:dose_unit "g" ;
     kg:entity_source "model" .
 <https://github.com/nuwan-labs/sinhala-nlp/kg#ind%3A~%E0%B6%8B%E0%B6%AF%E0%B6%BB%E0%B7%80%E0%B7%8A%E0%B6%BA%E0%B7%8F%E0%B6%B0%E0%B7%92%E0%B6%B1%E0%B7%8A> a kg:Indication ;
     kg:norm "උදර ව්‍යාධීන්" ;
@@ -9329,6 +9434,9 @@
     kg:number 42 ;
     kg:prep_type "cūrṇa" ;
     kg:dose_text "කලං 0 2 -1 දක්වා යොදන්නේ ය ( ග්‍රෑම් 2.5- ග්‍රෑම් 5 )" ;
+    kg:dose_min 2.5 ;
+    kg:dose_max 5.0 ;
+    kg:dose_unit "g" ;
     kg:entity_source "model" .
 <https://github.com/nuwan-labs/sinhala-nlp/kg#ing%3A%E0%B7%80%E0%B6%AB%E0%B7%8A%E0%B6%A9%E0%B7%94%E0%B6%9A%E0%B6%B4%E0%B7%94%E0%B6%BB%E0%B7%94> a kg:Ingredient ;
     kg:surface "වණ්ඩුකපුරු" ;
@@ -9605,6 +9713,9 @@
     kg:number 47 ;
     kg:prep_type "cūrṇa" ;
     kg:dose_text "රති 1 - 4 දක්වා වේ . ( මිලිග්‍රෑම් 125 - 500 )" ;
+    kg:dose_min 125.0 ;
+    kg:dose_max 500.0 ;
+    kg:dose_unit "g" ;
     kg:entity_source "model" .
 <https://github.com/nuwan-labs/sinhala-nlp/kg#ing%3A%E0%B7%84%E0%B7%92%E0%B6%82%E0%B6%9C%E0%B7%94%E0%B6%BD> a kg:Ingredient ;
     kg:surface "හිංගුල" ;
@@ -9635,8 +9746,8 @@
     kg:number 48 ;
     kg:prep_type "cūrṇa" ;
     kg:dose_text "කර්ෂ 2 -1 දක්වා යෝග්‍ය පරිදි සුදුසු අවස්ථාවට යෙදිය යුතු වේ . ( ග්‍රෑම් 7.5 - ග්‍රෑම්ස් 15 )" ;
-    kg:dose_min 15.0 ;
-    kg:dose_max 15.0 ;
+    kg:dose_min 7.5 ;
+    kg:dose_max 7.5 ;
     kg:dose_unit "g" ;
     kg:entity_source "model" .
 <https://github.com/nuwan-labs/sinhala-nlp/kg#ing%3A%E0%B6%B8%E0%B7%83%E0%B7%8A%E0%B6%AD%E0%B7%94> a kg:Ingredient ;
@@ -9755,6 +9866,9 @@
     kg:number 50 ;
     kg:prep_type "cūrṇa" ;
     kg:dose_text "මාෂක 1 - 2 ( ග්‍රෑම් 1 - 2 ) දක්වා යෝග්‍ය පරිදි සුදුසු අවස්ථාවට දිය යුතු ය ." ;
+    kg:dose_min 1.0 ;
+    kg:dose_max 2.0 ;
+    kg:dose_unit "g" ;
     kg:entity_source "gold" .
 <https://github.com/nuwan-labs/sinhala-nlp/kg#ing%3A%E0%B6%85%E0%B6%B8%E0%B7%8A%E0%B6%BD> a kg:Ingredient ;
     kg:surface "අම්ල" ;
@@ -9780,6 +9894,9 @@
     kg:number 51 ;
     kg:prep_type "cūrṇa" ;
     kg:dose_text "කලං 1 / 2 - 1 දක්වා සුදුසු අනුපාන සමග ගන්නේ ය . ( ග්‍රෑම් 2.5 - ග්‍රෑම් 5 )" ;
+    kg:dose_min 2.5 ;
+    kg:dose_max 5.0 ;
+    kg:dose_unit "g" ;
     kg:entity_source "model" .
 <https://github.com/nuwan-labs/sinhala-nlp/kg#ing%3A%E0%B6%A2%E0%B7%93%E0%B7%80%E0%B6%B1%E0%B7%8A%E0%B6%AD%E0%B7%92> a kg:Ingredient ;
     kg:surface "ජීවන්ති" ;
@@ -9795,6 +9912,9 @@
     kg:number 52 ;
     kg:prep_type "cūrṇa" ;
     kg:dose_text "කලං 2 - 1 දක්වා යි . ( ග්‍රෑම් 2.5 - ග්‍රෑම් 5 )" ;
+    kg:dose_min 2.5 ;
+    kg:dose_max 5.0 ;
+    kg:dose_unit "g" ;
     kg:entity_source "gold" .
 <https://github.com/nuwan-labs/sinhala-nlp/kg#ing%3A%E0%B7%81%E0%B6%AD%E0%B7%8F%E0%B7%80%E0%B6%BB%E0%B7%93> a kg:Ingredient ;
     kg:surface "ශතාවරී" ;
@@ -9830,6 +9950,9 @@
     kg:number 53 ;
     kg:prep_type "cūrṇa" ;
     kg:dose_text "මංචාඩි 5 - 10 ( ග්‍රෑම් 1.25 - 2.50 ) දක්වා යෝග්‍ය පරිදි සුදුසු අවස්ථාවට යොදනු මනා ය ." ;
+    kg:dose_min 1.25 ;
+    kg:dose_max 2.5 ;
+    kg:dose_unit "g" ;
     kg:entity_source "model" .
 <https://github.com/nuwan-labs/sinhala-nlp/kg#ing%3A%E0%B6%A0%E0%B7%96%E0%B6%BB%E0%B7%8A%E0%B6%AB%20%E0%B6%AF%E0%B7%99%E0%B7%80%E0%B6%BB%E0%B7%8A%E0%B6%9C%E0%B6%BA> a kg:Ingredient ;
     kg:surface "චූර්ණ දෙවර්ගය" ;
@@ -9861,6 +9984,9 @@
     kg:number 54 ;
     kg:prep_type "cūrṇa" ;
     kg:dose_text "කලං 1/2 සිට 1 දක්වා වේ . ( ග්‍රෑම් 2.5 - ග්‍රෑම් 5 )" ;
+    kg:dose_min 2.5 ;
+    kg:dose_max 5.0 ;
+    kg:dose_unit "g" ;
     kg:entity_source "model" .
 <https://github.com/nuwan-labs/sinhala-nlp/kg#ind%3A~%E0%B7%80%E0%B7%8F%E0%B6%AD%E0%B7%80%E0%B7%8A%E0%B6%BA%E0%B7%8F%E0%B6%B0%E0%B7%92%E0%B6%9A%E0%B6%BA%E0%B6%B1%E0%B6%A7%E0%B6%89%E0%B6%AD%E0%B7%8F> a kg:Indication ;
     kg:norm "වාතව්‍යාධිකයනට ඉතා" ;
@@ -9874,6 +10000,9 @@
     kg:number 55 ;
     kg:prep_type "cūrṇa" ;
     kg:dose_text "මාෂ 1 - 2 ( ග්‍රෑම් 1-2 ) දක්වා යෝග්‍ය පරිදි සුදුසු අවස්ථාවට යෙදිය යුතු යි ." ;
+    kg:dose_min 1.0 ;
+    kg:dose_max 2.0 ;
+    kg:dose_unit "g" ;
     kg:entity_source "model" .
 <https://github.com/nuwan-labs/sinhala-nlp/kg#ing%3A%E0%B6%92%E0%B6%9A%E0%B7%8F%E0%B7%80%E0%B7%9A%E0%B6%BB%E0%B7%92%E0%B6%BA> a kg:Ingredient ;
     kg:surface "ඒකාවේරිය" ;
@@ -9901,6 +10030,9 @@
     kg:number 56 ;
     kg:prep_type "cūrṇa" ;
     kg:dose_text "කර්ෂ 1 යි ( ග්‍රෑම් 15 යි . )" ;
+    kg:dose_min 15.0 ;
+    kg:dose_max 15.0 ;
+    kg:dose_unit "g" ;
     kg:entity_source "gold" .
 <https://github.com/nuwan-labs/sinhala-nlp/kg#ing%3A%E0%B6%91%E0%B7%85%E0%B6%94%E0%B7%85%E0%B7%92%E0%B6%B3> a kg:Ingredient ;
     kg:surface "එළඔළිඳ" ;
@@ -10006,6 +10138,9 @@
     kg:number 58 ;
     kg:prep_type "cūrṇa" ;
     kg:dose_text "මදටිය 5 - 10 දක්වා වේ . ( ග්‍රෑම් 1.25 - 2.5 දක්වා )" ;
+    kg:dose_min 1.25 ;
+    kg:dose_max 2.5 ;
+    kg:dose_unit "g" ;
     kg:entity_source "model" .
 <https://github.com/nuwan-labs/sinhala-nlp/kg#ind%3A~%E0%B7%84%E0%B7%83%E0%B7%8A%E0%B6%AD%E0%B6%B4%E0%B7%8F%E0%B6%AF%E0%B6%BA%E0%B6%B1%E0%B7%8A%E0%B7%84%E0%B7%92%E0%B6%AF%E0%B7%8F%E0%B7%84> a kg:Indication ;
     kg:norm "හස්ත පාදයන්හි දාහ" ;
@@ -10037,6 +10172,9 @@
     kg:number 59 ;
     kg:prep_type "cūrṇa" ;
     kg:dose_text "කලං 1 යි . ( ග්‍රෑම් 5 )" ;
+    kg:dose_min 5.0 ;
+    kg:dose_max 5.0 ;
+    kg:dose_unit "g" ;
     kg:entity_source "gold" .
 <https://github.com/nuwan-labs/sinhala-nlp/kg#ing%3A%E0%B6%8B%E0%B6%AB%E0%B7%94%E0%B7%80%E0%B6%AD%E0%B7%94%E0%B6%BB> a kg:Ingredient ;
     kg:surface "උණුවතුර" ;
@@ -10050,6 +10188,9 @@
     kg:number 60 ;
     kg:prep_type "cūrṇa" ;
     kg:dose_text "කලං 1 යි . ( ග්‍රෑම් 5 යි . )" ;
+    kg:dose_min 5.0 ;
+    kg:dose_max 5.0 ;
+    kg:dose_unit "g" ;
     kg:entity_source "model" .
 <https://github.com/nuwan-labs/sinhala-nlp/kg#ing%3A%E0%B7%83%E0%B7%99%E0%B6%B1%E0%B7%99%E0%B7%84%E0%B7%99%E0%B6%9A%E0%B7%9C%E0%B7%85%20%E0%B7%83%E0%B7%94%E0%B6%AF%E0%B7%94%E0%B6%AF%E0%B7%94%E0%B6%BB%E0%B7%94> a kg:Ingredient ;
     kg:surface "සෙනෙහෙකොළ සුදුදුරු" ;
@@ -10076,6 +10217,9 @@
     kg:number 61 ;
     kg:prep_type "cūrṇa" ;
     kg:dose_text "කලං 2 සිට 1 දක්වා වේ . ( ග්‍රෑම් 2.5 - ග්‍රෑම් 5 ) ." ;
+    kg:dose_min 2.5 ;
+    kg:dose_max 5.0 ;
+    kg:dose_unit "g" ;
     kg:entity_source "model" .
 <https://github.com/nuwan-labs/sinhala-nlp/kg#ing%3A%E0%B7%81%E0%B7%8F%E0%B6%BD%E0%B6%B4%E0%B6%BB%E0%B7%8A%E0%B6%AB%E0%B7%92> a kg:Ingredient ;
     kg:surface "ශාලපර්ණි" ;
@@ -10215,6 +10359,9 @@
     kg:number 63 ;
     kg:prep_type "cūrṇa" ;
     kg:dose_text "මාෂක 1 - 2 දක්වා වේ . ( ග්‍රෑම් 1 - 2 )" ;
+    kg:dose_min 1.0 ;
+    kg:dose_max 2.0 ;
+    kg:dose_unit "g" ;
     kg:entity_source "gold" .
 <https://github.com/nuwan-labs/sinhala-nlp/kg#ing%3A%E0%B6%8B%E0%B6%AB%E0%B7%94%20%E0%B6%AF%E0%B7%92%E0%B6%BA> a kg:Ingredient ;
     kg:surface "උණු දිය" ;
@@ -10228,6 +10375,9 @@
     kg:number 64 ;
     kg:prep_type "cūrṇa" ;
     kg:dose_text "කලං 1/2 - 1 දක්වා යෝග්‍යයි ( ග්‍රෑම් 2.5 - 5 ) ලෞහ කණ්ඩය" ;
+    kg:dose_min 2.5 ;
+    kg:dose_max 5.0 ;
+    kg:dose_unit "g" ;
     kg:entity_source "model" .
 <https://github.com/nuwan-labs/sinhala-nlp/kg#ind%3A%E0%B6%85%E0%B7%82%E0%B7%8A%E0%B6%A8%E0%B7%92%E0%B6%BD%E0%B7%8F> a kg:Indication ;
     kg:norm "අෂ්ඨිලා" ;
@@ -10357,6 +10507,9 @@
     kg:number 2 ;
     kg:prep_type "lauha" ;
     kg:dose_text "කර්ෂ 1 යි ( ග්‍රෑම් 15 යි )" ;
+    kg:dose_min 15.0 ;
+    kg:dose_max 15.0 ;
+    kg:dose_unit "g" ;
     kg:entity_source "model" .
 <https://github.com/nuwan-labs/sinhala-nlp/kg#ing%3A%E0%B6%85%E0%B6%B7%E0%B7%8A%E0%B6%BB%E0%B6%9A> a kg:Ingredient ;
     kg:surface "අභ්රක" ;
@@ -10693,6 +10846,9 @@
     kg:number 8 ;
     kg:prep_type "lauha" ;
     kg:dose_text "කර්ෂ 1/4 - 1/2 ( ග්‍රෑම් 3.75-7.5 ) දක්වා යෝග්‍ය පරිදි සුදුසු අවස්ථාවට යෙදිය යුතුයි ." ;
+    kg:dose_min 3.75 ;
+    kg:dose_max 7.5 ;
+    kg:dose_unit "g" ;
     kg:entity_source "model" .
 <https://github.com/nuwan-labs/sinhala-nlp/kg#ing%3A%E0%B6%85%E0%B6%BB%E0%B7%94%E0%B6%AB> a kg:Ingredient ;
     kg:surface "අරුණ" ;
@@ -10972,8 +11128,8 @@
     kg:number 14 ;
     kg:prep_type "lauha" ;
     kg:dose_text "මදට 5 - 15 දක්වා යි . ( ග්‍රෑම් 1.25- ග්‍රෑම්ස් 3.75 )" ;
-    kg:dose_min 3.75 ;
-    kg:dose_max 3.75 ;
+    kg:dose_min 1.25 ;
+    kg:dose_max 1.25 ;
     kg:dose_unit "g" ;
     kg:entity_source "model" .
 <https://github.com/nuwan-labs/sinhala-nlp/kg#ind%3A%E0%B6%AD%E0%B7%92%E0%B6%B8%E0%B7%92%E0%B6%BB> a kg:Indication ;
@@ -12789,6 +12945,9 @@
     kg:number 2 ;
     kg:prep_type "guggulu" ;
     kg:dose_text "ශාණ 1 යි . ( ග්‍රෑම් 4 යි . )" ;
+    kg:dose_min 4.0 ;
+    kg:dose_max 4.0 ;
+    kg:dose_unit "g" ;
     kg:entity_source "model" .
 <https://github.com/nuwan-labs/sinhala-nlp/kg#ing%3A%E0%B6%9A%E0%B7%9C%E0%B6%B6%E0%B7%9D%E0%B6%BD%E0%B7%93%E0%B6%BD> a kg:Ingredient ;
     kg:surface "කොබෝලීල" ;
@@ -12836,6 +12995,9 @@
     kg:number 3 ;
     kg:prep_type "guggulu" ;
     kg:dose_text "තෝලා 1/2 - 1 යි . ( ග්‍රෑම් 6 - 12 )" ;
+    kg:dose_min 6.0 ;
+    kg:dose_max 12.0 ;
+    kg:dose_unit "g" ;
     kg:entity_source "model" .
 <https://github.com/nuwan-labs/sinhala-nlp/kg#ing%3A%E0%B6%9C%E0%B7%94%E0%B6%9C%E0%B7%94%E0%B6%BD%E0%B7%8A%20%E0%B6%BD%E0%B7%92%E0%B7%84%E0%B7%92%E0%B6%BD%E0%B7%8A%E0%B7%80> a kg:Ingredient ;
     kg:surface "ගුගුල් ලිහිල්ව" ;
@@ -12899,6 +13061,9 @@
     kg:number 4 ;
     kg:prep_type "guggulu" ;
     kg:dose_text "ගුලි 1 - 3 දක්වා දිනකට තුන් වරක් මූත්‍රකාරක ද්‍රව්‍ය අනුපාන වශයෙන් යෝග්‍ය ය . යවක්ෂාර කර්ෂ 4 ක් ( ග්‍රෑම් 60 ) යෙදීමෙන් විශිෂ්ට ගුණ ලැබේ . ( කල්කයට )" ;
+    kg:dose_min 60.0 ;
+    kg:dose_max 60.0 ;
+    kg:dose_unit "g" ;
     kg:entity_source "model" .
 <https://github.com/nuwan-labs/sinhala-nlp/kg#ing%3A%E0%B7%84%E0%B6%BA%20%E0%B6%9C%E0%B7%94%E0%B6%AB%E0%B6%BA%E0%B6%BA%E0%B7%92> a kg:Ingredient ;
     kg:surface "හය ගුණයයි" ;
@@ -13070,6 +13235,9 @@
     kg:number 7 ;
     kg:prep_type "guggulu" ;
     kg:dose_text "කලං 1/2 - 1 දක්වා යි . ( ග්‍රෑම් 2.5 - ග්‍රෑම් 5 )" ;
+    kg:dose_min 2.5 ;
+    kg:dose_max 5.0 ;
+    kg:dose_unit "g" ;
     kg:entity_source "model" .
 <https://github.com/nuwan-labs/sinhala-nlp/kg#ind%3A~%E0%B6%9A%E0%B7%8A%E0%B7%81%E0%B6%AD%E0%B7%83%E0%B6%B1%E0%B7%8A%E0%B6%B0%E0%B7%8F%E0%B6%B1%E0%B6%9C%E0%B7%94%E0%B6%B1> a kg:Indication ;
     kg:norm "ක්ෂත සන්ධාන ගුණ" ;
@@ -13107,6 +13275,9 @@
     kg:number 8 ;
     kg:prep_type "guggulu" ;
     kg:dose_text "මාෂ 3 යි . ( ග්‍රෑම් 3 යි . )" ;
+    kg:dose_min 3.0 ;
+    kg:dose_max 3.0 ;
+    kg:dose_unit "g" ;
     kg:entity_source "model" .
 <https://github.com/nuwan-labs/sinhala-nlp/kg#ing%3A%E0%B7%83%E0%B6%AD%E0%B6%BB%E0%B7%92%E0%B6%B1%E0%B7%8A> a kg:Ingredient ;
     kg:surface "සතරින්" ;
@@ -13226,6 +13397,9 @@
     kg:number 10 ;
     kg:prep_type "guggulu" ;
     kg:dose_text "මාෂ 2 ( ග්‍රෑම් 2 ) යි . ගුලි 1 - 2 දක්වා යි ." ;
+    kg:dose_min 2.0 ;
+    kg:dose_max 2.0 ;
+    kg:dose_unit "g" ;
     kg:entity_source "model" .
 <https://github.com/nuwan-labs/sinhala-nlp/kg#ing%3A%E0%B6%BA%E0%B7%80%E0%B6%9A%E0%B7%8F%E0%B6%BB%E0%B6%BD%E0%B7%94%E0%B6%AB%E0%B7%94> a kg:Ingredient ;
     kg:surface "යවකාරලුණු" ;
@@ -13270,6 +13444,9 @@
     kg:number 12 ;
     kg:prep_type "guggulu" ;
     kg:dose_text "මාෂ 1 - 2 ( ග්‍රෑම් 1 - 2 ) දක්වා යි ." ;
+    kg:dose_min 1.0 ;
+    kg:dose_max 2.0 ;
+    kg:dose_unit "g" ;
     kg:entity_source "model" .
 <https://github.com/nuwan-labs/sinhala-nlp/kg#ing%3A%E0%B6%8B%E0%B6%AB%E0%B7%9D%E0%B6%AF%E0%B6%9A> a kg:Ingredient ;
     kg:surface "උණෝදක" ;
@@ -13320,6 +13497,9 @@
     kg:number 14 ;
     kg:prep_type "guggulu" ;
     kg:dose_text "කලං 1 - 3 දක්වා වේ . ( ග්‍රෑම් 5 - 15 )" ;
+    kg:dose_min 5.0 ;
+    kg:dose_max 15.0 ;
+    kg:dose_unit "g" ;
     kg:entity_source "gold" .
 <https://github.com/nuwan-labs/sinhala-nlp/kg#ind%3A~%E0%B6%BB%E0%B6%9A%E0%B7%8A%E0%B6%AD%E0%B7%84%E0%B7%92%E0%B6%B1%E0%B6%AD%E0%B7%8F> a kg:Indication ;
     kg:norm "රක්තහීනතා" ;
@@ -13460,6 +13640,9 @@
     kg:number 16 ;
     kg:prep_type "guggulu" ;
     kg:dose_text "මාෂක 2 යි . ( ග්‍රෑම් 2 යි . )" ;
+    kg:dose_min 2.0 ;
+    kg:dose_max 2.0 ;
+    kg:dose_unit "g" ;
     kg:entity_source "model" .
 <https://github.com/nuwan-labs/sinhala-nlp/kg#ind%3A~%E0%B6%9A%E0%B6%A7%E0%B7%92%E0%B6%9C%E0%B7%8A%E0%B6%BB%E0%B7%84> a kg:Indication ;
     kg:norm "කටීග්‍රහ" ;
@@ -13582,6 +13765,9 @@
     kg:number 18 ;
     kg:prep_type "guggulu" ;
     kg:dose_text "කර්ෂ 1 - 2 යි . ( ග්‍රෑම් 15 - 30 යි . ) මෝදක ඛණ්ඩය" ;
+    kg:dose_min 15.0 ;
+    kg:dose_max 30.0 ;
+    kg:dose_unit "g" ;
     kg:entity_source "model" .
 <https://github.com/nuwan-labs/sinhala-nlp/kg#form%3AF0353> a kg:Formula ;
     kg:name "අගස්ත්‍ය හරීතකි ." ;
@@ -13639,6 +13825,9 @@
     kg:number 2 ;
     kg:prep_type "modaka" ;
     kg:dose_text "කර්ෂ 1/2 - 1 දක්වා යි . ( ග්‍රෑම් 7.5 - 15 යි . )" ;
+    kg:dose_min 7.5 ;
+    kg:dose_max 15.0 ;
+    kg:dose_unit "g" ;
     kg:entity_source "model" .
 <https://github.com/nuwan-labs/sinhala-nlp/kg#ind%3A~%E0%B6%9C%E0%B6%BD%E0%B6%9C%E0%B6%B1%E0%B7%8A%E0%B6%A9> a kg:Indication ;
     kg:norm "ගලගණ්ඩ" ;
@@ -13665,6 +13854,9 @@
     kg:number 4 ;
     kg:prep_type "modaka" ;
     kg:dose_text "කර්ෂ 1 / 2- 1 දක්වා යි . ( ග්‍රෑම් 7.5-15 යි . )" ;
+    kg:dose_min 7.5 ;
+    kg:dose_max 15.0 ;
+    kg:dose_unit "g" ;
     kg:entity_source "gold" .
 <https://github.com/nuwan-labs/sinhala-nlp/kg#form%3AF0357> a kg:Formula ;
     kg:name "කංසහරිතකී ( I )" ;
@@ -13773,6 +13965,9 @@
     kg:number 7 ;
     kg:prep_type "modaka" ;
     kg:dose_text "ශාණ 2 ක් ( ග්‍රෑම් 8. ) හෝ යෝග්‍ය පරිදි සුදුසු අවස්ථාවට යෙදිය යුතුයි ." ;
+    kg:dose_min 8.0 ;
+    kg:dose_max 8.0 ;
+    kg:dose_unit "g" ;
     kg:entity_source "model" .
 <https://github.com/nuwan-labs/sinhala-nlp/kg#ing%3A%E0%B6%BB%E0%B6%B1%E0%B7%8A%E0%B6%B1%E0%B7%99%E0%B6%A7%E0%B7%9C%E0%B6%BD%E0%B7%8A> a kg:Ingredient ;
     kg:surface "රන්නෙටොල්" ;
@@ -13900,6 +14095,9 @@
     kg:number 11 ;
     kg:prep_type "modaka" ;
     kg:dose_text "මාෂක 1-2 දක්වා යි . ( ග්‍රෑම් 1-2 ) ." ;
+    kg:dose_min 1.0 ;
+    kg:dose_max 2.0 ;
+    kg:dose_unit "g" ;
     kg:entity_source "model" .
 <https://github.com/nuwan-labs/sinhala-nlp/kg#ing%3A%E0%B6%AD%E0%B7%8A%E2%80%8D%E0%B6%BB%E0%B7%92%E0%B7%83%E0%B7%94%E0%B6%9C%E0%B6%B1%E0%B7%8A%E0%B6%B0> a kg:Ingredient ;
     kg:surface "ත්‍රිසුගන්ධ" ;
@@ -13931,6 +14129,9 @@
     kg:number 12 ;
     kg:prep_type "modaka" ;
     kg:dose_text "කලං 1/2 - 1 ( ග්‍රෑම් 2.5 - ග්‍රෑම් 5 ) දක්වා යෝග්‍ය පරිදි සුදුසු අවස්ථාවට යෙදිය යුතු ය ." ;
+    kg:dose_min 2.5 ;
+    kg:dose_max 5.0 ;
+    kg:dose_unit "g" ;
     kg:entity_source "gold" .
 <https://github.com/nuwan-labs/sinhala-nlp/kg#ing%3A%E0%B6%B1%E0%B7%8F%E0%B6%9C%E0%B6%B4%E0%B6%BB%E0%B7%8A%E0%B6%AB%E0%B7%93> a kg:Ingredient ;
     kg:surface "නාගපර්ණී" ;
@@ -13976,6 +14177,9 @@
     kg:number 15 ;
     kg:prep_type "modaka" ;
     kg:dose_text "කලං 1 - 2 ( ග්‍රෑම් 5 - 10 ) දක්වා යෝග්‍ය පරිදි සුදුසු අවස්ථාවට යෙදිය යුතු ය ." ;
+    kg:dose_min 5.0 ;
+    kg:dose_max 10.0 ;
+    kg:dose_unit "g" ;
     kg:entity_source "model" .
 <https://github.com/nuwan-labs/sinhala-nlp/kg#ing%3A%E0%B7%80%E0%B7%98%E0%B6%AF%E0%B7%8A%E0%B6%B0%E0%B6%AF%E0%B7%8F%E0%B6%BB%E0%B7%94> a kg:Ingredient ;
     kg:surface "වෘද්ධදාරු" ;
@@ -14009,6 +14213,9 @@
     kg:number 16 ;
     kg:prep_type "modaka" ;
     kg:dose_text "තෝලා 1 ( ග්‍රෑම් 12 ) බැගින් යෝග්‍ය පරිදි සුදුසු අවස්ථාවට දෙන්නේ ය ." ;
+    kg:dose_min 12.0 ;
+    kg:dose_max 12.0 ;
+    kg:dose_unit "g" ;
     kg:entity_source "model" .
 <https://github.com/nuwan-labs/sinhala-nlp/kg#ing%3A%E0%B6%9C%E0%B6%B1%E0%B7%8A%E0%B6%B0%E0%B6%B8%E0%B7%8F%E0%B6%AD%E0%B7%8A%E2%80%8D%E0%B6%BB%E0%B7%8F> a kg:Ingredient ;
     kg:surface "ගන්ධමාත්‍රා" ;
@@ -14454,6 +14661,9 @@
     kg:page 287 ;
     kg:number 7 ;
     kg:dose_text "කර්ෂ 1/2 - 2 ( ග්‍රෑම් 7.5 - 30 ) දක්වා ය.අරළු ගෙඩියක් හෝ අර්ධයක් සමග වළඳන්නේ ය ." ;
+    kg:dose_min 7.5 ;
+    kg:dose_max 30.0 ;
+    kg:dose_unit "g" ;
     kg:entity_source "gold" .
 <https://github.com/nuwan-labs/sinhala-nlp/kg#ing%3A%E0%B6%85%E0%B6%BB%E0%B7%85%E0%B7%94%20%E0%B6%9C%E0%B7%99%E0%B6%A9%E0%B7%92%E0%B6%BA%E0%B6%9A%E0%B7%8A> a kg:Ingredient ;
     kg:surface "අරළු ගෙඩියක්" ;
@@ -15696,6 +15906,9 @@
     kg:number 40 ;
     kg:prep_type "rasa-auṣadha" ;
     kg:dose_text "මාෂක 1 යි ( ග්‍රෑම් 1 යි )" ;
+    kg:dose_min 1.0 ;
+    kg:dose_max 1.0 ;
+    kg:dose_unit "g" ;
     kg:entity_source "model" .
 <https://github.com/nuwan-labs/sinhala-nlp/kg#ing%3A%E0%B6%AD%E0%B7%8F%E0%B6%BD%E0%B6%9A> a kg:Ingredient ;
     kg:surface "තාලක" ;
@@ -17676,6 +17889,9 @@
     kg:number 2 ;
     kg:prep_type "avaleha" ;
     kg:dose_text "කර්ෂ 1/2 - 1 දක්වා යි . ( ග්‍රෑම් : 7.5-15 )" ;
+    kg:dose_min 7.5 ;
+    kg:dose_max 15.0 ;
+    kg:dose_unit "g" ;
     kg:entity_source "model" .
 <https://github.com/nuwan-labs/sinhala-nlp/kg#ind%3A~%E0%B7%83%E0%B7%8A%E0%B7%80%E0%B7%8F%E0%B7%83> a kg:Indication ;
     kg:norm "ස්වාස" ;

@@ -57,9 +57,17 @@
    "N3": 5
   }
  },
+ "contains_with_quantity": {
+  "null": 7378,
+  "equal parts (preparation text)": 399,
+  "equal parts": 1679,
+  "own": 211,
+  "each": 395
+ },
+ "contains_with_metric_amount": 502,
  "formulas_with_dosage_text": 339,
  "formulas_with_metric_dose": {
-  "g": 76,
+  "g": 148,
   "ml": 14
  },
  "top_ingredients": [
