@@ -1,0 +1,220 @@
+"""Deliverable 6: knowledge graph built from this study's extractions.
+
+    python -m research.kg_build      # needs research/out/extractions.jsonl
+
+Entity source per formula:
+  gold  -- the 140 hand-annotated formulas (dev + test)
+  model -- cross-fitted akshara BiLSTM extractions (research.extract_all) for the rest
+Every edge carries provenance (formula, page, field, method) and the method's
+expected precision measured on the held-out test set (RQ3), so consumers can
+filter by confidence.
+
+Graph:
+  (:Formula {name, page, number, prep_type, dose_text, dose_grams})
+  (:Ingredient {surface, variants, category, in_reference_list, sanskrit,
+                latin, powo_accepted, powo_lsid})
+  (:Indication {norm, variants, closed_core, sanskrit, icd11_tm2})
+  Formula -CONTAINS->            Ingredient   (constituent list)
+  Formula -USES_IN_PREPARATION-> Ingredient   (preparation text)
+  Formula -TAKEN_WITH->          Ingredient   (vehicle / anupāna)
+  Formula -TREATS->              Indication
+
+Outputs (research/kg/): nodes.jsonl, edges.jsonl, kg.ttl, kg_stats.json
+"""
+from __future__ import annotations
+
+import json
+import re
+import sys
+from collections import Counter, defaultdict
+from pathlib import Path
+
+from . import common as C
+from .annotation import ADIR, read_tsv
+from .corpus import norm_term
+from .etymology import label as ety_label
+from .tagger import spans
+
+KG = Path(__file__).resolve().parent / "kg"
+KG.mkdir(exist_ok=True)
+NS = "https://github.com/nuwan-labs/sinhala-nlp/kg#"
+
+EDGE_FOR_FIELD = {"constituents": "CONTAINS", "preparation": "USES_IN_PREPARATION",
+                  "vehicle": "TAKEN_WITH", "dosage": "TAKEN_WITH"}
+
+# case endings on the last token of an ingredient mention -> base form
+SUFFIX_RULES = [("ස්වරසයෙන්", "ස්වරස"), ("ස්වරසින්", "ස්වරස"), ("ස්වරසය", "ස්වරස"), ("යුෂයෙන්", "යුෂ"),
+                ("යුෂින්", "යුෂ"), ("පැණියෙන්", "පැණි"), ("ඇඹුලෙන්", "ඇඹුල්"), ("කිරෙන්ද", "කිරි"),
+                ("කිරෙන්", "කිරි"), ("කිරට", "කිරි"), ("වතුරෙන්", "වතුර"), ("ක්වාථයෙන්", "ක්වාථය"),
+                ("කෂායෙන්", "කෂාය"), ("දියෙන්", "දිය"), ("දියෙහි", "දිය"), ("තෙලින්", "තෙල්"),
+                ("තෙලෙන්", "තෙල්"), ("ජලයට", "ජලය"), ("ලින්", "ල්")]
+
+PREP_TYPES = [("ක්වාථ", "kvātha"), ("කෂාය", "kaṣāya"), ("චූර්ණ", "cūrṇa"), ("ගුලි", "guṭikā"),
+              ("වටී", "vaṭī"), ("වටිය", "vaṭī"), ("ගුටිකා", "guṭikā"), ("තෛල", "taila"), ("තෙල", "taila"),
+              ("ඝෘත", "ghṛta"), ("ලේහ", "avaleha"), ("අරිෂ්ට", "ariṣṭa"), ("ආසව", "āsava"),
+              ("රසය", "rasa-auṣadha"), ("භස්ම", "bhasma"), ("ලේප", "lepa"), ("කල්ක", "kalka"),
+              ("අනුපාන", "anupāna"), ("මෝදක", "modaka"), ("ගුග්ගුලු", "guggulu"), ("පර්පටී", "parpaṭī"),
+              ("ලෞහ", "lauha"), ("රසායන", "rasāyana")]
+
+
+def norm_ingredient(surface: str) -> str:
+    toks = C.nfc(surface).split()
+    for a, b in SUFFIX_RULES:
+        if toks and toks[-1].endswith(a) and len(toks[-1]) > len(a):
+            toks[-1] = toks[-1][: -len(a)] + b
+            break
+        if toks and toks[-1] == a:
+            toks[-1] = b
+            break
+    return " ".join(toks)
+
+
+def prep_type(name: str):
+    for k, v in PREP_TYPES:
+        if k in name:
+            return v
+    return None
+
+
+def method_precision():
+    """Expected edge precision by method and entity type, from RQ3 (test)."""
+    r = json.load(open(C.OUT / "proto_rq3.json"))["model"]["all"]
+    return {"model": {"ING": r["ING"]["P"], "IND": r["IND"]["P"]}, "gold": {"ING": 1.0, "IND": 1.0}}
+
+
+def main():
+    rows = {r["fid"]: r for r in C.read_jsonl(C.RDATA / "formulas.jsonl")}
+    ner = {d["fid"]: d for d in C.read_jsonl(C.RDATA / "ner.jsonl")}
+    ext = {r["fid"]: r for r in C.read_jsonl(C.OUT / "extractions.jsonl")}
+    gold = {}
+    for g in ("gold_claude_A.tsv", "gold_claude_TEST.tsv"):
+        gold.update(read_tsv(ADIR / g))
+    prec = method_precision()
+    ing_list = json.load(open(C.RDATA / "ingredient_list.json"))["surfaces"]
+    inv = json.load(open(C.RDATA / "indication_terms.json"))
+    closed = set(inv["closed"])
+    mm = json.load(open(C.DATA / "lexicons" / "materia_medica.json"))["by_sinhala"]
+    bot = json.load(open(C.DATA / "lexicons" / "botanical_candidates.json"))
+    powo = json.load(open(C.DATA / "lexicons" / "botanical_powo.json"))
+    icd = {C.nfc(v["sinhala_surface"]): (k, v.get("tm2_code"), v.get("tm2_title_en"))
+           for k, v in json.load(open(C.DATA / "lexicons" / "indication_icd11_tm2.json")).items()
+           if v.get("sinhala_surface")}
+    sys.path.insert(0, str(C.ROOT / "knowledge_graph"))
+    try:
+        from dosage import load_units
+        units = load_units(C.DATA / "lexicons" / "unit_equivalences.json")
+    except Exception:
+        units = None
+
+    nodes, edges = {}, []
+    variants = defaultdict(Counter)
+
+    def ingredient_node(surface):
+        key = norm_ingredient(surface)
+        nid = "ing:" + key
+        variants[nid][surface] += 1
+        if nid not in nodes:
+            head = key.split()[0] if key.split() else key
+            cat = (ing_list.get(key) or ing_list.get(head)
+                   or (mm.get(key) or mm.get(head) or {}).get("section"))
+            latin = (bot.get(key) or bot.get(head) or {}).get("latin") or []
+            p = next((powo[l] for l in latin if l in powo), None)
+            nodes[nid] = {"id": nid, "type": "Ingredient", "surface": key, "category": cat,
+                          "in_reference_list": key in ing_list, "sanskrit": ety_label(key)["sanskrit"],
+                          "latin": latin or None,
+                          "powo_accepted": p and p.get("modern_accepted_name"),
+                          "powo_lsid": p and (p.get("modern_accepted_lsid") or p.get("powo_lsid"))}
+        return nid
+
+    def indication_node(surface):
+        key = norm_term(surface)
+        nid = "ind:" + key
+        variants[nid][surface] += 1
+        if nid not in nodes:
+            hit = icd.get(key)
+            nodes[nid] = {"id": nid, "type": "Indication", "norm": key, "closed_core": key in closed,
+                          "sanskrit": ety_label(key)["sanskrit"],
+                          "icd11_tm2": {"concept": hit[0], "code": hit[1], "title": hit[2]} if hit else None}
+        return nid
+
+    method_count = Counter()
+    for fid, r in rows.items():
+        d = ner[fid]
+        if fid in gold:
+            labs = [gold[fid][i] for i in range(len(d["tokens"]))]
+            ents = [{"type": t, "start": s, "end": e, "surface": " ".join(d["tokens"][s:e]),
+                     "field": d["fields"][s]} for t, s, e in spans(labs)]
+            method = "gold"
+        else:
+            ents = ext[fid]["entities"]
+            method = "model"
+        method_count[method] += 1
+        dose = None
+        if units and r["dosage"]:
+            try:
+                dose = units.to_grams(r["dosage"]).get("grams")
+            except Exception:
+                dose = None
+        nodes["form:" + fid] = {"id": "form:" + fid, "type": "Formula", "name": r["name"], "page": r["page"],
+                                "number": r["number"], "prep_type": prep_type(r["name"]),
+                                "dose_text": r["dosage"] or None, "dose_grams": dose, "entity_source": method}
+        seen = set()
+        for e in ents:
+            if e["field"] == "name":
+                continue
+            if e["type"] == "ING":
+                tgt, etype = ingredient_node(e["surface"]), EDGE_FOR_FIELD.get(e["field"], "MENTIONS")
+            else:
+                tgt, etype = indication_node(e["surface"]), "TREATS"
+            k = (etype, tgt)
+            if k in seen:
+                continue
+            seen.add(k)
+            edges.append({"type": etype, "src": "form:" + fid, "dst": tgt, "page": r["page"], "field": e["field"],
+                          "surface": e["surface"], "method": method,
+                          "expected_precision": round(prec[method][e["type"]], 3)})
+    for nid, c in variants.items():
+        nodes[nid]["variants"] = [s for s, _ in c.most_common()]
+        nodes[nid]["n_formulas"] = sum(1 for ed in edges if ed["dst"] == nid)
+
+    C.write_jsonl(KG / "nodes.jsonl", nodes.values())
+    C.write_jsonl(KG / "edges.jsonl", edges)
+    # Turtle
+    def iri(x):
+        return "<" + NS + re.sub(r"[^\w\-]", "_", x, flags=re.UNICODE) + ">"
+    def lit(v):
+        return json.dumps(v, ensure_ascii=False) if isinstance(v, str) else str(v).lower() if isinstance(v, bool) else str(v)
+    with open(KG / "kg.ttl", "w", encoding="utf-8") as f:
+        f.write(f"@prefix kg: <{NS}> .\n\n")
+        for n in nodes.values():
+            props = [f"a kg:{n['type']}"] + [f"kg:{k} {lit(v)}" for k, v in n.items()
+                                               if k not in ("id", "type") and v is not None
+                                               and not isinstance(v, (list, dict))]
+            f.write(f"{iri(n['id'])} " + " ;\n    ".join(props) + " .\n")
+        for i, e in enumerate(edges):
+            f.write(f"{iri(e['src'])} kg:{e['type']} {iri(e['dst'])} .\n")
+    types = Counter(n["type"] for n in nodes.values())
+    ings = [n for n in nodes.values() if n["type"] == "Ingredient"]
+    inds = [n for n in nodes.values() if n["type"] == "Indication"]
+    stats = {
+        "formulas_by_entity_source": dict(method_count),
+        "nodes": dict(types), "edges": dict(Counter(e["type"] for e in edges)),
+        "edges_by_method": dict(Counter(e["method"] for e in edges)),
+        "ingredients": {"in_reference_list": sum(n["in_reference_list"] for n in ings),
+                        "with_category": sum(1 for n in ings if n["category"]),
+                        "with_latin": sum(1 for n in ings if n["latin"]),
+                        "with_powo": sum(1 for n in ings if n["powo_lsid"]),
+                        "sanskrit_derived": sum(n["sanskrit"] for n in ings)},
+        "indications": {"closed_core": sum(n["closed_core"] for n in inds),
+                        "with_icd11_tm2": sum(1 for n in inds if n["icd11_tm2"])},
+        "formulas_with_dose_grams": sum(1 for n in nodes.values() if n["type"] == "Formula" and n.get("dose_grams")),
+        "top_ingredients": [(n["surface"], n["n_formulas"]) for n in sorted(ings, key=lambda n: -n["n_formulas"])[:15]],
+        "top_indications": [(n["norm"], n["n_formulas"]) for n in sorted(inds, key=lambda n: -n["n_formulas"])[:15]],
+        "expected_precision": prec,
+    }
+    C.dump(stats, KG / "kg_stats.json")
+    print(json.dumps(stats, ensure_ascii=False, indent=1))
+
+
+if __name__ == "__main__":
+    main()

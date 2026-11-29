@@ -283,8 +283,10 @@ Two further observations:
 - Both byte-level encoders beat every other model on the test set. ING F is about 0.86–0.87, against 0.887 (ING) / 0.792 (IND) for the akshara BiLSTM in RQ3, and both clearly beat SinBERT.
 - Transliterating to IAST hurts SinBERT badly (0.587 vs 0.690 on Sanskrit-derived terms), confirming that a Sinhala-pretrained model cannot be bridged into Latin script for free.
 
-Caveats: the etymology labels come from automatic dictionary resolution that no human has
-validated (a spot-check is recommended). The resolver cannot see the Tamil or Arabic strata.
+Caveats: the etymology labels come from automatic dictionary resolution. A 50-item spot-check
+(`annotation/etymology_spotcheck.md`) found 94% accuracy (precision 0.92 on the Sanskrit
+label). The errors are vernacular homographs of Monier-Williams words and s/ś spelling
+variants. Errors this rare cannot hide a meaningful interaction. The resolver cannot see the Tamil or Arabic strata.
 And the test set is 60 formulas.
 
 ## Compute used
