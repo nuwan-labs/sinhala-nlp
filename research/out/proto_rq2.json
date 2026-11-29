@@ -1,0 +1,225 @@
+{
+ "epochs": 2,
+ "table": [
+  {
+   "name": "akshara",
+   "kind": "fixed",
+   "family": "akshara",
+   "data": null,
+   "vocab_realised": 1135,
+   "units_per_word": 2.215501680135522,
+   "renyi_2.5": 0.5322341670601115,
+   "shannon_eff": 0.7114094101315924,
+   "sec_per_epoch": 7.386928558349609,
+   "F": {
+    "2": [
+     0.732448866777225,
+     0.726118326118326
+    ]
+   },
+   "F_ou": {
+    "2": [
+     0.46653144016227177,
+     0.4730195177956372
+    ]
+   },
+   "F_mean": {
+    "2": 0.7292835964477755
+   },
+   "F_sd": {
+    "2": 0.0044763682284845886
+   },
+   "F_ou_mean": {
+    "2": 0.4697754789789545
+   },
+   "F_ou_sd": {
+    "2": 0.004587763691417478
+   },
+   "n_seeds": 2
+  },
+  {
+   "name": "bpe-500",
+   "kind": "sp",
+   "family": "bpe",
+   "data": "reg",
+   "vocab_realised": 487,
+   "units_per_word": 2.03045072065317,
+   "renyi_2.5": 0.6103988316467522,
+   "shannon_eff": 0.8605791028802643,
+   "sec_per_epoch": 6.33637273311615,
+   "F": {
+    "2": [
+     0.6944444444444444,
+     0.6905311778290992
+    ]
+   },
+   "F_ou": {
+    "2": [
+     0.4145454545454546,
+     0.37671232876712324
+    ]
+   },
+   "F_mean": {
+    "2": 0.6924878111367718
+   },
+   "F_sd": {
+    "2": 0.0027670973603015126
+   },
+   "F_ou_mean": {
+    "2": 0.3956288916562889
+   },
+   "F_ou_sd": {
+    "2": 0.02675205979134169
+   },
+   "n_seeds": 2
+  },
+  {
+   "name": "bpe-1000",
+   "kind": "sp",
+   "family": "bpe",
+   "data": "reg",
+   "vocab_realised": 972,
+   "units_per_word": 1.5997806104029548,
+   "renyi_2.5": 0.49837282619524864,
+   "shannon_eff": 0.8341153825804605,
+   "sec_per_epoch": 4.977626800537109,
+   "F": {
+    "2": [
+     0.6818049490538575,
+     0.5922107674684994
+    ]
+   },
+   "F_ou": {
+    "2": [
+     0.4059633027522936,
+     0.35514018691588783
+    ]
+   },
+   "F_mean": {
+    "2": 0.6370078582611785
+   },
+   "F_sd": {
+    "2": 0.06335265335386557
+   },
+   "F_ou_mean": {
+    "2": 0.3805517448340907
+   },
+   "F_ou_sd": {
+    "2": 0.03593736984895192
+   },
+   "n_seeds": 2
+  },
+  {
+   "name": "word",
+   "kind": "fixed",
+   "family": "word",
+   "data": null,
+   "vocab_realised": 6844,
+   "units_per_word": 1.0,
+   "renyi_2.5": 0.300901255375773,
+   "shannon_eff": 0.6652348491140796,
+   "sec_per_epoch": 3.7997450828552246,
+   "F": {
+    "2": [
+     0.6279544791362707,
+     0.6097421203438396
+    ]
+   },
+   "F_ou": {
+    "2": [
+     0.37727272727272726,
+     0.3518123667377399
+    ]
+   },
+   "F_mean": {
+    "2": 0.6188482997400551
+   },
+   "F_sd": {
+    "2": 0.012878082403530475
+   },
+   "F_ou_mean": {
+    "2": 0.3645425470052336
+   },
+   "F_ou_sd": {
+    "2": 0.01800319358574391
+   },
+   "n_seeds": 2
+  }
+ ],
+ "variance": {
+  "micro_F": {
+   "F_stat": 4.895736668188429,
+   "p": 0.07950845653977628,
+   "between_config_sd": 0.05074057285920581,
+   "within_config_seed_sd": 0.03243107458012126,
+   "icc": 0.6607718233428944,
+   "k": 4,
+   "n": 8
+  },
+  "micro_F_out_unseen": {
+   "F_stat": 7.3636320343708555,
+   "p": 0.041748835595705025,
+   "between_config_sd": 0.04653183203761573,
+   "within_config_seed_sd": 0.024250411386788566,
+   "icc": 0.7608694414363427,
+   "k": 4,
+   "n": 8
+  }
+ },
+ "primary": {
+  "subset": "primary: BPE (+wiki tokenizer data) size sweep",
+  "n_configs": 0,
+  "status": "insufficient"
+ },
+ "pooled": {
+  "subset": "pooled: all subword configs",
+  "n_configs": 2,
+  "status": "insufficient"
+ },
+ "all_segmentations": {
+  "subset": "all segmentations incl. fixed levels",
+  "n_configs": 4,
+  "raw_spearman_renyi": {
+   "rho": 0.7999999999999999,
+   "ci": [
+    0.3333333333333334,
+    1.0
+   ],
+   "n_configs": 4,
+   "n_draws": 1337,
+   "excludes_zero": true
+  },
+  "partial_renyi|len,vocab": {
+   "rho": 0.08522864845907167,
+   "ci": [
+    NaN,
+    NaN
+   ],
+   "n_configs": 4,
+   "excludes_zero": false,
+   "status": "only 0 valid bootstrap draws"
+  },
+  "length_proxy|vocab": {
+   "rho": 0.9999999999999998,
+   "ci": [
+    0.9999999999999998,
+    1.0
+   ],
+   "n_configs": 4,
+   "n_draws": 204,
+   "excludes_zero": true
+  },
+  "accepted": false
+ },
+ "selection": {
+  "intrinsic_choice": "bpe-500",
+  "intrinsic_choice_F": 0.6924878111367718,
+  "oracle_best": "akshara",
+  "oracle_F": 0.7292835964477755,
+  "oracle_margin_over_runner_up": 0.03679578531100369,
+  "seed_sd": 0.03243107458012126,
+  "measure_accepted": false,
+  "adopted": "akshara",
+  "rule": "intrinsic choice if the primary analysis accepts the measure, else akshara"
+ }
+}

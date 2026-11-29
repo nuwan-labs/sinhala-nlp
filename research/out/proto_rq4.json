@@ -1,0 +1,76 @@
+{
+ "conditions": {
+  "byt5@iast": {
+   "sanskrit": {
+    "F_skt": 0.1669376693766938,
+    "F_non": 0.20741482965931865,
+    "F_skt_unseen": 0.050179211469534045,
+    "F_non_unseen": 0.039951278928136415,
+    "n_seeds": 1
+   },
+   "sanskrit_strict": {
+    "F_skt": 0.12612612612612611,
+    "F_non": 0.20454862564531878,
+    "F_skt_unseen": 0.016,
+    "F_non_unseen": 0.04305200341005967,
+    "n_seeds": 1
+   }
+  },
+  "byt5skt@iast": {
+   "sanskrit": {
+    "F_skt": 0.1669376693766938,
+    "F_non": 0.20741482965931865,
+    "F_skt_unseen": 0.050179211469534045,
+    "F_non_unseen": 0.039951278928136415,
+    "n_seeds": 1
+   },
+   "sanskrit_strict": {
+    "F_skt": 0.12612612612612611,
+    "F_non": 0.20454862564531878,
+    "F_skt_unseen": 0.016,
+    "F_non_unseen": 0.04305200341005967,
+    "n_seeds": 1
+   }
+  }
+ },
+ "interaction": {
+  "byt5@iast": {
+   "sanskrit": {
+    "I": 0.0,
+    "I_ci": [
+     0.0,
+     0.0
+    ],
+    "gain_skt": 0.0,
+    "gain_skt_ci": [
+     0.0,
+     0.0
+    ],
+    "gain_non": 0.0,
+    "gain_non_ci": [
+     0.0,
+     0.0
+    ],
+    "transfer_present": false
+   },
+   "sanskrit_strict": {
+    "I": 0.0,
+    "I_ci": [
+     0.0,
+     0.0
+    ],
+    "gain_skt": 0.0,
+    "gain_skt_ci": [
+     0.0,
+     0.0
+    ],
+    "gain_non": 0.0,
+    "gain_non_ci": [
+     0.0,
+     0.0
+    ],
+    "transfer_present": false
+   }
+  }
+ }
+}

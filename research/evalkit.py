@@ -33,7 +33,8 @@ def train_surfaces_by_fold(ner, fold_of):
     """Entity surfaces occurring in the training part of each fold."""
     by_fold = {}
     for k in set(fold_of.values()):
-        by_fold[k] = {e["surface"] for fid, d in ner.items() if fold_of.get(fid) != k
+        # only formulas that are part of this run's split count as training
+        by_fold[k] = {e["surface"] for fid, d in ner.items() if fid in fold_of and fold_of[fid] != k
                       for e in d["entities"]}
     return by_fold
 

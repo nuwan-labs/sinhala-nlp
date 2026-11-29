@@ -186,11 +186,36 @@ def main():
     ap.add_argument("--epochs", type=int, default=10)
     ap.add_argument("--bs", type=int, default=8)
     ap.add_argument("--limit", type=int, default=None, help="first N formulas only (smoke tests)")
+    ap.add_argument("--cv", action="store_true",
+                    help="5-fold CV on silver labels (secondary); default is the final protocol: "
+                         "train on all non-TEST formulas, predict the held-out TEST set")
     a = ap.parse_args()
     conds = list(CONDS) if a.cond == "all" else a.cond.split(",")
     ner = C.read_jsonl(C.RDATA / "ner.jsonl")[: a.limit]
-    out = RUNS / "rq4"
+    out = RUNS / ("rq4" if a.cv else "proto_rq4")
     out.mkdir(parents=True, exist_ok=True)
+    if not a.cv:
+        from .annotation import split_ids
+        _, test_ids = split_ids()
+        assert test_ids, "test_ids.json missing"
+        train = [d for d in ner if d["fid"] not in test_ids]
+        test = [d for d in ner if d["fid"] in test_ids]
+        fold_of = {d["fid"]: 1 for d in train} | {d["fid"]: 0 for d in test}
+        for cond in conds:
+            model_id, kind, script, lr = CONDS[cond]
+            for seed in range(a.seeds):
+                f = out / f"{cond}__s{seed}.json"
+                if f.exists():
+                    print("skip", f.name); continue
+                t0 = time.time()
+                p = run_fold(model_id, kind, script, lr, train, test, seed, a.epochs, a.bs)
+                f.write_text(json.dumps({"config": {"name": cond, "model": model_id, "script": script,
+                                                    "lr": lr, "epochs": a.epochs}, "seed": seed,
+                                         "protocol": "test", "preds": {d["fid"]: pp for d, pp in zip(test, p)},
+                                         "fold_of": fold_of, "seconds": time.time() - t0, "device": str(DEV)},
+                                        ensure_ascii=False))
+                print(f"wrote {f.name} ({time.time()-t0:.0f}s)", flush=True)
+        return
     for cond in conds:
         model_id, kind, script, lr = CONDS[cond]
         for seed in range(a.seeds):

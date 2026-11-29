@@ -67,8 +67,11 @@ def boot_partial(y, x, covs, n=2000, seed=0):
         v = partial_spearman(y[i], x[i], [c[i] for c in covs])
         if not math.isnan(v):
             draws.append(v)
+    if len(draws) < 100:   # too few configurations for a resampled interval
+        return {"rho": pt, "ci": [float("nan"), float("nan")], "n_configs": len(y),
+                "excludes_zero": False, "status": f"only {len(draws)} valid bootstrap draws"}
     lo, hi = np.percentile(draws, [2.5, 97.5])
-    return {"rho": pt, "ci": [float(lo), float(hi)], "n_configs": len(y),
+    return {"rho": pt, "ci": [float(lo), float(hi)], "n_configs": len(y), "n_draws": len(draws),
             "excludes_zero": bool(lo > 0 or hi < 0)}
 
 

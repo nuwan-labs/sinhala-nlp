@@ -52,12 +52,18 @@ def _pooled_f(c, cell, types=("ING", "IND")):
     return 2 * P * R / (P + R) if P + R else 0.0
 
 
-def run(log=print, n_boot=1000):
-    runs = E.load_runs("rq4")
+def run(log=print, n_boot=1000, exp="proto_rq4"):
+    """Default: the final protocol (held-out TEST, scored against gold).
+    exp="rq4" analyses the secondary 5-fold silver-label CV runs."""
+    runs = E.load_runs(exp)
     if not runs:
-        log("no RQ4 runs yet: run `python -m research.rq4_models` (GPU) first")
+        log(f"no {exp} runs yet: run `python -m research.rq4_models` (GPU) first")
         return None
-    ner = E.ner_by_fid()
+    if exp == "proto_rq4":
+        from .annotation import ADIR, gold_ner
+        _, ner = gold_ner(ADIR / "gold_claude_TEST.tsv")
+    else:
+        ner = E.ner_by_fid()
     by_cond = defaultdict(list)
     for r in runs:
         by_cond[r["config"]["name"]].append(r)
@@ -109,7 +115,7 @@ def run(log=print, n_boot=1000):
                 "gain_non": gn[0], "gain_non_ci": gn[1], "transfer_present": bool(transfer)}
             log(f"RQ4 [{which:15s}] vs {ctrl:16s} I={I[0]:+.3f} [{I[1][0]:+.3f},{I[1][1]:+.3f}] "
                 f"gain_skt={gs[0]:+.3f} gain_non={gn[0]:+.3f} transfer={transfer}")
-    C.dump(res, C.OUT / "rq4.json")
+    C.dump(res, C.OUT / f"{exp}.json")
     return res
 
 
