@@ -1,0 +1,2280 @@
+{
+ "SK00": {
+  "tm2_title": "Cephalalgia disorder (TM2)",
+  "query": "Cephalalgia",
+  "concepts": [
+   "සූර්යාවර්ත",
+   "ශිරඃ ශූල"
+  ],
+  "candidates": [
+   {
+    "id": "MONDO:0015530",
+    "label": "trigeminal autonomic cephalalgia",
+    "ont": "mondo"
+   }
+  ]
+ },
+ "SK10": {
+  "tm2_title": "Vertigo and giddiness disorder (TM2)",
+  "query": "Vertigo and giddiness",
+  "concepts": [
+   "භ්‍රම"
+  ],
+  "candidates": []
+ },
+ "SK20": {
+  "tm2_title": "Facial palsy disorder (TM2)",
+  "query": "Facial palsy",
+  "concepts": [
+   "අර්දිත"
+  ],
+  "candidates": [
+   {
+    "id": "HP:0010628",
+    "label": "Facial palsy",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0060589",
+    "label": "facial palsy, congenital, with ptosis and velopharyngeal dysfunction",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0007144",
+    "label": "aortic arch interruption, facial palsy, and retinal coloboma",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0007421",
+    "label": "deafness-ear malformation-facial palsy syndrome",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0017627",
+    "label": "congenital hereditary facial paralysis-variable hearing loss syndrome",
+    "ont": "mondo"
+   },
+   {
+    "id": "HP:0007285",
+    "label": "Facial palsy secondary to cranial hyperostosis",
+    "ont": "hp"
+   }
+  ]
+ },
+ "SK22": {
+  "tm2_title": "Hemiplegia disorder (TM2)",
+  "query": "Hemiplegia",
+  "concepts": [
+   "පක්ෂාඝාත"
+  ],
+  "candidates": [
+   {
+    "id": "MONDO:0001170",
+    "label": "hemiplegia",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0016241",
+    "label": "alternating hemiplegia of childhood",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0007087",
+    "label": "alternating hemiplegia of childhood 1",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0013900",
+    "label": "alternating hemiplegia of childhood 2",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0016209",
+    "label": "benign familial nocturnal alternating hemiplegia of childhood",
+    "ont": "mondo"
+   },
+   {
+    "id": "HP:0002301",
+    "label": "Hemiplegia",
+    "ont": "hp"
+   }
+  ]
+ },
+ "SK30": {
+  "tm2_title": "Seizure disorder (TM2)",
+  "query": "Seizure",
+  "concepts": [
+   "දණ්ඩාපතානක",
+   "අන්තරායාම",
+   "අපතානක",
+   "අපතන්ත්‍රක"
+  ],
+  "candidates": [
+   {
+    "id": "HP:0001250",
+    "label": "Seizure",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0043264",
+    "label": "post-traumatic epilepsy",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0014517",
+    "label": "generalized epilepsy with febrile seizures plus, type 9",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0018214",
+    "label": "generalized epilepsy with febrile seizures plus",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0011891",
+    "label": "febrile seizures, familial, 8",
+    "ont": "mondo"
+   },
+   {
+    "id": "HP:0007334",
+    "label": "Bilateral tonic-clonic seizure with focal onset",
+    "ont": "hp"
+   }
+  ]
+ },
+ "SK31": {
+  "tm2_title": "Epilepsy disorder (TM2)",
+  "query": "Epilepsy",
+  "concepts": [
+   "අපස්මාර"
+  ],
+  "candidates": [
+   {
+    "id": "MONDO:0005027",
+    "label": "epilepsy",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0007295",
+    "label": "self-limited epilepsy with centrotemporal spikes",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0012391",
+    "label": "neuronal ceroid lipofuscinosis 8 northern epilepsy variant",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0010790",
+    "label": "MERRF syndrome",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0012721",
+    "label": "progressive myoclonic epilepsy type 3",
+    "ont": "mondo"
+   },
+   {
+    "id": "HP:0012847",
+    "label": "Epilepsia partialis continua",
+    "ont": "hp"
+   }
+  ]
+ },
+ "SK51": {
+  "tm2_title": "Cervicobrachial pain disorder (TM2)",
+  "query": "Cervicobrachial pain",
+  "concepts": [
+   "විශ්වාචී",
+   "මනෝව්‍යථා"
+  ],
+  "candidates": []
+ },
+ "SK52": {
+  "tm2_title": "Tremor disorder (TM2)",
+  "query": "Tremor",
+  "concepts": [
+   "ශිරඃකම්ප"
+  ],
+  "candidates": [
+   {
+    "id": "HP:0001337",
+    "label": "Tremor",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0008590",
+    "label": "tremor, hereditary essential, 1",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0014756",
+    "label": "tremor, hereditary essential, 5",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0013888",
+    "label": "tremor, hereditary essential, 4",
+    "ont": "mondo"
+   },
+   {
+    "id": "HP:0002322",
+    "label": "Resting tremor",
+    "ont": "hp"
+   },
+   {
+    "id": "HP:0002080",
+    "label": "Intention tremor",
+    "ont": "hp"
+   }
+  ]
+ },
+ "SK55": {
+  "tm2_title": "Weakness of thighs due to vata disorder (TM2)",
+  "query": "Weakness of thighs due to vata",
+  "concepts": [
+   "ඌරුස්තම්භ"
+  ],
+  "candidates": []
+ },
+ "SK65": {
+  "tm2_title": "Cataract disorder (TM2)",
+  "query": "Cataract",
+  "concepts": [
+   "තිමිර",
+   "කාච"
+  ],
+  "candidates": [
+   {
+    "id": "MONDO:0005129",
+    "label": "cataract",
+    "ont": "mondo"
+   },
+   {
+    "id": "HP:0000518",
+    "label": "Cataract",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0010544",
+    "label": "cataract 40",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0013116",
+    "label": "congenital cataract-progressive muscular hypotonia-hearing loss-developmental delay syndrome",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0012786",
+    "label": "juvenile cataract-microcornea-renal glucosuria syndrome",
+    "ont": "mondo"
+   },
+   {
+    "id": "HP:0010698",
+    "label": "Nuclear pulverulent cataract",
+    "ont": "hp"
+   }
+  ]
+ },
+ "SK66": {
+  "tm2_title": "Conjunctivitis disorder (TM2)",
+  "query": "Conjunctivitis",
+  "concepts": [
+   "අභිෂ්‍යන්ද"
+  ],
+  "candidates": [
+   {
+    "id": "MONDO:0003799",
+    "label": "conjunctivitis",
+    "ont": "mondo"
+   },
+   {
+    "id": "HP:0000509",
+    "label": "Conjunctivitis",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0003454",
+    "label": "conjunctival cancer",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0006105",
+    "label": "benign conjunctival neoplasm",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0020204",
+    "label": "conjunctival tumor",
+    "ont": "mondo"
+   },
+   {
+    "id": "HP:0500039",
+    "label": "Conjunctival cicatrization",
+    "ont": "hp"
+   }
+  ]
+ },
+ "SK81": {
+  "tm2_title": "Deafness disorder (TM2)",
+  "query": "Deafness",
+  "concepts": [
+   "බාධිර්‍ය්‍"
+  ],
+  "candidates": [
+   {
+    "id": "MONDO:0010576",
+    "label": "X-linked mixed hearing loss with perilymphatic gusher",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0007852",
+    "label": "palmoplantar keratoderma-deafness syndrome",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0009079",
+    "label": "DOORS syndrome",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0010963",
+    "label": "autosomal dominant nonsyndromic hearing loss 6",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0012091",
+    "label": "autosomal recessive nonsyndromic hearing loss 32",
+    "ont": "mondo"
+   },
+   {
+    "id": "HP:0008527",
+    "label": "Congenital sensorineural hearing impairment",
+    "ont": "hp"
+   }
+  ]
+ },
+ "SK86": {
+  "tm2_title": "Tinnitus disorder (TM2)",
+  "query": "Tinnitus",
+  "concepts": [
+   "කර්ණනාද"
+  ],
+  "candidates": [
+   {
+    "id": "MONDO:0700322",
+    "label": "tinnitus",
+    "ont": "mondo"
+   },
+   {
+    "id": "HP:0000360",
+    "label": "Tinnitus",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0011682",
+    "label": "episodic ataxia type 3",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0023035",
+    "label": "Eagle syndrome",
+    "ont": "mondo"
+   },
+   {
+    "id": "HP:0008629",
+    "label": "Pulsatile tinnitus",
+    "ont": "hp"
+   },
+   {
+    "id": "HP:0034424",
+    "label": "Clicking tinnitus",
+    "ont": "hp"
+   }
+  ]
+ },
+ "SK87": {
+  "tm2_title": "Otalgia disorder (TM2)",
+  "query": "Otalgia",
+  "concepts": [
+   "කර්ණශූල"
+  ],
+  "candidates": [
+   {
+    "id": "MONDO:0023035",
+    "label": "Eagle syndrome",
+    "ont": "mondo"
+   },
+   {
+    "id": "HP:0030766",
+    "label": "Ear pain",
+    "ont": "hp"
+   }
+  ]
+ },
+ "SK88": {
+  "tm2_title": "Otitis disorder (TM2)",
+  "query": "Otitis",
+  "concepts": [
+   "කර්ණපාක"
+  ],
+  "candidates": [
+   {
+    "id": "MONDO:0041095",
+    "label": "malignant otitis externa caused by Pseudomonas aeruginosa",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0001920",
+    "label": "chronic purulent otitis media",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0005892",
+    "label": "otitis media with effusion",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0005441",
+    "label": "otitis media",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0024330",
+    "label": "infectious otitis media",
+    "ont": "mondo"
+   },
+   {
+    "id": "HP:0000403",
+    "label": "Recurrent otitis media",
+    "ont": "hp"
+   }
+  ]
+ },
+ "SK95": {
+  "tm2_title": "Rhinitis disorder (TM2)",
+  "query": "Rhinitis",
+  "concepts": [
+   "පීනස්",
+   "පීනස",
+   "ප්‍රතිශ්‍යාය"
+  ],
+  "candidates": [
+   {
+    "id": "MONDO:0003014",
+    "label": "rhinitis",
+    "ont": "mondo"
+   },
+   {
+    "id": "HP:0012384",
+    "label": "Rhinitis",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0011786",
+    "label": "allergic rhinitis",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0024332",
+    "label": "perennial allergic rhinitis",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0005324",
+    "label": "seasonal allergic rhinitis",
+    "ont": "mondo"
+   },
+   {
+    "id": "HP:0040334",
+    "label": "Purulent rhinitis",
+    "ont": "hp"
+   }
+  ]
+ },
+ "SL03": {
+  "tm2_title": "Indistinct- abnormal voice disorder (TM2)",
+  "query": "Indistinct- abnormal voice",
+  "concepts": [
+   "ස්වරභේද"
+  ],
+  "candidates": []
+ },
+ "SL08": {
+  "tm2_title": "Lymphadenopathy in throat region disorder (TM2)",
+  "query": "Lymphadenopathy in throat region",
+  "concepts": [
+   "ගණ්ඩ මාලා"
+  ],
+  "candidates": []
+ },
+ "SL21": {
+  "tm2_title": "Hypernasal speech disorder (TM2)",
+  "query": "Hypernasal speech",
+  "concepts": [
+   "මින්මින"
+  ],
+  "candidates": [
+   {
+    "id": "HP:0001611",
+    "label": "Hypernasal speech",
+    "ont": "hp"
+   }
+  ]
+ },
+ "SL40": {
+  "tm2_title": "Bronchial asthma disorder (TM2)",
+  "query": "Bronchial asthma",
+  "concepts": [
+   "තමකශ්වාස"
+  ],
+  "candidates": [
+   {
+    "id": "HP:0002099",
+    "label": "Asthma",
+    "ont": "hp"
+   }
+  ]
+ },
+ "SL41": {
+  "tm2_title": "Cough disorder (TM2)",
+  "query": "Cough",
+  "concepts": [
+   "කාස"
+  ],
+  "candidates": [
+   {
+    "id": "HP:0012735",
+    "label": "Cough",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0001491",
+    "label": "cough variant asthma",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0044720",
+    "label": "cerebellar ataxia with neuropathy and bilateral vestibular areflexia syndrome",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0005077",
+    "label": "pertussis",
+    "ont": "mondo"
+   },
+   {
+    "id": "HP:0031247",
+    "label": "Whooping cough",
+    "ont": "mondo"
+   },
+   {
+    "id": "HP:0031246",
+    "label": "Nonproductive cough",
+    "ont": "hp"
+   }
+  ]
+ },
+ "SL42": {
+  "tm2_title": "Dyspnoea disorder (TM2)",
+  "query": "Dyspnoea",
+  "concepts": [
+   "ශ්වාස"
+  ],
+  "candidates": [
+   {
+    "id": "HP:0002875",
+    "label": "Exertional dyspnea",
+    "ont": "hp"
+   },
+   {
+    "id": "HP:0012763",
+    "label": "Paroxysmal dyspnea",
+    "ont": "hp"
+   },
+   {
+    "id": "HP:0033710",
+    "label": "Rest dyspnea",
+    "ont": "hp"
+   },
+   {
+    "id": "HP:0002094",
+    "label": "Dyspnea",
+    "ont": "hp"
+   }
+  ]
+ },
+ "SL61": {
+  "tm2_title": "Heart pain disorder (TM2)",
+  "query": "Heart pain",
+  "concepts": [
+   "හෘද්රෝග"
+  ],
+  "candidates": [
+   {
+    "id": "MONDO:0004941",
+    "label": "eosinophilia-myalgia syndrome",
+    "ont": "mondo"
+   }
+  ]
+ },
+ "SL81": {
+  "tm2_title": "Bleeding disorder disorder (TM2)",
+  "query": "Bleeding disorder",
+  "concepts": [
+   "රක්තපිත්ත"
+  ],
+  "candidates": [
+   {
+    "id": "MONDO:0014386",
+    "label": "platelet-type bleeding disorder 18",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0013623",
+    "label": "platelet-type bleeding disorder 11",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0008553",
+    "label": "platelet-type bleeding disorder 17",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0013597",
+    "label": "platelet-type bleeding disorder 14",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0012031",
+    "label": "platelet-type bleeding disorder 10",
+    "ont": "mondo"
+   }
+  ]
+ },
+ "SM00": {
+  "tm2_title": "Lymphadenopathy disorder (TM2)",
+  "query": "Lymphadenopathy",
+  "concepts": [
+   "අපචී"
+  ],
+  "candidates": [
+   {
+    "id": "HP:0002716",
+    "label": "Lymphadenopathy",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0030018",
+    "label": "autoinflammation with episodic fever and lymphadenopathy",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0004977",
+    "label": "angioimmunoblastic T-cell lymphoma",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0006412",
+    "label": "sinus histiocytosis with massive lymphadenopathy",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0018338",
+    "label": "activated PI3K-delta syndrome",
+    "ont": "mondo"
+   },
+   {
+    "id": "HP:0008940",
+    "label": "Generalized lymphadenopathy",
+    "ont": "hp"
+   }
+  ]
+ },
+ "SM01": {
+  "tm2_title": "Elephantiasis disorder (TM2)",
+  "query": "Elephantiasis",
+  "concepts": [
+   "ශ්ලීපද"
+  ],
+  "candidates": [
+   {
+    "id": "MONDO:0005424",
+    "label": "elephantiasis",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0005761",
+    "label": "filarial elephantiasis",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0005425",
+    "label": "podoconiosis",
+    "ont": "mondo"
+   }
+  ]
+ },
+ "SM16": {
+  "tm2_title": "Sialorrhoea disorder (TM2)",
+  "query": "Sialorrhoea",
+  "concepts": [
+   "ප්‍රසෙක"
+  ],
+  "candidates": []
+ },
+ "SM19": {
+  "tm2_title": "Ludwig’s angina disorder (TM2)",
+  "query": "Ludwig’s angina",
+  "concepts": [
+   "ගලග්‍රහ"
+  ],
+  "candidates": [
+   {
+    "id": "MONDO:0006576",
+    "label": "Ludwig's angina",
+    "ont": "mondo"
+   }
+  ]
+ },
+ "SM1J": {
+  "tm2_title": "Sensitive teeth disorder (TM2)",
+  "query": "Sensitive teeth",
+  "concepts": [
+   "දන්තහර්ෂ"
+  ],
+  "candidates": []
+ },
+ "SM1N": {
+  "tm2_title": "Xerostomia disorder (TM2)",
+  "query": "Xerostomia",
+  "concepts": [
+   "මුඛශෝෂ"
+  ],
+  "candidates": [
+   {
+    "id": "HP:0000217",
+    "label": "Xerostomia",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0060564",
+    "label": "HELIX syndrome",
+    "ont": "mondo"
+   }
+  ]
+ },
+ "SM32": {
+  "tm2_title": "Ascites disorder (TM2)",
+  "query": "Ascites",
+  "concepts": [
+   "උදර"
+  ],
+  "candidates": [
+   {
+    "id": "HP:0001541",
+    "label": "Ascites",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0009965",
+    "label": "Perlman syndrome",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0008829",
+    "label": "chylous ascites",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0023153",
+    "label": "tuberculous ascites",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0017048",
+    "label": "pseudomyxoma peritonei",
+    "ont": "mondo"
+   },
+   {
+    "id": "HP:0001791",
+    "label": "Fetal ascites",
+    "ont": "hp"
+   }
+  ]
+ },
+ "SM33": {
+  "tm2_title": "Abdominal pain disorder (TM2)",
+  "query": "Abdominal pain",
+  "concepts": [
+   "ශූල"
+  ],
+  "candidates": [
+   {
+    "id": "HP:0002027",
+    "label": "Abdominal pain",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0009842",
+    "label": "immunodeficiency 108 with autoinflammation",
+    "ont": "mondo"
+   },
+   {
+    "id": "HP:0002574",
+    "label": "Episodic abdominal pain",
+    "ont": "hp"
+   },
+   {
+    "id": "HP:0033400",
+    "label": "Acute abdomen",
+    "ont": "hp"
+   }
+  ]
+ },
+ "SM34": {
+  "tm2_title": "Constipation disorder (TM2)",
+  "query": "Constipation",
+  "concepts": [
+   "විබන්ධ"
+  ],
+  "candidates": [
+   {
+    "id": "HP:0002019",
+    "label": "Constipation",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0002203",
+    "label": "constipation disorder",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0100187",
+    "label": "opioid-induced constipation",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:1013567",
+    "label": "constipation disorder, non-human animal",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0002202",
+    "label": "outlet dysfunction constipation",
+    "ont": "mondo"
+   },
+   {
+    "id": "HP:0012450",
+    "label": "Chronic constipation",
+    "ont": "hp"
+   }
+  ]
+ },
+ "SM35": {
+  "tm2_title": "Volvulus disorder (TM2)",
+  "query": "Volvulus",
+  "concepts": [
+   "උදාවර්ත"
+  ],
+  "candidates": [
+   {
+    "id": "MONDO:0011745",
+    "label": "duodenojejunal atresia with volvulus, absent dorsal mesentery, and absent superior mesenteric artery",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0004570",
+    "label": "intestinal volvulus",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0007647",
+    "label": "gastric volvulus, intrathoracic",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0008666",
+    "label": "volvulus of midgut",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:7770624",
+    "label": "intestinal volvulus, pig",
+    "ont": "mondo"
+   },
+   {
+    "id": "HP:0002580",
+    "label": "Volvulus",
+    "ont": "hp"
+   }
+  ]
+ },
+ "SM38": {
+  "tm2_title": "Dysentery disorder (TM2)",
+  "query": "Dysentery",
+  "concepts": [
+   "ප්‍රවාහිකා"
+  ],
+  "candidates": [
+   {
+    "id": "MONDO:0001517",
+    "label": "dysentery",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0024275",
+    "label": "amebic dysentery",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0001955",
+    "label": "protozoal dysentery",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:1016645",
+    "label": "winter dysentery, non-human animal",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0005662",
+    "label": "balantidiasis",
+    "ont": "mondo"
+   },
+   {
+    "id": "HP:0002573",
+    "label": "Hematochezia",
+    "ont": "hp"
+   }
+  ]
+ },
+ "SM39": {
+  "tm2_title": "Dyspepsia disorder (TM2)",
+  "query": "Dyspepsia",
+  "concepts": [
+   "අම්ලපිත්ත"
+  ],
+  "candidates": [
+   {
+    "id": "MONDO:0002268",
+    "label": "dyspepsia",
+    "ont": "mondo"
+   },
+   {
+    "id": "HP:0410281",
+    "label": "Dyspepsia",
+    "ont": "hp"
+   }
+  ]
+ },
+ "SM3B": {
+  "tm2_title": "Indigestion disorder (TM2)",
+  "query": "Indigestion",
+  "concepts": [
+   "අජීර්ණ"
+  ],
+  "candidates": [
+   {
+    "id": "MONDO:1016639",
+    "label": "vagal indigestion, non-human animal",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0002268",
+    "label": "dyspepsia",
+    "ont": "mondo"
+   },
+   {
+    "id": "HP:0410281",
+    "label": "Dyspepsia",
+    "ont": "hp"
+   }
+  ]
+ },
+ "SM3D": {
+  "tm2_title": "Duodenal ulcer disorder (TM2)",
+  "query": "Duodenal ulcer",
+  "concepts": [
+   "ආමශූල",
+   "පරිණාමශූල"
+  ],
+  "candidates": [
+   {
+    "id": "MONDO:0005412",
+    "label": "duodenal ulcer",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0007474",
+    "label": "duodenal ulcer due to antral G-cell hyperfunction",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0007475",
+    "label": "duodenal ulcer, hyperpepsinogenemic 1",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0008591",
+    "label": "tremor-nystagmus-duodenal ulcer syndrome",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:1014297",
+    "label": "duodenal ulceration, non-human animal",
+    "ont": "mondo"
+   },
+   {
+    "id": "HP:0002588",
+    "label": "Duodenal ulcer",
+    "ont": "hp"
+   }
+  ]
+ },
+ "SM3G": {
+  "tm2_title": "Hernia disorder (TM2)",
+  "query": "Hernia",
+  "concepts": [
+   "අන්ත්‍ර වෘද්ධි"
+  ],
+  "candidates": [
+   {
+    "id": "HP:0100790",
+    "label": "Hernia",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0012431",
+    "label": "diaphragmatic hernia 3",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0009104",
+    "label": "Donnai-Barrow syndrome",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0007721",
+    "label": "hiatus hernia",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0009627",
+    "label": "Galloway-Mowat syndrome",
+    "ont": "mondo"
+   },
+   {
+    "id": "HP:0008441",
+    "label": "Herniation of intervertebral nuclei",
+    "ont": "hp"
+   }
+  ]
+ },
+ "SM3K": {
+  "tm2_title": "Abdominal lumps disorder (TM2)",
+  "query": "Abdominal lumps",
+  "concepts": [
+   "ගුල්ම"
+  ],
+  "candidates": []
+ },
+ "SM41": {
+  "tm2_title": "Jaundice disorder (TM2)",
+  "query": "Jaundice",
+  "concepts": [
+   "කුම්භ කාමලා",
+   "හලීමක",
+   "කාමලා"
+  ],
+  "candidates": [
+   {
+    "id": "HP:0000952",
+    "label": "Jaundice",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0009137",
+    "label": "dysmyelination with jaundice",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0010634",
+    "label": "jaundice, familial obstructive, of infancy",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0006595",
+    "label": "perinatal jaundice due to hepatocellular damage",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0700040",
+    "label": "neonatal jaundice due to ABO incompatibility",
+    "ont": "mondo"
+   },
+   {
+    "id": "HP:0006579",
+    "label": "Prolonged neonatal jaundice",
+    "ont": "hp"
+   }
+  ]
+ },
+ "SM52": {
+  "tm2_title": "Fistula in ano disorder (TM2)",
+  "query": "Fistula in ano",
+  "concepts": [
+   "භගන්දර"
+  ],
+  "candidates": [
+   {
+    "id": "MONDO:0000754",
+    "label": "anal fistula",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0035782",
+    "label": "non-syndromic anorectal malformation with rectourethral fistula, bulbar type",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0035783",
+    "label": "non-syndromic anorectal malformation with rectourethral fistula, prostatic type",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0008642",
+    "label": "VACTERL/vater association",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0008115",
+    "label": "Feingold syndrome type 1",
+    "ont": "mondo"
+   },
+   {
+    "id": "HP:0005218",
+    "label": "Anoperineal fistula",
+    "ont": "hp"
+   }
+  ]
+ },
+ "SM53": {
+  "tm2_title": "Haemorrhoids disorder (TM2)",
+  "query": "Haemorrhoids",
+  "concepts": [
+   "අර්ශස්"
+  ],
+  "candidates": [
+   {
+    "id": "MONDO:0004871",
+    "label": "perianal hematoma",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0004872",
+    "label": "hemorrhoid",
+    "ont": "mondo"
+   },
+   {
+    "id": "HP:0032551",
+    "label": "Hemorrhoids",
+    "ont": "hp"
+   }
+  ]
+ },
+ "SM70": {
+  "tm2_title": "Flank pain disorder (TM2)",
+  "query": "Flank pain",
+  "concepts": [
+   "පාර්ශ්ව ශූල",
+   "පාර්ශ්වශූල"
+  ],
+  "candidates": [
+   {
+    "id": "HP:0030157",
+    "label": "Flank pain",
+    "ont": "hp"
+   }
+  ]
+ },
+ "SM74": {
+  "tm2_title": "Hiccough disorder (TM2)",
+  "query": "Hiccough",
+  "concepts": [
+   "හික්කා"
+  ],
+  "candidates": [
+   {
+    "id": "HP:0100247",
+    "label": "Recurrent singultus",
+    "ont": "hp"
+   }
+  ]
+ },
+ "SM76": {
+  "tm2_title": "Severe vomiting and diarrhoea disorder (TM2)",
+  "query": "Severe vomiting and diarrhoea",
+  "concepts": [
+   "ජ්වරාතීසාර",
+   "විසූචිකා"
+  ],
+  "candidates": []
+ },
+ "SM82": {
+  "tm2_title": "Insufficiency of the urinary bladder disorder (TM2)",
+  "query": "Insufficiency of the urinary bladder",
+  "concepts": [
+   "මූත්‍රාඝාත"
+  ],
+  "candidates": []
+ },
+ "SM83": {
+  "tm2_title": "Renal colic disorder (TM2)",
+  "query": "Renal colic",
+  "concepts": [
+   "කුක්ෂිශූල",
+   "තූනී"
+  ],
+  "candidates": []
+ },
+ "SM8C": {
+  "tm2_title": "Urinary stone disorder (TM2)",
+  "query": "Urinary stone",
+  "concepts": [
+   "අශ්මරී"
+  ],
+  "candidates": [
+   {
+    "id": "MONDO:0024647",
+    "label": "urolithiasis",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0001776",
+    "label": "prostate calculus",
+    "ont": "mondo"
+   },
+   {
+    "id": "HP:0000804",
+    "label": "Xanthine nephrolithiasis",
+    "ont": "hp"
+   }
+  ]
+ },
+ "SM8D": {
+  "tm2_title": "Polyuria disorder (TM2)",
+  "query": "Polyuria",
+  "concepts": [
+   "ශුක්‍රමේහ",
+   "ප්‍රමේහ",
+   "සිකතාමේහ",
+   "හස්ති මේහ",
+   "ලාලා මේහ"
+  ],
+  "candidates": [
+   {
+    "id": "HP:0000103",
+    "label": "Polyuria",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0009399",
+    "label": "hyperphosphatemia, polyuria, and seizures",
+    "ont": "mondo"
+   },
+   {
+    "id": "HP:0001563",
+    "label": "Fetal polyuria",
+    "ont": "hp"
+   }
+  ]
+ },
+ "SM93": {
+  "tm2_title": "Leucorrhoea disorder (TM2)",
+  "query": "Leucorrhoea",
+  "concepts": [
+   "ශ්වේත ප්‍රදර"
+  ],
+  "candidates": []
+ },
+ "SM98": {
+  "tm2_title": "Dysfunctional uterine bleeding disorder (TM2)",
+  "query": "Dysfunctional uterine bleeding",
+  "concepts": [
+   "රක්ත ප්‍රදර"
+  ],
+  "candidates": []
+ },
+ "SM9B": {
+  "tm2_title": "Vaginismus disorder (TM2)",
+  "query": "Vaginismus",
+  "concepts": [
+   "විප්ලුතා"
+  ],
+  "candidates": [
+   {
+    "id": "MONDO:0021723",
+    "label": "vaginismus",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0000946",
+    "label": "psychologic vaginismus",
+    "ont": "mondo"
+   },
+   {
+    "id": "HP:0030017",
+    "label": "Vaginismus",
+    "ont": "hp"
+   }
+  ]
+ },
+ "SN01": {
+  "tm2_title": "Hydrocele disorder (TM2)",
+  "query": "Hydrocele",
+  "concepts": [
+   "වෘද්ධි"
+  ],
+  "candidates": [
+   {
+    "id": "MONDO:0004920",
+    "label": "hydrocele",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0004919",
+    "label": "infected hydrocele",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:1014094",
+    "label": "post-operative hydrocele, non-human animal",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0011166",
+    "label": "lymphedema-atrial septal defects-facial changes syndrome",
+    "ont": "mondo"
+   },
+   {
+    "id": "HP:0000034",
+    "label": "Hydrocele testis",
+    "ont": "hp"
+   },
+   {
+    "id": "HP:0100673",
+    "label": "Vaginal hydrocele",
+    "ont": "hp"
+   }
+  ]
+ },
+ "SN0Y": {
+  "tm2_title": "Other specified male Reproductive System disorders (TM2)",
+  "query": "Other specified male Reproductive System disorders",
+  "concepts": [
+   "අණ්ඩවෘද්ධි"
+  ],
+  "candidates": []
+ },
+ "SN30": {
+  "tm2_title": "Gonorrhoea disorder (TM2)",
+  "query": "Gonorrhoea",
+  "concepts": [
+   "උපදංශ"
+  ],
+  "candidates": [
+   {
+    "id": "MONDO:0001719",
+    "label": "gonococcal bursitis",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0004277",
+    "label": "gonorrhea",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0004774",
+    "label": "gonococcal iridocyclitis",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0021159",
+    "label": "gonococcal salpingitis",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0021160",
+    "label": "gonococcal cystitis",
+    "ont": "mondo"
+   },
+   {
+    "id": "HP:0034891",
+    "label": "Positive Neisseria gonorrhoeae urine nucleic acid test",
+    "ont": "hp"
+   }
+  ]
+ },
+ "SN43": {
+  "tm2_title": "Eczema disorder (TM2)",
+  "query": "Eczema",
+  "concepts": [
+   "විචර්චිකා"
+  ],
+  "candidates": [
+   {
+    "id": "MONDO:0004980",
+    "label": "atopic eczema",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0009124",
+    "label": "Dubowitz syndrome",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0010518",
+    "label": "Wiskott-Aldrich syndrome",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0002136",
+    "label": "eczematous dermatitis of eyelid",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0006540",
+    "label": "dyshidrosis",
+    "ont": "mondo"
+   },
+   {
+    "id": "HP:0000964",
+    "label": "Eczematoid dermatitis",
+    "ont": "hp"
+   }
+  ]
+ },
+ "SN49": {
+  "tm2_title": "Integumentary disorder (TM2)",
+  "query": "Integumentary",
+  "concepts": [
+   "මණ්ඩලකුෂ්ඨ",
+   "කුෂ්ඨ",
+   "උදුම්බරකුෂ්ඨ"
+  ],
+  "candidates": [
+   {
+    "id": "MONDO:0002051",
+    "label": "integumentary system disorder",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:1011328",
+    "label": "integumentary system disorder, non-human animal",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0000652",
+    "label": "integumentary system benign neoplasm",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0000653",
+    "label": "integumentary system cancer",
+    "ont": "mondo"
+   }
+  ]
+ },
+ "SN4A": {
+  "tm2_title": "Psoriasis disorder (TM2)",
+  "query": "Psoriasis",
+  "concepts": [
+   "කිටිභ"
+  ],
+  "candidates": [
+   {
+    "id": "MONDO:0005083",
+    "label": "psoriasis",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0010652",
+    "label": "impaired intellectual development and psoriasis",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0013626",
+    "label": "psoriasis 14, pustular",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0014494",
+    "label": "psoriasis 15, pustular, susceptibility to",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0019436",
+    "label": "psoriasis-related juvenile idiopathic arthritis",
+    "ont": "mondo"
+   },
+   {
+    "id": "HP:0003765",
+    "label": "Psoriasiform dermatitis",
+    "ont": "hp"
+   }
+  ]
+ },
+ "SN4D": {
+  "tm2_title": "Vitiligo disorder (TM2)",
+  "query": "Vitiligo",
+  "concepts": [
+   "ශ්විත්‍ර"
+  ],
+  "candidates": [
+   {
+    "id": "MONDO:0008661",
+    "label": "vitiligo",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0011684",
+    "label": "vitiligo-associated multiple autoimmune disease susceptibility 1",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0009085",
+    "label": "deafness-vitiligo-achalasia syndrome",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0700077",
+    "label": "vitiligo-associated multiple autoimmune disease susceptibility 6",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:1010125",
+    "label": "generalized vitiligo",
+    "ont": "mondo"
+   },
+   {
+    "id": "HP:0001045",
+    "label": "Vitiligo",
+    "ont": "hp"
+   }
+  ]
+ },
+ "SN4K": {
+  "tm2_title": "Urticaria disorder (TM2)",
+  "query": "Urticaria",
+  "concepts": [
+   "උදර්ද",
+   "ශීතපිත්ත"
+  ],
+  "candidates": [
+   {
+    "id": "MONDO:0005492",
+    "label": "urticaria",
+    "ont": "mondo"
+   },
+   {
+    "id": "HP:0001025",
+    "label": "Urticaria",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0008632",
+    "label": "urticaria, aquagenic",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0022799",
+    "label": "cold urticaria",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0006526",
+    "label": "allergic urticaria",
+    "ont": "mondo"
+   },
+   {
+    "id": "HP:0410133",
+    "label": "Chronic urticaria",
+    "ont": "hp"
+   }
+  ]
+ },
+ "SN4L": {
+  "tm2_title": "Wheal disorder (TM2)",
+  "query": "Wheal",
+  "concepts": [
+   "කෝඨ"
+  ],
+  "candidates": []
+ },
+ "SN4W": {
+  "tm2_title": "Ulcer disorder (TM2)",
+  "query": "Ulcer",
+  "concepts": [
+   "ව්‍රණ"
+  ],
+  "candidates": [
+   {
+    "id": "MONDO:0001126",
+    "label": "gastric ulcer",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0001155",
+    "label": "gastrojejunal ulcer",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0044782",
+    "label": "esophageal ulcer",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0018085",
+    "label": "umbilical cord ulceration-intestinal atresia syndrome",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0004601",
+    "label": "ulcer of lower limbs",
+    "ont": "mondo"
+   },
+   {
+    "id": "HP:0004791",
+    "label": "Esophageal ulceration",
+    "ont": "hp"
+   }
+  ]
+ },
+ "SN73": {
+  "tm2_title": "Premature greying of hair disorder (TM2)",
+  "query": "Premature greying of hair",
+  "concepts": [
+   "අකාල පලිත"
+  ],
+  "candidates": [
+   {
+    "id": "MONDO:0008870",
+    "label": "bird headed-dwarfism, Montreal type",
+    "ont": "mondo"
+   },
+   {
+    "id": "HP:0002216",
+    "label": "Premature graying of hair",
+    "ont": "hp"
+   },
+   {
+    "id": "HP:0004771",
+    "label": "Premature graying of body hair",
+    "ont": "hp"
+   }
+  ]
+ },
+ "SN92": {
+  "tm2_title": "Carbuncle disorder (TM2)",
+  "query": "Carbuncle",
+  "concepts": [
+   "ප්‍රමේහ පිඩකා",
+   "පිඩකා"
+  ],
+  "candidates": [
+   {
+    "id": "MONDO:0002237",
+    "label": "carbuncle",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:1013644",
+    "label": "carbuncle, non-human animal",
+    "ont": "mondo"
+   },
+   {
+    "id": "HP:0020084",
+    "label": "Carbuncle",
+    "ont": "hp"
+   }
+  ]
+ },
+ "SP10": {
+  "tm2_title": "Polyarthritis disorder (TM2)",
+  "query": "Polyarthritis",
+  "concepts": [
+   "ක්‍රොෂ්ටුක ශීර්ෂ",
+   "වාතරක්ත"
+  ],
+  "candidates": [
+   {
+    "id": "MONDO:0043152",
+    "label": "negative rheumatoid factor polyarthritis",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0024281",
+    "label": "juvenile chronic polyarthritis",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0007155",
+    "label": "arteritis, familial granulomatous, with juvenile polyarthritis",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0019432",
+    "label": "rheumatoid factor-negative juvenile idiopathic arthritis",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:1011952",
+    "label": "polyarthritis, non-human animal",
+    "ont": "mondo"
+   },
+   {
+    "id": "HP:0040311",
+    "label": "Symmetric polyarthritis",
+    "ont": "hp"
+   }
+  ]
+ },
+ "SP11": {
+  "tm2_title": "Rheumatism disorder (TM2)",
+  "query": "Rheumatism",
+  "concepts": [
+   "ආමවාත"
+  ],
+  "candidates": [
+   {
+    "id": "MONDO:0005554",
+    "label": "rheumatic disorder",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0019435",
+    "label": "rheumatoid factor-positive polyarticular juvenile idiopathic arthritis",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0043267",
+    "label": "rheumatoid vasculitis",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0019432",
+    "label": "rheumatoid factor-negative juvenile idiopathic arthritis",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0021777",
+    "label": "acute rheumatic heart disease",
+    "ont": "mondo"
+   },
+   {
+    "id": "HP:0001370",
+    "label": "Rheumatoid arthritis",
+    "ont": "hp"
+   }
+  ]
+ },
+ "SP12": {
+  "tm2_title": "Osteoarthritis disorder (TM2)",
+  "query": "Osteoarthritis",
+  "concepts": [
+   "සන්ධිගත වාත"
+  ],
+  "candidates": [
+   {
+    "id": "MONDO:0005178",
+    "label": "osteoarthritis",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0016620",
+    "label": "primary hypertrophic osteoarthropathy",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0012893",
+    "label": "osteoarthritis susceptibility 5",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0013756",
+    "label": "hypertrophic osteoarthropathy, primary, autosomal recessive, 2",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0008143",
+    "label": "osteoarthritis susceptibility 1",
+    "ont": "mondo"
+   },
+   {
+    "id": "HP:0002758",
+    "label": "Osteoarthritis",
+    "ont": "hp"
+   }
+  ]
+ },
+ "SP15": {
+  "tm2_title": "Frozen shoulder disorder (TM2)",
+  "query": "Frozen shoulder",
+  "concepts": [
+   "අවබාහුක"
+  ],
+  "candidates": [
+   {
+    "id": "MONDO:0006763",
+    "label": "frozen shoulder",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0002471",
+    "label": "bursitis",
+    "ont": "mondo"
+   }
+  ]
+ },
+ "SP40": {
+  "tm2_title": "Achillodynia disorder (TM2)",
+  "query": "Achillodynia",
+  "concepts": [
+   "වාතකණ්ටක"
+  ],
+  "candidates": []
+ },
+ "SP44": {
+  "tm2_title": "Torticollis disorder (TM2)",
+  "query": "Torticollis",
+  "concepts": [
+   "මන්‍යාස්තම්භ"
+  ],
+  "candidates": [
+   {
+    "id": "MONDO:0008583",
+    "label": "inherited torticollis",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0010748",
+    "label": "torticollis-keloids-cryptorchidism-renal dysplasia syndrome",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0009012",
+    "label": "multiple pterygium-malignant hyperthermia syndrome",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0019113",
+    "label": "benign paroxysmal torticollis of infancy",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:1013711",
+    "label": "inherited torticollis, non-human animal",
+    "ont": "mondo"
+   },
+   {
+    "id": "HP:0000473",
+    "label": "Torticollis",
+    "ont": "hp"
+   }
+  ]
+ },
+ "SP45": {
+  "tm2_title": "Cervical spondylosis disorder (TM2)",
+  "query": "Cervical spondylosis",
+  "concepts": [
+   "ග්‍රීවා ස්තම්භ"
+  ],
+  "candidates": [
+   {
+    "id": "MONDO:0008481",
+    "label": "spondylosis, cervical",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:1015538",
+    "label": "cervical spondylosis, non-human animal",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:1016292",
+    "label": "cervical spondylosis with myelopathy, non-human animal",
+    "ont": "mondo"
+   },
+   {
+    "id": "HP:0008480",
+    "label": "Cervical spondylosis",
+    "ont": "hp"
+   }
+  ]
+ },
+ "SP4Y": {
+  "tm2_title": "Other specified bone, joint and muscle disorders (TM2)",
+  "query": "Other specified bone, joint and muscle disorders",
+  "concepts": [
+   "ආනාහ"
+  ],
+  "candidates": []
+ },
+ "SP51": {
+  "tm2_title": "Fever disorder (TM2)",
+  "query": "Fever",
+  "concepts": [
+   "ජ්වර"
+  ],
+  "candidates": [
+   {
+    "id": "HP:0001945",
+    "label": "Fever",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0001195",
+    "label": "spotted fever",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0005991",
+    "label": "trench fever",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0020501",
+    "label": "Crimean-Congo hemorrhagic fever",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0005708",
+    "label": "Colorado tick fever",
+    "ont": "mondo"
+   },
+   {
+    "id": "HP:0030245",
+    "label": "Intrapartum fever",
+    "ont": "hp"
+   }
+  ]
+ },
+ "SP52": {
+  "tm2_title": "Fever disorder with excessive salivation (TM2)",
+  "query": "Fever disorder with excessive salivation",
+  "concepts": [
+   "කඵජ්වර"
+  ],
+  "candidates": []
+ },
+ "SP57": {
+  "tm2_title": "Intermittent fever disorder (TM2)",
+  "query": "Intermittent fever",
+  "concepts": [
+   "චාතුර්ථක",
+   "විෂමජ්වර"
+  ],
+  "candidates": [
+   {
+    "id": "HP:0001954",
+    "label": "Recurrent fever",
+    "ont": "hp"
+   }
+  ]
+ },
+ "SP5B": {
+  "tm2_title": "Consumptive disorder (TM2)",
+  "query": "Consumptive",
+  "concepts": [
+   "රාජයක්ෂ්ම"
+  ],
+  "candidates": [
+   {
+    "id": "MONDO:0001243",
+    "label": "disseminated intravascular coagulation",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0009885",
+    "label": "Scott syndrome",
+    "ont": "mondo"
+   },
+   {
+    "id": "HP:0040202",
+    "label": "Abnormal consumption behavior",
+    "ont": "mondo"
+   },
+   {
+    "id": "HP:0003337",
+    "label": "Reduced prothrombin consumption",
+    "ont": "hp"
+   },
+   {
+    "id": "HP:5200329",
+    "label": "Problematic alcohol consumption",
+    "ont": "hp"
+   },
+   {
+    "id": "HP:0005520",
+    "label": "Chronic disseminated intravascular coagulation",
+    "ont": "hp"
+   }
+  ]
+ },
+ "SP60": {
+  "tm2_title": "Diabetes mellitus disorder (TM2)",
+  "query": "Diabetes mellitus",
+  "concepts": [
+   "මධුමේහ"
+  ],
+  "candidates": [
+   {
+    "id": "MONDO:0005015",
+    "label": "diabetes mellitus",
+    "ont": "mondo"
+   },
+   {
+    "id": "HP:0000819",
+    "label": "Diabetes mellitus",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0005148",
+    "label": "type 2 diabetes mellitus",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0009100",
+    "label": "type 1 diabetes mellitus 1",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0020525",
+    "label": "transient neonatal diabetes mellitus",
+    "ont": "mondo"
+   },
+   {
+    "id": "HP:0005978",
+    "label": "Type II diabetes mellitus",
+    "ont": "hp"
+   }
+  ]
+ },
+ "SP63": {
+  "tm2_title": "Polydipsia disorder (TM2)",
+  "query": "Polydipsia",
+  "concepts": [
+   "තෘෂ්ණා"
+  ],
+  "candidates": [
+   {
+    "id": "HP:0001959",
+    "label": "Polydipsia",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0040871",
+    "label": "psychogenic polydipsia",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0040872",
+    "label": "non-psychogenic polydipsia",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0040870",
+    "label": "primary polydipsia",
+    "ont": "mondo"
+   }
+  ]
+ },
+ "SP71": {
+  "tm2_title": "Benign tumour disorder (TM2)",
+  "query": "Benign tumour",
+  "concepts": [
+   "ග්‍රන්ථි"
+  ],
+  "candidates": [
+   {
+    "id": "MONDO:0000385",
+    "label": "benign digestive system neoplasm",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0021525",
+    "label": "benign neoplasm of corpus uteri",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0021507",
+    "label": "benign neoplasm of brain stem",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0021484",
+    "label": "benign neoplasm of maxillary sinus",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0021444",
+    "label": "benign neoplasm of large intestine",
+    "ont": "mondo"
+   },
+   {
+    "id": "HP:0006719",
+    "label": "Benign gastrointestinal tract tumors",
+    "ont": "hp"
+   }
+  ]
+ },
+ "SP72": {
+  "tm2_title": "Deep rooted spreading tumour disorder (TM2)",
+  "query": "Deep rooted spreading tumour",
+  "concepts": [
+   "අර්බුද"
+  ],
+  "candidates": []
+ },
+ "SP90": {
+  "tm2_title": "Abscess disorder (TM2)",
+  "query": "Abscess",
+  "concepts": [
+   "විද්‍රධි",
+   "ගලවිද්‍රධි"
+  ],
+  "candidates": [
+   {
+    "id": "MONDO:0005227",
+    "label": "abscess",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0005752",
+    "label": "epidural abscess",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0018900",
+    "label": "corticosteroid-sensitive aseptic abscess syndrome",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0000744",
+    "label": "lung abscess",
+    "ont": "mondo"
+   },
+   {
+    "id": "MONDO:0002333",
+    "label": "splenic abscess",
+    "ont": "mondo"
+   },
+   {
+    "id": "HP:0025615",
+    "label": "Abscess",
+    "ont": "hp"
+   }
+  ]
+ },
+ "SP91": {
+  "tm2_title": "Generalised oedema disorder (TM2)",
+  "query": "Generalised oedema",
+  "concepts": [
+   "ශෝථ"
+  ],
+  "candidates": [
+   {
+    "id": "MONDO:0015193",
+    "label": "hydrops fetalis",
+    "ont": "mondo"
+   },
+   {
+    "id": "HP:0007430",
+    "label": "Generalized edema",
+    "ont": "hp"
+   },
+   {
+    "id": "HP:0012050",
+    "label": "Anasarca",
+    "ont": "hp"
+   }
+  ]
+ },
+ "SP97": {
+  "tm2_title": "Severe fatigue disorder (TM2)",
+  "query": "Severe fatigue",
+  "concepts": [
+   "ක්ලම"
+  ],
+  "candidates": []
+ },
+ "SQ03": {
+  "tm2_title": "Insanity disorder (TM2)",
+  "query": "Insanity",
+  "concepts": [
+   "උන්මාද"
+  ],
+  "candidates": [
+   {
+    "id": "HP:0031083",
+    "label": "Abnormal response to human chorionic gonadotrophin stimulation test",
+    "ont": "hp"
+   },
+   {
+    "id": "HP:0002825",
+    "label": "Caudal appendage",
+    "ont": "hp"
+   }
+  ]
+ },
+ "SQ22": {
+  "tm2_title": "Non alcoholic intoxication disorder (TM2)",
+  "query": "Non alcoholic intoxication",
+  "concepts": [
+   "මද"
+  ],
+  "candidates": []
+ },
+ "SQ50": {
+  "tm2_title": "Worm infestation disorder (TM2)",
+  "query": "Worm infestation",
+  "concepts": [
+   "කෘමි"
+  ],
+  "candidates": []
+ },
+ "SQ61": {
+  "tm2_title": "Artificial poison disorder (TM2)",
+  "query": "Artificial poison",
+  "concepts": [
+   "ගර විෂ"
+  ],
+  "candidates": []
+ },
+ "SR05": {
+  "tm2_title": "Childhood malnutrition disorder (TM2)",
+  "query": "Childhood malnutrition",
+  "concepts": [
+   "පාරිගර්භික"
+  ],
+  "candidates": []
+ },
+ "SS13": {
+  "tm2_title": "Subdued digestive power pattern (TM2)",
+  "query": "Subdued digestive power",
+  "concepts": [
+   "මන්දාග්නි"
+  ],
+  "candidates": []
+ },
+ "SS15": {
+  "tm2_title": "State of incomplete digestion, transformation or metabolism pattern (TM2)",
+  "query": "State of incomplete digestion, transformation or metabolism",
+  "concepts": [
+   "ආමදෝෂ"
+  ],
+  "candidates": []
+ }
+}

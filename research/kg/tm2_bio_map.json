@@ -1,0 +1,849 @@
+{
+ "method": "OLS4 search on the TM2 English title (and a standard biomedical synonym when it returned nothing usable); relation assigned by annotator A (Claude), pending human verification. TM2 concepts are defined within traditional medicine, so no exactMatch is asserted.",
+ "map": {
+  "SK00": {
+   "tm2_title": "Cephalalgia disorder (TM2)",
+   "concepts": [
+    "සූර්යාවර්ත",
+    "ශිරඃ ශූල"
+   ],
+   "target": "HP:0002315",
+   "label": "Headache",
+   "relation": "skos:closeMatch"
+  },
+  "SK10": {
+   "tm2_title": "Vertigo and giddiness disorder (TM2)",
+   "concepts": [
+    "භ්‍රම"
+   ],
+   "target": "HP:0002321",
+   "label": "Vertigo",
+   "relation": "skos:closeMatch"
+  },
+  "SK20": {
+   "tm2_title": "Facial palsy disorder (TM2)",
+   "concepts": [
+    "අර්දිත"
+   ],
+   "target": "HP:0010628",
+   "label": "Facial palsy",
+   "relation": "skos:closeMatch"
+  },
+  "SK22": {
+   "tm2_title": "Hemiplegia disorder (TM2)",
+   "concepts": [
+    "පක්ෂාඝාත"
+   ],
+   "target": "MONDO:0001170",
+   "label": "hemiplegia",
+   "relation": "skos:closeMatch"
+  },
+  "SK30": {
+   "tm2_title": "Seizure disorder (TM2)",
+   "concepts": [
+    "දණ්ඩාපතානක",
+    "අන්තරායාම",
+    "අපතානක",
+    "අපතන්ත්‍රක"
+   ],
+   "target": "HP:0001250",
+   "label": "Seizure",
+   "relation": "skos:closeMatch"
+  },
+  "SK31": {
+   "tm2_title": "Epilepsy disorder (TM2)",
+   "concepts": [
+    "අපස්මාර"
+   ],
+   "target": "MONDO:0005027",
+   "label": "epilepsy",
+   "relation": "skos:closeMatch"
+  },
+  "SK51": {
+   "tm2_title": "Cervicobrachial pain disorder (TM2)",
+   "concepts": [
+    "විශ්වාචී",
+    "මනෝව්‍යථා"
+   ],
+   "target": null,
+   "relation": null,
+   "reason": "no OLS term for cervicobrachial neuralgia"
+  },
+  "SK52": {
+   "tm2_title": "Tremor disorder (TM2)",
+   "concepts": [
+    "ශිරඃකම්ප"
+   ],
+   "target": "HP:0001337",
+   "label": "Tremor",
+   "relation": "skos:closeMatch"
+  },
+  "SK55": {
+   "tm2_title": "Weakness of thighs due to vata disorder (TM2)",
+   "concepts": [
+    "ඌරුස්තම්භ"
+   ],
+   "target": null,
+   "relation": null,
+   "reason": "vāta-specific"
+  },
+  "SK65": {
+   "tm2_title": "Cataract disorder (TM2)",
+   "concepts": [
+    "තිමිර",
+    "කාච"
+   ],
+   "target": "MONDO:0005129",
+   "label": "cataract",
+   "relation": "skos:closeMatch"
+  },
+  "SK66": {
+   "tm2_title": "Conjunctivitis disorder (TM2)",
+   "concepts": [
+    "අභිෂ්‍යන්ද"
+   ],
+   "target": "MONDO:0003799",
+   "label": "conjunctivitis",
+   "relation": "skos:closeMatch"
+  },
+  "SK81": {
+   "tm2_title": "Deafness disorder (TM2)",
+   "concepts": [
+    "බාධිර්‍ය්‍"
+   ],
+   "target": null,
+   "relation": null,
+   "reason": "only syndromic hearing-loss entries returned"
+  },
+  "SK86": {
+   "tm2_title": "Tinnitus disorder (TM2)",
+   "concepts": [
+    "කර්ණනාද"
+   ],
+   "target": "HP:0000360",
+   "label": "Tinnitus",
+   "relation": "skos:closeMatch"
+  },
+  "SK87": {
+   "tm2_title": "Otalgia disorder (TM2)",
+   "concepts": [
+    "කර්ණශූල"
+   ],
+   "target": "HP:0030766",
+   "label": "Ear pain",
+   "relation": "skos:closeMatch"
+  },
+  "SK88": {
+   "tm2_title": "Otitis disorder (TM2)",
+   "concepts": [
+    "කර්ණපාක"
+   ],
+   "target": "MONDO:0005441",
+   "label": "otitis media",
+   "relation": "skos:relatedMatch"
+  },
+  "SK95": {
+   "tm2_title": "Rhinitis disorder (TM2)",
+   "concepts": [
+    "පීනස්",
+    "පීනස",
+    "ප්‍රතිශ්‍යාය"
+   ],
+   "target": "MONDO:0003014",
+   "label": "rhinitis",
+   "relation": "skos:closeMatch"
+  },
+  "SL03": {
+   "tm2_title": "Indistinct- abnormal voice disorder (TM2)",
+   "concepts": [
+    "ස්වරභේද"
+   ],
+   "target": "HP:0001618",
+   "label": "Dysphonia",
+   "relation": "skos:closeMatch"
+  },
+  "SL08": {
+   "tm2_title": "Lymphadenopathy in throat region disorder (TM2)",
+   "concepts": [
+    "ගණ්ඩ මාලා"
+   ],
+   "target": "HP:0025289",
+   "label": "Cervical lymphadenopathy",
+   "relation": "skos:closeMatch"
+  },
+  "SL21": {
+   "tm2_title": "Hypernasal speech disorder (TM2)",
+   "concepts": [
+    "මින්මින"
+   ],
+   "target": "HP:0001611",
+   "label": "Hypernasal speech",
+   "relation": "skos:closeMatch"
+  },
+  "SL40": {
+   "tm2_title": "Bronchial asthma disorder (TM2)",
+   "concepts": [
+    "තමකශ්වාස"
+   ],
+   "target": "MONDO:0004979",
+   "label": "asthma",
+   "relation": "skos:closeMatch"
+  },
+  "SL41": {
+   "tm2_title": "Cough disorder (TM2)",
+   "concepts": [
+    "කාස"
+   ],
+   "target": "HP:0012735",
+   "label": "Cough",
+   "relation": "skos:closeMatch"
+  },
+  "SL42": {
+   "tm2_title": "Dyspnoea disorder (TM2)",
+   "concepts": [
+    "ශ්වාස"
+   ],
+   "target": "HP:0002094",
+   "label": "Dyspnea",
+   "relation": "skos:closeMatch"
+  },
+  "SL61": {
+   "tm2_title": "Heart pain disorder (TM2)",
+   "concepts": [
+    "හෘද්රෝග"
+   ],
+   "target": "HP:0100749",
+   "label": "Chest pain",
+   "relation": "skos:broadMatch"
+  },
+  "SL81": {
+   "tm2_title": "Bleeding disorder disorder (TM2)",
+   "concepts": [
+    "රක්තපිත්ත"
+   ],
+   "target": null,
+   "relation": null,
+   "reason": "raktapitta is haemorrhage from orifices; MONDO 'bleeding disorder' means coagulation defects"
+  },
+  "SM00": {
+   "tm2_title": "Lymphadenopathy disorder (TM2)",
+   "concepts": [
+    "අපචී"
+   ],
+   "target": "HP:0002716",
+   "label": "Lymphadenopathy",
+   "relation": "skos:closeMatch"
+  },
+  "SM01": {
+   "tm2_title": "Elephantiasis disorder (TM2)",
+   "concepts": [
+    "ශ්ලීපද"
+   ],
+   "target": "MONDO:0005424",
+   "label": "elephantiasis",
+   "relation": "skos:closeMatch"
+  },
+  "SM16": {
+   "tm2_title": "Sialorrhoea disorder (TM2)",
+   "concepts": [
+    "ප්‍රසෙක"
+   ],
+   "target": "HP:0002307",
+   "label": "Drooling",
+   "relation": "skos:closeMatch"
+  },
+  "SM19": {
+   "tm2_title": "Ludwig’s angina disorder (TM2)",
+   "concepts": [
+    "ගලග්‍රහ"
+   ],
+   "target": "MONDO:0006576",
+   "label": "Ludwig's angina",
+   "relation": "skos:closeMatch"
+  },
+  "SM1J": {
+   "tm2_title": "Sensitive teeth disorder (TM2)",
+   "concepts": [
+    "දන්තහර්ෂ"
+   ],
+   "target": null,
+   "relation": null,
+   "reason": "not found"
+  },
+  "SM1N": {
+   "tm2_title": "Xerostomia disorder (TM2)",
+   "concepts": [
+    "මුඛශෝෂ"
+   ],
+   "target": "HP:0000217",
+   "label": "Xerostomia",
+   "relation": "skos:closeMatch"
+  },
+  "SM32": {
+   "tm2_title": "Ascites disorder (TM2)",
+   "concepts": [
+    "උදර"
+   ],
+   "target": "HP:0001541",
+   "label": "Ascites",
+   "relation": "skos:closeMatch"
+  },
+  "SM33": {
+   "tm2_title": "Abdominal pain disorder (TM2)",
+   "concepts": [
+    "ශූල"
+   ],
+   "target": "HP:0002027",
+   "label": "Abdominal pain",
+   "relation": "skos:closeMatch"
+  },
+  "SM34": {
+   "tm2_title": "Constipation disorder (TM2)",
+   "concepts": [
+    "විබන්ධ"
+   ],
+   "target": "HP:0002019",
+   "label": "Constipation",
+   "relation": "skos:closeMatch"
+  },
+  "SM35": {
+   "tm2_title": "Volvulus disorder (TM2)",
+   "concepts": [
+    "උදාවර්ත"
+   ],
+   "target": "MONDO:0004570",
+   "label": "intestinal volvulus",
+   "relation": "skos:closeMatch"
+  },
+  "SM38": {
+   "tm2_title": "Dysentery disorder (TM2)",
+   "concepts": [
+    "ප්‍රවාහිකා"
+   ],
+   "target": "MONDO:0001517",
+   "label": "dysentery",
+   "relation": "skos:closeMatch"
+  },
+  "SM39": {
+   "tm2_title": "Dyspepsia disorder (TM2)",
+   "concepts": [
+    "අම්ලපිත්ත"
+   ],
+   "target": "MONDO:0002268",
+   "label": "dyspepsia",
+   "relation": "skos:closeMatch"
+  },
+  "SM3B": {
+   "tm2_title": "Indigestion disorder (TM2)",
+   "concepts": [
+    "අජීර්ණ"
+   ],
+   "target": "MONDO:0002268",
+   "label": "dyspepsia",
+   "relation": "skos:closeMatch"
+  },
+  "SM3D": {
+   "tm2_title": "Duodenal ulcer disorder (TM2)",
+   "concepts": [
+    "ආමශූල",
+    "පරිණාමශූල"
+   ],
+   "target": "MONDO:0005412",
+   "label": "duodenal ulcer",
+   "relation": "skos:closeMatch"
+  },
+  "SM3G": {
+   "tm2_title": "Hernia disorder (TM2)",
+   "concepts": [
+    "අන්ත්‍ර වෘද්ධි"
+   ],
+   "target": "HP:0100790",
+   "label": "Hernia",
+   "relation": "skos:closeMatch"
+  },
+  "SM3K": {
+   "tm2_title": "Abdominal lumps disorder (TM2)",
+   "concepts": [
+    "ගුල්ම"
+   ],
+   "target": "HP:0031500",
+   "label": "Abdominal mass",
+   "relation": "skos:closeMatch"
+  },
+  "SM41": {
+   "tm2_title": "Jaundice disorder (TM2)",
+   "concepts": [
+    "කුම්භ කාමලා",
+    "හලීමක",
+    "කාමලා"
+   ],
+   "target": "HP:0000952",
+   "label": "Jaundice",
+   "relation": "skos:closeMatch"
+  },
+  "SM52": {
+   "tm2_title": "Fistula in ano disorder (TM2)",
+   "concepts": [
+    "භගන්දර"
+   ],
+   "target": "MONDO:0000754",
+   "label": "anal fistula",
+   "relation": "skos:closeMatch"
+  },
+  "SM53": {
+   "tm2_title": "Haemorrhoids disorder (TM2)",
+   "concepts": [
+    "අර්ශස්"
+   ],
+   "target": "MONDO:0004872",
+   "label": "hemorrhoid",
+   "relation": "skos:closeMatch"
+  },
+  "SM70": {
+   "tm2_title": "Flank pain disorder (TM2)",
+   "concepts": [
+    "පාර්ශ්ව ශූල",
+    "පාර්ශ්වශූල"
+   ],
+   "target": "HP:0030157",
+   "label": "Flank pain",
+   "relation": "skos:closeMatch"
+  },
+  "SM74": {
+   "tm2_title": "Hiccough disorder (TM2)",
+   "concepts": [
+    "හික්කා"
+   ],
+   "target": "HP:0100247",
+   "label": "Recurrent singultus",
+   "relation": "skos:closeMatch"
+  },
+  "SM76": {
+   "tm2_title": "Severe vomiting and diarrhoea disorder (TM2)",
+   "concepts": [
+    "ජ්වරාතීසාර",
+    "විසූචිකා"
+   ],
+   "target": "MONDO:0015766",
+   "label": "cholera",
+   "relation": "skos:relatedMatch"
+  },
+  "SM82": {
+   "tm2_title": "Insufficiency of the urinary bladder disorder (TM2)",
+   "concepts": [
+    "මූත්‍රාඝාත"
+   ],
+   "target": "HP:0000016",
+   "label": "Urinary retention",
+   "relation": "skos:relatedMatch"
+  },
+  "SM83": {
+   "tm2_title": "Renal colic disorder (TM2)",
+   "concepts": [
+    "කුක්ෂිශූල",
+    "තූනී"
+   ],
+   "target": null,
+   "relation": null,
+   "reason": "not found"
+  },
+  "SM8C": {
+   "tm2_title": "Urinary stone disorder (TM2)",
+   "concepts": [
+    "අශ්මරී"
+   ],
+   "target": "MONDO:0024647",
+   "label": "urolithiasis",
+   "relation": "skos:closeMatch"
+  },
+  "SM8D": {
+   "tm2_title": "Polyuria disorder (TM2)",
+   "concepts": [
+    "ශුක්‍රමේහ",
+    "ප්‍රමේහ",
+    "සිකතාමේහ",
+    "හස්ති මේහ",
+    "ලාලා මේහ"
+   ],
+   "target": "HP:0000103",
+   "label": "Polyuria",
+   "relation": "skos:closeMatch"
+  },
+  "SM93": {
+   "tm2_title": "Leucorrhoea disorder (TM2)",
+   "concepts": [
+    "ශ්වේත ප්‍රදර"
+   ],
+   "target": "MONDO:0002769",
+   "label": "leukorrhea",
+   "relation": "skos:closeMatch"
+  },
+  "SM98": {
+   "tm2_title": "Dysfunctional uterine bleeding disorder (TM2)",
+   "concepts": [
+    "රක්ත ප්‍රදර"
+   ],
+   "target": null,
+   "relation": null,
+   "reason": "not found"
+  },
+  "SM9B": {
+   "tm2_title": "Vaginismus disorder (TM2)",
+   "concepts": [
+    "විප්ලුතා"
+   ],
+   "target": "MONDO:0021723",
+   "label": "vaginismus",
+   "relation": "skos:closeMatch"
+  },
+  "SN01": {
+   "tm2_title": "Hydrocele disorder (TM2)",
+   "concepts": [
+    "වෘද්ධි"
+   ],
+   "target": "MONDO:0004920",
+   "label": "hydrocele",
+   "relation": "skos:closeMatch"
+  },
+  "SN0Y": {
+   "tm2_title": "Other specified male Reproductive System disorders (TM2)",
+   "concepts": [
+    "අණ්ඩවෘද්ධි"
+   ],
+   "target": null,
+   "relation": null,
+   "reason": "no candidate"
+  },
+  "SN30": {
+   "tm2_title": "Gonorrhoea disorder (TM2)",
+   "concepts": [
+    "උපදංශ"
+   ],
+   "target": "MONDO:0004277",
+   "label": "gonorrhea",
+   "relation": "skos:closeMatch"
+  },
+  "SN43": {
+   "tm2_title": "Eczema disorder (TM2)",
+   "concepts": [
+    "විචර්චිකා"
+   ],
+   "target": "HP:0000964",
+   "label": "Eczematoid dermatitis",
+   "relation": "skos:closeMatch"
+  },
+  "SN49": {
+   "tm2_title": "Integumentary disorder (TM2)",
+   "concepts": [
+    "මණ්ඩලකුෂ්ඨ",
+    "කුෂ්ඨ",
+    "උදුම්බරකුෂ්ඨ"
+   ],
+   "target": "MONDO:0002051",
+   "label": "integumentary system disorder",
+   "relation": "skos:closeMatch"
+  },
+  "SN4A": {
+   "tm2_title": "Psoriasis disorder (TM2)",
+   "concepts": [
+    "කිටිභ"
+   ],
+   "target": "MONDO:0005083",
+   "label": "psoriasis",
+   "relation": "skos:closeMatch"
+  },
+  "SN4D": {
+   "tm2_title": "Vitiligo disorder (TM2)",
+   "concepts": [
+    "ශ්විත්‍ර"
+   ],
+   "target": "MONDO:0008661",
+   "label": "vitiligo",
+   "relation": "skos:closeMatch"
+  },
+  "SN4K": {
+   "tm2_title": "Urticaria disorder (TM2)",
+   "concepts": [
+    "උදර්ද",
+    "ශීතපිත්ත"
+   ],
+   "target": "MONDO:0005492",
+   "label": "urticaria",
+   "relation": "skos:closeMatch"
+  },
+  "SN4L": {
+   "tm2_title": "Wheal disorder (TM2)",
+   "concepts": [
+    "කෝඨ"
+   ],
+   "target": null,
+   "relation": null,
+   "reason": "not found"
+  },
+  "SN4W": {
+   "tm2_title": "Ulcer disorder (TM2)",
+   "concepts": [
+    "ව්‍රණ"
+   ],
+   "target": "HP:0200042",
+   "label": "Skin ulcer",
+   "relation": "skos:relatedMatch"
+  },
+  "SN73": {
+   "tm2_title": "Premature greying of hair disorder (TM2)",
+   "concepts": [
+    "අකාල පලිත"
+   ],
+   "target": "HP:0002216",
+   "label": "Premature graying of hair",
+   "relation": "skos:closeMatch"
+  },
+  "SN92": {
+   "tm2_title": "Carbuncle disorder (TM2)",
+   "concepts": [
+    "ප්‍රමේහ පිඩකා",
+    "පිඩකා"
+   ],
+   "target": "MONDO:0002237",
+   "label": "carbuncle",
+   "relation": "skos:closeMatch"
+  },
+  "SP10": {
+   "tm2_title": "Polyarthritis disorder (TM2)",
+   "concepts": [
+    "ක්‍රොෂ්ටුක ශීර්ෂ",
+    "වාතරක්ත"
+   ],
+   "target": "HP:0040311",
+   "label": "Symmetric polyarthritis",
+   "relation": "skos:relatedMatch"
+  },
+  "SP11": {
+   "tm2_title": "Rheumatism disorder (TM2)",
+   "concepts": [
+    "ආමවාත"
+   ],
+   "target": "MONDO:0005554",
+   "label": "rheumatic disorder",
+   "relation": "skos:closeMatch"
+  },
+  "SP12": {
+   "tm2_title": "Osteoarthritis disorder (TM2)",
+   "concepts": [
+    "සන්ධිගත වාත"
+   ],
+   "target": "MONDO:0005178",
+   "label": "osteoarthritis",
+   "relation": "skos:closeMatch"
+  },
+  "SP15": {
+   "tm2_title": "Frozen shoulder disorder (TM2)",
+   "concepts": [
+    "අවබාහුක"
+   ],
+   "target": "MONDO:0006763",
+   "label": "frozen shoulder",
+   "relation": "skos:closeMatch"
+  },
+  "SP40": {
+   "tm2_title": "Achillodynia disorder (TM2)",
+   "concepts": [
+    "වාතකණ්ටක"
+   ],
+   "target": null,
+   "relation": null,
+   "reason": "not found"
+  },
+  "SP44": {
+   "tm2_title": "Torticollis disorder (TM2)",
+   "concepts": [
+    "මන්‍යාස්තම්භ"
+   ],
+   "target": "HP:0000473",
+   "label": "Torticollis",
+   "relation": "skos:closeMatch"
+  },
+  "SP45": {
+   "tm2_title": "Cervical spondylosis disorder (TM2)",
+   "concepts": [
+    "ග්‍රීවා ස්තම්භ"
+   ],
+   "target": "MONDO:0008481",
+   "label": "spondylosis, cervical",
+   "relation": "skos:closeMatch"
+  },
+  "SP4Y": {
+   "tm2_title": "Other specified bone, joint and muscle disorders (TM2)",
+   "concepts": [
+    "ආනාහ"
+   ],
+   "target": null,
+   "relation": null,
+   "reason": "no candidate"
+  },
+  "SP51": {
+   "tm2_title": "Fever disorder (TM2)",
+   "concepts": [
+    "ජ්වර"
+   ],
+   "target": "HP:0001945",
+   "label": "Fever",
+   "relation": "skos:closeMatch"
+  },
+  "SP52": {
+   "tm2_title": "Fever disorder with excessive salivation (TM2)",
+   "concepts": [
+    "කඵජ්වර"
+   ],
+   "target": "HP:0001945",
+   "label": "Fever",
+   "relation": "skos:broadMatch"
+  },
+  "SP57": {
+   "tm2_title": "Intermittent fever disorder (TM2)",
+   "concepts": [
+    "චාතුර්ථක",
+    "විෂමජ්වර"
+   ],
+   "target": "HP:0001954",
+   "label": "Recurrent fever",
+   "relation": "skos:closeMatch"
+  },
+  "SP5B": {
+   "tm2_title": "Consumptive disorder (TM2)",
+   "concepts": [
+    "රාජයක්ෂ්ම"
+   ],
+   "target": "HP:0004326",
+   "label": "Cachexia",
+   "relation": "skos:relatedMatch"
+  },
+  "SP60": {
+   "tm2_title": "Diabetes mellitus disorder (TM2)",
+   "concepts": [
+    "මධුමේහ"
+   ],
+   "target": "MONDO:0005015",
+   "label": "diabetes mellitus",
+   "relation": "skos:closeMatch"
+  },
+  "SP63": {
+   "tm2_title": "Polydipsia disorder (TM2)",
+   "concepts": [
+    "තෘෂ්ණා"
+   ],
+   "target": "HP:0001959",
+   "label": "Polydipsia",
+   "relation": "skos:closeMatch"
+  },
+  "SP71": {
+   "tm2_title": "Benign tumour disorder (TM2)",
+   "concepts": [
+    "ග්‍රන්ථි"
+   ],
+   "target": "MONDO:0005165",
+   "label": "benign neoplasm",
+   "relation": "skos:closeMatch"
+  },
+  "SP72": {
+   "tm2_title": "Deep rooted spreading tumour disorder (TM2)",
+   "concepts": [
+    "අර්බුද"
+   ],
+   "target": null,
+   "relation": null,
+   "reason": "only site-specific cancers"
+  },
+  "SP90": {
+   "tm2_title": "Abscess disorder (TM2)",
+   "concepts": [
+    "විද්‍රධි",
+    "ගලවිද්‍රධි"
+   ],
+   "target": "MONDO:0005227",
+   "label": "abscess",
+   "relation": "skos:closeMatch"
+  },
+  "SP91": {
+   "tm2_title": "Generalised oedema disorder (TM2)",
+   "concepts": [
+    "ශෝථ"
+   ],
+   "target": "HP:0007430",
+   "label": "Generalized edema",
+   "relation": "skos:closeMatch"
+  },
+  "SP97": {
+   "tm2_title": "Severe fatigue disorder (TM2)",
+   "concepts": [
+    "ක්ලම"
+   ],
+   "target": "HP:0012378",
+   "label": "Fatigue",
+   "relation": "skos:broadMatch"
+  },
+  "SQ03": {
+   "tm2_title": "Insanity disorder (TM2)",
+   "concepts": [
+    "උන්මාද"
+   ],
+   "target": "HP:0000709",
+   "label": "Psychosis",
+   "relation": "skos:relatedMatch"
+  },
+  "SQ22": {
+   "tm2_title": "Non alcoholic intoxication disorder (TM2)",
+   "concepts": [
+    "මද"
+   ],
+   "target": null,
+   "relation": null,
+   "reason": "not found"
+  },
+  "SQ50": {
+   "tm2_title": "Worm infestation disorder (TM2)",
+   "concepts": [
+    "කෘමි"
+   ],
+   "target": "MONDO:0004664",
+   "label": "helminthiasis",
+   "relation": "skos:closeMatch"
+  },
+  "SQ61": {
+   "tm2_title": "Artificial poison disorder (TM2)",
+   "concepts": [
+    "ගර විෂ"
+   ],
+   "target": "MONDO:0029000",
+   "label": "poisoning",
+   "relation": "skos:broadMatch"
+  },
+  "SR05": {
+   "tm2_title": "Childhood malnutrition disorder (TM2)",
+   "concepts": [
+    "පාරිගර්භික"
+   ],
+   "target": "HP:0004395",
+   "label": "Malnutrition",
+   "relation": "skos:broadMatch"
+  },
+  "SS13": {
+   "tm2_title": "Subdued digestive power pattern (TM2)",
+   "concepts": [
+    "මන්දාග්නි"
+   ],
+   "target": null,
+   "relation": null,
+   "reason": "doṣa/agni pattern, no biomedical equivalent"
+  },
+  "SS15": {
+   "tm2_title": "State of incomplete digestion, transformation or metabolism pattern (TM2)",
+   "concepts": [
+    "ආමදෝෂ"
+   ],
+   "target": null,
+   "relation": null,
+   "reason": "āma pattern, no biomedical equivalent"
+  }
+ }
+}
