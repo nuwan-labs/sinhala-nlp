@@ -168,6 +168,19 @@ def main():
             ids.append(nid)
         return ids, m
 
+    # production extractor: byt5-base cross-fit with calibrated confidences when
+    # available AND selected on dev gold (research/calibrate.py writes the decision)
+    import pickle
+    from .calibrate import load_crossfit, span_conf
+    use_byt5, xf, calib = False, {}, None
+    cal_json = C.OUT / "calibration.json"
+    if cal_json.exists() and (C.OUT / "calibrators.pkl").exists():
+        cmp_ = json.load(open(cal_json))["comparison_dev_gold"]
+        if cmp_["byt5-base"]["micro"]["F"] > cmp_["akshara-BiLSTM"]["micro"]["F"]:
+            xf = load_crossfit()
+            calib = pickle.load(open(C.OUT / "calibrators.pkl", "rb"))
+            use_byt5 = len(xf) == len(rows)
+    extractor = "byt5-base cross-fit (calibrated)" if use_byt5 else "akshara-BiLSTM cross-fit"
     # pass 1: entities per formula (gold where annotated, cross-fitted model elsewhere)
     per_formula, method_count = {}, Counter()
     for fid, r in rows.items():
@@ -177,6 +190,15 @@ def main():
             ents = [{"type": t, "start": s_, "end": e, "surface": " ".join(d["tokens"][s_:e]),
                      "field": d["fields"][s_]} for t, s_, e in spans(labs)]
             method = "gold"
+        elif use_byt5:
+            lab, pr = xf[fid]["labels"], xf[fid]["probs"]
+            ents = []
+            for t, s_, e in spans(lab):
+                conf = span_conf(lab, pr, s_, e)
+                ents.append({"type": t, "start": s_, "end": e, "surface": " ".join(d["tokens"][s_:e]),
+                             "field": d["fields"][s_], "raw_conf": conf,
+                             "confidence": float(calib[t].predict([conf])[0])})
+            method = "model"
         else:
             ents, method = ext[fid]["entities"], "model"
         per_formula[fid] = (ents, method)
@@ -213,7 +235,7 @@ def main():
                 tgt = ingredient_node(cm["canonical"], e["surface"], cm)
                 etype = EDGE_FOR_FIELD.get(e["field"], "MENTIONS")
                 extra = {"part": cm["part"] or None, "processing": cm["processing"] or None,
-                         "match": cm["method"]}
+                         "match": cm["method"], "confidence": e.get("confidence", 1.0 if method == "gold" else None)}
                 q = qty.get((e.get("start"), e.get("end")))
                 if q and etype == "CONTAINS":
                     extra["quantity"] = q
@@ -228,7 +250,8 @@ def main():
                                   "field": e["field"], "surface": e["surface"], "method": method,
                                   "expected_precision": round(prec[method]["IND"], 3),
                                   "qualifiers": im["qualifiers"] or None, "doshas": im["doshas"] or None,
-                                  "match": im["method"], "compound": len(tgts) > 1 or None})
+                                  "match": im["method"], "compound": len(tgts) > 1 or None,
+                                  "confidence": e.get("confidence", 1.0 if method == "gold" else None)})
                 continue
             k = (etype, tgt, str(extra.get("part")))
             if k in seen:
@@ -277,6 +300,9 @@ def main():
     inds = [n for n in nodes.values() if n["type"] == "Indication"]
     stats = {
         "formulas_by_entity_source": dict(method_count),
+        "model_extractor": extractor,
+        "edges_by_confidence": {b: sum(1 for e in edges if e.get("confidence") is not None and lo <= e["confidence"] < hi)
+                                for b, lo, hi in (("<0.5", 0, .5), ("0.5-0.8", .5, .8), ("0.8-0.95", .8, .95), (">=0.95", .95, 1.01))},
         "nodes": dict(types), "edges": dict(Counter(e["type"] for e in edges)),
         "edges_by_method": dict(Counter(e["method"] for e in edges)),
         "ingredients": {"listed_canonical": sum(1 for n in ings if n["listed"]),
