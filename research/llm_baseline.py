@@ -90,10 +90,21 @@ def build_prompts():
     print(len(evalset), "prompts; exemplars", ex)
 
 
-def generate(model_id, bs, max_new, quant):
+def build_prod_prompts():
+    """Same system prompt + exemplars as the dev evaluation, for every non-gold formula."""
+    dev, test = split_ids()
+    ev = C.read_jsonl(LDIR / "prompts.jsonl")[0]["messages"][:-1]
+    recs = C.read_jsonl(C.RDATA / "ner.jsonl")
+    rows = [{"fid": d["fid"], "messages": ev + [{"role": "user", "content": view(d)[0]}]}
+            for d in recs if d["fid"] not in dev and d["fid"] not in test]
+    C.write_jsonl(LDIR / "prompts_prod.jsonl", rows)
+    print(len(rows), "production prompts (dev and test excluded)")
+
+
+def generate(model_id, bs, max_new, quant, prompts="prompts.jsonl", tag=""):
     import torch
     from transformers import AutoProcessor, AutoTokenizer
-    rows = C.read_jsonl(LDIR / "prompts.jsonl")
+    rows = C.read_jsonl(LDIR / prompts)
     try:
         proc = AutoProcessor.from_pretrained(model_id); tok = getattr(proc, "tokenizer", proc)
     except Exception:
@@ -125,7 +136,7 @@ def generate(model_id, bs, max_new, quant):
         m2 = [dict(m[1], content=m[0]["content"] + "\n\n" + m[1]["content"])] + m[2:]
         return tok.apply_chat_template(m2, tokenize=False, add_generation_prompt=True)
 
-    out_p = LDIR / f"gen_{model_id.replace('/', '__')}.jsonl"
+    out_p = LDIR / f"{tag}gen_{model_id.replace('/', '__')}.jsonl"
     done = {r["fid"] for r in C.read_jsonl(out_p)} if out_p.exists() else set()
     todo = [r for r in rows if r["fid"] not in done]
     import time
@@ -232,8 +243,10 @@ def score():
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
-    ap.add_argument("cmd", choices=["prompts", "generate", "score"])
+    ap.add_argument("cmd", choices=["prompts", "prod-prompts", "generate", "score"])
+    ap.add_argument("--prompts", default="prompts.jsonl"); ap.add_argument("--tag", default="")
     ap.add_argument("--model"); ap.add_argument("--bs", type=int, default=4)
     ap.add_argument("--max-new", type=int, default=1024); ap.add_argument("--quant", default="bf16")
     a = ap.parse_args()
-    {"prompts": build_prompts, "score": score}.get(a.cmd, lambda: generate(a.model, a.bs, a.max_new, a.quant))()
+    {"prompts": build_prompts, "prod-prompts": build_prod_prompts, "score": score}.get(
+        a.cmd, lambda: generate(a.model, a.bs, a.max_new, a.quant, a.prompts, a.tag))()
