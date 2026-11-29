@@ -116,7 +116,7 @@ def _collate(items, pad_id):
     return ids.to(DEV), attn.to(DEV)
 
 
-def run_fold(model_id, kind, script, lr, train, test, seed, epochs, bs, micro=2):
+def run_fold(model_id, kind, script, lr, train, test, seed, epochs, bs, micro=2, return_probs=False):
     torch.manual_seed(C.SEED + seed)
     rng = np.random.default_rng(C.SEED + seed)
     model = Encoder(model_id, kind).to(DEV)
@@ -175,6 +175,7 @@ def run_fold(model_id, kind, script, lr, train, test, seed, epochs, bs, micro=2)
         print(f"    epoch {ep + 1}/{epochs} done ({time.time() - t_start:.0f}s)", flush=True)
     model.eval()
     preds = [["O"] * len(d["tokens"]) for d in test]
+    probs = [[[1.0, 0.0, 0.0, 0.0, 0.0] for _ in d["tokens"]] for d in test]
     with torch.no_grad():
         for s in range(0, len(te), micro * 2):
             batch = te[s:s + micro * 2]
@@ -183,10 +184,12 @@ def run_fold(model_id, kind, script, lr, train, test, seed, epochs, bs, micro=2)
                 logits = model(ids, attn).float().cpu()
             for bi, (_, wi, fp, _, _, di) in enumerate(batch):
                 for k, w in enumerate(wi):
-                    preds[di][w] = LABELS[int(logits[bi, fp[k]].argmax())]
+                    v = logits[bi, fp[k]]
+                    preds[di][w] = LABELS[int(v.argmax())]
+                    probs[di][w] = [round(x, 4) for x in torch.softmax(v, -1).tolist()]
     del model
     torch.cuda.empty_cache()
-    return preds
+    return (preds, probs) if return_probs else preds
 
 
 def main():
