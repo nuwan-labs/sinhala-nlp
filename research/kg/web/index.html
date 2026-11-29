@@ -1,0 +1,303 @@
+<title>Ayurvedic Formula Atlas</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Noto+Sans+Sinhala:wght@400;500;600&family=Noto+Serif+Sinhala:wght@500;700&display=swap">
+<style>
+/* Layout: search rail on the left, entity page on the right; each entity page opens with a
+   three-column flow (ingredients → formulas → indications), the graph's own shape. */
+:root {
+  --bg: #eef2ef; --surface: #fbfcfb; --ink: #18211d; --muted: #5a6760; --line: #d3dbd6; --hover: #e3e9e5;
+  --ing: #2c7a4b; --ind: #a83c39; --frm: #3a4d96; --gold: #8a6a12;
+  --sans: "IBM Plex Sans", "Noto Sans Sinhala", system-ui, sans-serif;
+  --si: "Noto Sans Sinhala", "IBM Plex Sans", system-ui, sans-serif;
+  --display: "Noto Serif Sinhala", "Noto Sans Sinhala", Georgia, serif;
+  --mono: "IBM Plex Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #111613; --surface: #181e1b; --ink: #e3eae6; --muted: #92a199; --line: #2a332e; --hover: #222a26;
+  --ing: #6cc390; --ind: #ec8a83; --frm: #96a8f0; --gold: #d8b45a; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #111613; --surface: #181e1b; --ink: #e3eae6; --muted: #92a199; --line: #2a332e; --hover: #222a26;
+  --ing: #6cc390; --ind: #ec8a83; --frm: #96a8f0; --gold: #d8b45a; color-scheme: dark }
+
+* { box-sizing: border-box }
+body { background: var(--bg); color: var(--ink); font: 14px/1.5 var(--sans); margin: 0 }
+a { color: inherit }
+button, input, select { font: inherit; color: inherit }
+:focus-visible { outline: 2px solid var(--frm); outline-offset: 2px }
+
+.top { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 18px;
+  padding-block: 14px 10px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  border-bottom: 1px solid var(--line) }
+.top h1 { margin: 0; font: 600 17px/1.2 var(--sans); letter-spacing: .01em }
+.top h1 a { text-decoration: none }
+.top .sub { color: var(--muted); font-size: 12.5px }
+.legend { display: flex; gap: 14px; margin-left: auto; font-size: 12px; color: var(--muted) }
+.legend span::before { content: ""; display: inline-block; width: 9px; height: 9px; border-radius: 2px; margin-right: 5px; background: var(--c) }
+
+.wrap { display: grid; grid-template-columns: minmax(260px, 320px) minmax(0, 1fr); gap: 0; min-height: calc(100vh - 60px) }
+.rail { border-right: 1px solid var(--line); padding-block: 14px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: 14px;
+  display: flex; flex-direction: column; gap: 12px; position: sticky; top: env(safe-area-inset-top, 0px); max-height: 100vh; overflow: auto }
+main { min-width: 0; padding-block: 18px 40px; padding-left: 24px; padding-right: max(16px, env(safe-area-inset-right, 0px)) }
+
+#q { width: 100%; padding: 9px 11px; border: 1px solid var(--line); border-radius: 6px; background: var(--surface) }
+.chips { display: flex; gap: 6px; flex-wrap: wrap }
+.chip { border: 1px solid var(--line); background: var(--surface); border-radius: 999px; padding: 3px 10px; font-size: 12.5px; cursor: pointer }
+.chip[aria-pressed="true"] { border-color: var(--ink); background: var(--ink); color: var(--surface) }
+.filters { display: grid; gap: 6px; font-size: 12.5px; color: var(--muted) }
+.filters label { display: flex; align-items: center; gap: 8px }
+.filters input[type=range] { flex: 1 }
+.filters output { font-family: var(--mono); color: var(--ink); min-width: 2.6em; text-align: right }
+.results { list-style: none; margin: 0; padding: 0; display: grid; gap: 1px }
+.results a { display: grid; grid-template-columns: 8px minmax(0, 1fr) auto; gap: 9px; align-items: center; padding: 6px 8px; border-radius: 5px; text-decoration: none }
+.results a:hover, .results a.on { background: var(--hover) }
+.dot { width: 8px; height: 8px; border-radius: 2px; background: var(--c) }
+.rl { min-width: 0 }
+.rl b { display: block; font: 500 14px/1.3 var(--si); overflow: hidden; text-overflow: ellipsis; white-space: nowrap }
+.rl i { display: block; font-style: normal; color: var(--muted); font-size: 12px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap }
+.n { font: 12px var(--mono); color: var(--muted); font-variant-numeric: tabular-nums }
+.hint { color: var(--muted); font-size: 12px }
+
+.eyebrow { font-size: 11.5px; letter-spacing: .08em; text-transform: uppercase; color: var(--c, var(--muted)); font-weight: 600 }
+h2.ent { margin: 2px 0 0; font: 700 clamp(24px, 3.2vw, 32px)/1.25 var(--display); text-wrap: balance }
+.iast { color: var(--muted); font-size: 15px; font-style: italic; margin-top: 2px }
+.facts { display: flex; flex-wrap: wrap; gap: 6px 18px; margin: 12px 0 4px; font-size: 13px; color: var(--muted) }
+.facts b { color: var(--ink); font-weight: 500 }
+.badge { display: inline-block; font: 500 11px/1 var(--mono); padding: 4px 6px; border-radius: 4px; border: 1px solid var(--line); vertical-align: middle }
+.badge.g { color: var(--gold); border-color: var(--gold) }
+.code { font-family: var(--mono); font-size: 12.5px }
+
+.flow { margin: 18px 0 8px; overflow-x: auto; border: 1px solid var(--line); border-radius: 8px; background: var(--surface) }
+.flow svg { display: block; width: 100%; min-width: 620px; height: auto }
+.flow text { font-family: var(--si); font-size: 12.5px; fill: var(--ink) }
+.flow .ct { font-family: var(--sans); font-size: 11px; letter-spacing: .08em; fill: var(--muted); font-weight: 600 }
+.flow .pill { cursor: pointer }
+.flow .pill rect { fill: var(--surface); stroke: var(--c); stroke-width: 1 }
+.flow .pill.self rect { fill: var(--c) }
+.flow .pill.self text { fill: var(--surface); font-weight: 600 }
+.flow .pill:hover rect { stroke-width: 2 }
+.flow .cnt { font-family: var(--mono); font-size: 11px; fill: var(--muted) }
+.flow path { fill: none }
+
+section.block { margin-top: 26px }
+section.block h3 { font: 600 13px/1.3 var(--sans); letter-spacing: .06em; text-transform: uppercase; color: var(--muted); margin: 0 0 8px }
+.tbl { overflow-x: auto }
+table { border-collapse: collapse; width: 100%; font-size: 13.5px }
+th { text-align: left; font-weight: 500; color: var(--muted); font-size: 12px; border-bottom: 1px solid var(--line); padding: 6px 10px 6px 0 }
+td { border-bottom: 1px solid var(--line); padding: 7px 10px 7px 0; vertical-align: top }
+td.si { font-family: var(--si) }
+td a { text-decoration: none; border-bottom: 1px solid var(--line) }
+td a:hover { border-color: currentColor }
+.conf { display: inline-flex; align-items: center; gap: 6px; font: 12px var(--mono); font-variant-numeric: tabular-nums }
+.conf i { display: inline-block; width: 38px; height: 5px; border-radius: 3px; background: var(--line); position: relative; overflow: hidden }
+.conf i::after { content: ""; position: absolute; inset: 0 auto 0 0; width: var(--w); background: var(--c) }
+.muted { color: var(--muted) }
+.bars { display: grid; gap: 5px }
+.bar { display: grid; grid-template-columns: minmax(0, 1fr) 46px; gap: 10px; align-items: center; font-size: 13.5px }
+.bar a { position: relative; display: block; padding: 3px 8px; text-decoration: none; font-family: var(--si); overflow: hidden; text-overflow: ellipsis; white-space: nowrap }
+.bar a::before { content: ""; position: absolute; inset: 0 auto 0 0; width: var(--w); background: var(--c); opacity: .14; border-radius: 3px }
+.bar a:hover::before { opacity: .26 }
+
+.tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; margin: 16px 0 6px }
+.tile { border: 1px solid var(--line); background: var(--surface); border-radius: 8px; padding: 12px 14px }
+.tile .v { font: 600 24px/1.1 var(--sans); font-variant-numeric: tabular-nums }
+.tile .k { color: var(--muted); font-size: 12.5px; margin-top: 4px }
+.cols2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 28px }
+.lede { max-width: 68ch; color: var(--muted) }
+.lede b { color: var(--ink); font-weight: 500 }
+
+@media (max-width: 760px) {
+  .wrap { grid-template-columns: minmax(0, 1fr) }
+  .rail { position: static; max-height: none; border-right: 0; border-bottom: 1px solid var(--line); padding-right: max(16px, env(safe-area-inset-right, 0px)) }
+  .results { max-height: 260px; overflow: auto }
+  main { padding-left: max(16px, env(safe-area-inset-left, 0px)) }
+  .legend { margin-left: 0 }
+}
+@media (prefers-reduced-motion: no-preference) { .flow path { transition: opacity .15s } }
+</style>
+
+<header class="top">
+  <h1><a href="#">Ayurvedic Formula Atlas</a></h1>
+  <span class="sub" id="sub">Loading the graph…</span>
+  <div class="legend"><span style="--c:var(--ing)">Ingredient</span><span style="--c:var(--frm)">Formula</span><span style="--c:var(--ind)">Indication</span></div>
+</header>
+<div class="wrap">
+  <aside class="rail">
+    <input id="q" type="search" placeholder="Search Sinhala, IAST, Latin or ICD code" autocomplete="off" aria-label="Search the graph">
+    <div class="chips" role="group" aria-label="Entity type">
+      <button class="chip" id="t-all" data-t="" aria-pressed="true">All</button>
+      <button class="chip" id="t-f" data-t="f" aria-pressed="false">Formulas</button>
+      <button class="chip" id="t-i" data-t="i" aria-pressed="false">Ingredients</button>
+      <button class="chip" id="t-d" data-t="d" aria-pressed="false">Indications</button>
+    </div>
+    <div class="filters">
+      <label for="conf">Min. confidence <input id="conf" type="range" min="0" max="0.95" step="0.05" value="0"><output id="confv">0.00</output></label>
+      <label for="gold"><input id="gold" type="checkbox"> Hand-annotated edges only</label>
+    </div>
+    <ul class="results" id="res"></ul>
+    <div class="hint" id="rhint"></div>
+  </aside>
+  <main id="main"><p class="muted">Loading the graph…</p></main>
+</div>
+
+<script>
+const KIND = ["contains", "taken with", "used in preparation", "mentions", "treats"];
+const CAT = { plant: "plant", mineral: "mineral", animal_origin: "animal origin", prepared: "prepared", metal: "metal" };
+let G, byF, byI, byD, index, state = { t: "", conf: 0, gold: false, q: "" };
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const fold = s => String(s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/[\s\-·']/g, "");
+const vis = e => e[4] === "g" || (!state.gold && e[3] >= state.conf);
+const icdHref = u => { const m = /release\/11\/([^/]+)\/mms\/(\d+)/.exec(u || ""); return m ? `https://icd.who.int/browse/${m[1]}/mms/en#${m[2]}` : null; };
+const href = (t, k) => `#${t}-${k}`;
+
+function confCell(e) {
+  if (e[4] === "g") return `<span class="badge g">hand-annotated</span>`;
+  return `<span class="conf" style="--c:var(--frm);--w:${Math.round(e[3] * 100)}%"><i></i>${e[3].toFixed(2)}</span>`;
+}
+
+async function load() {
+  const r = await fetch("kg.json");
+  G = await r.json();
+  byF = G.F.map(() => []); byI = G.I.map(() => []); byD = G.D.map(() => []);
+  for (const e of G.E) { byF[e[0]].push(e); (e[1] === 4 ? byD : byI)[e[2]].push(e); }
+  index = [];
+  G.F.forEach((f, k) => index.push({ t: "f", k, label: f[1] || f[0], sub: `${f[0]} · p.${f[3]}${f[4] ? " · " + f[4] : ""}`, n: byF[k].length, key: fold([f[0], f[1], f[2], f[4]].join(" ")) }));
+  G.I.forEach((x, k) => index.push({ t: "i", k, label: x[0], sub: [x[1], x[5] || x[4]].filter(Boolean).join(" · "), n: x[7], key: fold([x[0], x[1], x[4], x[5], ...(x[8] || [])].join(" ")) }));
+  G.D.forEach((x, k) => index.push({ t: "d", k, label: x[0], sub: [x[1], x[3] && `${x[3]} ${(x[4] || "").replace(" (TM2)", "")}`].filter(Boolean).join(" · "), n: x[6], key: fold([x[0], x[1], x[3], x[4], ...(x[7] || [])].join(" ")) }));
+  const m = G.meta;
+  $("#sub").textContent = `${G.F.length} formulas · ${G.I.length.toLocaleString()} ingredients · ${G.D.length.toLocaleString()} indications · ${G.E.length.toLocaleString()} edges`;
+  search(); route();
+}
+
+function search() {
+  const q = fold(state.q);
+  let hits = index.filter(x => (!state.t || x.t === state.t) && (!q || x.key.includes(q)));
+  hits.sort((a, b) => (q ? (b.key.startsWith(q) - a.key.startsWith(q)) : 0) || b.n - a.n);
+  const shown = hits.slice(0, 60), cur = location.hash.slice(1);
+  $("#res").innerHTML = shown.map(x => {
+    const c = x.t === "f" ? "var(--frm)" : x.t === "i" ? "var(--ing)" : "var(--ind)";
+    return `<li><a href="${href(x.t, x.k)}" class="${cur === x.t + "-" + x.k ? "on" : ""}"><span class="dot" style="--c:${c}"></span><span class="rl"><b>${esc(x.label)}</b><i>${esc(x.sub)}</i></span><span class="n">${x.n}</span></a></li>`;
+  }).join("");
+  $("#rhint").textContent = hits.length > 60 ? `Showing 60 of ${hits.length.toLocaleString()} matches, most connected first.` : hits.length ? `${hits.length} matches.` : "No matches. Try IAST without diacritics, e.g. jvara.";
+}
+
+/* ---------- three-column flow ---------- */
+function flow(cols, links) {
+  const W = 980, colW = 270, rowH = 26, top = 34, xs = [0, (W - colW) / 2, W - colW];
+  const H = top + Math.max(...cols.map(c => c.items.length)) * rowH + 10;
+  const ypos = cols.map(c => { const off = (H - top - c.items.length * rowH) / 2; return c.items.map((_, i) => top + off + i * rowH); });
+  const clip = (s, w) => { s = String(s); const max = Math.floor(w / 7.2); return s.length > max ? s.slice(0, max - 1) + "…" : s; };
+  let svg = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Neighbourhood flow">`;
+  cols.forEach((c, ci) => svg += `<text class="ct" x="${xs[ci] + colW / 2}" y="18" text-anchor="middle">${esc(c.title.toUpperCase())}</text>`);
+  for (const [a, ia, b, ib, conf, kind] of links) {
+    const x1 = xs[a] + colW, y1 = ypos[a][ia] + 11, x2 = xs[b], y2 = ypos[b][ib] + 11, mx = (x1 + x2) / 2;
+    const col = kind === "d" ? "var(--ind)" : kind === "i" ? "var(--ing)" : "var(--frm)";
+    svg += `<path d="M${x1},${y1} C${mx},${y1} ${mx},${y2} ${x2},${y2}" stroke="${col}" stroke-width="1.3" opacity="${(0.18 + 0.6 * conf).toFixed(2)}"></path>`;
+  }
+  cols.forEach((c, ci) => c.items.forEach((it, i) => {
+    const y = ypos[ci][i], cnt = it.cnt != null ? String(it.cnt) : "", cw = cnt ? 34 : 0;
+    svg += `<a class="pill${it.self ? " self" : ""}" href="${it.href}" style="--c:${it.c}"><rect x="${xs[ci]}" y="${y}" width="${colW}" height="22" rx="4"></rect>` +
+      `<text x="${xs[ci] + 9}" y="${y + 15.5}">${esc(clip(it.label, colW - 18 - cw))}</text>` +
+      (cnt ? `<text class="cnt" x="${xs[ci] + colW - 8}" y="${y + 15.5}" text-anchor="end">${cnt}</text>` : "") +
+      `<title>${esc(it.label)}${it.tip ? " — " + esc(it.tip) : ""}</title></a>`;
+  }));
+  return `<div class="flow">${svg}</svg></div>`;
+}
+const more = (n, shown, what) => n > shown ? { label: `+ ${n - shown} more ${what}`, href: "#", c: "var(--line)" } : null;
+
+/* ---------- views ---------- */
+function viewFormula(k) {
+  const f = G.F[k], es = byF[k].filter(vis);
+  const ing = es.filter(e => e[1] !== 4), ind = es.filter(e => e[1] === 4);
+  const L = ing.slice(0, 28).map(e => ({ label: G.I[e[2]][0], href: href("i", e[2]), c: "var(--ing)", tip: KIND[e[1]] + (e[6] ? " · " + e[6] : "") }));
+  const R = ind.slice(0, 28).map(e => ({ label: G.D[e[2]][0], href: href("d", e[2]), c: "var(--ind)", tip: G.D[e[2]][3] || "" }));
+  const cols = [{ title: "Ingredients", items: L.length ? L : [{ label: "none at this confidence", href: "#", c: "var(--line)" }] },
+                { title: "Formula", items: [{ label: f[1] || f[0], href: href("f", k), c: "var(--frm)", self: 1 }] },
+                { title: "Indications", items: R.length ? R : [{ label: "none at this confidence", href: "#", c: "var(--line)" }] }];
+  const links = [...L.map((_, i) => [0, i, 1, 0, ing[i][3], "i"]), ...R.map((_, i) => [1, 0, 2, i, ind[i][3], "d"])];
+  const rowI = e => { const x = G.I[e[2]]; return `<tr><td class="si"><a href="${href("i", e[2])}">${esc(x[0])}</a>${e[5] !== x[0] ? `<div class="muted">as printed: ${esc(e[5])}</div>` : ""}</td><td>${esc(KIND[e[1]])}</td><td>${esc(e[6] || "")}</td><td class="muted">${esc(x[5] || x[4] || "")}</td><td>${confCell(e)}</td></tr>`; };
+  const rowD = e => { const x = G.D[e[2]], u = icdHref(x[5]); return `<tr><td class="si"><a href="${href("d", e[2])}">${esc(x[0])}</a>${e[5] !== x[0] ? `<div class="muted">as printed: ${esc(e[5])}</div>` : ""}</td><td class="muted">${esc(e[6] || "")}</td><td>${x[3] ? (u ? `<a class="code" href="${u}" target="_blank" rel="noopener">${x[3]}</a>` : `<span class="code">${x[3]}</span>`) + ` <span class="muted">${esc((x[4] || "").replace(" (TM2)", ""))}</span>` : `<span class="muted">not linked</span>`}</td><td>${confCell(e)}</td></tr>`; };
+  return `<div class="eyebrow" style="--c:var(--frm)">Formula ${esc(f[0])}</div><h2 class="ent">${esc(f[1] || f[0])}</h2><div class="iast">${esc(f[2])}</div>
+  <div class="facts"><span>Page <b>${f[3]}</b></span>${f[4] ? `<span>Preparation <b>${esc(f[4])}</b></span>` : ""}<span>Entities <b>${f[6] === "g" ? "hand-annotated" : "model-extracted"}</b></span>${f[5] ? `<span>Dose <b class="si">${esc(f[5])}</b></span>` : ""}</div>
+  ${flow(cols, links)}
+  <section class="block"><h3>Ingredients (${ing.length})</h3><div class="tbl"><table><thead><tr><th>Ingredient</th><th>Role</th><th>Quantity</th><th>Botanical</th><th>Confidence</th></tr></thead><tbody>${ing.map(rowI).join("")}</tbody></table></div></section>
+  <section class="block"><h3>Indications (${ind.length})</h3><div class="tbl"><table><thead><tr><th>Indication</th><th>Qualifier / doṣa</th><th>ICD-11 TM2</th><th>Confidence</th></tr></thead><tbody>${ind.map(rowD).join("")}</tbody></table></div></section>`;
+}
+
+function aggregate(edges, pick) {
+  const m = new Map();
+  for (const e of edges) { const k = pick(e); if (k == null) continue; const r = m.get(k) || { k, n: 0, conf: 0 }; r.n++; r.conf = Math.max(r.conf, e[3]); m.set(k, r); }
+  return [...m.values()].sort((a, b) => b.n - a.n);
+}
+function bars(rows, t, total) {
+  const max = Math.max(1, ...rows.map(r => r.n)), c = t === "i" ? "var(--ing)" : "var(--ind)";
+  return `<div class="bars">${rows.map(r => `<div class="bar"><a href="${href(t, r.k)}" style="--c:${c};--w:${(100 * r.n / max).toFixed(1)}%">${esc((t === "i" ? G.I : G.D)[r.k][0])}</a><span class="n">${r.n}${total ? "/" + total : ""}</span></div>`).join("")}</div>`;
+}
+
+function viewIngredient(k) {
+  const x = G.I[k], es = byI[k].filter(vis), fs = [...new Set(es.map(e => e[0]))];
+  const fShown = fs.slice(0, 24);
+  const tre = fs.flatMap(f => byF[f].filter(e => e[1] === 4 && vis(e)));
+  const indAgg = aggregate(tre, e => e[2]), indTop = indAgg.slice(0, 22);
+  const co = aggregate(fs.flatMap(f => byF[f].filter(e => e[1] !== 4 && e[2] !== k && vis(e))), e => e[2]).slice(0, 14);
+  const L = [{ label: x[0], href: href("i", k), c: "var(--ing)", self: 1 }];
+  const M = fShown.map(f => ({ label: G.F[f][1] || G.F[f][0], href: href("f", f), c: "var(--frm)", tip: G.F[f][0] })); const mm = more(fs.length, fShown.length, "formulas"); if (mm) M.push(mm);
+  const R = indTop.map(r => ({ label: G.D[r.k][0], href: href("d", r.k), c: "var(--ind)", cnt: r.n, tip: G.D[r.k][3] || "" }));
+  const ri = new Map(indTop.map((r, i) => [r.k, i]));
+  const links = [...fShown.map((f, i) => [0, 0, 1, i, Math.max(...es.filter(e => e[0] === f).map(e => e[3])), "i"])];
+  fShown.forEach((f, i) => byF[f].forEach(e => { if (e[1] === 4 && vis(e) && ri.has(e[2])) links.push([1, i, 2, ri.get(e[2]), e[3], "d"]); }));
+  const powo = x[6] ? `https://powo.science.kew.org/taxon/${encodeURIComponent(x[6])}` : null;
+  return `<div class="eyebrow" style="--c:var(--ing)">Ingredient${x[2] ? " · " + esc(CAT[x[2]] || x[2]) : ""}${x[3] ? " · materia medica" : ""}</div><h2 class="ent">${esc(x[0])}</h2><div class="iast">${esc(x[1])}</div>
+  <div class="facts"><span>In <b>${fs.length}</b> formulas</span>${x[5] ? `<span>Accepted name <b><i>${esc(x[5])}</i></b>${powo ? ` · <a href="${powo}" target="_blank" rel="noopener">POWO</a>` : ""}</span>` : ""}${x[4] && x[4] !== x[5] ? `<span>Printed Latin <b><i>${esc(x[4])}</i></b></span>` : ""}${x[8] && x[8].length ? `<span>Variants <b class="si">${esc(x[8].join(", "))}</b></span>` : ""}</div>
+  ${flow([{ title: "Ingredient", items: L }, { title: "Formulas", items: M.length ? M : [{ label: "none at this confidence", href: "#", c: "var(--line)" }] }, { title: "Treats (via formulas)", items: R.length ? R : [{ label: "none", href: "#", c: "var(--line)" }] }], links)}
+  <div class="cols2"><section class="block"><h3>Indications of its formulas</h3>${bars(indAgg.slice(0, 15), "d", fs.length)}</section>
+  <section class="block"><h3>Most often combined with</h3>${bars(co, "i", fs.length)}</section></div>
+  <section class="block"><h3>Formulas (${fs.length})</h3><div class="tbl"><table><thead><tr><th>Formula</th><th>As printed</th><th>Role</th><th>Quantity</th><th>Confidence</th></tr></thead><tbody>${es.map(e => `<tr><td class="si"><a href="${href("f", e[0])}">${esc(G.F[e[0]][1] || G.F[e[0]][0])}</a> <span class="muted">${G.F[e[0]][0]}</span></td><td class="si">${esc(e[5])}</td><td>${KIND[e[1]]}</td><td>${esc(e[6] || "")}</td><td>${confCell(e)}</td></tr>`).join("")}</tbody></table></div></section>`;
+}
+
+function viewIndication(k) {
+  const x = G.D[k], es = byD[k].filter(vis), fs = [...new Set(es.map(e => e[0]))], fShown = fs.slice(0, 24);
+  const ingAgg = aggregate(fs.flatMap(f => byF[f].filter(e => e[1] === 0 && vis(e))), e => e[2]), ingTop = ingAgg.slice(0, 22);
+  const L = ingTop.map(r => ({ label: G.I[r.k][0], href: href("i", r.k), c: "var(--ing)", cnt: r.n }));
+  const M = fShown.map(f => ({ label: G.F[f][1] || G.F[f][0], href: href("f", f), c: "var(--frm)", tip: G.F[f][0] })); const mm = more(fs.length, fShown.length, "formulas"); if (mm) M.push(mm);
+  const li = new Map(ingTop.map((r, i) => [r.k, i])), links = [];
+  fShown.forEach((f, i) => byF[f].forEach(e => { if (e[1] === 0 && vis(e) && li.has(e[2])) links.push([0, li.get(e[2]), 1, i, e[3], "i"]); }));
+  fShown.forEach((f, i) => links.push([1, i, 2, 0, Math.max(...es.filter(e => e[0] === f).map(e => e[3])), "d"]));
+  const u = icdHref(x[5]);
+  return `<div class="eyebrow" style="--c:var(--ind)">Indication${x[2] ? " · canonical concept" : " · unnormalised term"}</div><h2 class="ent">${esc(x[0])}</h2><div class="iast">${esc(x[1])}</div>
+  <div class="facts"><span>Treated by <b>${fs.length}</b> formulas</span>${x[3] ? `<span>ICD-11 TM2 <b>${u ? `<a class="code" href="${u}" target="_blank" rel="noopener">${x[3]}</a>` : x[3]}</b> ${esc(x[4] || "")}</span>` : `<span>ICD-11 TM2 <b>not linked</b></span>`}${x[7] && x[7].length ? `<span>Printed as <b class="si">${esc(x[7].join(", "))}</b></span>` : ""}</div>
+  ${flow([{ title: "Common ingredients", items: L.length ? L : [{ label: "none", href: "#", c: "var(--line)" }] }, { title: "Formulas", items: M.length ? M : [{ label: "none at this confidence", href: "#", c: "var(--line)" }] }, { title: "Indication", items: [{ label: x[0], href: href("d", k), c: "var(--ind)", self: 1 }] }], links)}
+  <section class="block"><h3>Ingredients across its formulas</h3>${bars(ingAgg.slice(0, 15), "i", fs.length)}</section>
+  <section class="block"><h3>Formulas (${fs.length})</h3><div class="tbl"><table><thead><tr><th>Formula</th><th>As printed</th><th>Qualifier / doṣa</th><th>Confidence</th></tr></thead><tbody>${es.map(e => `<tr><td class="si"><a href="${href("f", e[0])}">${esc(G.F[e[0]][1] || G.F[e[0]][0])}</a> <span class="muted">${G.F[e[0]][0]}</span></td><td class="si">${esc(e[5])}</td><td class="muted">${esc(e[6] || "")}</td><td>${confCell(e)}</td></tr>`).join("")}</tbody></table></div></section>`;
+}
+
+function viewHome() {
+  const m = G.meta, ind = m.indications, ing = m.ingredients;
+  const topI = G.I.map((x, k) => ({ k, n: x[7] })).sort((a, b) => b.n - a.n).slice(0, 15);
+  const topD = G.D.map((x, k) => ({ k, n: x[6] })).filter(r => G.D[r.k][2]).sort((a, b) => b.n - a.n).slice(0, 15);
+  const tile = (v, k) => `<div class="tile"><div class="v">${v}</div><div class="k">${k}</div></div>`;
+  return `<div class="eyebrow">Sinhala Ayurvedic pharmacopoeia</div><h2 class="ent" style="font-family:var(--sans);font-weight:600">${G.F.length} formulas, linked to what goes in them and what they treat</h2>
+  <p class="lede">Search on the left in Sinhala, in IAST without diacritics (<b>jvara</b>, <b>kasaya</b>), by Latin name or by an ICD-11 code (<b>SM3B</b>). Each page shows the entity's neighbourhood as three columns: ingredients, formulas, indications. ${m.formulas_by_entity_source.gold} formulas are hand-annotated; the other ${m.formulas_by_entity_source.model} come from the ${esc(m.model_extractor)} model, and every model edge carries its calibrated confidence. Use the slider to hide weaker edges.</p>
+  <div class="tiles">${tile(ing.edges_to_ingredients.toLocaleString(), "ingredient edges")}${tile(Math.round(100 * ing.edges_to_listed / ing.edges_to_ingredients) + "%", "of them to listed materia medica")}${tile(ind.treats_edges.toLocaleString(), "treats edges")}${tile(Math.round(100 * ind.treats_reaching_icd11 / ind.treats_edges) + "%", "of them reach ICD-11 TM2")}${tile((m.edges_by_confidence[">=0.95"]).toLocaleString(), "edges at confidence ≥ 0.95")}</div>
+  <div class="cols2"><section class="block"><h3>Most used ingredients</h3>${bars(topI, "i")}</section><section class="block"><h3>Most treated indications</h3>${bars(topD, "d")}</section></div>`;
+}
+
+function route() {
+  const h = location.hash.slice(1), m = /^([fid])-(\d+)$/.exec(h), main = $("#main");
+  if (!G) return;
+  if (m && (m[1] === "f" ? G.F : m[1] === "i" ? G.I : G.D)[+m[2]]) {
+    main.innerHTML = (m[1] === "f" ? viewFormula : m[1] === "i" ? viewIngredient : viewIndication)(+m[2]);
+  } else main.innerHTML = viewHome();
+  document.querySelectorAll(".results a").forEach(a => a.classList.toggle("on", a.getAttribute("href") === "#" + h));
+  if (m) window.scrollTo({ top: 0 });
+}
+
+$("#q").addEventListener("input", e => { state.q = e.target.value; search(); });
+document.querySelectorAll(".chip").forEach(b => b.addEventListener("click", () => {
+  state.t = b.dataset.t; document.querySelectorAll(".chip").forEach(c => c.setAttribute("aria-pressed", c === b)); search();
+}));
+$("#conf").addEventListener("input", e => { state.conf = +e.target.value; $("#confv").textContent = state.conf.toFixed(2); route(); });
+$("#gold").addEventListener("change", e => { state.gold = e.target.checked; route(); });
+addEventListener("hashchange", route);
+load().catch(err => { $("#main").innerHTML = `<p>The graph data did not load (${esc(err.message)}). Reload the page to try again.</p>`; });
+</script>
