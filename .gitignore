@@ -17,3 +17,8 @@ data/baselines/
 
 # packaged code artifact (delivered, not tracked)
 analysis_code.zip
+
+# external dictionaries (fetch: see research/README.md)
+data/external/
+# GPU run outputs are added explicitly once complete
+research/out/runs/

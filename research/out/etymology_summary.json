@@ -1,0 +1,12 @@
+{
+ "IND|skt=False|strict=False": 1145,
+ "IND|skt=True|strict=False": 953,
+ "IND|skt=True|strict=True": 976,
+ "ING|skt=False|strict=False": 9448,
+ "ING|skt=True|strict=False": 1185,
+ "ING|skt=True|strict=True": 975,
+ "ING_sanskrit_share": 0.18607856650585802,
+ "ING_sanskrit_strict_share": 0.08399379738111647,
+ "IND_sanskrit_share": 0.6275211450878334,
+ "IND_sanskrit_strict_share": 0.31750162654521796
+}

@@ -1,0 +1,15 @@
+{
+ "n_formulas": 701,
+ "n_tokens": 72018,
+ "labelled_token_share": 0.6931878141575717,
+ "entities": {
+  "IND|out_list|home": 1726,
+  "IND|in_list|away": 99,
+  "IND|in_list|home": 1249,
+  "ING|out_list|home": 5450,
+  "ING|in_list|away": 1433,
+  "ING|in_list|home": 4725
+ },
+ "ING_types": 2868,
+ "IND_types": 1447
+}

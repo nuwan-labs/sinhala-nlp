@@ -1,0 +1,29 @@
+{
+ "n_formulas": 701,
+ "pages": [
+  172,
+  443
+ ],
+ "n_tokens_all": 61707,
+ "n_lexical_tokens": 46656,
+ "n_lexical_types": 6692,
+ "hapax_type_share": 0.5635086670651525,
+ "bytes_per_lexical_word": 15.280564128943759,
+ "field_presence": {
+  "name": 1.0,
+  "constituents": 0.992867332382311,
+  "preparation": 0.6333808844507846,
+  "indication": 0.9686162624821684,
+  "vehicle": 0.5049928673323824,
+  "dosage": 0.48359486447931527
+ },
+ "ingredient_mentions": 10466,
+ "ingredient_mention_types": 2959,
+ "mentions_per_formula": 14.930099857346647,
+ "mention_in_reference_list_share": 0.44553793235237915,
+ "indication_closed_size": 84,
+ "indication_tail_types": 1301,
+ "indication_closed_icd_coverage": 0.14285714285714285,
+ "ocr_clean_formulas": 701,
+ "prep_fields_with_3plus_nonfinite": 0.5608108108108109
+}
