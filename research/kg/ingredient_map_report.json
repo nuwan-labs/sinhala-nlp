@@ -1,0 +1,53 @@
+{
+ "surfaces": 3307,
+ "edge_mentions": 11870,
+ "by_method": {
+  "T0": {
+   "surfaces": 430,
+   "mentions": 5413,
+   "mention_share": 0.456
+  },
+  "T1": {
+   "surfaces": 576,
+   "mentions": 1647,
+   "mention_share": 0.139
+  },
+  "T1+T2": {
+   "surfaces": 76,
+   "mentions": 112,
+   "mention_share": 0.009
+  },
+  "T1+T3": {
+   "surfaces": 40,
+   "mentions": 57,
+   "mention_share": 0.005
+  },
+  "T2": {
+   "surfaces": 162,
+   "mentions": 528,
+   "mention_share": 0.044
+  },
+  "T3": {
+   "surfaces": 67,
+   "mentions": 189,
+   "mention_share": 0.016
+  },
+  "generic": {
+   "surfaces": 45,
+   "mentions": 144,
+   "mention_share": 0.012
+  },
+  "unmatched": {
+   "surfaces": 1911,
+   "mentions": 3780,
+   "mention_share": 0.318
+  }
+ },
+ "canonical_listed_substances": 578,
+ "listed_by_inventory_surfaces": {
+  "materia_medica": 1224,
+  "reference_list": 127
+ },
+ "canonical_unlisted": 1619,
+ "mm_entries_total": 922
+}

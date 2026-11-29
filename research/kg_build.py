@@ -11,8 +11,9 @@ filter by confidence.
 
 Graph:
   (:Formula {name, page, number, prep_type, dose_text, dose_min, dose_max, dose_unit})
-  (:Ingredient {surface, variants, category, in_reference_list, sanskrit,
-                latin, powo_accepted, powo_lsid})
+  (:Ingredient {surface (canonical), variants, listed, inventory, category, sanskrit,
+                latin, powo_accepted, powo_lsid})   -- canonicalised by research.ingredient_norm
+  ingredient edges also carry {part, processing, match}
   (:Indication {norm, variants, closed_core, sanskrit, icd11_tm2})
   Formula -CONTAINS->            Ingredient   (constituent list)
   Formula -USES_IN_PREPARATION-> Ingredient   (preparation text)
@@ -126,17 +127,17 @@ def main():
     nodes, edges = {}, []
     variants = defaultdict(Counter)
 
-    def ingredient_node(surface):
-        key = norm_ingredient(surface)
+    def ingredient_node(key, surface, cm):
         nid = "ing:" + key
         variants[nid][surface] += 1
         if nid not in nodes:
             head = key.split()[0] if key.split() else key
-            cat = (ing_list.get(key) or ing_list.get(head)
-                   or (mm.get(key) or mm.get(head) or {}).get("section"))
+            sec = (mm.get(key) or {}).get("section") if isinstance(mm.get(key), dict) else None
+            cat = sec or ing_list.get(key) or (mm.get(head) or {}).get("section") or ing_list.get(head)
             latin = (bot.get(key) or bot.get(head) or {}).get("latin") or []
             p = next((powo[l] for l in latin if l in powo), None)
             nodes[nid] = {"id": nid, "type": "Ingredient", "surface": key, "category": cat,
+                          "listed": cm["listed"], "inventory": cm.get("inventory"),
                           "in_reference_list": key in ing_list, "sanskrit": ety_label(key)["sanskrit"],
                           "latin": latin or None,
                           "powo_accepted": p and p.get("modern_accepted_name"),
@@ -154,18 +155,28 @@ def main():
                           "icd11_tm2": {"concept": hit[0], "code": hit[1], "title": hit[2]} if hit else None}
         return nid
 
-    method_count = Counter()
+    # pass 1: entities per formula (gold where annotated, cross-fitted model elsewhere)
+    per_formula, method_count = {}, Counter()
     for fid, r in rows.items():
         d = ner[fid]
         if fid in gold:
             labs = [gold[fid][i] for i in range(len(d["tokens"]))]
-            ents = [{"type": t, "start": s, "end": e, "surface": " ".join(d["tokens"][s:e]),
-                     "field": d["fields"][s]} for t, s, e in spans(labs)]
+            ents = [{"type": t, "start": s_, "end": e, "surface": " ".join(d["tokens"][s_:e]),
+                     "field": d["fields"][s_]} for t, s_, e in spans(labs)]
             method = "gold"
         else:
-            ents = ext[fid]["entities"]
-            method = "model"
+            ents, method = ext[fid]["entities"], "model"
+        per_formula[fid] = (ents, method)
         method_count[method] += 1
+    # canonical ingredient map (research.ingredient_norm): materia medica + reference list
+    from .ingredient_norm import build_map
+    ing_counts = Counter(C.nfc(e["surface"]) for ents, _ in per_formula.values()
+                         for e in ents if e["type"] == "ING" and e["field"] != "name")
+    canon = build_map(ing_counts)
+    C.dump(canon, KG / "ingredient_map.json")
+
+    for fid, r in rows.items():
+        ents, method = per_formula[fid]
         dose = metric_dose(r["dosage"])
         nodes["form:" + fid] = {"id": "form:" + fid, "type": "Formula", "name": r["name"], "page": r["page"],
                                 "number": r["number"], "prep_type": prep_type(r["name"]),
@@ -176,19 +187,40 @@ def main():
         for e in ents:
             if e["field"] == "name":
                 continue
+            extra = {}
             if e["type"] == "ING":
-                tgt, etype = ingredient_node(e["surface"]), EDGE_FOR_FIELD.get(e["field"], "MENTIONS")
+                cm = canon[C.nfc(e["surface"])]
+                if cm["method"] == "generic":
+                    continue                     # bare part word ("leaf", "bark"): no substance
+                tgt = ingredient_node(cm["canonical"], e["surface"], cm)
+                etype = EDGE_FOR_FIELD.get(e["field"], "MENTIONS")
+                extra = {"part": cm["part"] or None, "processing": cm["processing"] or None,
+                         "match": cm["method"]}
             else:
                 tgt, etype = indication_node(e["surface"]), "TREATS"
-            k = (etype, tgt)
+            k = (etype, tgt, str(extra.get("part")))
             if k in seen:
                 continue
             seen.add(k)
             edges.append({"type": etype, "src": "form:" + fid, "dst": tgt, "page": r["page"], "field": e["field"],
                           "surface": e["surface"], "method": method,
-                          "expected_precision": round(prec[method][e["type"]], 3)})
+                          "expected_precision": round(prec[method][e["type"]], 3), **extra})
+    from .ingredient_norm import decompose, okey
+    bot_by_key = {okey(k): v for k, v in bot.items()}
     for nid, c in variants.items():
         nodes[nid]["variants"] = [s for s, _ in c.most_common()]
+        n = nodes[nid]
+        if n["type"] == "Ingredient" and not n["latin"]:
+            # external IDs may be keyed by any merged spelling, not only the canonical one
+            for v in [n["surface"]] + n["variants"]:
+                b = decompose(v)[0]
+                hit = bot.get(v) or bot.get(b) or bot_by_key.get(okey(v)) or bot_by_key.get(okey(b))
+                if hit and hit.get("latin"):
+                    n["latin"] = hit["latin"]
+                    pw = next((powo[l] for l in hit["latin"] if l in powo), None)
+                    n["powo_accepted"] = pw and pw.get("modern_accepted_name")
+                    n["powo_lsid"] = pw and (pw.get("modern_accepted_lsid") or pw.get("powo_lsid"))
+                    break
         nodes[nid]["n_formulas"] = sum(1 for ed in edges if ed["dst"] == nid)
 
     C.write_jsonl(KG / "nodes.jsonl", nodes.values())
@@ -215,7 +247,12 @@ def main():
         "formulas_by_entity_source": dict(method_count),
         "nodes": dict(types), "edges": dict(Counter(e["type"] for e in edges)),
         "edges_by_method": dict(Counter(e["method"] for e in edges)),
-        "ingredients": {"in_reference_list": sum(n["in_reference_list"] for n in ings),
+        "ingredients": {"listed_canonical": sum(1 for n in ings if n["listed"]),
+                        "unlisted_clusters": sum(1 for n in ings if not n["listed"]),
+                        "edges_to_listed": sum(1 for e in edges if e["dst"].startswith("ing:") and nodes[e["dst"]]["listed"]),
+                        "edges_to_ingredients": sum(1 for e in edges if e["dst"].startswith("ing:")),
+                        "by_match": dict(Counter(e.get("match") for e in edges if e["dst"].startswith("ing:"))),
+                        "in_reference_list": sum(n["in_reference_list"] for n in ings),
                         "with_category": sum(1 for n in ings if n["category"]),
                         "with_latin": sum(1 for n in ings if n["latin"]),
                         "with_powo": sum(1 for n in ings if n["powo_lsid"]),

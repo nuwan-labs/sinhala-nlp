@@ -307,8 +307,17 @@ Every edge carries provenance and the expected precision of its method (model: I
 0.90, IND 0.78).
 External links: 38 ingredients link to POWO/IPNI and 35
 indications to ICD-11 TM2. Metric dose ranges were parsed for
-90 formulas. Limitations are listed in
-`research/kg/README.md`; the main one is shallow ingredient normalisation.
+90 formulas. Ingredient mentions are canonicalised onto the materia medica and the reference list in four
+tiers (`research/ingredient_norm.py`): exact; part and processing decomposition; orthographic
+folding; and substitution-only fuzzy matching. This reduces 3,267 fragmented ingredient nodes to
+{s['nodes']['Ingredient']}: {I['listed_canonical']} listed substances and {I['unlisted_clusters']}
+unlisted clusters. **{I['edges_to_listed']/I['edges_to_ingredients']:.0%} of ingredient edges now
+point to a listed substance.**
+
+Part and processing are kept on the edges, so "dried ginger root powder" stays queryable. A
+first, looser fuzzy rule was 21% wrong on a manual check (for example cedar for *Luffa*, castor
+oil for castor root) and was replaced. The final rule is about 98% precise (83 of 85 checked
+merges correct, 2 uncertain). Details are in `research/kg/README.md`.
 
 ## Compute used
 
@@ -323,4 +332,4 @@ runs collected to git every 5 minutes. All run outputs (RQ3, RQ4) are committed 
 1. Gold QA pass done (`annotation_qa.py` plus a 12-formula re-read; no corrections needed). Still needed: a **human check of the gold set** (`annotation/REVIEW_gold_claude_A.md`, `REVIEW_gold_claude_TEST.md`) and a second annotator for Gwet's AC1. This is the main validity risk: every gold number above rests on a single annotator, Claude.
 2. ~~Spot-check etymology labels~~: done, 94% (`annotation/etymology_spotcheck.md`); human confirmation pending.
 3. ~~Run the RQ3 model over all 701 formulas and rebuild the knowledge graph~~: done (deliverable 6).
-4. Link ingredient variants to materia-medica entries (better node normalisation), then write the dissertation from this file.
+4. ~~Link ingredient variants to materia-medica entries~~: done (68% of ingredient edges are canonical). Next: write the dissertation from this file.

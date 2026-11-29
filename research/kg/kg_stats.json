@@ -5,26 +5,39 @@
  },
  "nodes": {
   "Formula": 701,
-  "Ingredient": 3267,
+  "Ingredient": 2197,
   "Indication": 1608
  },
  "edges": {
-  "CONTAINS": 10175,
-  "MENTIONS": 190,
-  "TAKEN_WITH": 655,
+  "CONTAINS": 10062,
+  "MENTIONS": 177,
+  "TAKEN_WITH": 650,
   "TREATS": 3855,
-  "USES_IN_PREPARATION": 850
+  "USES_IN_PREPARATION": 827
  },
  "edges_by_method": {
-  "model": 12592,
-  "gold": 3133
+  "model": 12450,
+  "gold": 3121
  },
  "ingredients": {
-  "in_reference_list": 428,
-  "with_category": 1056,
-  "with_latin": 46,
-  "with_powo": 38,
-  "sanskrit_derived": 634
+  "listed_canonical": 578,
+  "unlisted_clusters": 1619,
+  "edges_to_listed": 7938,
+  "edges_to_ingredients": 11716,
+  "by_match": {
+   "unmatched": 3778,
+   "T0": 5410,
+   "T1": 1648,
+   "T2": 522,
+   "T1+T2": 112,
+   "T1+T3": 57,
+   "T3": 189
+  },
+  "in_reference_list": 575,
+  "with_category": 767,
+  "with_latin": 41,
+  "with_powo": 36,
+  "sanskrit_derived": 485
  },
  "indications": {
   "closed_core": 84,
@@ -37,64 +50,64 @@
  },
  "top_ingredients": [
   [
+   "ඉඟුරු",
+   265
+  ],
+  [
    "තිප්පිලි",
-   218
+   236
   ],
   [
    "මී පැණි",
-   188
-  ],
-  [
-   "ඉඟුරු",
-   185
+   179
   ],
   [
    "අරළු",
-   151
-  ],
-  [
-   "වැල්මී",
-   145
+   163
   ],
   [
    "ගම්මිරිස්",
-   145
+   162
   ],
   [
-   "ජලය",
-   120
+   "වැල්මී",
+   149
   ],
   [
    "කලාඳුරු අල",
-   118
+   147
+  ],
+  [
+   "නෙල්ලි",
+   120
+  ],
+  [
+   "ජලය",
+   117
   ],
   [
    "ගිතෙල්",
-   116
+   108
+  ],
+  [
+   "දේවදාර",
+   107
+  ],
+  [
+   "කොත්තමල්ලි",
+   104
   ],
   [
    "තලතෙල්",
    103
   ],
   [
-   "දේවදාර",
-   103
-  ],
-  [
-   "නෙල්ලි",
-   103
-  ],
-  [
    "අසමෝදගම්",
-   101
+   103
   ],
   [
-   "කොත්තමල්ලි",
+   "රසකිඳ",
    100
-  ],
-  [
-   "සීනි",
-   96
   ]
  ],
  "top_indications": [
