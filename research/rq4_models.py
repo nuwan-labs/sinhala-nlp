@@ -42,6 +42,14 @@ CONDS = {
 }
 
 
+# smoke tests: RQ4_SMOKE=1 swaps in tiny random models with the same code paths
+import os
+if os.environ.get("RQ4_SMOKE"):
+    CONDS = {k: (("hf-internal-testing/tiny-random-T5Model" if v[1] == "byt5"
+                  else "hf-internal-testing/tiny-random-RobertaModel"),) + v[1:]
+             for k, v in CONDS.items()}
+
+
 def word_forms(tokens, script):
     if script == "sinhala":
         return list(tokens)
@@ -60,7 +68,8 @@ class Encoder(nn.Module):
         else:
             self.enc = AutoModel.from_pretrained(model_id)
             self.tok = AutoTokenizer.from_pretrained(model_id, add_prefix_space=True)
-            self.max_len = 512
+            # RoBERTa reserves padding_idx + 1 position slots
+            self.max_len = min(512, self.enc.config.max_position_embeddings - 2)
         self.head = nn.Linear(self.enc.config.hidden_size if kind == "bert" else self.enc.config.d_model,
                               len(LABELS))
 

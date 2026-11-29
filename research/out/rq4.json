@@ -1,0 +1,184 @@
+{
+ "conditions": {
+  "byt5@iast": {
+   "sanskrit": {
+    "F_skt": 0.28571428571428575,
+    "F_non": 0.12865497076023394,
+    "F_skt_unseen": 0.0,
+    "F_non_unseen": 0.022222222222222223,
+    "n_seeds": 1
+   },
+   "sanskrit_strict": {
+    "F_skt": 0.0,
+    "F_non": 0.1348314606741573,
+    "F_skt_unseen": 0.0,
+    "F_non_unseen": 0.02150537634408602,
+    "n_seeds": 1
+   }
+  },
+  "byt5skt@iast": {
+   "sanskrit": {
+    "F_skt": 0.28571428571428575,
+    "F_non": 0.12865497076023394,
+    "F_skt_unseen": 0.0,
+    "F_non_unseen": 0.022222222222222223,
+    "n_seeds": 1
+   },
+   "sanskrit_strict": {
+    "F_skt": 0.0,
+    "F_non": 0.1348314606741573,
+    "F_skt_unseen": 0.0,
+    "F_non_unseen": 0.02150537634408602,
+    "n_seeds": 1
+   }
+  },
+  "sinbert@iast": {
+   "sanskrit": {
+    "F_skt": 0.08695652173913045,
+    "F_non": 0.1,
+    "F_skt_unseen": 0.0,
+    "F_non_unseen": 0.038461538461538464,
+    "n_seeds": 1
+   },
+   "sanskrit_strict": {
+    "F_skt": 0.0,
+    "F_non": 0.099644128113879,
+    "F_skt_unseen": 0.0,
+    "F_non_unseen": 0.03571428571428571,
+    "n_seeds": 1
+   }
+  },
+  "sinbert@sinhala": {
+   "sanskrit": {
+    "F_skt": 0.2,
+    "F_non": 0.08130081300813008,
+    "F_skt_unseen": 0.0,
+    "F_non_unseen": 0.02702702702702703,
+    "n_seeds": 1
+   },
+   "sanskrit_strict": {
+    "F_skt": 0.0,
+    "F_non": 0.09090909090909093,
+    "F_skt_unseen": 0.0,
+    "F_non_unseen": 0.025477707006369425,
+    "n_seeds": 1
+   }
+  }
+ },
+ "interaction": {
+  "byt5@iast": {
+   "sanskrit": {
+    "I": 0.0,
+    "I_ci": [
+     0.0,
+     0.0
+    ],
+    "gain_skt": 0.0,
+    "gain_skt_ci": [
+     0.0,
+     0.0
+    ],
+    "gain_non": 0.0,
+    "gain_non_ci": [
+     0.0,
+     0.0
+    ],
+    "transfer_present": false
+   },
+   "sanskrit_strict": {
+    "I": 0.0,
+    "I_ci": [
+     0.0,
+     0.0
+    ],
+    "gain_skt": 0.0,
+    "gain_skt_ci": [
+     0.0,
+     0.0
+    ],
+    "gain_non": 0.0,
+    "gain_non_ci": [
+     0.0,
+     0.0
+    ],
+    "transfer_present": false
+   }
+  },
+  "sinbert@sinhala": {
+   "sanskrit": {
+    "I": 0.038360127962181884,
+    "I_ci": [
+     -0.29030990636151,
+     0.5016165639707958
+    ],
+    "gain_skt": 0.08571428571428574,
+    "gain_skt_ci": [
+     -0.20689655172413793,
+     0.5005952380952375
+    ],
+    "gain_non": 0.04735415775210386,
+    "gain_non_ci": [
+     -0.07241039997202114,
+     0.14448479132209915
+    ],
+    "transfer_present": false
+   },
+   "sanskrit_strict": {
+    "I": -0.043922369765066374,
+    "I_ci": [
+     -0.13228465257122896,
+     0.07292853889946399
+    ],
+    "gain_skt": 0.0,
+    "gain_skt_ci": [
+     0.0,
+     0.0
+    ],
+    "gain_non": 0.043922369765066374,
+    "gain_non_ci": [
+     -0.07292853889946402,
+     0.13228465257122896
+    ],
+    "transfer_present": false
+   }
+  },
+  "sinbert@iast": {
+   "sanskrit": {
+    "I": 0.1701027932149214,
+    "I_ci": [
+     -0.1088445373760961,
+     0.5102291798200685
+    ],
+    "gain_skt": 0.19875776397515532,
+    "gain_skt_ci": [
+     0.0,
+     0.5142857142857142
+    ],
+    "gain_non": 0.028654970760233933,
+    "gain_non_ci": [
+     -0.09001768304276436,
+     0.1256080283733258
+    ],
+    "transfer_present": false
+   },
+   "sanskrit_strict": {
+    "I": -0.0351873325602783,
+    "I_ci": [
+     -0.12618199513381997,
+     0.08268497736552843
+    ],
+    "gain_skt": 0.0,
+    "gain_skt_ci": [
+     0.0,
+     0.0
+    ],
+    "gain_non": 0.0351873325602783,
+    "gain_non_ci": [
+     -0.08268497736552845,
+     0.12618199513381995
+    ],
+    "transfer_present": false
+   }
+  }
+ }
+}

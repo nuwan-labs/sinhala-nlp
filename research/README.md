@@ -56,5 +56,5 @@ python -m research.annotation score research/annotation/gold_claude_A.tsv
 | RQ1 register | **done**; results in `out/rq1.json` |
 | RQ2 segmentation | code smoke-tested on CPU; the full sweep (27 segmentations × 5 folds) needs the GPU notebook |
 | RQ3 extraction | code smoke-tested on CPU; 3-seed runs need the GPU notebook |
-| RQ4 transfer | code written; needs a GPU with bf16 (L4 or A100) |
+| RQ4 transfer | code smoke-tested on CPU with tiny stand-in models (`RQ4_SMOKE=1`); the real runs need a GPU with bf16 (L4 or A100) |
 | Evaluation set | 80 formulas (8,370 tokens) annotated by Claude as annotator A (`annotation/gold_claude_A.tsv`); **awaiting human check**. A second independent annotator is needed for the Gwet's AC1 the proposal promises |

@@ -1,0 +1,104 @@
+{
+ "table": [
+  {
+   "name": "akshara",
+   "kind": "fixed",
+   "family": "akshara",
+   "data": null,
+   "vocab_target": null,
+   "vocab_realised": 193,
+   "units_per_word": 2.396135265700483,
+   "renyi_2.5": 0.7579649783297316,
+   "shannon_eff": 0.8760520775223701,
+   "F_micro": 0.0,
+   "F_ING": 0.0,
+   "F_IND": 0.0,
+   "F_micro_out_unseen": 0.0,
+   "seconds": 106.15479516983032
+  },
+  {
+   "name": "word",
+   "kind": "fixed",
+   "family": "word",
+   "data": null,
+   "vocab_target": null,
+   "vocab_realised": 220,
+   "units_per_word": 1.0,
+   "renyi_2.5": 0.5966217948801903,
+   "shannon_eff": 0.8572441271965708,
+   "F_micro": 0.0,
+   "F_ING": 0.0,
+   "F_IND": 0.0,
+   "F_micro_out_unseen": 0.0,
+   "seconds": 32.02875256538391
+  },
+  {
+   "name": "bpe-500+wiki",
+   "kind": "sp",
+   "family": "bpe",
+   "data": "mix",
+   "vocab_target": 500,
+   "vocab_realised": 239,
+   "units_per_word": 1.9677938808373592,
+   "renyi_2.5": 0.7626857683753022,
+   "shannon_eff": 0.9177924875284064,
+   "F_micro": 0.0,
+   "F_ING": 0.0,
+   "F_IND": 0.0,
+   "F_micro_out_unseen": 0.0,
+   "seconds": 92.7762041091919
+  },
+  {
+   "name": "bpe-2000+wiki",
+   "kind": "sp",
+   "family": "bpe",
+   "data": "mix",
+   "vocab_target": 2000,
+   "vocab_realised": 254,
+   "units_per_word": 1.0837359098228663,
+   "renyi_2.5": 0.6048962851373948,
+   "shannon_eff": 0.8664686817892516,
+   "F_micro": 0.0,
+   "F_ING": 0.0,
+   "F_IND": 0.0,
+   "F_micro_out_unseen": 0.0,
+   "seconds": 53.084633588790894
+  },
+  {
+   "name": "unigram-1000",
+   "kind": "sp",
+   "family": "unigram",
+   "data": "reg",
+   "vocab_target": 1000,
+   "vocab_realised": 157,
+   "units_per_word": 2.5152979066022545,
+   "renyi_2.5": 0.7774175750131724,
+   "shannon_eff": 0.8818494171375688,
+   "F_micro": 0.0,
+   "F_ING": 0.0,
+   "F_IND": 0.0,
+   "F_micro_out_unseen": 0.0,
+   "seconds": 132.94338011741638
+  }
+ ],
+ "primary": {
+  "subset": "primary: BPE (+wiki tokenizer data) size sweep",
+  "n_configs": 2,
+  "status": "insufficient configs"
+ },
+ "pooled": {
+  "subset": "pooled: all subword configs",
+  "n_configs": 3,
+  "status": "insufficient configs"
+ },
+ "selection": {
+  "intrinsic_choice": "unigram-1000",
+  "intrinsic_choice_F": 0.0,
+  "oracle_best": "akshara",
+  "oracle_F": 0.0,
+  "regret_F": 0.0,
+  "measure_accepted": false,
+  "adopted": "akshara",
+  "rule": "intrinsic choice if accepted on the primary analysis, else akshara"
+ }
+}
