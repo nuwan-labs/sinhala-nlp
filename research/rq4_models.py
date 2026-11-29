@@ -193,6 +193,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--cond", default="all")
     ap.add_argument("--seeds", type=int, default=3)
+    ap.add_argument("--seed-list", default=None, help="explicit seeds, e.g. 1,2 (overrides --seeds)")
     ap.add_argument("--epochs", type=int, default=10)
     ap.add_argument("--bs", type=int, default=8, help="effective batch size")
     ap.add_argument("--micro", type=int, default=2, help="micro-batch (gradient accumulation)")
@@ -214,7 +215,8 @@ def main():
         fold_of = {d["fid"]: 1 for d in train} | {d["fid"]: 0 for d in test}
         for cond in conds:
             model_id, kind, script, lr = CONDS[cond]
-            for seed in range(a.seeds):
+            seeds = [int(x) for x in a.seed_list.split(",")] if a.seed_list else range(a.seeds)
+            for seed in seeds:
                 f = out / f"{cond}__s{seed}.json"
                 if f.exists():
                     print("skip", f.name); continue
