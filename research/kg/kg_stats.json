@@ -3,6 +3,13 @@
   "model": 561,
   "gold": 140
  },
+ "model_extractor": "akshara-BiLSTM cross-fit",
+ "edges_by_confidence": {
+  "<0.5": 0,
+  "0.5-0.8": 0,
+  "0.8-0.95": 0,
+  ">=0.95": 3122
+ },
  "nodes": {
   "Formula": 701,
   "Ingredient": 2213,
