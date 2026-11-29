@@ -167,6 +167,83 @@ and 40, but only as a sensitivity check.
 The CPU smoke test of the protocol code printed scores from a 2-epoch throwaway model on the
 test set. No decision was made from them, and the reported runs use the test set exactly once.
 
+## RQ2: does an intrinsic segmentation measure predict extraction?
+
+27 segmentations were run with 3 seeds each (81 BiLSTM runs on an L4): fixed levels (byte,
+codepoint, grapheme, akshara, word), plus BPE and Unigram at 500–16k vocabulary sizes, with the
+tokenizer trained on the register alone or on the register plus Wikipedia. Each was trained on
+561 formulas, scored on dev gold, and read at epoch 30 (pre-registered).
+
+**Segmentation matters, but only slightly.** A one-way ANOVA across segmentations gives
+F = 3.72, p = 2.3×10⁻⁵ (ICC 0.48). However, the between-segmentation SD (0.0074) is about the
+size of the seed SD (0.0066). The full range runs from byte (0.814) to Unigram-500 + Wikipedia
+(0.851):
+
+| | micro-F (dev gold) | F, out-of-list unseen |
+|---|---|---|
+| unigram-500 + wiki (best) | 0.851 ± 0.001 | 0.664 |
+| bpe-1000 + wiki | 0.846 ± 0.003 | 0.649 |
+| grapheme | 0.846 ± 0.004 | 0.646 |
+| **akshara (adopted)** | 0.842 ± 0.009 | 0.637 |
+| bpe-8000 / unigram-8000 | 0.830 / 0.829 | 0.615 / 0.619 |
+| word | 0.827 ± 0.002 | 0.611 |
+| byte | 0.814 ± 0.003 | 0.595 |
+
+F peaks at medium granularity (roughly 1.5–3 units per word, vocabularies of 200–1,500) and
+falls off at both extremes, words and bytes.
+
+**The intrinsic measure does not predict beyond granularity.** Rényi efficiency (α = 2.5)
+correlates with F in the raw data, but that association disappears once sequence length and
+vocabulary size are partialled out:
+
+| subset | raw ρ (Rényi, F) | partial ρ \| length, vocabulary | length-only proxy |
+|---|---|---|---|
+| primary: BPE + wiki, 6 sizes | 0.83 [0.00, 1.00] | 0.57 [−0.75, 1.00] | −0.28 [−0.38, 1.00] |
+| pooled: 22 subword configurations | 0.51 [0.08, 0.85] | **−0.03 [−0.54, 0.38]** | 0.12 [−0.28, 0.58] |
+| all 27 segmentations | 0.56 [0.20, 0.82] | 0.55 [−0.40, 0.84] | 0.25 [−0.14, 0.58] |
+
+The pre-registered rule rejects the measure (no partial interval excludes zero), so the
+pipeline adopts the grapheme-aware default, **akshara**. The measure's own choice, BPE-500 +
+wiki, would have scored 0.837. The oracle best is 0.009 above akshara, about 1.4 seed SDs, and
+the top configurations are statistically tied: their order reshuffles at 20 and 40 epochs.
+
+**RQ2 answer: negative.** Over this register and vocabulary sweep, Rényi efficiency carries no
+information about extraction quality beyond what sequence length and vocabulary size already
+carry. This agrees with Cognetta et al. (2024) and extends their finding to a low-resource
+abugida and an extraction outcome.
+
+## RQ3: is the open ingredient class harder to extract than the closed indication class?
+
+Setup: aksharas (RQ2's adopted representation), 5 seeds, trained on the 641 non-test
+formulas, scored **once** against the blind test gold (60 formulas; 1,128 ING and 301 IND
+mentions). Input has no field markers and field order is shuffled. The paired bootstrap
+resamples formulas, pooling seeds.
+
+| cell | ING F | IND F | Δ = F(IND) − F(ING) [95% CI] |
+|---|---|---|---|
+| all | 0.887 | 0.792 | −0.094 [−0.150, −0.049] |
+| in-list | 0.961 | 0.921 | |
+| **out-of-list** | 0.820 | 0.678 | **−0.142 [−0.218, −0.071]** |
+| out-of-list, seen in training (retention) | 0.902 | 0.742 | |
+| **out-of-list, unseen (extraction)** | 0.673 | 0.649 | **−0.025 [−0.129, +0.084]** |
+
+Against the dictionary-lookup baseline (reference lists plus training surfaces), the model
+gains on out-of-list entities: +0.27 [0.22, 0.31] F for ING and +0.32 [0.21, 0.43] for IND.
+The dictionary scores exactly zero on unseen out-of-list entities, by construction. Seed SD on
+the extraction cell is about 0.012 (ING) and 0.034 (IND).
+
+**RQ3 answer: the pre-registered hypothesis is not supported.**
+- In the cell that separates extraction from retention, the two classes are tied. The interval includes zero, which the pre-registered rule reads as coverage and layout, not class openness.
+- Among all out-of-list entities the effect is **reversed**: indications are harder. The gap comes from retention (seen out-of-list: 0.902 vs 0.742), not extraction.
+
+The reason refines the proposal's premise. Indications are "closed" only in their frequent core
+(84 terms realised in ≥ 5 formulas). Outside it they form a long open tail (1,301 rarer types)
+of compounds and multi-word prose descriptions (`අත් පා කලවා හිරි වැටීම්`, `පෙණහලු තුවාල`),
+whose span boundaries are harder to learn than ingredient names in a list. Indication
+precision on unseen entities (0.58) is the weakest number in the table. The asymmetry the
+register shows (RQ1: few closing predicates, a closed core) is real, but it governs the core,
+not the tail where extraction is hard.
+
 ## Still to run (GPU)
 
 RQ2 (segmentation sweep), RQ3 (3-seed extraction) and RQ4 (four encoder conditions) are

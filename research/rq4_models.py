@@ -70,6 +70,7 @@ class Encoder(nn.Module):
             self.tok = AutoTokenizer.from_pretrained(model_id, add_prefix_space=True)
             # RoBERTa reserves padding_idx + 1 position slots
             self.max_len = min(512, self.enc.config.max_position_embeddings - 2)
+        self.enc.gradient_checkpointing_enable()     # fits byt5-base (18 layers) on a 22 GB L4
         self.head = nn.Linear(self.enc.config.hidden_size if kind == "bert" else self.enc.config.d_model,
                               len(LABELS))
 
@@ -115,7 +116,7 @@ def _collate(items, pad_id):
     return ids.to(DEV), attn.to(DEV)
 
 
-def run_fold(model_id, kind, script, lr, train, test, seed, epochs, bs):
+def run_fold(model_id, kind, script, lr, train, test, seed, epochs, bs, micro=2):
     torch.manual_seed(C.SEED + seed)
     rng = np.random.default_rng(C.SEED + seed)
     model = Encoder(model_id, kind).to(DEV)
@@ -135,7 +136,7 @@ def run_fold(model_id, kind, script, lr, train, test, seed, epochs, bs):
     opt = torch.optim.AdamW(model.parameters(), lr=lr, weight_decay=0.01)
     steps = epochs * -(-len(tr) // bs)
     sched = torch.optim.lr_scheduler.OneCycleLR(opt, max_lr=lr, total_steps=steps, pct_start=0.1)
-    lossf = nn.CrossEntropyLoss()
+    lossf_sum = nn.CrossEntropyLoss(reduction="sum")
     # T5 overflows in fp16; byte models run in bf16 where supported, else fp32
     bf16 = DEV.type == "cuda" and torch.cuda.is_bf16_supported()
     use_amp = DEV.type == "cuda" and (bf16 or kind == "bert")
@@ -146,28 +147,35 @@ def run_fold(model_id, kind, script, lr, train, test, seed, epochs, bs):
         order = rng.permutation(len(tr))
         for s in range(0, len(order), bs):
             batch = [tr[i] for i in order[s:s + bs]]
-            ids, attn = _collate(batch, pad_id)
-            with torch.autocast(DEV.type, dtype=amp_dtype, enabled=use_amp):
-                logits = model(ids, attn)
-            sel, ys = [], []
-            for bi, (_, wi, fp, y, m, _) in enumerate(batch):
-                keep = [k for k in range(len(fp)) if m[k]]
-                if keep:
-                    sel.append(logits[bi, [fp[k] for k in keep]].float())
-                    ys.append(torch.tensor([y[k] for k in keep], device=DEV))
-            if not sel:
+            # micro-batches with gradient accumulation: effective batch stays `bs`
+            n_lab = sum(sum(1 for m_ in b[4] if m_) for b in batch)
+            if n_lab == 0:
                 continue
-            loss = lossf(torch.cat(sel), torch.cat(ys))
-            opt.zero_grad()
-            scaler.scale(loss).backward()
+            opt.zero_grad(set_to_none=True)
+            for ms in range(0, len(batch), micro):
+                mb = batch[ms:ms + micro]
+                ids, attn = _collate(mb, pad_id)
+                with torch.autocast(DEV.type, dtype=amp_dtype, enabled=use_amp):
+                    logits = model(ids, attn)
+                sel, ys = [], []
+                for bi, (_, wi, fp, y, m, _) in enumerate(mb):
+                    keep = [k for k in range(len(fp)) if m[k]]
+                    if keep:
+                        sel.append(logits[bi, [fp[k] for k in keep]].float())
+                        ys.append(torch.tensor([y[k] for k in keep], device=DEV))
+                if not sel:
+                    continue
+                # token-weighted mean over the whole effective batch
+                loss = lossf_sum(torch.cat(sel), torch.cat(ys)) / n_lab
+                scaler.scale(loss).backward()
             scaler.unscale_(opt)
             nn.utils.clip_grad_norm_(model.parameters(), 1.0)
             scaler.step(opt); scaler.update(); sched.step()
     model.eval()
     preds = [["O"] * len(d["tokens"]) for d in test]
     with torch.no_grad():
-        for s in range(0, len(te), bs):
-            batch = te[s:s + bs]
+        for s in range(0, len(te), micro * 2):
+            batch = te[s:s + micro * 2]
             ids, attn = _collate(batch, pad_id)
             with torch.autocast(DEV.type, dtype=amp_dtype, enabled=use_amp):
                 logits = model(ids, attn).float().cpu()
@@ -184,7 +192,8 @@ def main():
     ap.add_argument("--cond", default="all")
     ap.add_argument("--seeds", type=int, default=3)
     ap.add_argument("--epochs", type=int, default=10)
-    ap.add_argument("--bs", type=int, default=8)
+    ap.add_argument("--bs", type=int, default=8, help="effective batch size")
+    ap.add_argument("--micro", type=int, default=2, help="micro-batch (gradient accumulation)")
     ap.add_argument("--limit", type=int, default=None, help="first N formulas only (smoke tests)")
     ap.add_argument("--cv", action="store_true",
                     help="5-fold CV on silver labels (secondary); default is the final protocol: "
@@ -208,7 +217,7 @@ def main():
                 if f.exists():
                     print("skip", f.name); continue
                 t0 = time.time()
-                p = run_fold(model_id, kind, script, lr, train, test, seed, a.epochs, a.bs)
+                p = run_fold(model_id, kind, script, lr, train, test, seed, a.epochs, a.bs, a.micro)
                 f.write_text(json.dumps({"config": {"name": cond, "model": model_id, "script": script,
                                                     "lr": lr, "epochs": a.epochs}, "seed": seed,
                                          "protocol": "test", "preds": {d["fid"]: pp for d, pp in zip(test, p)},
@@ -228,7 +237,7 @@ def main():
                 ts = set(idx)
                 train = [d for i, d in enumerate(ner) if i not in ts]
                 test = [ner[i] for i in idx]
-                p = run_fold(model_id, kind, script, lr, train, test, seed * 100 + k, a.epochs, a.bs)
+                p = run_fold(model_id, kind, script, lr, train, test, seed * 100 + k, a.epochs, a.bs, a.micro)
                 for d, pp in zip(test, p):
                     preds[d["fid"]] = pp; fold_of[d["fid"]] = k
                 print(f"  {cond} seed={seed} fold={k} {time.time()-t0:.0f}s", flush=True)
