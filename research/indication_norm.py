@@ -16,12 +16,16 @@ Tiers (first success wins; recorded per mapping):
   N4 compound   sandhi-aware segmentation into doṣa terms + >= 1 canonical concept
                 (ජ්වරාතීසාර = jvara + atīsāra; පිත්තශ්ලේෂ්මජ්වර = pitta + śleṣma + jvara);
                 the term links to every disease component, doṣas become attributes
+  N5 TM2        the base term is itself an Ayurvedic disorder name in the ICD-11
+                TM2 index ('(a)' labels of the 648 cached TM2 leaves)
   unmatched / junk (routes of administration, bare 'disease', OCR fragments)
 """
 from __future__ import annotations
 
 import json
 from collections import Counter
+
+import re
 
 from . import common as C
 from .ingredient_norm import okey, _compatible
@@ -64,6 +68,37 @@ def _iast_key(s):
     return k
 
 
+# TM2 links rejected in the hand-check (research/kg/icd_tm2_handcheck.md)
+TM2_BLOCK = {"kapāla": "'skull/scalp' alone; TM2 inclusion term is a skin disease",
+             "srāva": "'discharge' in general, not lacrimation",
+             "vāta vṛddhi": "Sinhala usage: vāta-type scrotal swelling, not the TM2 'vata aggravation' pattern"}
+
+
+def _tm2_key(s):
+    s = s.lower().replace("-", "").replace(" ", "").replace("’", "").replace("'", "")
+    return re.sub(r"(ḥ|ṃ|m)$", "", s)
+
+
+def tm2_index():
+    """Ayurvedic Sanskrit index terms of every ICD-11 TM2 leaf ('(a) ...' labels).
+    -> key -> [{code, title, uri, label, primary}]; primary = the leaf's own
+    Ayurvedic label (first '(a)' term), not a secondary inclusion term."""
+    d = json.load(open(C.DATA / "lexicons" / "icd11_tm2_cache.json"))
+    idx = {}
+    for v in d.values():
+        code = v.get("code") or ""
+        if not code or code.endswith(("Y", "Z")):          # 'other specified' / 'unspecified'
+            continue
+        first = True
+        for t in v["indexTerms"]:
+            for m in re.finditer(r"\(a\)\s*(.+?)(?=\s*\([bc]\)|$)", t):
+                for alt in re.split(r"\s*[;,/]\s*", m.group(1)):
+                    rec = {"code": code, "title": v["title"], "uri": v["uri"], "label": alt.strip(), "primary": first}
+                    idx.setdefault(_tm2_key(alt), []).append(rec)
+                first = False
+    return idx
+
+
 class IndCanon:
     def __init__(self):
         inv = json.load(open(C.RDATA / "indication_terms.json"))
@@ -77,6 +112,7 @@ class IndCanon:
         for c in concepts:
             self.by_key.setdefault(okey(c), c)
         self.icd_by_iast = {k: v for k, v in self.icd.items()}
+        self.tm2 = tm2_index()
         self.seg_vocab = sorted(set(concepts) | set(DOSHA_SEG) | set(SYNONYMS) | QUALIFIERS, key=len, reverse=True)
 
     # ---- single-term lookup ---------------------------------------------
@@ -131,6 +167,8 @@ class IndCanon:
         hit, how = self._lookup(t)
         if hit:
             return {"concepts": [hit], "method": how, "qualifiers": [], "doshas": []}
+        if " " in t and self._tm2_lookup(t):        # multi-word TM2 names (රක්ත ප්‍රදර) before stripping
+            return {"concepts": [t], "method": "N5", "qualifiers": [], "doshas": []}
         toks = t.split()
         quals, doshas = [], []
         while len(toks) > 1 and (toks[0] in QUALIFIERS or toks[0] in DOSHA_QUAL):
@@ -154,7 +192,26 @@ class IndCanon:
             if diseases:
                 return {"concepts": list(dict.fromkeys(diseases)), "method": "N4", "qualifiers": quals + qs,
                         "doshas": doshas + ds}
+        if self._tm2_lookup(base):
+            # a disorder named in the ICD-11 TM2 Ayurveda index becomes its own concept
+            return {"concepts": [base], "method": "N5", "qualifiers": quals, "doshas": doshas}
         return {"concepts": [], "method": "unmatched", "qualifiers": quals, "doshas": doshas}
+
+    def _tm2_lookup(self, concept):
+        if concept in STANDALONE_DOSHA or concept in DOSHA_QUAL or to_iast(concept) in TM2_BLOCK:
+            return None
+        ks = {_iast_key(concept), _tm2_key(to_iast(concept))}
+        for k in list(ks):
+            ks |= {k + "a", k[:-1]} if k.endswith("a") else {k + "a"}
+        recs = [r for k in ks if len(k) >= 3 for r in self.tm2.get(k, [])]
+        if not recs:
+            return None
+        prim = [r for r in recs if r["primary"]] or recs
+        codes = list(dict.fromkeys(r["code"] for r in prim))
+        r = prim[0]
+        return {"concept": r["label"], "code": r["code"], "title": r["title"], "uri": r["uri"],
+                "via": "TM2 index term" + ("" if r["primary"] else " (inclusion)"),
+                "alternatives": codes[1:]}
 
     def icd_for(self, concept):
         """ICD-11 TM2 record for a canonical concept, via Sinhala surface or IAST key."""
@@ -165,7 +222,7 @@ class IndCanon:
         for k, v in self.icd.items():
             if k.replace("-", "") == ik or k.replace("-", "") == ik + "a":
                 return {"concept": k, "code": v["tm2_code"], "title": v.get("tm2_title_en")}
-        return None
+        return self._tm2_lookup(concept)
 
 
 def main():
