@@ -1,15 +1,15 @@
 {
  "n_formulas": 701,
  "n_tokens": 72018,
- "labelled_token_share": 0.6931878141575717,
+ "labelled_token_share": 0.8506345635813269,
  "entities": {
-  "IND|out_list|home": 1726,
-  "IND|in_list|away": 99,
-  "IND|in_list|home": 1249,
-  "ING|out_list|home": 5450,
-  "ING|in_list|away": 1433,
-  "ING|in_list|home": 4725
+  "IND|out_list|home": 1647,
+  "IND|in_list|away": 79,
+  "IND|in_list|home": 1314,
+  "ING|out_list|home": 5316,
+  "ING|in_list|away": 1070,
+  "ING|in_list|home": 4718
  },
- "ING_types": 2868,
- "IND_types": 1447
+ "ING_types": 2835,
+ "IND_types": 1349
 }

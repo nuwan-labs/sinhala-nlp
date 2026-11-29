@@ -162,7 +162,12 @@ def ingredient_mention(line: str) -> str:
     return " ".join(w for w in s.split() if C.SIN_LETTER.search(w))
 
 
-def build_ingredient_list():
+# Excluded by hand: adjective / generic part-word / disease homograph.
+LIST_EXCLUDE = {"අමු": "adjective 'raw', only part of names", "මල්": "generic 'flower(s)', a part-word",
+                "වෘද්ධි": "mostly the disease (hernia) in this text"}
+
+
+def build_ingredient_list(rows=None):
     g = AC.load_json("gazetteer.json")["by_surface"]
     mm = AC.load_json("materia_medica.json")["by_sinhala"]
     surf = {}
@@ -171,7 +176,23 @@ def build_ingredient_list():
             surf[C.nfc(s)] = info.get("subtype") or "ingredient"
     for s, info in mm.items():
         surf.setdefault(C.nfc(s), (info.get("section") if isinstance(info, dict) else None) or "plant")
-    return {"n": len(surf), "surfaces": dict(sorted(surf.items()))}
+    # Data-driven exclusion: a single-word entry used >= 10 times outside
+    # constituent lists and > 5x as often there as inside them is a function
+    # word or homograph in this register (catches වේ 'is', තලා 'crushing', උණ 'fever').
+    dropped = dict(LIST_EXCLUDE)
+    if rows is not None:
+        inside, outside = Counter(), Counter()
+        for r in rows:
+            for l in r["constituents"]:
+                inside.update(C.tokenize(l))
+            for f in ("name", "preparation", "indication", "vehicle", "dosage"):
+                outside.update(C.tokenize(r[f]))
+        for s_ in list(surf):
+            if " " not in s_ and outside[s_] >= 10 and outside[s_] > 5 * max(1, inside[s_]):
+                dropped[s_] = f"used {outside[s_]}x outside constituent lists vs {inside[s_]}x inside"
+    for s_ in dropped:
+        surf.pop(s_, None)
+    return {"n": len(surf), "surfaces": dict(sorted(surf.items())), "excluded": dropped}
 
 
 # ------------------------------------------------------------------ main
@@ -180,7 +201,7 @@ def main():
     C.write_jsonl(C.RDATA / "formulas.jsonl", rows)
     inv = build_indication_inventory(rows)
     C.dump(inv, C.RDATA / "indication_terms.json")
-    ing = build_ingredient_list()
+    ing = build_ingredient_list(rows)
     C.dump(ing, C.RDATA / "ingredient_list.json")
 
     toks = [t for r in rows for t in C.tokenize(formula_text(r))]

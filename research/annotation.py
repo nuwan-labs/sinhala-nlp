@@ -59,6 +59,33 @@ def export(n=80, bands=8):
     print(f"exported {len(pick)} formulas -> {ADIR}")
 
 
+def export_test(n=60, bands=6):
+    """Fresh held-out TEST sample, disjoint from the dev sample (the first 80,
+    used for decisions).  Sampled once; annotated blind; scored once."""
+    data = C.read_jsonl(C.RDATA / "ner.jsonl")
+    dev = set(json.load(open(ADIR / "sample_ids.json"))["fids"])
+    rng = C.rng(99)
+    pool = [i for i, d in enumerate(data) if d["fid"] not in dev]
+    pages = np.array([data[i]["page"] for i in pool])
+    edges = np.quantile(pages, np.linspace(0, 1, bands + 1))
+    pick = []
+    for b in range(bands):
+        idx = [pool[k] for k, p in enumerate(pages) if edges[b] <= p <= edges[b + 1] and pool[k] not in pick]
+        pick += list(rng.choice(idx, size=min(len(idx), n // bands), replace=False))
+    pick = sorted(int(i) for i in pick)
+    C.dump({"fids": [data[i]["fid"] for i in pick], "role": "held-out test; never used for decisions"},
+           ADIR / "test_ids.json")
+    print(f"test sample: {len(pick)} formulas")
+
+
+def split_ids():
+    """(dev_fids, test_fids); test is empty until export_test has run."""
+    dev = set(json.load(open(ADIR / "sample_ids.json"))["fids"])
+    p = ADIR / "test_ids.json"
+    test = set(json.load(open(p))["fids"]) if p.exists() else set()
+    return dev, test
+
+
 def read_tsv(path):
     out = {}
     for ln in Path(path).read_text(encoding="utf-8").splitlines():
@@ -147,11 +174,11 @@ def score(gold_path):
     print(f"scored {len(res)} runs on {len(gold)} gold formulas -> out/gold_scores.json")
 
 
-def from_spans(spans_path, out_path):
+def from_spans(spans_path, out_path, ids_file="sample_ids.json"):
     """Convert compact span notation ("FID | ING 3-4,7 | IND 9") to the TSV
     format; validates coverage, index range and overlaps."""
     data = {d["fid"]: d for d in C.read_jsonl(C.RDATA / "ner.jsonl")}
-    ids = json.load(open(ADIR / "sample_ids.json"))["fids"]
+    ids = json.load(open(ADIR / ids_file))["fids"]
     ann = {}
     for ln in Path(spans_path).read_text(encoding="utf-8").splitlines():
         if ln.startswith("#") or not ln.strip():
@@ -276,14 +303,16 @@ def distant_quality(gold_path):
 
 if __name__ == "__main__":
     cmd = sys.argv[1]
-    if cmd == "export":
+    if cmd == "export-test":
+        export_test()
+    elif cmd == "export":
         export(int(sys.argv[sys.argv.index("--n") + 1]) if "--n" in sys.argv else 80)
     elif cmd == "agreement":
         agreement(sys.argv[2], sys.argv[3])
     elif cmd == "adjudicate":
         adjudicate(sys.argv[2], sys.argv[3])
     elif cmd == "from-spans":
-        from_spans(sys.argv[2], sys.argv[3])
+        from_spans(sys.argv[2], sys.argv[3], *(sys.argv[4:5] or []))
     elif cmd == "review":
         review(sys.argv[2], sys.argv[3])
     elif cmd == "distant":

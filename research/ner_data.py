@@ -36,7 +36,18 @@ LABELS = ["O", "B-ING", "I-ING", "B-IND", "I-IND"]
 SEPS = {",", "හා", "සහ", "හෝ", "ද", "යන", "ආදී", "ආදි", "මේවා", "යන මේවා", ";", "-", "සහිත"}
 QTY_WORDS = {"කර්ෂ", "කළඳ", "කලං", "කලන්", "පලම්", "පල", "ග්‍රෑම්", "ග්‍රෑ", "මි", "ලීටර්", "සේරු",
              "තුලා", "මද", "මදට", "පත", "ප්‍රස්ථ", "බැගින්", "බැඟින්", "කොටස", "කොටස්", "යි", "ගත", "යුතු",
-             "ය", "ගෙන", "සම", "සමව", "ප්‍රමාණ", "ප්‍රමාණය", "පමණ"}
+             "ය", "ගෙන", "සම", "සමව", "ප්‍රමාණ", "ප්‍රමාණය", "පමණ",
+             # units / containers / measures and preparation verbs (guideline: not part of ING)
+             "බෝතල්", "කුඩුව", "නැලිය", "නැලි", "රාත්තල්", "කුරුණි", "අවුන්ස", "මනා", "කලඳ", "තෝලා",
+             "එකින්", "බරට", "දෙගුණයක්", "සමභාගව", "ගතයුතු", "වේ", "ශෝධනය", "පොට්ටනි", "වියලා",
+             "ගන්න", "ගන්නේ", "සිඳවන්න", "අඹරා", "කොට", "කර", "කිරා"}
+# Guideline span rules for indications: quantifiers / degree words and the
+# patient group (genitive -ගේ) lead outside the span; particles trail outside it.
+IND_LEAD_DROP = {"සියලු", "සියළු", "සියලුම", "සියළුම", "විශේෂයෙන්", "විවිධ", "නානාවිධ", "නොයෙක්",
+                 "කුඩා", "බරපතල", "තද", "මෙනි", "එබඳු", "තවත්"}
+IND_TRAIL_DROP = {"ආදියට", "ආදියෙහි", "ආදී", "ආදි", "සඳහා", "විශේෂ", "අවස්ථාවට", "අවස්ථාවනට",
+                  "අවස්ථා", "වැනි", "යනාදී", "යනාදි", "උපද්‍රව", "විශේෂයෙන්", "නිකුත්වන", "ශරීරගත", "වීම"}
+MAX_MENTION = 4      # a longer "mention" on a constituent line is prose, not a name
 
 
 def _is_neg(tok):
@@ -66,6 +77,9 @@ def constituent_segment(line, ing_list):
     labels = ["O"] * len(toks)
     ents = []
     head = toks[:end]
+    pieces = _spans_from_pieces(head, lambda p: len(p) >= 1)
+    if any(e - s > MAX_MENTION for s, e in pieces):
+        return toks, labels, [1 if _is_neg(t) else 0 for t in toks], []   # prose: unlabelled
     for s, e in _spans_from_pieces(head, lambda p: len(p) >= 1):
         labels[s] = "B-ING"
         for j in range(s + 1, e):
@@ -109,7 +123,13 @@ def indication_segment(text, closed):
             if t == ")":
                 depth = max(0, depth - 1)
         ok = lambda p: 1 <= len(p) <= 4 and K.norm_term(" ".join(p)) not in K.DROP
-        for ps, pe in _spans_from_pieces(flat, ok):
+        for ps, pe in _spans_from_pieces(flat, lambda p: len(p) >= 1):
+            while ps < pe and (flat[ps] in IND_LEAD_DROP or flat[ps].endswith("ගේ")):
+                ps += 1
+            while pe > ps and flat[pe - 1] in IND_TRAIL_DROP:
+                pe -= 1
+            if not ok(flat[ps:pe]):
+                continue
             a, b = cs + ps, cs + pe
             labels[a] = "B-IND"
             for j in range(a + 1, b):
@@ -118,6 +138,20 @@ def indication_segment(text, closed):
             ents.append({"type": "IND", "start": a, "end": b, "surface": " ".join(toks[a:b]),
                          "norm": norm, "in_list": norm in closed, "home": True})
     return toks, labels, mask, ents
+
+
+# Preparation-form nouns that complete a substance name (guideline: රසකිඳ කෂාය,
+# ඇඹුල් දොඩම් යුෂ are one ING span).
+FORM_NOUNS = {"යුෂ", "යුෂින්", "යුෂයෙන්", "ස්වරස", "ස්වරසය", "ස්වරසින්", "ස්වරසයෙන්", "ක්වාථය",
+              "ක්වාථයෙන්", "කෂාය", "කෂායෙන්", "පොතු", "මුල්", "කොළ", "දළු", "ඇට", "මල්", "අල", "චූර්ණය",
+              "ඇඹුල්", "ඇඹුලෙන්", "තෙල්", "කිරි", "කිරෙන්", "පැණි", "පැණියෙන්", "ලෙලි", "ගෙඩි", "මද"}
+MEASURE_CUES = {"ප්‍රමාණ", "ප්‍රමාණයේ", "ප්‍රමාණය", "ප්‍රමාණයක්", "පමණ", "ඇටයක්", "ඇටයක"}
+
+
+def name_segment(text):
+    """Formula names are O by the guidelines (fully labelled)."""
+    toks = C.tokenize(text)
+    return toks, ["O"] * len(toks), [1] * len(toks), []
 
 
 def lexicon_segment(text, ing_list, closed, max_len=4):
@@ -137,6 +171,17 @@ def lexicon_segment(text, ing_list, closed, max_len=4):
                 hit = ("ING", L_, surf, True, None); break
             if L_ <= 2 and K.norm_term(surf) in closed:
                 hit = ("IND", L_, surf, True, K.norm_term(surf)); break
+        if hit and hit[0] == "ING":
+            nxt = toks[i + hit[1]: i + hit[1] + 4]
+            if any(t in MEASURE_CUES for t in nxt):      # "ඔළිඳ ඇට 1 ප්‍රමාණ": a size measure
+                for j in range(i, min(len(toks), i + hit[1] + 4)):
+                    mask[j] = 1
+                i += hit[1]
+                continue
+            L_ = hit[1]
+            while L_ < hit[1] + 2 and i + L_ < len(toks) and toks[i + L_] in FORM_NOUNS:
+                L_ += 1                                  # absorb "යුෂ", "කෂාය", ...
+            hit = (hit[0], L_, " ".join(toks[i:i + L_]), hit[2] in ing_list, hit[4])
         if hit:
             typ, L_, surf, inl, norm = hit
             labels[i] = "B-" + typ
@@ -163,7 +208,7 @@ def build(seed_offset=7):
     for r in rows:
         segs = []
         if r["name"]:
-            segs.append(("name",) + lexicon_segment(r["name"], ing_list, closed))
+            segs.append(("name",) + name_segment(r["name"]))
         cons = [constituent_segment(l, ing_list) for l in r["constituents"]]
         if cons:
             toks, labs, mask, ents = [], [], [], []
@@ -186,7 +231,30 @@ def build(seed_offset=7):
             toks += t; labs += l; mask += m; fields += [f] * len(t)
         out.append({"fid": r["fid"], "page": r["page"], "tokens": toks, "labels": labs,
                     "mask": mask, "fields": fields, "entities": ents})
+    add_corpus_negatives(out, ing_list, closed)
     return out
+
+
+def add_corpus_negatives(data, ing_list, closed):
+    """Negatives in unlabelled regions from corpus-wide evidence: a word type
+    that never occurs inside any distantly labelled entity anywhere in the
+    corpus, and in no reference list, is labelled O.  Word types that do occur
+    inside entities stay unlabelled, so incomplete gazetteers are still not
+    turned into false negatives (Peng et al. 2019).  Without this, unlabelled
+    prose carries no negatives at all and the model labels every noun there."""
+    pos = set()
+    for d in data:
+        for e in d["entities"]:
+            pos.update(d["tokens"][e["start"]:e["end"]])
+    for s in list(ing_list) + list(closed):
+        pos.update(s.split())
+    n = 0
+    for d in data:
+        for i, (t, m) in enumerate(zip(d["tokens"], d["mask"])):
+            if not m and t not in pos and K.norm_term(t) not in closed:
+                d["mask"][i] = 1
+                n += 1
+    return n
 
 
 def summary(data):

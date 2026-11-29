@@ -1,5 +1,5 @@
 {
- "n": 924,
+ "n": 918,
  "surfaces": {
   "19 කිහිරි": "ingredient",
   "23 තුවරලා": "ingredient",
@@ -30,7 +30,6 @@
   "අබින්": "plant",
   "අම්ලවෙතස": "ingredient",
   "අම්ලවේතස": "plant",
-  "අමු": "plant",
   "අමු ඉඟුරු": "plant",
   "අමු දෑසමන් කොළ": "ingredient",
   "අමු නෙල්ලි": "plant",
@@ -102,7 +101,6 @@
   "උක්සීනි": "plant",
   "උක්හකුරු": "plant",
   "උගුරැස්ස": "plant",
-  "උණ": "plant",
   "උණකපුරු": "plant",
   "උණගොබ": "plant",
   "උත්පල": "plant",
@@ -364,7 +362,6 @@
   "තල": "ingredient",
   "තල හා එම තෙල": "plant",
   "තල්ගොබ": "plant",
-  "තලා": "plant",
   "තලිස්පතුරු": "plant",
   "ත්‍රායමාණා": "plant",
   "තැඹිලි": "plant",
@@ -589,7 +586,6 @@
   "මරකත": "mineral",
   "මල බුලත්": "plant",
   "මලබටු": "plant",
-  "මල්": "ingredient",
   "මල්කහ බැබිල": "plant",
   "මලිත මල්": "ingredient",
   "මලිතමල්": "plant",
@@ -784,14 +780,12 @@
   "වෘක්ෂරුහා": "ingredient",
   "වෘක්ෂාම්ල": "plant",
   "වෘද්ධදාරක": "plant",
-  "වෘද්ධි": "plant",
   "වෘධදාරක": "ingredient",
   "වෙඩි ලුණු": "mineral",
   "වෙඬරු": "animal_origin",
   "වෙනිවැල්ගිට": "plant",
   "වෙල්ලන්ගිරිය": "plant",
   "වෙල්ලි පරිත්ති": "plant",
-  "වේ": "ingredient",
   "වෛක්‍රාන්ත": "mineral",
   "වෛදූර්‍ය්‍ය": "mineral",
   "ශංඛිණී": "plant",
@@ -925,5 +919,13 @@
   "හෙළනෙළුම්": "plant",
   "හොඬල": "plant",
   "හොර": "plant"
+ },
+ "excluded": {
+  "අමු": "adjective 'raw', only part of names",
+  "මල්": "generic 'flower(s)', a part-word",
+  "වෘද්ධි": "mostly the disease (hernia) in this text",
+  "උණ": "used 52x outside constituent lists vs 2x inside",
+  "තලා": "used 65x outside constituent lists vs 5x inside",
+  "වේ": "used 306x outside constituent lists vs 29x inside"
  }
 }

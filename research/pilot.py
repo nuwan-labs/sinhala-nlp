@@ -2,7 +2,8 @@
 
     python -m research.pilot --configs byte,akshara,bpe-4000+wiki,word --epochs 30
 
-Train = the 621 formulas outside the gold sample; test = the 80 gold formulas.
+Train = formulas outside the dev and held-out test samples; evaluated on the
+80 DEV gold formulas (the held-out test set is never touched here).
 For each segmentation, one training run is evaluated at several checkpoint
 epochs, against both the distant (silver) labels and the gold annotation.
 This answers, before any sweep is paid for:
@@ -19,7 +20,7 @@ import json
 from . import common as C
 from . import evalkit as E
 from . import tagger as T
-from .annotation import ADIR, gold_ner
+from .annotation import ADIR, gold_ner, split_ids
 from .experiments import RUNS, cfg_by_name, make_segmenter
 
 CHECKPOINTS = [3, 5, 8, 12, 16, 20, 25, 30, 40]
@@ -44,7 +45,8 @@ def main():
     silver = E.ner_by_fid()
     gold_ids, gold = gold_ner(ADIR / "gold_claude_A.tsv")
     all_recs = C.read_jsonl(C.RDATA / "ner.jsonl")
-    train = [d for d in all_recs if d["fid"] not in gold_ids]
+    _, test_ids = split_ids()          # held-out test never enters training
+    train = [d for d in all_recs if d["fid"] not in gold_ids and d["fid"] not in test_ids]
     test = [d for d in all_recs if d["fid"] in gold_ids]
     fold_of = {d["fid"]: (0 if d["fid"] in gold_ids else 1) for d in all_recs}
     out_dir = RUNS / "pilot"
