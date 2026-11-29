@@ -1,0 +1,36 @@
+{
+ "method": "stratified sample, 12 per band, judged by annotator A (Claude); pending human verification",
+ "E_bge_m3_nearest_concept": {
+  ">=0.85": {
+   "n_band": 23,
+   "checked": 12,
+   "correct": 8,
+   "precision": 0.67,
+   "errors": [
+    "රුචි->අරුචි (appetite -> anorexia: opposite)",
+    "විෂම->විෂ (irregular fever -> poison)",
+    "කෝලෙ->කෝල (unclear)",
+    "ක්ෂත ක්ෂ->ක්ෂය (kṣata-kṣīṇa is not kṣaya)"
+   ]
+  },
+  "0.78-0.85": {
+   "n_band": 50,
+   "checked": 12,
+   "correct": 9,
+   "precision": 0.75,
+   "note": "several correct ones are broader concepts, e.g. සන්ධි ශෝථ->ශෝථ; errors include ප්‍රමේහ පිළිකා->ප්‍රමේහ, උදර වණ->උදර"
+  },
+  "decision": "not applied (no band reaches 0.9); exported as a curator review queue"
+ },
+ "G_nllb_gloss_to_tm2": {
+  "precision": "~0 in every band",
+  "note": "nllb-200-distilled-600M hallucinates conversational English for isolated Sinhala medical terms ('It's the end of the world')",
+  "decision": "rejected"
+ },
+ "S_sanskrit5_split": {
+  "fully_mapped": 16,
+  "correct": 13,
+  "precision": 0.81,
+  "decision": "not applied; residual tail is mostly Sinhala-native, not Sanskrit compounds"
+ }
+}
