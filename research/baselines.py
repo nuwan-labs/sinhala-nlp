@@ -63,10 +63,14 @@ def _commons_blocks(name):
         d = pd.read_parquet(COMMONS / "web" / "test-sanitized_crawl-00000.parquet")
         sents = d.loc[d.register == "web", "text"].tolist()
     order = C.rng(2).permutation(len(sents))
-    toks = []
+    toks, n = [], 0
     for i in order:
-        toks += C.tokenize(sents[i])
-        if len(toks) >= WIKI_TOKEN_CAP:
+        t = C.tokenize(sents[i])
+        n += len(t)
+        if t and t[-1] not in (".", "?", "!", "।"):
+            t.append(".")              # many commons sentences lack final punctuation: keep the boundary
+        toks += t
+        if n >= WIKI_TOKEN_CAP:
             break
     return _blocks(toks)
 
