@@ -109,24 +109,32 @@ def adjudicate(pa_path, pb_path):
         print(f"{fid}\t{i}\t{field}\t{tok}\t{lab if lab == lb else '??'}")
 
 
-def score(gold_path):
-    """Replace the distant labels of sampled formulas by gold, then rescore runs."""
+def gold_ner(gold_path):
+    """ner records keyed by fid, with the gold formulas' labels, mask and
+    entities replaced by the gold annotation (fully labelled)."""
     from . import evalkit as E
+    from .tagger import spans
+    from .corpus import norm_term
     gold = read_tsv(gold_path)
     ner = E.ner_by_fid()
+    ing, closed = E.reference_lists()
     for fid, labs in gold.items():
         d = ner[fid]
         d["labels"] = [labs[i] for i in range(len(d["tokens"]))]
         d["mask"] = [1] * len(d["tokens"])
-        from .tagger import spans
-        ing, closed = E.reference_lists()
-        from .corpus import norm_term
         d["entities"] = []
         for typ, s, e in spans(d["labels"]):
             surf = " ".join(d["tokens"][s:e])
             inl = surf in ing if typ == "ING" else norm_term(surf) in closed
             d["entities"].append({"type": typ, "start": s, "end": e, "surface": surf, "in_list": inl,
                                   "home": d["fields"][s] == ("constituents" if typ == "ING" else "indication")})
+    return gold, ner
+
+
+def score(gold_path):
+    """Rescore every saved run against gold on the sampled formulas."""
+    from . import evalkit as E
+    gold, ner = gold_ner(gold_path)
     res = {}
     for exp in ("rq2", "rq3", "rq4"):
         for run in E.load_runs(exp):

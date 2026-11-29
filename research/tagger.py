@@ -117,82 +117,119 @@ class BiLSTMTagger(nn.Module):
         return self.out(self.drop(h))
 
 
-def _vectorise(seg, data, vocab=None):
-    """data: list of ner records.  Returns per-record (unit_ids, first_idx, word_labels, mask)."""
-    enc = []
+def _vectorise(seg, data, vocab=None, window=512):
+    """Encode records into windows of <= `window` units that break only at word
+    boundaries, so no word is ever truncated away (a single word longer than
+    the window keeps its first `window` units).  Each window is
+    (unit_ids, first_pos, word_idx, labels, mask, record_idx)."""
     build = vocab is None
     vocab = vocab or {"<pad>": 0, "<unk>": 1}
-    for d in data:
-        units, first = [], []
-        for us in seg.encode(d["tokens"]):
-            first.append(len(units))
+    wins = []
+    for di, d in enumerate(data):
+        cur, first, widx = [], [], []
+        for wi, us in enumerate(seg.encode(d["tokens"])):
+            ids = []
             for u in us:
                 if build and u not in vocab:
                     vocab[u] = len(vocab)
-                units.append(vocab.get(u, 1))
-        enc.append((units, first, [L2I[l] for l in d["labels"]], d["mask"]))
-    return enc, vocab
+                ids.append(vocab.get(u, 1))
+            ids = ids[:window]
+            if cur and len(cur) + len(ids) > window:
+                wins.append((cur, first, widx, di)); cur, first, widx = [], [], []
+            first.append(len(cur)); widx.append(wi); cur += ids
+        if cur:
+            wins.append((cur, first, widx, di))
+    out = []
+    for cur, first, widx, di in wins:
+        d = data[di]
+        y = [L2I[d["labels"][w]] for w in widx]
+        m = [d["mask"][w] for w in widx]
+        lab_pos = torch.tensor([f for f, mm in zip(first, m) if mm], dtype=torch.long)
+        lab_y = torch.tensor([yy for yy, mm in zip(y, m) if mm], dtype=torch.long)
+        out.append({"x": torch.tensor(cur, dtype=torch.long), "first": torch.tensor(first, dtype=torch.long),
+                    "widx": widx, "di": di, "pos": lab_pos, "y": lab_y})
+    return out, vocab
 
 
-def _batches(enc, bs, rng=None):
-    idx = np.arange(len(enc))
+def _bucketed(wins, bs, rng=None):
+    """Batches of similar-length windows (less padding); batch order shuffled."""
+    order = sorted(range(len(wins)), key=lambda i: len(wins[i]["x"]))
+    batches = [order[s:s + bs] for s in range(0, len(order), bs)]
     if rng is not None:
-        rng.shuffle(idx)
-    for s in range(0, len(idx), bs):
-        yield [enc[i] for i in idx[s:s + bs]]
+        rng.shuffle(batches)
+    return batches
 
 
-def _pad(batch, max_units):
-    T = min(max(len(b[0]) for b in batch), max_units)
-    x = torch.zeros(len(batch), T, dtype=torch.long)
-    for i, (u, *_r) in enumerate(batch):
-        u = u[:T]
-        x[i, :len(u)] = torch.tensor(u)
-    return x
+def _pad(wins, idx):
+    T = max(len(wins[i]["x"]) for i in idx)
+    x = torch.zeros(len(idx), T, dtype=torch.long)
+    for r, i in enumerate(idx):
+        x[r, :len(wins[i]["x"])] = wins[i]["x"]
+    return x, T
 
 
-def train_and_predict(seg, train, test, epochs=20, bs=16, lr=2e-3, seed=0, max_units=6000,
-                      word_dropout=0.1, log=None):
+def _predict(model, wins, data, bs):
+    preds = [["O"] * len(d["tokens"]) for d in data]
+    model.eval()
+    with torch.no_grad(), torch.autocast(DEVICE.type, dtype=torch.float16, enabled=DEVICE.type == "cuda"):
+        for idx in _bucketed(wins, bs * 2):
+            x, T = _pad(wins, idx)
+            lg = model(x.to(DEVICE)).float().argmax(-1).cpu()
+            for r, i in enumerate(idx):
+                w = wins[i]
+                for wi, k in zip(w["widx"], lg[r, w["first"]].tolist()):
+                    preds[w["di"]][wi] = LABELS[k]
+    model.train()
+    return preds
+
+
+def train_eval_curve(seg, train, test, epochs=20, eval_at=None, bs=32, lr=2e-3, seed=0,
+                     window=512, word_dropout=0.1):
+    """Train once; return ({epoch: test predictions}, info).  `eval_at` lists
+    the epochs at which to predict (default: only the last)."""
+    eval_at = sorted(set(eval_at or [epochs]))
     torch.manual_seed(C.SEED + seed)
     rng = np.random.default_rng(C.SEED + seed)
-    tr_enc, vocab = _vectorise(seg, train)
-    te_enc, _ = _vectorise(seg, test, vocab)
+    tr, vocab = _vectorise(seg, train, window=window)
+    te, _ = _vectorise(seg, test, vocab, window=window)
     model = BiLSTMTagger(len(vocab)).to(DEVICE)
     opt = torch.optim.Adam(model.parameters(), lr=lr)
-    lossf = nn.CrossEntropyLoss(reduction="sum")
-    t0 = time.time()
-    for ep in range(epochs):
-        model.train()
-        for batch in _batches(tr_enc, bs, rng):
-            x = _pad(batch, max_units).to(DEVICE)
+    use_amp = DEVICE.type == "cuda"
+    scaler = torch.amp.GradScaler(enabled=use_amp)
+    lossf = nn.CrossEntropyLoss()
+    out, t0, ep_times = {}, time.time(), []
+    for ep in range(1, max(eval_at) + 1):
+        te0 = time.time()
+        for idx in _bucketed(tr, bs, rng):
+            x, T = _pad(tr, idx)
+            x = x.to(DEVICE)
             if word_dropout:
-                drop = (torch.rand(x.shape, device=DEVICE) < word_dropout) & (x > 0)
-                x = x.masked_fill(drop, 1)
-            logits = model(x)
-            sel_l, sel_y = [], []
-            for i, (u, first, y, m) in enumerate(batch):
-                f = torch.tensor([fi for fi, mm in zip(first, m) if mm and fi < x.shape[1]], dtype=torch.long, device=DEVICE)
-                yy = torch.tensor([yi for yi, fi, mm in zip(y, first, m) if mm and fi < x.shape[1]], dtype=torch.long, device=DEVICE)
-                if len(f):
-                    sel_l.append(logits[i, f]); sel_y.append(yy)
-            if not sel_l:
+                x = x.masked_fill((torch.rand(x.shape, device=DEVICE) < word_dropout) & (x > 0), 1)
+            flat = torch.cat([tr[i]["pos"] + r * T for r, i in enumerate(idx)]).to(DEVICE)
+            y = torch.cat([tr[i]["y"] for i in idx]).to(DEVICE)
+            if len(y) == 0:
                 continue
-            loss = lossf(torch.cat(sel_l), torch.cat(sel_y)) / max(1, sum(len(s) for s in sel_y))
-            opt.zero_grad(); loss.backward()
+            with torch.autocast(DEVICE.type, dtype=torch.float16, enabled=use_amp):
+                logits = model(x)
+            loss = lossf(logits.float().reshape(-1, logits.shape[-1])[flat], y)
+            opt.zero_grad(set_to_none=True)
+            scaler.scale(loss).backward()
+            scaler.unscale_(opt)
             nn.utils.clip_grad_norm_(model.parameters(), 5.0)
-            opt.step()
-    model.eval()
-    preds = []
-    with torch.no_grad():
-        for batch in _batches(te_enc, bs):
-            x = _pad(batch, max_units).to(DEVICE)
-            lg = model(x).cpu()
-            for i, (u, first, y, m) in enumerate(batch):
-                p = [int(lg[i, fi].argmax()) if fi < x.shape[1] else 0 for fi in first]
-                preds.append([LABELS[k] for k in p])
+            scaler.step(opt); scaler.update()
+        ep_times.append(time.time() - te0)
+        if ep in eval_at:
+            out[ep] = _predict(model, te, test, bs)
+    info = {"seconds": time.time() - t0, "sec_per_epoch": float(np.mean(ep_times)), "vocab": len(vocab),
+            "n_train_windows": len(tr), "max_window": max(len(w["x"]) for w in tr)}
+    return out, info
+
+
+def train_and_predict(seg, train, test, epochs=20, seed=0, log=None, **kw):
+    out, info = train_eval_curve(seg, train, test, epochs=epochs, seed=seed, **kw)
     if log:
-        log(f"    trained {seg.name} in {time.time()-t0:.0f}s (vocab {len(vocab)})")
-    return preds
+        log(f"    trained {seg.name} in {info['seconds']:.0f}s (vocab {info['vocab']})")
+    return out[epochs]
 
 
 # ---------------------------------------------------------- evaluation
