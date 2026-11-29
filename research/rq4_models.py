@@ -142,6 +142,7 @@ def run_fold(model_id, kind, script, lr, train, test, seed, epochs, bs, micro=2)
     use_amp = DEV.type == "cuda" and (bf16 or kind == "bert")
     amp_dtype = torch.bfloat16 if bf16 else torch.float16
     scaler = torch.amp.GradScaler(enabled=use_amp and amp_dtype == torch.float16)
+    t_start = time.time()
     for ep in range(epochs):
         model.train()
         order = rng.permutation(len(tr))
@@ -171,6 +172,7 @@ def run_fold(model_id, kind, script, lr, train, test, seed, epochs, bs, micro=2)
             scaler.unscale_(opt)
             nn.utils.clip_grad_norm_(model.parameters(), 1.0)
             scaler.step(opt); scaler.update(); sched.step()
+        print(f"    epoch {ep + 1}/{epochs} done ({time.time() - t_start:.0f}s)", flush=True)
     model.eval()
     preds = [["O"] * len(d["tokens"]) for d in test]
     with torch.no_grad():
