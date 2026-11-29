@@ -51,10 +51,13 @@ python -m research.annotation score research/annotation/gold_claude_A.tsv
 
 ## Status
 
-| RQ | state |
-|---|---|
-| RQ1 register | **done**; results in `out/rq1.json` |
-| RQ2 segmentation | code smoke-tested on CPU; the full sweep (27 segmentations × 5 folds) needs the GPU notebook |
-| RQ3 extraction | code smoke-tested on CPU; 3-seed runs need the GPU notebook |
-| RQ4 transfer | code smoke-tested on CPU with tiny stand-in models (`RQ4_SMOKE=1`); the real runs need a GPU with bf16 (L4 or A100) |
-| Evaluation set | 80 formulas (8,370 tokens) annotated by Claude as annotator A (`annotation/gold_claude_A.tsv`); **awaiting human check**. A second independent annotator is needed for the Gwet's AC1 the proposal promises |
+| RQ | state | result file |
+|---|---|---|
+| RQ1 register | **done** | `out/rq1.json` |
+| RQ2 segmentation | **done**: 27 segmentations × 3 seeds, dev gold | `out/proto_rq2.json` |
+| RQ3 extraction | **done**: akshara × 5 seeds, held-out test gold | `out/proto_rq3.json`, `out/runs/proto_rq3/` |
+| RQ4 transfer | **done**: 4 encoders × 3 seeds, held-out test gold | `out/proto_rq4.json`, `out/runs/proto_rq4/` |
+| Evaluation sets | dev: 80 formulas; test: 60 formulas, blind. Annotator A is Claude, **awaiting human check**; a second annotator is needed for Gwet's AC1 | `annotation/` |
+| Knowledge graph from these extractions | not yet rebuilt | — |
+
+The final protocol is in `protocol.py`; its rationale (the pilot and the label repair) is in `FINDINGS.md`.

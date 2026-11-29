@@ -244,7 +244,60 @@ precision on unseen entities (0.58) is the weakest number in the table. The asym
 register shows (RQ1: few closing predicates, a closed core) is real, but it governs the core,
 not the tail where extraction is hard.
 
-## Still to run (GPU)
+## RQ4: does a Sanskrit-pretrained encoder help Sanskrit-derived terms specifically?
 
-RQ2 (segmentation sweep), RQ3 (3-seed extraction) and RQ4 (four encoder conditions) are
-implemented and smoke-tested, and are packaged in `colab_gpu_experiments.ipynb`.
+Setup: four encoders, 3 seeds each, trained on the 641 non-test formulas and scored once on the
+blind test gold. Each run was 10 epochs; ByT5 models used gradient checkpointing with effective
+batch 8. Runs were split across an A100 and an L4.
+
+The etymology split comes from Monier-Williams headword resolution (`etymology.py`); the
+"strict" variant additionally requires a tatsama phonological signal. The evidence is the
+model × etymology interaction I = (F_skt − F_non)_ByT5-Sanskrit − (F_skt − F_non)_control,
+with a paired bootstrap over formulas, never an overall score gap.
+
+| encoder @ input | F Sanskrit-derived | F other | F Sanskrit, unseen | F other, unseen |
+|---|---|---|---|---|
+| ByT5-Sanskrit @ IAST | 0.855 | 0.871 | 0.739 | 0.687 |
+| **byt5-base @ IAST** (same architecture, size and input) | 0.855 | 0.873 | 0.732 | 0.693 |
+| SinBERT @ Sinhala script | 0.690 | 0.808 | 0.431 | 0.552 |
+| SinBERT @ IAST | 0.587 | 0.656 | 0.375 | 0.438 |
+
+| ByT5-Sanskrit vs | I (primary label) [95% CI] | I (strict label) |
+|---|---|---|
+| **byt5-base (primary control)** | **+0.003 [−0.011, +0.015]** | +0.009 [−0.009, +0.027] |
+| SinBERT @ Sinhala (proposal's baseline) | +0.103 [+0.060, +0.145] | +0.090 [+0.041, +0.138] |
+| SinBERT @ IAST (proposal's literal design) | +0.053 [−0.038, +0.139] | +0.008 [−0.068, +0.086] |
+
+**RQ4 answer: no Sanskrit-specific transfer.** Against the architecture-, size- and
+input-matched control, the interaction is +0.003 with an interval of ±0.013. That rules out
+any Sanskrit-specific benefit larger than about 1.5 F points, under both etymology labels.
+ByT5-Sanskrit and generic multilingual byt5-base are indistinguishable on both term types.
+
+The apparent interaction against SinBERT (+0.10, interval excluding zero) is a **confound,
+not transfer**. It is just as large when the "Sanskrit" model is replaced by generic
+byt5-base, so it comes from the byte-level multilingual architecture. This is the
+architecture–pretraining confound noted when reviewing the proposal: the design as originally
+proposed (ByT5-Sanskrit vs SinBERT) would have reported a false positive.
+
+Two further observations:
+- Both byte-level encoders beat every other model on the test set. ING F is about 0.86–0.87, against 0.887 (ING) / 0.792 (IND) for the akshara BiLSTM in RQ3, and both clearly beat SinBERT.
+- Transliterating to IAST hurts SinBERT badly (0.587 vs 0.690 on Sanskrit-derived terms), confirming that a Sinhala-pretrained model cannot be bridged into Latin script for free.
+
+Caveats: the etymology labels come from automatic dictionary resolution that no human has
+validated (a spot-check is recommended). The resolver cannot see the Tamil or Arabic strata.
+And the test set is 60 formulas.
+
+## Compute used
+
+GPU work used about 20 Colab compute units in total: the T4 pilots, the L4 for RQ2 and RQ3, and
+an L4 + A100 pair for RQ4. One L4 was lost to an idle reclaim while this session was paused,
+and its in-progress RQ4 run was discarded. RQ4 was then rerun with an in-VM keep-alive and
+runs collected to git every 5 minutes. All run outputs (RQ3, RQ4) are committed under
+`research/out/runs/`.
+
+## Next steps
+
+1. **Human check of the gold set** (`annotation/REVIEW_gold_claude_A.md`, `REVIEW_gold_claude_TEST.md`) and a second annotator for Gwet's AC1. This is the main validity risk: every gold number above rests on a single annotator, Claude.
+2. Spot-check about 50 etymology labels before relying on RQ4's split.
+3. Run the RQ3 model over all 701 formulas and rebuild the knowledge graph (deliverable 6).
+4. Write the dissertation from this file.
