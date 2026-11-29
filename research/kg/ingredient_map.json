@@ -234,14 +234,15 @@
   "cluster_key": "යකිනාරන්"
  },
  "යකුවනස්ස දළු": {
-  "canonical": "යකුවනසු",
-  "method": "T1+T3",
+  "canonical": "යකුවනස්ස",
+  "method": "unmatched",
   "processing": [],
   "part": [
    "දළු"
   ],
-  "listed": true,
-  "inventory": "materia_medica"
+  "listed": false,
+  "inventory": null,
+  "cluster_key": "යකුවනස්ස"
  },
  "දෙහි දළු": {
   "canonical": "දෙහි",
@@ -390,14 +391,15 @@
   "inventory": "materia_medica"
  },
  "යකුවනස්සදළු": {
-  "canonical": "යකුවනසු",
-  "method": "T1+T3",
+  "canonical": "යකුවනස්ස",
+  "method": "unmatched",
   "processing": [],
   "part": [
    "දළු"
   ],
-  "listed": true,
-  "inventory": "materia_medica"
+  "listed": false,
+  "inventory": null,
+  "cluster_key": "යකුවනස්ස"
  },
  "හීන්නාරං දළු": {
   "canonical": "හීන්නාරං",
@@ -1183,20 +1185,22 @@
   "cluster_key": "පුස්කර"
  },
  "ක්‍රිමිශත්‍රැ": {
-  "canonical": "කෘමි ශත්‍රැ",
-  "method": "T3",
+  "canonical": "ක්‍රිමිශත්‍රැ",
+  "method": "unmatched",
   "processing": [],
   "part": [],
-  "listed": true,
-  "inventory": "materia_medica"
+  "listed": false,
+  "inventory": null,
+  "cluster_key": "ක්රිමිශත්රැ"
  },
  "යවක්ෂාර": {
-  "canonical": "යවකාර",
-  "method": "T3",
+  "canonical": "යවක්ෂාර",
+  "method": "unmatched",
   "processing": [],
   "part": [],
-  "listed": true,
-  "inventory": "materia_medica"
+  "listed": false,
+  "inventory": null,
+  "cluster_key": "යවක්ශාර"
  },
  "ගම්මිරිස්": {
   "canonical": "ගම්මිරිස්",
@@ -2887,12 +2891,13 @@
   "inventory": "reference_list"
  },
  "වෙනිවැල්කැට": {
-  "canonical": "වෙනිවැල්ගිට",
-  "method": "T3",
+  "canonical": "වෙනිවැල්කැට",
+  "method": "unmatched",
   "processing": [],
   "part": [],
-  "listed": true,
-  "inventory": "materia_medica"
+  "listed": false,
+  "inventory": null,
+  "cluster_key": "වෙනිවැල්කැට"
  },
  "දුම්මැල්ල": {
   "canonical": "දුම්මැල්ල",
@@ -4328,12 +4333,13 @@
   "cluster_key": "මිමල්"
  },
  "නෙළුම්ඊණු": {
-  "canonical": "නෙළුම්ගේණු",
-  "method": "T3",
+  "canonical": "නෙළුම්ඊණු",
+  "method": "unmatched",
   "processing": [],
   "part": [],
-  "listed": true,
-  "inventory": "reference_list"
+  "listed": false,
+  "inventory": null,
+  "cluster_key": "නෙලුම්ඉනු"
  },
  "ලෝ": {
   "canonical": "ලෝ",
@@ -5445,12 +5451,13 @@
   "inventory": "materia_medica"
  },
  "වෙනි වැල්කැට": {
-  "canonical": "වෙනිවැල්ගිට",
-  "method": "T3",
+  "canonical": "වෙනිවැල්කැට",
+  "method": "unmatched",
   "processing": [],
   "part": [],
-  "listed": true,
-  "inventory": "materia_medica"
+  "listed": false,
+  "inventory": null,
+  "cluster_key": "වෙනිවැල්කැට"
  },
  "චූර්ණ කොට": {
   "canonical": "චූර්ණ කොට",
@@ -5995,12 +6002,13 @@
   "inventory": "reference_list"
  },
  "වෙනිවැල්වැට": {
-  "canonical": "වෙනිවැල්ගිට",
-  "method": "T3",
+  "canonical": "වෙනිවැල්වැට",
+  "method": "unmatched",
   "processing": [],
   "part": [],
-  "listed": true,
-  "inventory": "materia_medica"
+  "listed": false,
+  "inventory": null,
+  "cluster_key": "වෙනිවැල්වැට"
  },
  "ලුණුවරණ": {
   "canonical": "ලුණුවරණ",
@@ -6196,12 +6204,13 @@
   "inventory": "materia_medica"
  },
  "ක්‍රිමි ශත්‍රැ": {
-  "canonical": "කෘමි ශත්‍රැ",
-  "method": "T3",
+  "canonical": "ක්‍රිමිශත්‍රැ",
+  "method": "unmatched",
   "processing": [],
   "part": [],
-  "listed": true,
-  "inventory": "materia_medica"
+  "listed": false,
+  "inventory": null,
+  "cluster_key": "ක්රිමිශත්රැ"
  },
  "ධන්වයාස": {
   "canonical": "ධන්වයාස",
@@ -6829,14 +6838,15 @@
   "cluster_key": "දෙලු"
  },
  "ඇදෙමට මුල්": {
-  "canonical": "ඇද්දෙමට",
-  "method": "T1+T3",
+  "canonical": "ඇදෙමට",
+  "method": "unmatched",
   "processing": [],
   "part": [
    "මුල්"
   ],
-  "listed": true,
-  "inventory": "materia_medica"
+  "listed": false,
+  "inventory": null,
+  "cluster_key": "ඇදෙමට"
  },
  "කටුපෙඳකොල": {
   "canonical": "කටුපෙඳකොල",
@@ -10578,12 +10588,13 @@
   "inventory": "materia_medica"
  },
  "උක්සකුරු": {
-  "canonical": "උක්හකුරු",
-  "method": "T3",
+  "canonical": "උක්සකුරු",
+  "method": "unmatched",
   "processing": [],
   "part": [],
-  "listed": true,
-  "inventory": "materia_medica"
+  "listed": false,
+  "inventory": null,
+  "cluster_key": "උක්සකුරු"
  },
  "ශෝධිත තාම්ර භස්මය": {
   "canonical": "තාම්ර",
@@ -13269,12 +13280,13 @@
   "cluster_key": "යවකාරලුනු"
  },
  "නාමල්වේණු": {
-  "canonical": "නාමල්දෙණු",
-  "method": "T3",
+  "canonical": "නාමල්වේණු",
+  "method": "unmatched",
   "processing": [],
   "part": [],
-  "listed": true,
-  "inventory": "materia_medica"
+  "listed": false,
+  "inventory": null,
+  "cluster_key": "නාමල්වෙනු"
  },
  "රසකිද කෂාය": {
   "canonical": "රසකිද",
@@ -13354,12 +13366,13 @@
   "cluster_key": "හින්මදුරුතලා"
  },
  "වෙනිවැල්බැට": {
-  "canonical": "වෙනිවැල්ගිට",
-  "method": "T3",
+  "canonical": "වෙනිවැල්බැට",
+  "method": "unmatched",
   "processing": [],
   "part": [],
-  "listed": true,
-  "inventory": "materia_medica"
+  "listed": false,
+  "inventory": null,
+  "cluster_key": "වෙනිවැල්බැට"
  },
  "ලොහ භස්ම": {
   "canonical": "ලෝහ",
@@ -13615,12 +13628,13 @@
   "inventory": "materia_medica"
  },
  "උක් සකුරු": {
-  "canonical": "උක්හකුරු",
-  "method": "T3",
+  "canonical": "උක්සකුරු",
+  "method": "unmatched",
   "processing": [],
   "part": [],
-  "listed": true,
-  "inventory": "materia_medica"
+  "listed": false,
+  "inventory": null,
+  "cluster_key": "උක්සකුරු"
  },
  "රත්නිටොල්": {
   "canonical": "රත්නිටොල්",
@@ -13868,14 +13882,15 @@
   "cluster_key": "රන්නෙටොල්"
  },
  "ශුද්ධ යවක්ෂාර": {
-  "canonical": "යවකාර",
-  "method": "T1+T3",
+  "canonical": "යවක්ෂාර",
+  "method": "unmatched",
   "processing": [
    "ශුද්ධ"
   ],
   "part": [],
-  "listed": true,
-  "inventory": "materia_medica"
+  "listed": false,
+  "inventory": null,
+  "cluster_key": "යවක්ශාර"
  },
  "කිඩාරම් අල": {
   "canonical": "කිඩාරම් අල",
@@ -14238,12 +14253,15 @@
   "cluster_key": "ද්රාක්ශා"
  },
  "නාමල් රේණු": {
-  "canonical": "නාමල්දෙණු",
-  "method": "T3",
+  "canonical": "නාමල්",
+  "method": "unmatched",
   "processing": [],
-  "part": [],
-  "listed": true,
-  "inventory": "materia_medica"
+  "part": [
+   "රේණු"
+  ],
+  "listed": false,
+  "inventory": null,
+  "cluster_key": "නාමල්"
  },
  "නෙල්ලි යුෂ": {
   "canonical": "නෙල්ලි",
@@ -15014,12 +15032,13 @@
   "cluster_key": "සාමුද්රලවන"
  },
  "සර්ජික්ෂාර": {
-  "canonical": "ස්වර්ජික්ෂාර",
-  "method": "T3",
+  "canonical": "සර්ජික්ෂාර",
+  "method": "unmatched",
   "processing": [],
   "part": [],
-  "listed": true,
-  "inventory": "materia_medica"
+  "listed": false,
+  "inventory": null,
+  "cluster_key": "සර්ජික්ශාර"
  },
  "කලාඳුරු අල චූර්ණය": {
   "canonical": "කලාඳුරු",
@@ -15131,14 +15150,15 @@
   "inventory": "materia_medica"
  },
  "යවක්ෂාර චූර්ණය": {
-  "canonical": "යවකාර",
-  "method": "T1+T3",
+  "canonical": "යවක්ෂාර",
+  "method": "unmatched",
   "processing": [],
   "part": [
    "චූර්ණය"
   ],
-  "listed": true,
-  "inventory": "materia_medica"
+  "listed": false,
+  "inventory": null,
+  "cluster_key": "යවක්ශාර"
  },
  "ශෝධිත ස්නුහීක්ෂිර සෛන්ධව චූර්ණය": {
   "canonical": "ස්නුහීක්ෂිර සෛන්ධව",
@@ -15460,14 +15480,15 @@
   "inventory": "materia_medica"
  },
  "ශෝධිත වචනාවි": {
-  "canonical": "වච්චනාවි",
-  "method": "T1+T3",
+  "canonical": "වචනාවි",
+  "method": "unmatched",
   "processing": [
    "ශෝධිත"
   ],
   "part": [],
-  "listed": true,
-  "inventory": "materia_medica"
+  "listed": false,
+  "inventory": null,
+  "cluster_key": "වචනාවි"
  },
  "වසාවාසි චූර්ණය": {
   "canonical": "වසාවාසි",
@@ -18512,12 +18533,13 @@
   "cluster_key": "කෘශ්නඅභ්ර"
  },
  "නාමල්පෙණු": {
-  "canonical": "නාමල්දෙණු",
-  "method": "T3",
+  "canonical": "නාමල්පෙණු",
+  "method": "unmatched",
   "processing": [],
   "part": [],
-  "listed": true,
-  "inventory": "materia_medica"
+  "listed": false,
+  "inventory": null,
+  "cluster_key": "නාමල්පෙනු"
  },
  "ශෝධිත ටකණ": {
   "canonical": "ටකණ",
@@ -19063,14 +19085,15 @@
   "cluster_key": "සාදිලිංගම්"
  },
  "ශෝධිත වචනාවී": {
-  "canonical": "වච්චනාවි",
-  "method": "T1+T3",
+  "canonical": "වචනාවි",
+  "method": "unmatched",
   "processing": [
    "ශෝධිත"
   ],
   "part": [],
-  "listed": true,
-  "inventory": "materia_medica"
+  "listed": false,
+  "inventory": null,
+  "cluster_key": "වචනාවි"
  },
  "මුල් යුෂින්": {
   "canonical": "මුල් යුෂින්",
@@ -21448,13 +21471,12 @@
   "cluster_key": "මෙරු"
  },
  "මුද්දිරප්පලම්": {
-  "canonical": "මුද්දිරප්පලම්",
-  "method": "unmatched",
+  "canonical": "මුද්දරප්පලම්",
+  "method": "T3",
   "processing": [],
   "part": [],
-  "listed": false,
-  "inventory": null,
-  "cluster_key": "මුද්දිරප්පලම්"
+  "listed": true,
+  "inventory": "materia_medica"
  },
  "සුදු සාරණ": {
   "canonical": "සුදු සාරණ",
@@ -21643,12 +21665,13 @@
   "cluster_key": "මෙශශෘංගි"
  },
  "රත් සඳුන්": {
-  "canonical": "රත්හඳුන්",
-  "method": "T3",
+  "canonical": "රත් සඳුන්",
+  "method": "unmatched",
   "processing": [],
   "part": [],
-  "listed": true,
-  "inventory": "materia_medica"
+  "listed": false,
+  "inventory": null,
+  "cluster_key": "රත්සඳුන්"
  },
  "නැවත පෙරා": {
   "canonical": "නැවත පෙරා",
@@ -22228,12 +22251,13 @@
   "inventory": "materia_medica"
  },
  "පෘශ්යිපර්ණ": {
-  "canonical": "පෘෂ්ණි පර්‍ණ",
-  "method": "T3",
+  "canonical": "පෘශ්යිපර්ණ",
+  "method": "unmatched",
   "processing": [],
   "part": [],
-  "listed": true,
-  "inventory": "materia_medica"
+  "listed": false,
+  "inventory": null,
+  "cluster_key": "පෘශ්යිපර්න"
  },
  "බුරුල්ල පංචාංගය": {
   "canonical": "බුරුල්ල",
@@ -23170,14 +23194,15 @@
   "inventory": "materia_medica"
  },
  "ශෝධිත භලාතක": {
-  "canonical": "භල්ලාතක",
-  "method": "T1+T3",
+  "canonical": "භලාතක",
+  "method": "unmatched",
   "processing": [
    "ශෝධිත"
   ],
   "part": [],
-  "listed": true,
-  "inventory": "materia_medica"
+  "listed": false,
+  "inventory": null,
+  "cluster_key": "භලාතක"
  },
  "රසකිඳ යුෂ": {
   "canonical": "රසකිඳ",
@@ -23354,14 +23379,15 @@
   "inventory": "materia_medica"
  },
  "හිඟුරුපට්ටවැල් යුෂ": {
-  "canonical": "හිඟුරුපට වැල්",
-  "method": "T1+T3",
+  "canonical": "හිඟුරුපට්ට වැල්",
+  "method": "unmatched",
   "processing": [],
   "part": [
    "යුෂ"
   ],
-  "listed": true,
-  "inventory": "materia_medica"
+  "listed": false,
+  "inventory": null,
+  "cluster_key": "හිඟුරුපට්ටවැල්"
  },
  "නියඳ යුෂ": {
   "canonical": "නියඳ",
@@ -24583,12 +24609,13 @@
   "cluster_key": "මදාරා"
  },
  "කරල්ලෑබෝ": {
-  "canonical": "කරල්රුබෝ",
-  "method": "T3",
+  "canonical": "කරල්ලෑබෝ",
+  "method": "unmatched",
   "processing": [],
   "part": [],
-  "listed": true,
-  "inventory": "materia_medica"
+  "listed": false,
+  "inventory": null,
+  "cluster_key": "කරල්ලැබො"
  },
  "සිරි වැඩි බැබල": {
   "canonical": "සිරිවැඩි බැබිල",
@@ -24975,12 +25002,13 @@
   "inventory": "materia_medica"
  },
  "කරල් සැබෝ": {
-  "canonical": "කරල්රුබෝ",
-  "method": "T3",
+  "canonical": "කරල් සැබෝ",
+  "method": "unmatched",
   "processing": [],
   "part": [],
-  "listed": true,
-  "inventory": "materia_medica"
+  "listed": false,
+  "inventory": null,
+  "cluster_key": "කරල්සැබො"
  },
  "ගිරිතිල්ලවැල්": {
   "canonical": "ගිරිතිල්ලවැල්",
@@ -26949,12 +26977,13 @@
   "inventory": "materia_medica"
  },
  "හිඟුරුපට්ට වැල්": {
-  "canonical": "හිඟුරුපට වැල්",
-  "method": "T3",
+  "canonical": "හිඟුරුපට්ට වැල්",
+  "method": "unmatched",
   "processing": [],
   "part": [],
-  "listed": true,
-  "inventory": "materia_medica"
+  "listed": false,
+  "inventory": null,
+  "cluster_key": "හිඟුරුපට්ටවැල්"
  },
  "කොහොඹ මුල් පොතු": {
   "canonical": "කොහොඹ",
@@ -27131,12 +27160,13 @@
   "cluster_key": "කුඹුර"
  },
  "වෙල්ලිප්පරිත්තී": {
-  "canonical": "වෙල්ලි පරිත්ති",
-  "method": "T3",
+  "canonical": "වෙල්ලිප්පරිත්තී",
+  "method": "unmatched",
   "processing": [],
   "part": [],
-  "listed": true,
-  "inventory": "materia_medica"
+  "listed": false,
+  "inventory": null,
+  "cluster_key": "වෙල්ලිප්පරිත්ති"
  },
  "අට්ටික්කා": {
   "canonical": "අට්ටික්කා",
@@ -28195,12 +28225,13 @@
   "inventory": "materia_medica"
  },
  "නෙල්ලිකා ගෙන්දගම්": {
-  "canonical": "නෙල්ලික්කා ගෙන්දගම්",
-  "method": "T3",
+  "canonical": "නෙල්ලිකා ගෙන්දගම්",
+  "method": "unmatched",
   "processing": [],
   "part": [],
-  "listed": true,
-  "inventory": "materia_medica"
+  "listed": false,
+  "inventory": null,
+  "cluster_key": "නෙල්ලිකාගෙන්දගම්"
  },
  "හොරිගෙන්දගම්": {
   "canonical": "හොරිගෙන්දගම්",

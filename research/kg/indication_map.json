@@ -1,0 +1,10852 @@
+{
+ "map": {
+  "වැදූගෙයි සන්නි": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "වැදුගෙයි උණ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ආම": {
+   "concepts": [
+    "ආම"
+   ],
+   "method": "N0",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "අජීර්ණ උණ": {
+   "concepts": [
+    "අජීර්ණ",
+    "ජ්වර"
+   ],
+   "method": "N4",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "සෙම් වා ප්‍රධාන සන්නිපාත": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": [
+    "සෙම්"
+   ]
+  },
+  "සන්නිපාතජ්වර": {
+   "concepts": [
+    "සන්නිපාත ජ්වර"
+   ],
+   "method": "N2",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "සෙම් ප්‍රධාන ශ්වාස": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": [
+    "සෙම්"
+   ]
+  },
+  "කාස": {
+   "concepts": [
+    "කාස"
+   ],
+   "method": "N0",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "දෙඅත්": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ගොත ගසන": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ඉලප්පු": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "දරුණු උණ ඉලප්පු ඇතිව": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [
+    "දරුණු"
+   ],
+   "doshas": []
+  },
+  "අජීර්ණ බඩේ රුදා": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "සූතිකා ජීවර": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "වමන": {
+   "concepts": [
+    "වමන"
+   ],
+   "method": "N0",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "අතීසාර": {
+   "concepts": [
+    "අතීසාර"
+   ],
+   "method": "N0",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "වාත පිත්ත සන්නි": {
+   "concepts": [
+    "සන්නි"
+   ],
+   "method": "N1",
+   "qualifiers": [],
+   "doshas": [
+    "වාත",
+    "පිත්ත"
+   ]
+  },
+  "උණ වැඩිවීම්": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "උණ": {
+   "concepts": [
+    "ජ්වර"
+   ],
+   "method": "N0",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "රුජාව": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "බඩේ කැක්කුම": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ළදරුවන": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "සෙම් වා ප්‍රධාන": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": [
+    "සෙම්"
+   ]
+  },
+  "මාන්දම් උණ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "බඩවක පිටවක සන්නි වලිප්පු": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "උගුර": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "කටහඩ වෙනස්": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "උගුර කැසීම": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "දාහ": {
+   "concepts": [
+    "දාහ"
+   ],
+   "method": "N0",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "උගුරේ සෙම් වියලීම": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "නාසය ඇහිරී": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ගිලීම": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ගොළුවීම": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "උගුර ඉදිමීම": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "කණ යට වේදනා": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "සන්නි": {
+   "concepts": [
+    "සන්නි"
+   ],
+   "method": "N0",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "කෝල": {
+   "concepts": [
+    "කෝල"
+   ],
+   "method": "N0",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "වලිප්පු": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "හතිකැක්කුම්": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "සෙම් වියලිම": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": [
+    "සෙම්"
+   ]
+  },
+  "ශ්වාස": {
+   "concepts": [
+    "ශ්වාස"
+   ],
+   "method": "N0",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "බඩ පිපීමි": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ජ්වර": {
+   "concepts": [
+    "ජ්වර"
+   ],
+   "method": "N0",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "රතගා": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "කුඩා": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ඔළිඳ ඇ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "රක්තජ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "බඩ පිපුම": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "උල්ලෝගම්": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "කිරි මැලියම්": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "මලමූත්‍ර බද්ධ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "වෙලුම්": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "සිහි නැතිව": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ලේ ගෙඩි": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "අජිර්ණ": {
+   "concepts": [
+    "අජීර්ණ"
+   ],
+   "method": "N2",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ඇම්ම": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "අඩස්සි": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "පක්වාතීසාර": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ළදරු රතගා": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "පුස්කර": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "රස": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ලවණ": {
+   "concepts": [],
+   "method": "junk",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "පපුවේ සෙම් බුරුල්ව ඇති අවස්ථාවන්": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "උගුරේ සෙම් හිරවීම්": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ප්‍රතිශ්‍යා": {
+   "concepts": [
+    "ප්‍රතිශ්‍යාය"
+   ],
+   "method": "N0",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ශ්වසනක ජ්වර": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "පෙනහළු ගත සෙම් බහුල අවස්ථාව": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "වේදනාව": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "කර්ණශූල": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ඇවිලිලි": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "කඳගැ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "පිටගැස්ම": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "වෙව්ලීම": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "දෙඩවිලි": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "හනුපූට්ටු": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "තෘෂ්ණා": {
+   "concepts": [
+    "තෘෂ්ණා"
+   ],
+   "method": "N0",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "තුන්දොස් කිපුම": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "පංගුව": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "අවශ්‍ය වි": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "පණුකෝප": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ඔක්කාර": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "විට": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "හති": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "අතීසාර රක්තාතීසාර": {
+   "concepts": [
+    "අතීසාර"
+   ],
+   "method": "N4",
+   "qualifiers": [],
+   "doshas": [
+    "රක්ත"
+   ]
+  },
+  "රක්ත ප්‍රදර සූතිකා": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": [
+    "රක්ත"
+   ]
+  },
+  "ආදි": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "රක්තස්රාව": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "වෙවුලුම්": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "පච්‍යමාන": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "පක්ව අතීසාර": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ත්‍රිදෝෂජ්වර": {
+   "concepts": [
+    "ජ්වර"
+   ],
+   "method": "N4",
+   "qualifiers": [],
+   "doshas": [
+    "ත්‍රිදෝෂ"
+   ]
+  },
+  "පිපාසා": {
+   "concepts": [
+    "තෘෂ්ණා"
+   ],
+   "method": "N0",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "දාහ ප්‍රලාප": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "තන්ද්‍රා": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "දීපන": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "මල": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "මූත්‍ර": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "වාත": {
+   "concepts": [
+    "වාත"
+   ],
+   "method": "N0",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "මේවායේ විෂ්ඨම්භ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "අරුචි": {
+   "concepts": [
+    "අරුචි"
+   ],
+   "method": "N0",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "පිටගැස්ම වැනි": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "අර්ශස්": {
+   "concepts": [
+    "අර්ශස්"
+   ],
+   "method": "N0",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "විසර්ප": {
+   "concepts": [
+    "විසර්ප"
+   ],
+   "method": "N0",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "අෂ්ටාදශ කුෂ්ඨ රෝග": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "විවිධ විෂ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "කුෂ්ඨ": {
+   "concepts": [
+    "කුෂ්ඨ"
+   ],
+   "method": "N0",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "විස්තො": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "කණ්ඩු": {
+   "concepts": [
+    "කණ්ඩු"
+   ],
+   "method": "N0",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "වසූරි": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ශීත පිත්ත": {
+   "concepts": [
+    "ශීතපිත්ත"
+   ],
+   "method": "N2",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "හෘල්ලාස": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "අරෝචක": {
+   "concepts": [
+    "අරුචි"
+   ],
+   "method": "N0",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ඡර්දි": {
+   "concepts": [
+    "වමන"
+   ],
+   "method": "N0",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "පිත්තශ්ලේෂ්මජ්වර": {
+   "concepts": [
+    "ජ්වර"
+   ],
+   "method": "N4",
+   "qualifiers": [],
+   "doshas": [
+    "පිත්ත",
+    "කඵ"
+   ]
+  },
+  "වාත ප්‍රධාන සන්නිපාත": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": [
+    "වාත"
+   ]
+  },
+  "සූතිකා සන්නි": {
+   "concepts": [
+    "සූතිකා සන්නි"
+   ],
+   "method": "N0",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "වාත ජනිත ශෛත්‍ය": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": [
+    "වාත"
+   ]
+  },
+  "අපස්මාර": {
+   "concepts": [
+    "අපස්මාර"
+   ],
+   "method": "N0",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "හනුපූට්ටුව": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "අධික ශීත": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [
+    "අධික"
+   ],
+   "doshas": []
+  },
+  "සන්නිපාත": {
+   "concepts": [
+    "සන්නි"
+   ],
+   "method": "N0",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ශ්වසන": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "රක්තමේහ": {
+   "concepts": [
+    "ප්‍රමේහ"
+   ],
+   "method": "N4",
+   "qualifiers": [],
+   "doshas": [
+    "රක්ත"
+   ]
+  },
+  "රක්ත ප්‍රදර": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": [
+    "රක්ත"
+   ]
+  },
+  "ක්ෂය": {
+   "concepts": [
+    "ක්ෂය"
+   ],
+   "method": "N0",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "සූතිකා උණ": {
+   "concepts": [
+    "සූතිකා",
+    "ජ්වර"
+   ],
+   "method": "N4",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ශූල": {
+   "concepts": [
+    "ශූල"
+   ],
+   "method": "N0",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "කඵවාතජ්වර": {
+   "concepts": [
+    "ජ්වර"
+   ],
+   "method": "N4",
+   "qualifiers": [],
+   "doshas": [
+    "කඵ",
+    "වාත"
+   ]
+  },
+  "උණ රෝග": {
+   "concepts": [
+    "ජ්වර"
+   ],
+   "method": "N1",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "උණසන්නිපාත": {
+   "concepts": [
+    "ජ්වර"
+   ],
+   "method": "N4",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "රක්ත පිත්ත": {
+   "concepts": [
+    "රක්තපිත්ත"
+   ],
+   "method": "N0",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ප්‍රමේහ": {
+   "concepts": [
+    "ප්‍රමේහ"
+   ],
+   "method": "N0",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "සෝම": {
+   "concepts": [
+    "සෝම"
+   ],
+   "method": "N0",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ගැබිණි විමන": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ජ්වරාතීසාරයෙහි පේයාව": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "කවාථය වශයෙන්": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "සූතිකා රක්තස්රාව": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "බව": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "පිච්ඡා": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "විබන්ධ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "අතිවේදනා": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "රක්තාතීසාර": {
+   "concepts": [
+    "අතීසාර"
+   ],
+   "method": "N4",
+   "qualifiers": [],
+   "doshas": [
+    "රක්ත"
+   ]
+  },
+  "ශ්‍රෝණි": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ඌරු": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "මේ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "හෘද": {
+   "concepts": [
+    "හෘදය"
+   ],
+   "method": "N0",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ස්තන වේදනා": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "කටීවායුව": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "හෘත්වේදනාව": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "වෘක්කශූල": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "පාර්ශ්වශූල": {
+   "concepts": [
+    "පාර්ශ්වශූල"
+   ],
+   "method": "N0",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "වාත කඵජ්වර": {
+   "concepts": [
+    "කඵජ්වර"
+   ],
+   "method": "N1",
+   "qualifiers": [],
+   "doshas": [
+    "වාත"
+   ]
+  },
+  "හෘත්පර්ශවශූල": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "මධු පිත්තකාස": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "රක්තපිත්තකාස": {
+   "concepts": [
+    "රක්තපිත්ත",
+    "කාස"
+   ],
+   "method": "N4",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "වාසා පංචාංග": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "සෙම් උණ": {
+   "concepts": [
+    "ජ්වර"
+   ],
+   "method": "N1",
+   "qualifiers": [],
+   "doshas": [
+    "සෙම්"
+   ]
+  },
+  "ඇඳුම": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "මධු මේහ": {
+   "concepts": [
+    "මධුමේහ"
+   ],
+   "method": "N2",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "කැසි": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "කක්කල්කැස්ස": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "උණ සන්නිපාතයේ තුන්වෙනි": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "පිත්තජ්වර": {
+   "concepts": [
+    "ජ්වර"
+   ],
+   "method": "N4",
+   "qualifiers": [],
+   "doshas": [
+    "පිත්ත"
+   ]
+  },
+  "රත්පිත් උපද්‍රව": {
+   "concepts": [
+    "රක්තපිත්ත"
+   ],
+   "method": "N1",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "පිත් උණ පැසවීම": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": [
+    "පිත්"
+   ]
+  },
+  "සන්තතජ්වර": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "වාතපිත්තොල්බණ සන්නිපාත ජ්වර": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ක්‍රිමි": {
+   "concepts": [
+    "කෘමි"
+   ],
+   "method": "N0",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "කාමලා": {
+   "concepts": [
+    "කාමලා"
+   ],
+   "method": "N0",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ආන්ත්‍රිකජ්වර": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "මලභේද": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "උග්‍ර අභින්‍යාසජ්වර": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [
+    "උග්‍ර"
+   ],
+   "doshas": []
+  },
+  "ගුල්ම ජනිත ශූල": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "පිපාසා මලබද්ධ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "තෘතියක ජ්වර": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "පුනරාවර්තක ජ්වර": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "මක්කල්ලශූල": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "පූතිගන්ධස්රාව": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "කැසී": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ආමශූල": {
+   "concepts": [
+    "ආමශූල"
+   ],
+   "method": "N0",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "පිච්ඡාස්රාව": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "හීදම්": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "රක්ත ප්‍රවාහිකාව": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": [
+    "රක්ත"
+   ]
+  },
+  "හික්කා": {
+   "concepts": [
+    "හික්කා"
+   ],
+   "method": "N0",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "පීනස": {
+   "concepts": [
+    "පීනස"
+   ],
+   "method": "N0",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "අර්ධවභේදක": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "සූර්යාවර්ත": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ජලමල අඩස්සි": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ගල් රත": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "රත ගෙඩි": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "වාතරක්ත": {
+   "concepts": [
+    "වාතරක්ත"
+   ],
+   "method": "N0",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ජඨරාග්නි": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "දැල්වීම": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "රුචි": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "මලශෝධනය පිණිස": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "උග්‍ර සන්නිපාත ජ්වර": {
+   "concepts": [
+    "ජ්වර"
+   ],
+   "method": "N1",
+   "qualifiers": [
+    "උග්‍ර"
+   ],
+   "doshas": [
+    "සන්නිපාත"
+   ]
+  },
+  "වාත ප්‍රබල සන්නිපාත": {
+   "concepts": [
+    "සන්නි"
+   ],
+   "method": "N1",
+   "qualifiers": [
+    "ප්‍රබල"
+   ],
+   "doshas": [
+    "වාත"
+   ]
+  },
+  "ප්‍රලාප": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "නැති සන්නිපාත": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "දරුණු සූතිකා": {
+   "concepts": [
+    "සූතිකා"
+   ],
+   "method": "N1",
+   "qualifiers": [
+    "දරුණු"
+   ],
+   "doshas": []
+  },
+  "පක්ෂාඝාතාදි": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "දරුණු වාත": {
+   "concepts": [
+    "වාත"
+   ],
+   "method": "N1",
+   "qualifiers": [
+    "දරුණු"
+   ],
+   "doshas": []
+  },
+  "ජ්වරාතීසාර": {
+   "concepts": [
+    "ජ්වරාතීසාර"
+   ],
+   "method": "N0",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "දැවිලි": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "සුණු": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ග්‍රහණි": {
+   "concepts": [
+    "ග්‍රහණි"
+   ],
+   "method": "N0",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "අජීර්ණ": {
+   "concepts": [
+    "අජීර්ණ"
+   ],
+   "method": "N0",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "තෘෂ්ණ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "උපද්‍රව": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "රක්තපිත්ත": {
+   "concepts": [
+    "රක්තපිත්ත"
+   ],
+   "method": "N0",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "රක්තාර්ශස්": {
+   "concepts": [
+    "අර්ශස්"
+   ],
+   "method": "N4",
+   "qualifiers": [],
+   "doshas": [
+    "රක්ත"
+   ]
+  },
+  "ප්‍රසවපූර්ව": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "රත්පිත්": {
+   "concepts": [
+    "රක්තපිත්ත"
+   ],
+   "method": "N0",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ශීර්ෂ රුජා": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "මධුමේහ වල": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ළය පීනස": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ඇදුම": {
+   "concepts": [
+    "ශ්වාස"
+   ],
+   "method": "N0",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "කැස්ස": {
+   "concepts": [
+    "කාස"
+   ],
+   "method": "N0",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ශ්ලේෂ්මජ්වර": {
+   "concepts": [
+    "ජ්වර"
+   ],
+   "method": "N4",
+   "qualifiers": [],
+   "doshas": [
+    "කඵ"
+   ]
+  },
+  "මූත්‍ර ශර්කරා": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ප්‍රමේහ පිඩකා": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "අග්නිමාන්දඃ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "කාමලා මුල්": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "කෝලයට සන්නිපාත ජ්වර": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "වා": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "පිත් උණ": {
+   "concepts": [
+    "ජ්වර"
+   ],
+   "method": "N1",
+   "qualifiers": [],
+   "doshas": [
+    "පිත්"
+   ]
+  },
+  "මදාත්‍ය": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "මූච්ඡා": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "භ්‍රම": {
+   "concepts": [
+    "භ්‍රම"
+   ],
+   "method": "N0",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "මෙය ඵාණ්ඨ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "හිම": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ක්වාථ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "උන්මාද": {
+   "concepts": [
+    "උන්මාද"
+   ],
+   "method": "N0",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ලේ ගැලීම": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "රක්තප්‍රදර": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ගර විෂ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "පිත්ත ප්‍රධාන": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": [
+    "පිත්ත"
+   ]
+  },
+  "සන්නිපාත ජ්වර": {
+   "concepts": [
+    "සන්නිපාත ජ්වර"
+   ],
+   "method": "N0",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "මුච්ඡා": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "මුඛශෝෂ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "පිත්තජ ජ්වර": {
+   "concepts": [
+    "ජ්වර"
+   ],
+   "method": "N1",
+   "qualifiers": [],
+   "doshas": [
+    "පිත්තජ"
+   ]
+  },
+  "පිත්ත ප්‍රධාන සන්නිපාත ජ්වර": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": [
+    "පිත්ත"
+   ]
+  },
+  "ක්ලම": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "පිත්තජ උණ": {
+   "concepts": [
+    "ජ්වර"
+   ],
+   "method": "N1",
+   "qualifiers": [],
+   "doshas": [
+    "පිත්තජ"
+   ]
+  },
+  "භූත මූච්ඡා": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ඌර්ධවගත රක්තපිත්ත": {
+   "concepts": [
+    "රක්තපිත්ත"
+   ],
+   "method": "N1",
+   "qualifiers": [],
+   "doshas": [
+    "ඌර්ධවගත"
+   ]
+  },
+  "පිත්ත ජ්වර": {
+   "concepts": [
+    "ජ්වර"
+   ],
+   "method": "N1",
+   "qualifiers": [],
+   "doshas": [
+    "පිත්ත"
+   ]
+  },
+  "ශෝථ": {
+   "concepts": [
+    "ශෝථ"
+   ],
+   "method": "N0",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "පිත්තකජ්වරාදි": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ඉතා බලවත් වාත": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "විශ්වාචී": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ගෘඩ්රසි": {
+   "concepts": [
+    "ගෘඩ්රසි"
+   ],
+   "method": "N0",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ක්‍රොෂ්ටුක": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "අපතාන": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "අර්දිත": {
+   "concepts": [
+    "අර්දිත"
+   ],
+   "method": "N0",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "පක්ෂාඝාත": {
+   "concepts": [
+    "පක්ෂාඝාත"
+   ],
+   "method": "N0",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "අවබාහුක ඌරුස්තම්භ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ශිරස්තොද": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ශුක්‍ර ධාතු ගත": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "වෙනත් වාතයෙන්": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ගත්": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "කටතොල වියලුම": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ඊලේ ඇදුම": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "සෙමෙන් ගෙල ඇහැරීම": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "හුස්ම": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "අපහසුව": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "කණ්ඨග්‍රහ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "හෘද්ග්‍රහ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "අවබාහුක": {
+   "concepts": [
+    "අවබාහුක"
+   ],
+   "method": "N0",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "පාර්ශ්ව අංශ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ශිරොරුජා": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ක්ෂය කාස": {
+   "concepts": [
+    "ක්ෂය",
+    "කාස"
+   ],
+   "method": "N4",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "කඵජ්වර": {
+   "concepts": [
+    "කඵජ්වර"
+   ],
+   "method": "N0",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ගලග්‍රහ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ප්‍රසෙක": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ප්‍රසේක": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "රක්ත පිත්ත ආදි": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": [
+    "රක්ත",
+    "පිත්ත"
+   ]
+  },
+  "ආන්ත්‍රික ජ්වර": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ආරම්භ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "අධික මල බද්ධ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [
+    "අධික"
+   ],
+   "doshas": []
+  },
+  "කෝලවල": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ලේහීදම් යාම": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ගත ඉදිමුම්": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "තොල": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "රක්තාතීසාරයෙදී": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "කෝෂ්ඨවාත": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ගුල්ම": {
+   "concepts": [
+    "ගුල්ම"
+   ],
+   "method": "N0",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ප්ලීහ": {
+   "concepts": [
+    "ප්ලීහ"
+   ],
+   "method": "N0",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "පාර්ශ්වරුජා": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ස්රාවයුක්ත": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "දාහයුක්ත දරුණු වාතරක්ත": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ජ්වරයෙහි ආමය පැසවීම": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "දාහජ්වර": {
+   "concepts": [
+    "දාහ",
+    "ජ්වර"
+   ],
+   "method": "N4",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "සන්නිපාත උණ": {
+   "concepts": [
+    "ජ්වර"
+   ],
+   "method": "N1",
+   "qualifiers": [],
+   "doshas": [
+    "සන්නිපාත"
+   ]
+  },
+  "දාහ ජ්වර": {
+   "concepts": [
+    "දාහ",
+    "ජ්වර"
+   ],
+   "method": "N4",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "අනේකහේතුජබාධිර්‍ය්‍": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "පෘෂ්ඨ ශූල": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ශීර්ෂකම්ප": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "අන්ත්‍රවාත": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "හෘදශූල": {
+   "concepts": [
+    "හෘදය",
+    "ශූල"
+   ],
+   "method": "N4",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "අන්තරායාම": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "බාහිරායාම": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ජීර්ණජ්වර": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "අන්‍යෙද්‍යුෂ්ක ජ්වර": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "වාත පිත්ත ජ්වර": {
+   "concepts": [
+    "ජ්වර"
+   ],
+   "method": "N1",
+   "qualifiers": [],
+   "doshas": [
+    "වාත",
+    "පිත්ත"
+   ]
+  },
+  "මෝහ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "සෙම් පීනස": {
+   "concepts": [
+    "පීනස"
+   ],
+   "method": "N1",
+   "qualifiers": [],
+   "doshas": [
+    "සෙම්"
+   ]
+  },
+  "අග්නිමාද්‍": {
+   "concepts": [
+    "මන්දාග්නි"
+   ],
+   "method": "N0",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "වාතගුල්ම": {
+   "concepts": [
+    "ගුල්ම"
+   ],
+   "method": "N4",
+   "qualifiers": [],
+   "doshas": [
+    "වාත"
+   ]
+  },
+  "යකෘත්මුල": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "සන්තත ජ්වර": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "අෂ්ඨවිධ ශෝථ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "විෂමජ්වර": {
+   "concepts": [
+    "විෂමජ්වර"
+   ],
+   "method": "N0",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "උදාවර්‍ත": {
+   "concepts": [
+    "උදාවර්ත"
+   ],
+   "method": "N2",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "මක්කල්ල ශූල": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "අටවැදෑරුම් උණ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "වාතපිත්තජ්වර": {
+   "concepts": [
+    "ජ්වර"
+   ],
+   "method": "N4",
+   "qualifiers": [],
+   "doshas": [
+    "වාත",
+    "පිත්ත"
+   ]
+  },
+  "කඵාධික වූ කල ම": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "පංචමුල": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "උක්හකුරු": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "දරුණු ශ්වාස": {
+   "concepts": [
+    "ශ්වාස"
+   ],
+   "method": "N1",
+   "qualifiers": [
+    "දරුණු"
+   ],
+   "doshas": []
+  },
+  "අක්ෂි": {
+   "concepts": [
+    "අක්ෂි"
+   ],
+   "method": "N0",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "දරුණු ශීර්ෂ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [
+    "දරුණු"
+   ],
+   "doshas": []
+  },
+  "උණ පැසවීම": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ආන්ත්‍රික ජ්වරය පිළිබඳ මුල්": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ආමාතීසාර": {
+   "concepts": [
+    "ආම",
+    "අතීසාර"
+   ],
+   "method": "N4",
+   "qualifiers": [],
+   "doshas": [
+    "ආම"
+   ]
+  },
+  "ආම අතීසාර": {
+   "concepts": [
+    "ආම",
+    "අතීසාර"
+   ],
+   "method": "N4",
+   "qualifiers": [],
+   "doshas": [
+    "ආම"
+   ]
+  },
+  "ජ්වරයුක්ත රක්තාතීසාර": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "දරුණු රක්ත පිත්ත": {
+   "concepts": [
+    "පිත්ත"
+   ],
+   "method": "N1",
+   "qualifiers": [
+    "දරුණු"
+   ],
+   "doshas": [
+    "රක්ත"
+   ]
+  },
+  "කසනා": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "මොහ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "අණ්ඩවෘධි": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ප්‍රබල සර්වාංග": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [
+    "ප්‍රබල"
+   ],
+   "doshas": []
+  },
+  "මධුමේහ": {
+   "concepts": [
+    "මධුමේහ"
+   ],
+   "method": "N0",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "සර්වාංග ශෝථ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "උදර": {
+   "concepts": [
+    "උදර"
+   ],
+   "method": "N0",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "පාණ්ඩු": {
+   "concepts": [
+    "පාණ්ඩු"
+   ],
+   "method": "N0",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "විෂමේහ": {
+   "concepts": [
+    "විෂ",
+    "ප්‍රමේහ"
+   ],
+   "method": "N4",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "වශයෙන් වෙසෙසින්": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ගර්භස්රාව": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ප්‍රදර": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ගත ස්රාව": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "කොෂ්ඨගත වායු": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "විභේද": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "යකෘත්": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "වාතාධික වාතරක්ත": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ය": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "වාත ශූල": {
+   "concepts": [
+    "ශූල"
+   ],
+   "method": "N1",
+   "qualifiers": [],
+   "doshas": [
+    "වාත"
+   ]
+  },
+  "තූනී": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "අෂ්ඨිලිකා": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ළදරු අතීසාරයට අතිශ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "අග්නිමාන්ඩ්‍": {
+   "concepts": [
+    "මන්දාග්නි"
+   ],
+   "method": "N0",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "තරුණ ජ්වර": {
+   "concepts": [
+    "ජ්වර"
+   ],
+   "method": "N1",
+   "qualifiers": [
+    "තරුණ"
+   ],
+   "doshas": []
+  },
+  "සර්වාංග වේදනා": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "තරුණජ්වර": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "වාතශ්ලෙශ්මජ උණ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ආමවාත": {
+   "concepts": [
+    "ආමවාත"
+   ],
+   "method": "N0",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "හස්තපාද දාහ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "තමක": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "මද": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "උග්‍ර වූ ශීර්ෂ ශූල": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [
+    "උග්‍ර"
+   ],
+   "doshas": []
+  },
+  "දරුණු ආන": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [
+    "දරුණු"
+   ],
+   "doshas": []
+  },
+  "ඌරුස්තම්භ අන්ත්‍රවෘධි": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ගල": {
+   "concepts": [
+    "ගල"
+   ],
+   "method": "N0",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "සන්ධිග්‍රහ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "පටෝල": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "මණ්ඩලකුෂ්ඨ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ශ්විත්‍ර": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "විෂ": {
+   "concepts": [
+    "විෂ"
+   ],
+   "method": "N0",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ඌර්ධවගත": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "අධෝගත රක්ත පිත්ත": {
+   "concepts": [
+    "පිත්ත"
+   ],
+   "method": "N1",
+   "qualifiers": [],
+   "doshas": [
+    "අධෝගත",
+    "රක්ත"
+   ]
+  },
+  "විෂ කැවුනු": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ගර්භිණී වමන": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "සන්නිපාතජ්වරයේ තුන්වන": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "උග්‍ර වාතරක්ත": {
+   "concepts": [
+    "වාතරක්ත"
+   ],
+   "method": "N1",
+   "qualifiers": [
+    "උග්‍ර"
+   ],
+   "doshas": []
+  },
+  "කුෂ්ඨ මේම්භ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "අෂ්ටාදශ කුෂ්ඨ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "වාත රක්ත": {
+   "concepts": [
+    "වාතරක්ත"
+   ],
+   "method": "N0",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "උපදංශ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ශ්ලීපද": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "සුප්තිවාත": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "හිරි": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "පක්ෂවාත": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "මන්‍යාස්තම්භ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "කර්ණනාද": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "රුජා": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "අර්දිත වාත": {
+   "concepts": [
+    "අර්දිත"
+   ],
+   "method": "N4",
+   "qualifiers": [],
+   "doshas": [
+    "වාත"
+   ]
+  },
+  "දාහයන්හි අති": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "වාතරක්තජ උන්මාද": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "උණ රක්ත පිත්තජ්වර": {
+   "concepts": [
+    "ජ්වර",
+    "රක්තපිත්ත"
+   ],
+   "method": "N4",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "බලවත් අතීසාර": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ඉදිමීම": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "මලබඩ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "අර්ශස් රත්පිත්": {
+   "concepts": [
+    "අර්ශස්",
+    "රක්තපිත්ත"
+   ],
+   "method": "N4",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "රක්තජ කාස පොදු කාස": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": [
+    "රක්තජ"
+   ]
+  },
+  "රෝග": {
+   "concepts": [],
+   "method": "junk",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "පිත්ත": {
+   "concepts": [
+    "පිත්ත"
+   ],
+   "method": "N0",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "හතිකැක්කුම": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "උණ ගිනියම්": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "කට": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "තොල වියලුම": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "දිය පිපාස": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "අර්ධාවභේද": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ආමවාත ජනිත සියලු වේදනා": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ආමවාත වාත": {
+   "concepts": [
+    "ආමවාත"
+   ],
+   "method": "N4",
+   "qualifiers": [],
+   "doshas": [
+    "වාත"
+   ]
+  },
+  "රෝග වූ වාත": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "පක්ෂාඝාත විශේෂ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "අපතානක": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "නිරාම ජ්වර": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "සෙම් කෝප": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": [
+    "සෙම්"
+   ]
+  },
+  "මලබද්ධ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ශොඵාතීසාර": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "අල": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ජීර්ණ ජ්වර": {
+   "concepts": [
+    "ජ්වර"
+   ],
+   "method": "N1",
+   "qualifiers": [
+    "ජීර්ණ"
+   ],
+   "doshas": []
+  },
+  "සන්නිපාත ජ්වර ශීතජ්වර": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": [
+    "සන්නිපාත"
+   ]
+  },
+  "බහිරායාම": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "සූතිකා විකාර": {
+   "concepts": [
+    "සූතිකා"
+   ],
+   "method": "N1",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "විසූචිකා": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "වමන අතීසාර": {
+   "concepts": [
+    "වමන",
+    "අතීසාර"
+   ],
+   "method": "N4",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ස්නායුව්‍යුහගත බලවත්": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "මස්තිෂ්ක": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "කාස හෘද්ග්‍රහ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "පාර්වොර්ති": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "වාතකඵොල්වණ සන්නිපාතජ්වර": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "වැදූගෙයි උන්මාද": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "සූතිකා": {
+   "concepts": [
+    "සූතිකා"
+   ],
+   "method": "N0",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "සූතිකා උන්මාද": {
+   "concepts": [
+    "සූතිකා",
+    "උන්මාද"
+   ],
+   "method": "N4",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "හිස දාහ - රුදා": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "උණ වෙළුම": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "අත් පා කලවා හිරි වැටීම්": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "හිරිවාත": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "හිස": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "දහ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "රුදා උණ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "වෙළුම අත්": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "පා": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "කලවා කිරි වැටීම්": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "හිරි වාත": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "රත්පිතෙ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "රක්තකාස": {
+   "concepts": [
+    "කාස"
+   ],
+   "method": "N4",
+   "qualifiers": [],
+   "doshas": [
+    "රක්ත"
+   ]
+  },
+  "උපද්‍රවයන්ට ඉතා": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "රත්පිත": {
+   "concepts": [
+    "රක්තපිත්ත"
+   ],
+   "method": "N0",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "අණ්ඩ වෘද්ධි": {
+   "concepts": [
+    "අණ්ඩවෘද්ධි"
+   ],
+   "method": "N2",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ලේ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "අසාධ්‍ය අතීසාර": {
+   "concepts": [
+    "අතීසාර"
+   ],
+   "method": "N1",
+   "qualifiers": [
+    "අසාධ්‍ය"
+   ],
+   "doshas": []
+  },
+  "පක්ව": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "චර්ම": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ශ්ලෙමජ්වර": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "පෙනහළු": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ෂ්මකජ්වර සන්නිපාත": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "වාතාධික සන්නිපාත": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "චිරජ්වර": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "මලග්‍රහ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ඌර්ධවගත රක්ත පිත්ත": {
+   "concepts": [
+    "පිත්ත"
+   ],
+   "method": "N1",
+   "qualifiers": [],
+   "doshas": [
+    "ඌර්ධවගත",
+    "රක්ත"
+   ]
+  },
+  "අශ්මරී": {
+   "concepts": [
+    "අශ්මරී"
+   ],
+   "method": "N0",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "මූත්‍රකෘ": {
+   "concepts": [
+    "මූත්‍රකෘ"
+   ],
+   "method": "N0",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "මුත්‍රාඝාතාදි": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ඌර්ධවගත රත්පිත": {
+   "concepts": [
+    "රක්තපිත්ත"
+   ],
+   "method": "N1",
+   "qualifiers": [],
+   "doshas": [
+    "ඌර්ධවගත"
+   ]
+  },
+  "පුරාතණ වෘක්කප්‍රදාහ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [
+    "පුරාතණ"
+   ],
+   "doshas": []
+  },
+  "වාතාධික වාත රක්ත": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "උක්සකුරු වමන": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ශූලෝපද්‍රව": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "පිත්": {
+   "concepts": [
+    "පිත්ත"
+   ],
+   "method": "N0",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ශුක්‍රාශ්මරි": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "මේහජසන්ධිවාත": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "රක්තජ සන්ධිවාත": {
+   "concepts": [
+    "සන්ධිවාත"
+   ],
+   "method": "N1",
+   "qualifiers": [],
+   "doshas": [
+    "රක්තජ"
+   ]
+  },
+  "ආමවාතරුජා": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "සන්ධි පීඩා": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "කටි": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "පෘෂ්ට": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ගුද": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ස්ථාන රුජා": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ජංඝාරුජා": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ප්‍රතූනී": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "කඵ": {
+   "concepts": [
+    "කඵ"
+   ],
+   "method": "N0",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "දූෂිත පීනස": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "රෝගාවස්ථාවන": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "සන්ධිවාතජ ශෝථ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "සන්ධි මජ්ජාගත වාත": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "අරමණ වණ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "පරංගි": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "සූලකට්ටු": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "කොරවාදන්": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "උදර වණ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "සෙම": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "අම්ලපිත්ත": {
+   "concepts": [
+    "අම්ලපිත්ත"
+   ],
+   "method": "N0",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "මලමූත්‍ර රෝධ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "අග්නිමාන්දඃ ජනිත රෝග සමූහ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "වාතක්ෂ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "පිත්තශෝෂ": {
+   "concepts": [
+    "ශෝෂ"
+   ],
+   "method": "N4",
+   "qualifiers": [],
+   "doshas": [
+    "පිත්ත"
+   ]
+  },
+  "රෝගවලදී": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ක්ෂතක්ෂීණ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "මේදස්": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "මන්දාග්නි": {
+   "concepts": [
+    "මන්දාග්නි"
+   ],
+   "method": "N0",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "කුක්ෂීශූල": {
+   "concepts": [
+    "කුක්ෂිශූල"
+   ],
+   "method": "N2",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "රාජයෂ්මාව": {
+   "concepts": [
+    "රාජයක්ෂ්ම"
+   ],
+   "method": "N0",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "යක්ෂ්ම": {
+   "concepts": [
+    "රාජයක්ෂ්ම"
+   ],
+   "method": "N0",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "කණ්ඨ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "කඵා‍ෙද්භූත ඡර්දි": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "මූත්‍ර අඩස්සි": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "හෘදය": {
+   "concepts": [
+    "හෘදය"
+   ],
+   "method": "N0",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "වාසෙම්ජනිත ග්‍රහණි": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ග්‍රහණි ජනිත අන්ත්‍රශූල අන්ත්‍ර වාත": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "වාතාර්ශ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "හෘද්‍": {
+   "concepts": [
+    "හෘදය"
+   ],
+   "method": "N2",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "පස්වැදෑරුම් උපදංශ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "පුරාතණ ව්රණ": {
+   "concepts": [
+    "ව්‍රණ"
+   ],
+   "method": "N1+N2",
+   "qualifiers": [
+    "පුරාතණ"
+   ],
+   "doshas": []
+  },
+  "පීනස්": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "පාචක": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ශෝෂ": {
+   "concepts": [
+    "ශෝෂ"
+   ],
+   "method": "N0",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ආන": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "කාඩි වතුර සමග": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ආම වාත": {
+   "concepts": [
+    "ආමවාත"
+   ],
+   "method": "N2",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "කපිත්ථාෂ්ටක චූර්ණයේ ගුණවල": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "භගන්දර": {
+   "concepts": [
+    "භගන්දර"
+   ],
+   "method": "N0",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "නානාවිධ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ජරා": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "උදර රෝගයට ශ්‍රේෂ්ඨ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ග්‍රහණි දෝෂ": {
+   "concepts": [
+    "ග්‍රහණි"
+   ],
+   "method": "N1",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "උග්‍ර": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ශ්වෙතකුෂ්ඨ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "උදුම්බරකුෂ්ඨ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "කෝඨ": {
+   "concepts": [
+    "කෝඨ"
+   ],
+   "method": "N0",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "චර්මදල": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "සිඩ්ම": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "පාමා": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "විප්ලුතා": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "විචර්චිකා": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "විස්තෘත දද්‍රැ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "මණ්ඩල": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "කිටිභ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ආමවාත ජනිත ශෝථ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "වෘද්ධි": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ශූල නසන ගුණ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ජඨර": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "හෘද්": {
+   "concepts": [
+    "හෘදය"
+   ],
+   "method": "N0",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "දධි": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "සුරා": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ආසව": {
+   "concepts": [],
+   "method": "junk",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "වායු": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "පිටවන": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "යෝනි දෝෂ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "රජො දෝෂ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ශ්‍යාව": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "වර්‍ණව ඇති වන ප්‍රදර": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "සෙම්": {
+   "concepts": [
+    "කඵ"
+   ],
+   "method": "N0",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "වාත ගුල්ම": {
+   "concepts": [
+    "ගුල්ම"
+   ],
+   "method": "N1",
+   "qualifiers": [],
+   "doshas": [
+    "වාත"
+   ]
+  },
+  "ආමදෝෂ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "උදර ක්‍රිමි": {
+   "concepts": [
+    "උදර",
+    "කෘමි"
+   ],
+   "method": "N4",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "බඩ රුජා": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "සප්තවිධ කුෂ්ඨ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "රක්තප්‍රදර දාහ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "උදර ව්‍යාධීන්": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "මූල": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "තර්පණ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "වෘෂ්‍": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "රාජයෂ්මා": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "තමකශ්වාස": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "උරඃක්ෂත": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "අරුවි": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "අංක": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "අම්ල පිත්ත": {
+   "concepts": [
+    "අම්ලපිත්ත"
+   ],
+   "method": "N2",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "පරංගී": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "අලු පරංගි": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ඔඩුවණ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ගඩු": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "උගුරේ වණ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "කබර": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "මූලවායු": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ලිඟුවන": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ක්‍රිමිපාතන": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "පණු": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "පටිපණු": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "වස්ති": {
+   "concepts": [],
+   "method": "junk",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ප්ලීහවෘද්ධි": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ග්‍රන්ථි": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "දරුණු උණ අතීසාර": {
+   "concepts": [
+    "ජ්වර",
+    "අතීසාර"
+   ],
+   "method": "N4",
+   "qualifiers": [
+    "දරුණු"
+   ],
+   "doshas": []
+  },
+  "ජ්වරතීසාර": {
+   "concepts": [
+    "ජ්වරාතීසාර"
+   ],
+   "method": "N3",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "උග්‍ර විවිධ ග්‍රහණි": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [
+    "උග්‍ර"
+   ],
+   "doshas": []
+  },
+  "ශ්ලේෂ්මග්‍රහණි": {
+   "concepts": [
+    "ග්‍රහණි"
+   ],
+   "method": "N4",
+   "qualifiers": [],
+   "doshas": [
+    "කඵ"
+   ]
+  },
+  "ඌර්ධව වාත": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "වාතව්‍යාධිකයනට ඉතා": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "අතිරක්තචාප": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "මුර්ජා": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "හස්ත පාදයන්හි දාහ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "සුප්ත ජිහ්වා": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "පාර්ශව ශූල": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ඌර්ධව ගත රත්ත පිත්ත": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "වාත රෝගාදි": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": [
+    "වාත"
+   ]
+  },
+  "ආන්ත්‍රික උණ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "විෂම ජීව": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ධාතුගත උණ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ජීව": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "වශයෙන් ඇති වන මෝහ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ශ්වාස කාස": {
+   "concepts": [
+    "ශ්වාස",
+    "කාස"
+   ],
+   "method": "N4",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "කඵ ගුල්ම": {
+   "concepts": [
+    "ගුල්ම"
+   ],
+   "method": "N1",
+   "qualifiers": [],
+   "doshas": [
+    "කඵ"
+   ]
+  },
+  "අෂ්ඨිලා": {
+   "concepts": [
+    "අෂ්ඨිලා"
+   ],
+   "method": "N0",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "යෝනි ශූල මූත්‍ර කෘ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ආනාහ": {
+   "concepts": [
+    "ආනාහ"
+   ],
+   "method": "N0",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "හික්කා යකෘත්": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "සර්වප්‍රකාර කුෂ්ඨ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "වලිපලිත": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "පාණුඩු": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "මේහ": {
+   "concepts": [
+    "ප්‍රමේහ"
+   ],
+   "method": "N0",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "මූත්‍රාතීසාර": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "උග්‍ර කාමලා": {
+   "concepts": [
+    "කාමලා"
+   ],
+   "method": "N1",
+   "qualifiers": [
+    "උග්‍ර"
+   ],
+   "doshas": []
+  },
+  "අම්ලපිත්ත පරිණාමශූල": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "විෂ්ටම්භ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "වාතජ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "පිතතජ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "කඵජ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "අෂ්ටවිධ ජ්වරයනටද": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "විෂමජ්වරයනටද": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ප්ලිහ": {
+   "concepts": [
+    "ප්ලීහ"
+   ],
+   "method": "N2",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "යුකෘත්": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "අමදෝෂ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ශ්වෙත": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "රක්ත": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "නීල": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "පීත": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "දුෂ්කර ප්‍රදර": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "කුක්ෂිශූල": {
+   "concepts": [
+    "කුක්ෂිශූල"
+   ],
+   "method": "N0",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "කටීශූල": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "දේහශූල": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "යෝනිශූල": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ස්රාවයන්ගෙන් යුක්ත ප්‍රදර": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "තව": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "හලීමක": {
+   "concepts": [
+    "හලීමක"
+   ],
+   "method": "N0",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "පාචකාග්නි": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "මූත්‍රාඝත": {
+   "concepts": [
+    "මූත්‍රාඝාත"
+   ],
+   "method": "N3",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "උග්‍ර මූත්‍ර කෘ": {
+   "concepts": [
+    "මූත්‍රකෘ"
+   ],
+   "method": "N1",
+   "qualifiers": [
+    "උග්‍ර"
+   ],
+   "doshas": []
+  },
+  "විෂ්මජ්වර": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "අෂ්ටවිධ ජ්වර": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "වාරිදෝෂජ ජ්වර": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "සතතාදි ක්ෂයජ ජ්වර": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ධාතුගත ජ්වර": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "කාම - ශොක භූත ජ්වර": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "අභිඝාත": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "අභිචාර": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "අභින්‍යාස": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ශීත": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "විෂම": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ප්‍රලේපක": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "කාමඋපද්‍රව": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "තිමිර": {
+   "concepts": [
+    "තිමිර"
+   ],
+   "method": "N0",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ක්ලාන්ත": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "මූත්‍රබද්ධතා": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "සාන්නිපාතික": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ද්වන්දවජ විෂමජ්වර": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "කම්ප තෘෂ්ණාදෝෂ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ප්‍රස්වේද": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "යකෘ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "මූර්ජා": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "යෂ්මා": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "වර්ග ග්‍රහණි රෝගයනටද": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "චිරොත්ථිත අතීසාර": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "නෙත්‍රරෝග": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "පුරාතණ ජ්වර": {
+   "concepts": [
+    "ජ්වර"
+   ],
+   "method": "N1",
+   "qualifiers": [
+    "පුරාතණ"
+   ],
+   "doshas": []
+  },
+  "අග්නිමාන්ඩ්‍ය": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "උදාවර්ත": {
+   "concepts": [
+    "උදාවර්ත"
+   ],
+   "method": "N0",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ගරවිෂ කුෂ්ඨ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "වර්ධිත මාත්‍රාව": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ප්‍රවාහිකා": {
+   "concepts": [
+    "ප්‍රවාහිකා"
+   ],
+   "method": "N0",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "පුරාණ අතීසාර": {
+   "concepts": [
+    "අතීසාර"
+   ],
+   "method": "N1",
+   "qualifiers": [
+    "පුරාණ"
+   ],
+   "doshas": []
+  },
+  "යකෘත් ප්ලීහ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ග්‍රහණි යුක්ත ක්ෂය": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ප්‍රදාහ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "කාමලාව": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ප්ලීහරෝගාදි": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "අබින් පච්‍යමාන": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "අඹරා ක්‍රිමි": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ඇට ප්‍රතිනිධි": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ත්‍රිදෝෂ ජනිත": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": [
+    "ත්‍රිදෝෂ"
+   ]
+  },
+  "කෝල වලිප්පු": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "වාත වේදනා": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": [
+    "වාත"
+   ]
+  },
+  "වෙනත් සූතීකා": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "බිළිඳුන්ගේ සන්නි කෝල වලිප්පු": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "හනු පූට්ටු": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "කළුඅක්කාරම්": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "කැක්කුම": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "පණු වමන": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "බඩරුජා": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "සෙම් කිපීම්": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": [
+    "සෙම්"
+   ]
+  },
+  "පිපාස": {
+   "concepts": [
+    "තෘෂ්ණා"
+   ],
+   "method": "N0",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "නෙත් රතුවීම": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "උමතු": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "දෙඩවීම්": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "තද උණ": {
+   "concepts": [
+    "ජ්වර"
+   ],
+   "method": "N1",
+   "qualifiers": [
+    "තද"
+   ],
+   "doshas": []
+  },
+  "හනුවැටීම": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "අක්කාරම්": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "හති කැක්කුන්": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "බඩ උත්තිල": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "වාතරුජා": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ඈනුම්": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "බැරැන්ඩි": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "නොබසින උණ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ඉලප්පුව": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ඇවිලිල්ල": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "කෝලෙ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "වමන ඔක්කාර": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ගොළු වන සන්නි": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "වෙනත් සන්නි රෝගයන්ටද": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "කර්ණ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "හිසරද": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "සර්ප විෂ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "උගුරේ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "යනාදී": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "කෙණ්ඩා පෙරලීම": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "බිහිරි වීම්": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ශීත සන්නි": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "විලිරුදා": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "වැදෑමස නොවැටීම": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "පිට ගැස්ම": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "කළු අක්කාරම්": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "සූතිකා කෝල": {
+   "concepts": [
+    "සූතිකා",
+    "කෝල"
+   ],
+   "method": "N4",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ගොලුවීම": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "බිහිරි වීම": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "සූතිකා බඩ රුජා": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "මාන්දම්": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ගන්න": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "දහ අට සන්නි": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "බඩයාම": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ශීතල": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ලවුන": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "කිරි පණුගා": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "බඩ දැඟලීම": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "මාන්දම්විකාර": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "බඩින්": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "වාත කඵාධික ජ්වර": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": [
+    "වාත"
+   ]
+  },
+  "ආක්ෂේපක ජීවර": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "පණුරෝගාගත ජ්වර": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ශීතල සන්නි": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "විරේක": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "කිපීම": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "වෙලුම": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "උස්මුරුත්තාව": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "මාන්දම": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "බඩ රුජාව": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "විෂ වර්ග": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ගරවිෂ ඇමිනියා": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "සූතිකා රෝග": {
+   "concepts": [
+    "සූතිකා"
+   ],
+   "method": "N1",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "උදර ශූල": {
+   "concepts": [
+    "උදර",
+    "ශූල"
+   ],
+   "method": "N4",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ගුලි": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "දරුණු මලබද්ධ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [
+    "දරුණු"
+   ],
+   "doshas": []
+  },
+  "පුරාතණ අජීර්ණ": {
+   "concepts": [
+    "අජීර්ණ"
+   ],
+   "method": "N1",
+   "qualifiers": [
+    "පුරාතණ"
+   ],
+   "doshas": []
+  },
+  "සන්ධිවාත": {
+   "concepts": [
+    "සන්ධිවාත"
+   ],
+   "method": "N0",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "කෝෂ්ඨ තත්ව": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "නාභිශූල": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ගුල්මරුජා": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "අණ්ඩවාත": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "අෂ්ඨිලා වාත": {
+   "concepts": [
+    "අෂ්ඨිලා"
+   ],
+   "method": "N4",
+   "qualifiers": [],
+   "doshas": [
+    "වාත"
+   ]
+  },
+  "වාතජ අන්ත්‍රශූල": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": [
+    "වාතජ"
+   ]
+  },
+  "දුෂ්ට ව්‍රණ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "නාඩිගත වාත": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "උග්‍ර ගණ්ඩමාල": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [
+    "උග්‍ර"
+   ],
+   "doshas": []
+  },
+  "අපචී": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "අර්බුද": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ව්‍රණ": {
+   "concepts": [
+    "ව්‍රණ"
+   ],
+   "method": "N0",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ඒකජ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ද්වන්දජ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "චිරකාලජ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ස්රාව": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "පිපුරූ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ප්‍රමේහ අග්නි මාද්‍": {
+   "concepts": [
+    "ප්‍රමේහ",
+    "මන්දාග්නි"
+   ],
+   "method": "N4",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "මූත්‍රාඝාත": {
+   "concepts": [
+    "මූත්‍රාඝාත"
+   ],
+   "method": "N0",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "වෘක්ක": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ප්‍රම්හ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "විෂදෝෂ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ප්‍රබල වාත": {
+   "concepts": [
+    "වාත"
+   ],
+   "method": "N1",
+   "qualifiers": [
+    "ප්‍රබල"
+   ],
+   "doshas": []
+  },
+  "සන්ධි": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "අස්ථි": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "මජ්ජාදි ගම්භීර ධාතු ගත කුෂ්ඨ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "නාඩිව්‍රණ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ගණ්ඩ මාලා": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ඌ ජත්‍රැගත සියලු විකාර": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "රාජයක්ෂ්ම": {
+   "concepts": [
+    "රාජයක්ෂ්ම"
+   ],
+   "method": "N0",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "අරුචි ශ්වාස": {
+   "concepts": [
+    "අරුචි",
+    "ශ්වාස"
+   ],
+   "method": "N4",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "පාණ්ඩු රෝග ගලවිද්‍රධි": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ක්ෂත සන්ධාන ගුණ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ශෘඩ්රසි": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ඛංජ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ගාත්‍ර කණ්ඩු": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "වාතරක්ක": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "පුනර්නවා": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ජංඝා": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "පෘෂ්": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "අස්ථි වාත": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "දරුණු නූතන": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [
+    "දරුණු"
+   ],
+   "doshas": []
+  },
+  "පුරාතණ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "දුෂ්ටව්‍රණ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "සන්ධිගත වාත": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "මජ්ජා": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ආජානුස්ථුටික වාතරක්ත": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "දරුණු වාතරක්ත": {
+   "concepts": [
+    "වාතරක්ත"
+   ],
+   "method": "N1",
+   "qualifiers": [
+    "දරුණු"
+   ],
+   "doshas": []
+  },
+  "කුෂ්ඨ රෝග": {
+   "concepts": [
+    "කුෂ්ඨ"
+   ],
+   "method": "N1",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ශිරෝ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "නාඩි ව්‍රණ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "අස්ථි වේදනා": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "රක්තහීනතා": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "කටී වාත": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ඒකාංග ශෝෂ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ක්ෂත": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "වාතජනිත පාද හිරි": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ගෘධ්රැසි": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ක්‍රොෂ්ටුක ශීර්ෂ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ශරීරයෙහි ප්‍රකුපිත වාත": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "කටීග්‍රහ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "මූත්‍ර කෘ": {
+   "concepts": [
+    "මූත්‍රකෘ"
+   ],
+   "method": "N0",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "භග්න": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "තිමිර දෝෂ": {
+   "concepts": [
+    "තිමිර"
+   ],
+   "method": "N1",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ගුදශ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "අන්ත්‍ර වෘද්ධි": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "හෘද්භූල": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "පාර්ශ්ව ශූල": {
+   "concepts": [
+    "පාර්ශ්ව ශූල"
+   ],
+   "method": "N0",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "කුක්ෂි ශූල": {
+   "concepts": [
+    "කුක්ෂිශූල"
+   ],
+   "method": "N2",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "වස්ති ගුද රුජා": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "දුෂ්ටනාඩිව්‍රණ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ගලගණ්ඩ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ත්‍රිදෝෂ ජ උදර": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": [
+    "ත්‍රිදෝෂ"
+   ]
+  },
+  "කෘශතා": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "විවර්ණතා": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "මූත්‍ර දෝෂ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "සන්නිපාතජ සෝම": {
+   "concepts": [
+    "සෝම"
+   ],
+   "method": "N1",
+   "qualifiers": [],
+   "doshas": [
+    "සන්නිපාතජ"
+   ]
+  },
+  "බහු විධ මුත්‍රාතීසාර": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "මුත්‍රාඝාත": {
+   "concepts": [
+    "මූත්‍රාඝාත"
+   ],
+   "method": "N2",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "කුම්භ කාමලා": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ආධිව්‍යාධි": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "මනෝව්‍යථා": {
+   "concepts": [
+    "මනෝව්‍යථා"
+   ],
+   "method": "N0",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "කායිකව්‍යථා": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ග්‍රහ දෝෂ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "වීරංග": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ප්‍රමේහජ": {
+   "concepts": [
+    "ප්‍රමේහ"
+   ],
+   "method": "N4",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "වාතජ සන්ධිවාත": {
+   "concepts": [
+    "සන්ධිවාත"
+   ],
+   "method": "N1",
+   "qualifiers": [],
+   "doshas": [
+    "වාතජ"
+   ]
+  },
+  "ධාතුක්ෂ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ආමවාත විකාර": {
+   "concepts": [
+    "ආමවාත"
+   ],
+   "method": "N1",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "සංග්‍රහ ග්‍රහණි": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "දරුණු උණ": {
+   "concepts": [
+    "ජ්වර"
+   ],
+   "method": "N1",
+   "qualifiers": [
+    "දරුණු"
+   ],
+   "doshas": []
+  },
+  "කෘමි": {
+   "concepts": [
+    "කෘමි"
+   ],
+   "method": "N0",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "අසාධ්‍ය අර්ශස්": {
+   "concepts": [
+    "අර්ශස්"
+   ],
+   "method": "N1",
+   "qualifiers": [
+    "අසාධ්‍ය"
+   ],
+   "doshas": []
+  },
+  "මුත්‍රා ඝාත": {
+   "concepts": [
+    "මූත්‍රාඝාත"
+   ],
+   "method": "N2",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "පලිත": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "කණ්ඨදාහ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "හෘද්දාහ": {
+   "concepts": [
+    "හෘදය",
+    "දාහ"
+   ],
+   "method": "N4",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ශිරඃ ශූල": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "වස්ති ශූල": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ගුද ප්‍රදේශයෙහි පීඩා": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "මූත්‍රකෘච්ඡුර": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ශීතපිත්ත": {
+   "concepts": [
+    "ශීතපිත්ත"
+   ],
+   "method": "N0",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "උදර්ද": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ස්වරභේද": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ශ්වේත ප්‍රදර": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "කිරි": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "මූත්‍රදෝෂ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "මුත්‍රා කෘඝ්ර": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "සිකතාමේහ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "විසි වැදෑරුම් ප්‍රමේහ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "රක්ත ප්‍රාම්භ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": [
+    "රක්ත"
+   ]
+  },
+  "පිළු බව": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "වාත ග්‍රහණි": {
+   "concepts": [
+    "ග්‍රහණි"
+   ],
+   "method": "N1",
+   "qualifiers": [],
+   "doshas": [
+    "වාත"
+   ]
+  },
+  "ප්‍රබල ශ්වාස": {
+   "concepts": [
+    "ශ්වාස"
+   ],
+   "method": "N1",
+   "qualifiers": [
+    "ප්‍රබල"
+   ],
+   "doshas": []
+  },
+  "ඵුස්ඵුස දුර්වලතා": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "විංශතිවිධ ප්‍රමේහ": {
+   "concepts": [
+    "විංශතිවිධ ප්‍රමේහ"
+   ],
+   "method": "N0",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "දද": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "විකාර": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "අග්නිමාන්ඩ්‍ය රෝගාවස්ථාවන": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ආමාජීර්ණ": {
+   "concepts": [
+    "ආම",
+    "අජීර්ණ"
+   ],
+   "method": "N4",
+   "qualifiers": [],
+   "doshas": [
+    "ආම"
+   ]
+  },
+  "දරුණු සන්නිපාත": {
+   "concepts": [
+    "සන්නි"
+   ],
+   "method": "N1",
+   "qualifiers": [
+    "දරුණු"
+   ],
+   "doshas": []
+  },
+  "ජ්වරාතිසාර": {
+   "concepts": [
+    "ජ්වරාතීසාර"
+   ],
+   "method": "N2",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "කාසාදි සංයුක්ත අතීසාර": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "වාත පිත්ත කඵ": {
+   "concepts": [
+    "කඵ"
+   ],
+   "method": "N1",
+   "qualifiers": [],
+   "doshas": [
+    "වාත",
+    "පිත්ත"
+   ]
+  },
+  "දෝෂත්‍රයෙන්": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "උපන් ජ්වර": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "පාචන": {
+   "concepts": [],
+   "method": "junk",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "මේදෝනාශක": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "මල ශෝධක": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "යාකෘත් රෝගාවස්ථාවන": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "උදර රෝග": {
+   "concepts": [
+    "උදර"
+   ],
+   "method": "N1",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "බහු මූත්‍ර රෝග": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "තීව්රජ්වර": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "පුයා": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ශ්වශනකජ්වර": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ප්‍රතිශ්‍යායජ්වර": {
+   "concepts": [
+    "ප්‍රතිශ්‍යාය",
+    "ජ්වර"
+   ],
+   "method": "N4",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ශ්වාසග්‍රහ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "රක්තාතීසාරයන්හි පක්ව": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "වටිකා": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "අති දරුණු සන්නිපාත ජ්වර": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ශ්ලේෂ්ම උල්බණ සන්නිපාත": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": [
+    "ශ්ලේෂ්ම"
+   ]
+  },
+  "ශ්ලේෂ්ම පිත්ත සමුද්භව කාස": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": [
+    "ශ්ලේෂ්ම",
+    "පිත්ත"
+   ]
+  },
+  "කළුජ වාතජ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "කෘමි විනාශය උදෙසා": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "කෘමිරෝගයෙහි කෘමිනාශන": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "පාරිගර්භික": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "දන්තභේදෝත්ථජ ජ්වර": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "වාතශොණිතජ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "උදරගත ක්‍රිමිනාශන": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ක්‍රිම් විනාශ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ක්‍රිමිනාශ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "වළකාලන": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "බීජ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "එකාදශවිධ ක්ෂය පඤ්චවිධ කාස": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "එකාදශවිධ කුෂ්ඨ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "විංශති ප්‍රමේහ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "හික්කාව": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "අග්නි බල": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ආයුෂ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ශුක්‍රදෝෂ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "වන්ධ්‍යතාව": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "උග්‍ර ජ්වරාතීසාර": {
+   "concepts": [
+    "ජ්වරාතීසාර"
+   ],
+   "method": "N1",
+   "qualifiers": [
+    "උග්‍ර"
+   ],
+   "doshas": []
+  },
+  "ආමජ ශූල": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "කළු": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "නාඩිගත": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "මර්මගත": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "විද්‍රධි": {
+   "concepts": [
+    "විද්‍රධි"
+   ],
+   "method": "N0",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ශුක්‍ර ක්ෂ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ජල": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "අණ්ඩවායු": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "හස්තකම්ප": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ගාත්‍රකම්ප": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "උදෙසා": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "වාතපිත්ත": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "වාතශ්ලේෂ්ම": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "පිත්තශ්ලේෂ්ම": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "පඤ්චවිධ කාස": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "රකත නිෂ්ඨිවන": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "සමග": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ශ්ලේෂ්ම යුක්ත": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": [
+    "ශ්ලේෂ්ම"
+   ]
+  },
+  "ශිරෝ ග්‍රහ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ගර්භණී": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "රාජයක්ෂ්මි": {
+   "concepts": [
+    "රාජයක්ෂ්ම"
+   ],
+   "method": "N3",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "පුරාණ ජ්වර": {
+   "concepts": [
+    "ජ්වර"
+   ],
+   "method": "N1",
+   "qualifiers": [
+    "පුරාණ"
+   ],
+   "doshas": []
+  },
+  "ජලෝදර රෝග": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ආමවාතජ්වර": {
+   "concepts": [
+    "ආමවාත",
+    "ජ්වර"
+   ],
+   "method": "N4",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "කොෂ්ඨබද්ධ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "තරුණ ජ්වරයටද": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [
+    "තරුණ"
+   ],
+   "doshas": []
+  },
+  "විෂම ජ්වරයටද": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "භූතෝත්ථජ්වර": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ජලීහ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "සුදාරුණ ශෝථ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "පිත්තජ්වරයටද": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "සන්නිපාත ජ්වරයටද": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": [
+    "සන්නිපාත"
+   ]
+  },
+  "භෝජන රුචි": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "මාංශ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ධාතුගත වූ කඵවාත ප්‍රබල": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "වේදනා": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ධ්වජභංග": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "බුලත්": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "අෂිඨිලා": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ආම ශූල": {
+   "concepts": [
+    "ආමශූල"
+   ],
+   "method": "N2",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "කටී ශූල": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "හෘත් ශූල": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "පරිණම ශූල": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "පුරාණ ග්‍රහණි": {
+   "concepts": [
+    "ග්‍රහණි"
+   ],
+   "method": "N1",
+   "qualifiers": [
+    "පුරාණ"
+   ],
+   "doshas": []
+  },
+  "රෝගෝපද්‍රව": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "චිරකාලීන ග්‍රහණි": {
+   "concepts": [
+    "ග්‍රහණි"
+   ],
+   "method": "N1",
+   "qualifiers": [
+    "චිරකාලීන"
+   ],
+   "doshas": []
+  },
+  "අග්නිමාද්‍ය": {
+   "concepts": [
+    "මන්දාග්නි"
+   ],
+   "method": "N0",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ආමජ": {
+   "concepts": [
+    "ආම"
+   ],
+   "method": "N4",
+   "qualifiers": [],
+   "doshas": [
+    "ආම"
+   ]
+  },
+  "අවස්ථා": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ගුදහ්රශ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ආනාහ රෝගාවස්තාවන": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "අසෘක්දර රෝග": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "බහුරූපීයෂ්මා": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "අවස්ථාවන": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "මහා": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ගරවීෂ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "වාතපිත්තකඵ ජනිත මහා": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "රෝගයනට ද ජ්වර": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "දරුණු මූත්‍රකෘර": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [
+    "දරුණු"
+   ],
+   "doshas": []
+  },
+  "චිරකාලීන ප්‍රමේහ": {
+   "concepts": [
+    "ප්‍රමේහ"
+   ],
+   "method": "N1",
+   "qualifiers": [
+    "චිරකාලීන"
+   ],
+   "doshas": []
+  },
+  "ආමවාතජනිත ජ්වර": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "උදරාම": {
+   "concepts": [
+    "උදර",
+    "ආම"
+   ],
+   "method": "N4",
+   "qualifiers": [],
+   "doshas": [
+    "ආම"
+   ]
+  },
+  "වාතශ්ලේෂ්මයෙන් උපන් ක්ෂ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ක්ෂය ජනිත": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "වාතකඵ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "දරුණු වාතව්‍යාධි": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [
+    "දරුණු"
+   ],
+   "doshas": []
+  },
+  "වාතරෝග": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "වාත රෝග": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": [
+    "වාත"
+   ]
+  },
+  "යකෘත් උදර": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ප්ලීහෝදර": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ගුඩ": {
+   "concepts": [],
+   "method": "junk",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "කාසාදි": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "යුක්ත විටද": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "වලීපලිත": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "කාම උද්දීපන": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "වඳබව": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "පිත්තජ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "මුච්ඡාව": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "වාතජ රෝග අවස්ථා උදෙසා": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": [
+    "වාතජ"
+   ]
+  },
+  "වාතජ හෘද්රෝග අවස්ථා": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": [
+    "වාතජ"
+   ]
+  },
+  "වාතාරි": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "කටීවාත": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ක්‍රෝෂ්ටු ශීර්ෂවාත": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ඌරුස්තම්භ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "හනුස්තම්භ": {
+   "concepts": [
+    "හනුස්තම්භ"
+   ],
+   "method": "N0",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ක්‍රෝෂ්ටක ශීර්ෂ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "අවබාහු": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "පරිණාමශූල": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "උග්‍ර රක්ත": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [
+    "උග්‍ර"
+   ],
+   "doshas": []
+  },
+  "උග්‍ර පිත්තාතීසාර": {
+   "concepts": [
+    "අතීසාර"
+   ],
+   "method": "N4",
+   "qualifiers": [
+    "උග්‍ර"
+   ],
+   "doshas": [
+    "පිත්ත"
+   ]
+  },
+  "සියලු": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "කාමජ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "භූතජ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "අභිශාපාදිජ ජ්වර": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "බාලක ග්‍රහරෝග ගණ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ශ්වසනකජ්වර": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "උරඃස්තො": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "මුල්": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "පූයාජනක ජ්වර": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "බහු මූත්‍ර": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "මූත්‍ර කෘර": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "උග්‍ර මුත්‍රාඝාත": {
+   "concepts": [
+    "මූත්‍රාඝාත"
+   ],
+   "method": "N1+N2",
+   "qualifiers": [
+    "උග්‍ර"
+   ],
+   "doshas": []
+  },
+  "ඉක්ෂුමේහ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "හස්ති මේහ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ලාලා මේහ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "වාතික": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "පෛත්තික": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ශෛලෂ්මික සෝම": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "වස්තිගත": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "වේදනානාශක": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "විවිධෝත්ථාන": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "විවිධාශ්‍රයවේදනා": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ශ්ලේෂ්මාදර": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "පංච විධ කාස": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ශ්ලේමෝල්බණ ශ්වාස": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "පුරාතණ අතීසාර": {
+   "concepts": [
+    "අතීසාර"
+   ],
+   "method": "N1",
+   "qualifiers": [
+    "පුරාතණ"
+   ],
+   "doshas": []
+  },
+  "ජලභීතිකා": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "උදර රුජා": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "නේත්‍ර": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "මේදෝ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "තෘට්": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ගරදෝෂ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "වාත - කඵජ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": [
+    "වාත"
+   ]
+  },
+  "ග්‍රහණිරුජා": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "අෂ්ට විශිෂ්": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "මැලේරියා උණ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "වාතජ්වර": {
+   "concepts": [
+    "ජ්වර"
+   ],
+   "method": "N4",
+   "qualifiers": [],
+   "doshas": [
+    "වාත"
+   ]
+  },
+  "ශ්ලේෂ්මජ විකාර": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": [
+    "ශ්ලේෂ්මජ"
+   ]
+  },
+  "සන්නිපාත විකාර": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": [
+    "සන්නිපාත"
+   ]
+  },
+  "පඤ්චවිධ පාණ්ඩු": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ස්ථල්‍ය": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ශුක්‍රමේහ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "සෝමරෝගනාශක": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "වස්තිශූල": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "පුරාතණ ජීජ්වර": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [
+    "පුරාතණ"
+   ],
+   "doshas": []
+  },
+  "ධාතුගත විෂමජ්වර": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "පිත්ත ශ්ලේෂ්ම": {
+   "concepts": [
+    "කඵ"
+   ],
+   "method": "N1",
+   "qualifiers": [],
+   "doshas": [
+    "පිත්ත"
+   ]
+  },
+  "වාත පිත්ත ජීවර": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": [
+    "වාත",
+    "පිත්ත"
+   ]
+  },
+  "පරිණාම ශූල": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "අවස්ථා උදෙසා": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "සන්නිපාතජ ජ්වර": {
+   "concepts": [
+    "ජ්වර"
+   ],
+   "method": "N1",
+   "qualifiers": [],
+   "doshas": [
+    "සන්නිපාතජ"
+   ]
+  },
+  "ශිත පූර්වක": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "දාහ පූර්වක ජ්වර": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "දැඩි": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "කඵ කාස": {
+   "concepts": [
+    "කාස"
+   ],
+   "method": "N1",
+   "qualifiers": [],
+   "doshas": [
+    "කඵ"
+   ]
+  },
+  "ඒකදෝෂජ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ද්විදෝෂජ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "රෝගවස්ථාවන": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "හෘදය දුර්වලතා": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "අතිඝර්ම": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ගර්භිණී අ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "කඵජ හෘද්‍": {
+   "concepts": [
+    "හෘදය"
+   ],
+   "method": "N1+N2",
+   "qualifiers": [],
+   "doshas": [
+    "කඵජ"
+   ]
+  },
+  "ඌර්ධවගත ශ්ලේෂ්ම": {
+   "concepts": [
+    "කඵ"
+   ],
+   "method": "N1",
+   "qualifiers": [],
+   "doshas": [
+    "ඌර්ධවගත"
+   ]
+  },
+  "ස්වාස": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "අර්ශස් වල": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "අතිසාර": {
+   "concepts": [
+    "අතීසාර"
+   ],
+   "method": "N2",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ග්‍රහණී": {
+   "concepts": [
+    "ග්‍රහණි"
+   ],
+   "method": "N0",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "කෘශවීම": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "රත් පිත": {
+   "concepts": [
+    "රක්තපිත්ත"
+   ],
+   "method": "N2",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "පැරණි උණ": {
+   "concepts": [
+    "ජ්වර"
+   ],
+   "method": "N1",
+   "qualifiers": [
+    "පැරණි"
+   ],
+   "doshas": []
+  },
+  "පෙණහලු තුවාල": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ස්වරක්ෂ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "උරෝ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "රක්ත ප්‍රදර ශ්වේත ප්‍රදර": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": [
+    "රක්ත"
+   ]
+  },
+  "ස්වප්නමේහ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "රක්තපිත්ත හස්ත": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "පාද දාහ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "හෘදය ශූල": {
+   "concepts": [
+    "හෘදය",
+    "ශූල"
+   ],
+   "method": "N4",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "රත්පිත උණ": {
+   "concepts": [
+    "රක්තපිත්ත",
+    "ජ්වර"
+   ],
+   "method": "N4",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ක්ෂත ක්ෂ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "වා පිත් කාස": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "දරුණු ඇදුම": {
+   "concepts": [
+    "ශ්වාස"
+   ],
+   "method": "N1",
+   "qualifiers": [
+    "දරුණු"
+   ],
+   "doshas": []
+  },
+  "උරඃ ශූල": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "අරුචී": {
+   "concepts": [
+    "අරුචි"
+   ],
+   "method": "N2",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "දෞර්බල්‍": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ශ්ලේෂ්ම කාස": {
+   "concepts": [
+    "කාස"
+   ],
+   "method": "N1",
+   "qualifiers": [],
+   "doshas": [
+    "ශ්ලේෂ්ම"
+   ]
+  },
+  "පිස්තා": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "චිරෞජි හින්දි": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "සාරසංග්‍රහ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ග්‍රන්ථ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ජමනාරං": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "බාලයන්ගේ රෝග": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ග්‍රහදෝෂ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "උග්‍ර අතිසාර": {
+   "concepts": [
+    "අතීසාර"
+   ],
+   "method": "N1+N2",
+   "qualifiers": [
+    "උග්‍ර"
+   ],
+   "doshas": []
+  },
+  "දරුණු විසූවිකාව": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [
+    "දරුණු"
+   ],
+   "doshas": []
+  },
+  "ක්ෂිණ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "උරාක්ෂිත": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "රෝගවල": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ශූල අෂ්ටාදර": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "උග්‍රක්ෂ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "විංශතිවිධ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "අට වැදෑරුම් ගුල්ම": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ශුක්‍ර මේහ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ඖපසර්ගික මේහ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ශ්වේතප්‍රදර": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ගුල්ම විකාර": {
+   "concepts": [
+    "ගුල්ම"
+   ],
+   "method": "N1",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "වාතශෝණිත": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "අන්ත්‍ර වෘද්ධියන": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "අක්ෂි රෝගාදි": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "වාත පිත්තජ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": [
+    "වාත"
+   ]
+  },
+  "කෘශබව": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "කාසාධ්‍ය": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ගෝථ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "කිලාස": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "වා පිත්": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ප්‍රමේහපිඩකා": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ඖපදංශික": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "පරමද": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "පානාජීර්ණ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "භයංකර": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "විභ්‍රම": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ප්‍රධාන": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "අෂ්ටාදර": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "මල මූත්‍ර බැඳීම": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ආමවාත ජ්වර": {
+   "concepts": [
+    "ආමවාත",
+    "ජ්වර"
+   ],
+   "method": "N4",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "කෘශ බව": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "අසෘද්දර": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ශෝථ ආදි": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "සුදුසු තැන සන්ධානය පිණිස": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "කථාම": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "අඩ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "උග්‍ර කඵජ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [
+    "උග්‍ර"
+   ],
+   "doshas": []
+  },
+  "වලිපලිත ඛාලිත්‍": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "විෂමජ්වර ජීර්ණ ජ්වර": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "චිරතා": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "නිම්බ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "චිත්‍රක": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ගුඩුචි": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "සුදර්ශන": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "වාසා": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "සප්ත පර්ණී": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "අසාධ්‍ය ග්‍රහණි": {
+   "concepts": [
+    "ග්‍රහණි"
+   ],
+   "method": "N1",
+   "qualifiers": [
+    "අසාධ්‍ය"
+   ],
+   "doshas": []
+  },
+  "මහාකුෂ්ඨ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "කල්ගි": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ග්‍රහණි අතීසාර": {
+   "concepts": [
+    "ග්‍රහණි",
+    "අතීසාර"
+   ],
+   "method": "N4",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "අග්නි මාද්‍ය": {
+   "concepts": [
+    "මන්දාග්නි"
+   ],
+   "method": "N2",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "අර්ශස": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "වාතව්‍යාධි": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ශර්කරා": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ධාතු ක්ෂ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "උග්‍ර ප්‍රමේහ": {
+   "concepts": [
+    "ප්‍රමේහ"
+   ],
+   "method": "N1",
+   "qualifiers": [
+    "උග්‍ර"
+   ],
+   "doshas": []
+  },
+  "ශීර්ෂ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ප්ලීහ වෘද්ධි": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "යකෘවෘද්ධි": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "විෂම ජ්වර": {
+   "concepts": [
+    "විෂමජ්වර"
+   ],
+   "method": "N2",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ඵුස්ථුස": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "උග්‍ර ගෝථ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [
+    "උග්‍ර"
+   ],
+   "doshas": []
+  },
+  "රක්තාදි ධාතු ගත වායු": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "මල - මූත්‍ර බද්ධ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ආමවාත රෝග": {
+   "concepts": [
+    "ආමවාත"
+   ],
+   "method": "N1",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "අසාධ්‍ය වාත": {
+   "concepts": [
+    "වාත"
+   ],
+   "method": "N1",
+   "qualifiers": [
+    "අසාධ්‍ය"
+   ],
+   "doshas": []
+  },
+  "දරුණු විසූචිකා": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [
+    "දරුණු"
+   ],
+   "doshas": []
+  },
+  "විවිධ ග්‍රහණි": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "දරුණු වූ සන්නිපාත උණෙ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [
+    "දරුණු"
+   ],
+   "doshas": []
+  },
+  "විසුචිකාවෙහි ඉතා": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "අග්නි": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ස්මෘති": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "කුෂ්ඨ ශෝථ": {
+   "concepts": [
+    "කුෂ්ඨ",
+    "ශෝථ"
+   ],
+   "method": "N4",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ක්ෂය කාමලා": {
+   "concepts": [
+    "ක්ෂය",
+    "කාමලා"
+   ],
+   "method": "N4",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "වර්ණ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "දරුණු විද්‍රධි": {
+   "concepts": [
+    "විද්‍රධි"
+   ],
+   "method": "N1",
+   "qualifiers": [
+    "දරුණු"
+   ],
+   "doshas": []
+  },
+  "ප්‍රත්‍යෂ්ඨිලා": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ගණ්ඩමාලා": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ඇතිවන": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "වණ රෝගීන්": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "බාල": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "තරුණ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "මහලු හැම": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "භාෂණ දෝෂ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "රජස් ශුක්‍ර දෝෂ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "පාණ්ඩු රෝග": {
+   "concepts": [
+    "පාණ්ඩු"
+   ],
+   "method": "N1",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "මාන්දම් ග්‍රහණි": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "උස්මුරුත": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ඇස රත": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "කබ කඳුළු": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "උල්වාරම්": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "මාන්දම් රෝග": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "අවස්ථාවන්": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ඇසෙහි ඇතිවන දැවිල්ල": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "කබ කඳුලු ගැලීම": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "මාන්දමින් හටගන්නා අක්ෂි": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "බඩවැල පහත්වීම": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "අන්ත්‍ර දුර්වලතාවන්": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "නස්‍ය ප්‍රයෝග": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "දෝත": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ක්‍රිමිරෝගයට පීම": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "උදර ප්‍රදෙශයෙහි අභ්‍යග": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "කන් පැසවීම": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "කන් කැසීම": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "කන් බිබිලි": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "කණට දැමිම": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ගෑම": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "මලමූත්‍රවායු බද්ධ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "කඵ වාතජ උන්මාද": {
+   "concepts": [
+    "උන්මාද"
+   ],
+   "method": "N1",
+   "qualifiers": [],
+   "doshas": [
+    "කඵ",
+    "වාතජ"
+   ]
+  },
+  "ශිර්ෂ රුජා": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "යෝනි": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "සාදා": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "අභ්‍යග සඳහා ශ්වාස": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ක්ෂය රෝගීන්": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "භේද": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ශිතාද": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "දන්තහර්ෂ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "අභ්‍යග": {
+   "concepts": [],
+   "method": "junk",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "අෂ්ටාංග": {
+   "concepts": [],
+   "method": "junk",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "සර්වාංගයෙහි දාහ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "අකාල ඵලිත": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ශීර්ෂ ශූල": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "මාංස": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "රක්තජ ශ්ලීපද": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": [
+    "රක්තජ"
+   ]
+  },
+  "අණ්ඩවෘද්ධි": {
+   "concepts": [
+    "අණ්ඩවෘද්ධි"
+   ],
+   "method": "N0",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "බාධිර්‍ය්‍": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "සෙම්භෝග": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "විශ්වාචි": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "හස්තපාද අවසඟවීම": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "බාහුශෝෂ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "පාදාවඝාතන": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ස්තන": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "කර්ණපාලි": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ලිංග නාඩි වෘද්ධිය පිණිස": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "කැඩුම් - බිඳුම්": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "තැළුම්": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "උළුක්කු": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ඇඟ ඇතුලේ තැල්ම": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ඇම්මැට්ටි": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ඔඩු තුවාල": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "කුදු බව": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "පිළුබව": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "බුඩක": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "හකු": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "පිට හිස ගෙල": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "මේවායේ තදබව": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "සෙම් ප්‍රධාන": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": [
+    "සෙම්"
+   ]
+  },
+  "පුරාණ ආමවාත": {
+   "concepts": [
+    "ආමවාත"
+   ],
+   "method": "N1",
+   "qualifiers": [
+    "පුරාණ"
+   ],
+   "doshas": []
+  },
+  "නස්‍": {
+   "concepts": [],
+   "method": "junk",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ශීර්ෂාත්‍යංග": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "නින්ද නොයාම": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "බඩේ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "වලිප්පුව": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "සෙම්ගෙඩි": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ගණ්ඩමාල": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "බීම": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "හන්දි ඉදිමුම": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "නහර කැක්කුම": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "වාතරක්ත රෝගාවස්ථා": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ලෙඩ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "සන්ධිගත අස්ථිගත": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "පාන": {
+   "concepts": [],
+   "method": "junk",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "අඤ්ජන": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "අත්‍යංග": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "හිසේ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ඇඟේ ගෑම": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ග්‍රහණි මාන්දම්": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ඇස් කොරල": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ඇතිවීම": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ක්‍රිම්": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "අක්ෂි කාච": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "පටල": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "නේත්‍ර රෝගීන්": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "තද හිසරද": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [
+    "තද"
+   ],
+   "doshas": []
+  },
+  "ක්‍රිමිශූල": {
+   "concepts": [
+    "කෘමි",
+    "ශූල"
+   ],
+   "method": "N4",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "මුඛ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "පුරාතණ වෘක්ක": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [
+    "පුරාතණ"
+   ],
+   "doshas": []
+  },
+  "ගණ්ඩුෂ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "අතිස්ථුලනාශක": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "රෝගවලට අභ්‍ය": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "උර්ධවජත්‍රැරෝග වල": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "වාත විකාර": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": [
+    "වාත"
+   ]
+  },
+  "ශුක්‍ර දෝෂ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "රේතො දෝෂ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ගර්භිනීන්ට සූතිකාවන්": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ගෝ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "අකාල පලිත": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "නස්‍යය පිණිස": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "නස්‍ය පිණිස": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "විසි ප්‍රමේහ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "මුත්‍රාදෝෂ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ශ්‍රෝණිත": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "කටීවායු": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "කපාල වාත": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "සර්වාංග වාත": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "බරවා": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "නෂ්ටකාම": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ප්‍රමේහ පිළිකා": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "හිසරුදා": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "කණ්ඩමාල": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ස්ත්‍රී රෝග": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "සෙම් බැඳීම": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": [
+    "සෙම්"
+   ]
+  },
+  "තද ඉදිමුම": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [
+    "තද"
+   ],
+   "doshas": []
+  },
+  "කෑ තැන": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "දසට සන්නි": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "සර්පවිෂ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "අත්‍යංග කිරීම": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "කච්ඡු": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "නීල කාච": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "කඳුළු යාම": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "අධිමන්ථ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "අඳුරු පටල": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "කපාල": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "හොටු ගලන පීනස": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "අක්ෂි රෝග": {
+   "concepts": [
+    "අක්ෂි"
+   ],
+   "method": "N1",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ඇසරුජා": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "බාලක පක්ෂාඝාත": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "පාර්ශවශූලයි": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ගෘධ්‍රසි": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "වෙපථු": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ශුක්‍රක්ෂ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "වඳ බව": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "පීනස් රෝග": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ශ්ලේෂ්මජ ශිරෝ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": [
+    "ශ්ලේෂ්මජ"
+   ]
+  },
+  "බධිරතාදි": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "සර්වවිධ පීනස්": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "බඩවැලෙන්": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "මහ ගඩු": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "කොර": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "සන්නි ගෙඩි": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "රක්තජ ශෝථ": {
+   "concepts": [
+    "ශෝථ"
+   ],
+   "method": "N1",
+   "qualifiers": [],
+   "doshas": [
+    "රක්තජ"
+   ]
+  },
+  "ලේකෝප": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ඇස් දැවිල්ල": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ගෝනුසු": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "බූපණු": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "මීවිෂ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "පිස්සු බලු": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ශිර්ෂාත්‍යංග": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "කාච": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ඇඳිරි": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "උල්වාරන්": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "නෙත්‍ර": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "පක්ෂාඝාත රෝගයේ මුල්": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "III": {
+   "concepts": [],
+   "method": "junk",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ගැල්වීම": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "පපුවේ ගැම": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "කක්කල් කැස්ස": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "කලායඛඤ්ජ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ග්‍රීවා ස්තම්භ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "පිටේ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "දෑලවර වාත": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "සම": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ශිරා": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "සන්ධි ස්නායුගත වායු": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "මහොදර": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ආඪ්‍යවාන": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "සුප්තවාත": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "තූණි": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ප්‍රතූණි": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ගඳකෘමි": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "තුන්දොස් සන්නි": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ගොත බව": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ඉලප්පු කඵ කෝප කාස": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "දහ අ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "දුෂ්ටවාත": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "සෙම්වාත": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "සන්නිරෝග ආදි": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "පක්ෂාඝාත රෝගීන්ගේ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "හිස ගැල්වීම": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ඉකිලි කැසීම්": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "වන වීම්": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "තුවාල වීම්": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "මල්පොල": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "රත වල": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ඇස්": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "නස්‍ය පාන": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "භෝජන": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "කොර වූවන්": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "මුත්‍රාකෘජ්ර": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "දෑලවර වේදනා": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "හෘදය රුජා": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "බහිරායාම්": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "කලායඛඤ්ඡ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ශුප්තවාත": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ආක්ෂේප": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "වාත කඵ": {
+   "concepts": [
+    "කඵ"
+   ],
+   "method": "N1",
+   "qualifiers": [],
+   "doshas": [
+    "වාත"
+   ]
+  },
+  "යෝනි ශූල": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "වාත බහුල": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": [
+    "වාත"
+   ]
+  },
+  "මස්": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "මේදෝ ධාතු": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "මජ්ජ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ශුක්‍ර": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ඇසුරු කළ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "උර්ධවජත්‍රැගත": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "අධඃකාය ගත": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "මධ්‍ය කායගත": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "වාත වෘද්ධි": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": [
+    "වාත"
+   ]
+  },
+  "ඛඤ්ජවාත": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "පංගු": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "වෙවිලීම": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ත්‍රික ශූල": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "සන්නි දහ අ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "වෙවුලුම් සන්නි": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ඇඟපත රුදා": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "කරමල් ගෙඩි": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "දෑලේ දෙකන් ගෙඩි": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "අසූවක් වාත": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "වැදූ ගෙයි සන්නි": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "විෂඝොර": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "හොරි": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "බාධීර්ය": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "හනු සංග්‍රහ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "හස්ත කම්ප": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "පාද කම්ප": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ශිරඃ කම්පන": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ග්‍රීවාකම්පන": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "පාංගුල්‍": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "අක්ෂිපූරණ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "කොර වාත": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "වැදූගෙයි සන්නිවල": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ත්‍රිදෝෂජ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "විශ්වාචී අවබාහුක කලාය ඛඤ්ජ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ඌර්ධවජත්‍රැගත": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ශ්ලේෂ්මජ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "පිත්තජ ඇස්": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": [
+    "පිත්තජ"
+   ]
+  },
+  "හිස් හොරිවල": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "හිසේ ගෑම": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "දෝෂ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "අන්ත්‍රවෘද්ධි": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ග්‍රහණිදෝෂ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "තද සෙම් සන්නි": {
+   "concepts": [
+    "සන්නි"
+   ],
+   "method": "N1",
+   "qualifiers": [
+    "තද"
+   ],
+   "doshas": [
+    "සෙම්"
+   ]
+  },
+  "පපුවේ ඇම්ම": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "හන්දි වේදනා": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "සන්ධි වාත සඳහා": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ප්‍රමාද": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "හිසරුජා": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "රත්පිත් විකාර": {
+   "concepts": [
+    "රක්තපිත්ත"
+   ],
+   "method": "N1",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ගොළු": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "බිහිරි බව": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "කැඩු": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "බිඳුන්": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ඇට": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "පෙරලීම": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "විකෘතීන්": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "හෘශූල": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "වාතරක්තයෙහි අභ්‍යග": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ගෘධිරසී": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ශිර්ෂවාත": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "සර්වාංගය පිපිරීම": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "දණ්ඩාපතානක": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ශුන්‍යතා": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "කම්පවාත": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "අර්ගාංගවත": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "බධිරතා": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ශිර්ෂකම්ප": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "න්‍යාස": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "අභෘංග": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "උග්‍ර සර්ප විෂ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [
+    "උග්‍ර"
+   ],
+   "doshas": []
+  },
+  "සථාවර විෂ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ලුතා විෂ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ආදී විෂ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ඇඟ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ගෝමර": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ගජචර්ම": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "කෑම": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "පොලොන් විෂ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "දෙබර විෂ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "කැසීම": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "මූෂික විෂ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ආමවාතයෙහි අභ්‍යග පිණිස": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ශ්වාස රෝග": {
+   "concepts": [
+    "ශ්වාස"
+   ],
+   "method": "N1",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "පානය පිණිස": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "මණ්ඩල කුෂ්ඨ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "රජස්": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "තාලු ශෝෂ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ශිරොග්‍රහ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "කඵජ ශෝථ": {
+   "concepts": [
+    "ශෝථ"
+   ],
+   "method": "N1",
+   "qualifiers": [],
+   "doshas": [
+    "කඵජ"
+   ]
+  },
+  "මල දූෂිත": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "බින්දු": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ක් නස්‍ය": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "තියුණු අපස්මාර රෝගයටද": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "පිණිස": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "උගුරේ හටගත්": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "විසප්පු": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "කුද්දෙටි": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "කර්ණමූල": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "කර්ණපාක": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "මී": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "සියළු විෂ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "වාත රෝගයන්හි නස්‍": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": [
+    "වාත"
+   ]
+  },
+  "වාත රෝගයන්ගේ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": [
+    "වාත"
+   ]
+  },
+  "ආම අවස්ථාවෙ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "හෘදය රෝගයන්හි පාන අභ්‍යග": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "පුරාතණ ආමවාත": {
+   "concepts": [
+    "ආමවාත"
+   ],
+   "method": "N1",
+   "qualifiers": [
+    "පුරාතණ"
+   ],
+   "doshas": []
+  },
+  "ජිහ්වසතම්භ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ක්ෂීණ - නෂ්ට ශුක්‍ර": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "සද්‍යොව්‍රණ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "පිඩකා": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ව්‍යංග": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "කච්ඡුර": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "දද්‍රැ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "පාමා රෝග යන්හි අභෘංග": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ශ්විත්‍ර රෝග": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "උදරවාත": {
+   "concepts": [
+    "උදර"
+   ],
+   "method": "N4",
+   "qualifiers": [],
+   "doshas": [
+    "වාත"
+   ]
+  },
+  "වාතරෝග වල": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ඒකාංගශෝෂ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "සර්වාංග ශෝෂ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ක්ෂීණ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "දරුණු ක්ෂය": {
+   "concepts": [
+    "ක්ෂය"
+   ],
+   "method": "N1",
+   "qualifiers": [
+    "දරුණු"
+   ],
+   "doshas": []
+  },
+  "මන්‍යාසතම්භ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "දුර්වලතා": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ජිහ්වා": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "මින්මිනත්ව": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "අධික දාහ": {
+   "concepts": [
+    "දාහ"
+   ],
+   "method": "N1",
+   "qualifiers": [
+    "අධික"
+   ],
+   "doshas": []
+  },
+  "යනාදියට ඉතාම": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "මධ්‍යශරීර": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "හස්තපාද": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ඇතිවන සියලු": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ආර්තව ක්ෂ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ත්‍රිදෝෂජ ප්‍රදර": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": [
+    "ත්‍රිදෝෂජ"
+   ]
+  },
+  "මේවා": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "": {
+   "concepts": [],
+   "method": "junk",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "භූත - ග්‍රහ උන්මාද": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ගරවිෂ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "සවරභේද": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "බලක්ෂීණතාව": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "අලක්ෂ්මී": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "දන්තොභේද": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "මූත්‍රකෘච්ඡර": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "පරිස්රව": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ගුදශූල": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "වඞක්ෂණ ශූල": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ග්‍රහණි රෝග": {
+   "concepts": [
+    "ග්‍රහණි"
+   ],
+   "method": "N1",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "කර්ණ ශූල": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "මූකතා": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "මින්මින": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ගද්ගදතා": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "පගු": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ඛඤ්ජ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "කුබ්ජ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "දුඃසාධ්‍": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ක්ෂය රෝග": {
+   "concepts": [
+    "ක්ෂය"
+   ],
+   "method": "N1",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ආකාර කාස": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ස්වර භේද": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "වණ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ගෝමූත්‍ර": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ගන්ඩමාලා": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ඌර්ධජත්‍රැගත සියලු විකාර": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ගල විද්‍රධි": {
+   "concepts": [
+    "ගලවිද්‍රධි"
+   ],
+   "method": "N2",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "යොනිශූල": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "යොනි": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "අකාලයේ පහවන": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "මානසික": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "පාප": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "අලක්ෂ්මි": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "අසාධ්‍ය පාණ්ඩු": {
+   "concepts": [
+    "පාණ්ඩු"
+   ],
+   "method": "N1",
+   "qualifiers": [
+    "අසාධ්‍ය"
+   ],
+   "doshas": []
+  },
+  "ක්ෂුද්‍ර": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "වෘද්ධ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "බාල අ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ස්ත්‍රීන්": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "හීනමාංස ඇති අ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "වලී පලිත": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ඛාලිත්‍": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "කළු පිත්ත": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "පංචවිධ කාස": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "අපතන්ත්‍රක": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "භූතොන්මාද": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "උද්වාර": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "අක්ෂිපාත": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "බාභ්‍යායාම": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "වාතකණ්ටක": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "පංගුතා": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ඌර්ධජත්‍රැගත": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "අර්ගොවිකාර": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "චාතුර්ථක ජ්වර": {
+   "concepts": [
+    "චාතුර්ථක",
+    "ජ්වර"
+   ],
+   "method": "N4",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "හනුග්‍රහ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "සතම්භ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ආඪ්‍යවාත": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ඒකාංග": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "සර්වාංග": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ශිරඃකම්ප": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ජිහ්වාසතම්භ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ජඩබව": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ක්ෂණේන්ද්‍රි": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "රක්ත පිටවීම": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": [
+    "රක්ත"
+   ]
+  },
+  "අක්ෂීස්පන්දන": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "වාත පිත්ත": {
+   "concepts": [
+    "පිත්ත"
+   ],
+   "method": "N1",
+   "qualifiers": [],
+   "doshas": [
+    "වාත"
+   ]
+  },
+  "ඇතිවූ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ව්‍රණ ශෝථ": {
+   "concepts": [
+    "ව්‍රණ",
+    "ශෝථ"
+   ],
+   "method": "N4",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "සන්ධි ශෝථ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "වාතරක්තශෝථ": {
+   "concepts": [
+    "වාතරක්ත",
+    "ශෝථ"
+   ],
+   "method": "N4",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "විස්ඵෝ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "දූෂිත ව්‍රණ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "උදරාන": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ආමවාතජ සන්ධිශෝථ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "බරවා රෝග": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ආම වාතජ සන්ධි ශෝථ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "සන්ධිශෝථ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "උදාවර්තයෙහි ගුදද්වාර": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "කැසුම්": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "උග්‍ර ආමවාත ශෝථ": {
+   "concepts": [
+    "ආමවාත",
+    "ශෝථ"
+   ],
+   "method": "N4",
+   "qualifiers": [
+    "උග්‍ර"
+   ],
+   "doshas": []
+  },
+  "ව්‍රණශෝථ": {
+   "concepts": [
+    "ව්‍රණ",
+    "ශෝථ"
+   ],
+   "method": "N4",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ගුදව්‍රණ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ලිංගව්‍රණ": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "දද්‍රැ රෝග": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "රත": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "සුද": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "බිබිලි": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "පොල": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ඇහේ රත": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "අභිෂ්‍යන්ද": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "පැසවුම්": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ව්‍රණශූක්ල ආදි": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ඇස": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  },
+  "ඇසට වැක්": {
+   "concepts": [],
+   "method": "unmatched",
+   "qualifiers": [],
+   "doshas": []
+  }
+ },
+ "icd": {
+  "තෘෂ්ණා": null,
+  "කඵ": null,
+  "අතීසාර": null,
+  "සෝම": null,
+  "කෝඨ": {
+   "concept": "koṭha",
+   "code": "SN4L",
+   "title": "Wheal disorder (TM2)"
+  },
+  "දාහ": null,
+  "ගල": null,
+  "භගන්දර": null,
+  "විද්‍රධි": {
+   "concept": "vidradhi",
+   "code": "SP90",
+   "title": "Abscess disorder (TM2)"
+  },
+  "ආම": null,
+  "කාස": {
+   "concept": "kāsa",
+   "code": "SL41",
+   "title": "Cough disorder (TM2)"
+  },
+  "ජ්වර": {
+   "concept": "jvara",
+   "code": "SP51",
+   "title": "Fever disorder (TM2)"
+  },
+  "විසර්ප": null,
+  "ශූල": null,
+  "අවබාහුක": null,
+  "සූතිකා සන්නි": null,
+  "වාතරක්ත": null,
+  "උදර": null,
+  "අණ්ඩවෘද්ධි": {
+   "concept": "aṇḍavṛddhi",
+   "code": "SN0Y",
+   "title": "Other specified male Reproductive System disorders (TM2)"
+  },
+  "ආමශූල": {
+   "concept": "āmaśūla",
+   "code": "SM3D",
+   "title": "Duodenal ulcer disorder (TM2)"
+  },
+  "වාත": null,
+  "හනුස්තම්භ": null,
+  "ජ්වරාතීසාර": {
+   "concept": "jvarātīsāra",
+   "code": "SM76",
+   "title": "Severe vomiting and diarrhoea disorder (TM2)"
+  },
+  "ආමවාත": null,
+  "සන්නි": null,
+  "උදාවර්ත": {
+   "concept": "udāvarta",
+   "code": "SM35",
+   "title": "Volvulus disorder (TM2)"
+  },
+  "ග්‍රහණි": null,
+  "විෂමජ්වර": {
+   "concept": "viṣamajvara",
+   "code": "SP57",
+   "title": "Intermittent fever disorder (TM2)"
+  },
+  "ශෝථ": {
+   "concept": "śotha",
+   "code": "SP91",
+   "title": "Generalised oedema disorder (TM2)"
+  },
+  "මන්දාග්නි": null,
+  "විෂ": null,
+  "විංශතිවිධ ප්‍රමේහ": null,
+  "අර්දිත": null,
+  "පීනස": null,
+  "අශ්මරී": {
+   "concept": "aśmarī",
+   "code": "SM8C",
+   "title": "Urinary stone disorder (TM2)"
+  },
+  "තිමිර": null,
+  "පාණ්ඩු": null,
+  "අපස්මාර": null,
+  "ශ්වාස": {
+   "concept": "śvāsa",
+   "code": "SL42",
+   "title": "Dyspnoea disorder (TM2)"
+  },
+  "පක්ෂාඝාත": null,
+  "කුෂ්ඨ": {
+   "concept": "kuṣṭha",
+   "code": "SN49",
+   "title": "Integumentary disorder (TM2)"
+  },
+  "කෝල": null,
+  "මනෝව්‍යථා": {
+   "concept": "manovyathā",
+   "code": "SK51",
+   "title": "Cervicobrachial pain disorder (TM2)"
+  },
+  "අරුචි": null,
+  "කඵජ්වර": {
+   "concept": "kaphajvara",
+   "code": "SP52",
+   "title": "Fever disorder with excessive salivation (TM2)"
+  },
+  "ගුල්ම": {
+   "concept": "gulma",
+   "code": "SM3K",
+   "title": "Abdominal lumps disorder (TM2)"
+  },
+  "ශෝෂ": null,
+  "අක්ෂි": null,
+  "අජීර්ණ": null,
+  "ප්ලීහ": null,
+  "චාතුර්ථක": {
+   "concept": "cāturthaka",
+   "code": "SP57",
+   "title": "Intermittent fever disorder (TM2)"
+  },
+  "හික්කා": null,
+  "වමන": null,
+  "ප්‍රතිශ්‍යාය": {
+   "concept": "pratiśyāya",
+   "code": "SK95",
+   "title": "Rhinitis disorder (TM2)"
+  },
+  "කාමලා": null,
+  "සන්ධිවාත": null,
+  "පාර්ශ්ව ශූල": {
+   "concept": "pārśvaśūla",
+   "code": "SM70",
+   "title": "Flank pain disorder (TM2)"
+  },
+  "ගෘඩ්රසි": null,
+  "රක්තපිත්ත": null,
+  "පාර්ශ්වශූල": {
+   "concept": "pārśvaśūla",
+   "code": "SM70",
+   "title": "Flank pain disorder (TM2)"
+  },
+  "රාජයක්ෂ්ම": {
+   "concept": "rājayakṣma",
+   "code": "SP5B",
+   "title": "Consumptive disorder (TM2)"
+  },
+  "කුක්ෂිශූල": {
+   "concept": "kukṣiśūla",
+   "code": "SM83",
+   "title": "Renal colic disorder (TM2)"
+  },
+  "මූත්‍රකෘ": null,
+  "පිත්ත": null,
+  "ශීතපිත්ත": {
+   "concept": "śītapitta",
+   "code": "SN4K",
+   "title": "Urticaria disorder (TM2)"
+  },
+  "ප්‍රවාහිකා": {
+   "concept": "pravāhikā",
+   "code": "SM38",
+   "title": "Dysentery disorder (TM2)"
+  },
+  "මූත්‍රාඝාත": {
+   "concept": "mūtrāghāta",
+   "code": "SM82",
+   "title": "Insufficiency of the urinary bladder disorder (TM2)"
+  },
+  "ප්‍රමේහ": {
+   "concept": "prameha",
+   "code": "SM8D",
+   "title": "Polyuria disorder (TM2)"
+  },
+  "අම්ලපිත්ත": null,
+  "භ්‍රම": null,
+  "ව්‍රණ": {
+   "concept": "vraṇa",
+   "code": "SN4W",
+   "title": "Ulcer disorder (TM2)"
+  },
+  "මධුමේහ": {
+   "concept": "madhumeha",
+   "code": "SP60",
+   "title": "Diabetes mellitus disorder (TM2)"
+  },
+  "කණ්ඩු": null,
+  "උන්මාද": null,
+  "කෘමි": null,
+  "ගලවිද්‍රධි": {
+   "concept": "galavidradhi",
+   "code": "SP90",
+   "title": "Abscess disorder (TM2)"
+  },
+  "සූතිකා": null,
+  "අර්ශස්": {
+   "concept": "arśas",
+   "code": "SM53",
+   "title": "Haemorrhoids disorder (TM2)"
+  },
+  "ක්ෂය": null,
+  "අෂ්ඨිලා": null,
+  "හලීමක": null,
+  "සන්නිපාත ජ්වර": null,
+  "ආනාහ": {
+   "concept": "ānāha",
+   "code": "SP4Y",
+   "title": "Other specified bone, joint and muscle disorders (TM2)"
+  },
+  "හෘදය": null
+ }
+}

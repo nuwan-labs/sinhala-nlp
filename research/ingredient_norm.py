@@ -73,17 +73,19 @@ def akshara_dist(a, b, cap=2):
 CONFUSABLE = [set(x) for x in ("කඛ", "ගඝ", "චඡ", "ජඣ", "ටඨ", "ඩඪ", "තථ", "දධ", "පඵ", "බභ", "ශස", "නං")]
 
 
-def _consonant(ak):
-    return next((ch for ch in ak if "\u0d85" <= ch <= "\u0dc6"), "")
+def _consonants(ak):
+    return [ch for ch in ak if "\u0d85" <= ch <= "\u0dc6"]
 
 
 def _compatible(a, b):
-    """Two aksharas may be OCR/orthographic variants: same consonant (vowel sign
-    or anusvara differs) or a confusable consonant pair."""
-    ca, cb = _consonant(a), _consonant(b)
-    if ca == cb:
-        return True
-    return any(ca in g and cb in g for g in CONFUSABLE)
+    """Two aksharas may be orthographic/OCR variants only if their WHOLE consonant
+    skeletons match position by position (equal or confusable pair); vowel signs,
+    virama, ZWJ and anusvara may differ.  Comparing only the first consonant let
+    conjuncts like න්ත්‍ර ~ ණ්ඩ pass (antra-vṛddhi != aṇḍa-vṛddhi)."""
+    ca, cb = _consonants(okey(a)), _consonants(okey(b))
+    if len(ca) != len(cb):
+        return False
+    return all(x == y or any(x in g and y in g for g in CONFUSABLE) for x, y in zip(ca, cb))
 
 
 class Canon:

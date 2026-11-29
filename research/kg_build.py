@@ -144,16 +144,29 @@ def main():
                           "powo_lsid": p and (p.get("modern_accepted_lsid") or p.get("powo_lsid"))}
         return nid
 
-    def indication_node(surface):
+    from .indication_norm import IndCanon
+    from .ingredient_norm import okey as _okey
+    icanon = IndCanon()
+
+    def indication_nodes(surface):
+        """-> (list of node ids, mapping record).  Canonical concepts for N0-N4;
+        unmatched terms cluster by orthographic key; junk -> []."""
         key = norm_term(surface)
-        nid = "ind:" + key
-        variants[nid][surface] += 1
-        if nid not in nodes:
-            hit = icd.get(key)
-            nodes[nid] = {"id": nid, "type": "Indication", "norm": key, "closed_core": key in closed,
-                          "sanskrit": ety_label(key)["sanskrit"],
-                          "icd11_tm2": {"concept": hit[0], "code": hit[1], "title": hit[2]} if hit else None}
-        return nid
+        m = icanon.map(key)
+        if m["method"] == "junk":
+            return [], m
+        targets = m["concepts"] or [None]
+        ids = []
+        for c in targets:
+            nid = "ind:" + (c if c else "~" + _okey(key))
+            variants[nid][surface] += 1
+            if nid not in nodes:
+                name = c or key
+                nodes[nid] = {"id": nid, "type": "Indication", "norm": name, "canonical": bool(c),
+                              "closed_core": name in closed, "sanskrit": ety_label(name)["sanskrit"],
+                              "icd11_tm2": icanon.icd_for(c) if c else None}
+            ids.append(nid)
+        return ids, m
 
     # pass 1: entities per formula (gold where annotated, cross-fitted model elsewhere)
     per_formula, method_count = {}, Counter()
@@ -197,7 +210,18 @@ def main():
                 extra = {"part": cm["part"] or None, "processing": cm["processing"] or None,
                          "match": cm["method"]}
             else:
-                tgt, etype = indication_node(e["surface"]), "TREATS"
+                tgts, im = indication_nodes(e["surface"])
+                for tgt in tgts:
+                    k = ("TREATS", tgt)
+                    if k in seen:
+                        continue
+                    seen.add(k)
+                    edges.append({"type": "TREATS", "src": "form:" + fid, "dst": tgt, "page": r["page"],
+                                  "field": e["field"], "surface": e["surface"], "method": method,
+                                  "expected_precision": round(prec[method]["IND"], 3),
+                                  "qualifiers": im["qualifiers"] or None, "doshas": im["doshas"] or None,
+                                  "match": im["method"], "compound": len(tgts) > 1 or None})
+                continue
             k = (etype, tgt, str(extra.get("part")))
             if k in seen:
                 continue
@@ -257,8 +281,14 @@ def main():
                         "with_latin": sum(1 for n in ings if n["latin"]),
                         "with_powo": sum(1 for n in ings if n["powo_lsid"]),
                         "sanskrit_derived": sum(n["sanskrit"] for n in ings)},
-        "indications": {"closed_core": sum(n["closed_core"] for n in inds),
-                        "with_icd11_tm2": sum(1 for n in inds if n["icd11_tm2"])},
+        "indications": {"canonical_concepts": sum(1 for n in inds if n["canonical"]),
+                        "unlisted_clusters": sum(1 for n in inds if not n["canonical"]),
+                        "closed_core": sum(n["closed_core"] for n in inds),
+                        "with_icd11_tm2": sum(1 for n in inds if n["icd11_tm2"]),
+                        "treats_edges": sum(1 for e in edges if e["type"] == "TREATS"),
+                        "treats_to_canonical": sum(1 for e in edges if e["type"] == "TREATS" and nodes[e["dst"]]["canonical"]),
+                        "treats_reaching_icd11": sum(1 for e in edges if e["type"] == "TREATS" and nodes[e["dst"]]["icd11_tm2"]),
+                        "by_match": dict(Counter(e.get("match") for e in edges if e["type"] == "TREATS"))},
         "formulas_with_dosage_text": sum(1 for n in nodes.values() if n["type"] == "Formula" and n.get("dose_text")),
         "formulas_with_metric_dose": dict(Counter(n["dose_unit"] for n in nodes.values()
                                                   if n["type"] == "Formula" and n.get("dose_unit"))),

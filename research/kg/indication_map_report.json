@@ -1,0 +1,62 @@
+{
+ "indication_nodes": 1608,
+ "edges": 3855,
+ "by_method": {
+  "N0": {
+   "nodes": 107,
+   "edges": 1787,
+   "edge_share": 0.464
+  },
+  "N1": {
+   "nodes": 89,
+   "edges": 113,
+   "edge_share": 0.029
+  },
+  "N1+N2": {
+   "nodes": 4,
+   "edges": 4,
+   "edge_share": 0.001
+  },
+  "N2": {
+   "nodes": 22,
+   "edges": 42,
+   "edge_share": 0.011
+  },
+  "N3": {
+   "nodes": 3,
+   "edges": 5,
+   "edge_share": 0.001
+  },
+  "N4": {
+   "nodes": 61,
+   "edges": 86,
+   "edge_share": 0.022
+  },
+  "junk": {
+   "nodes": 12,
+   "edges": 72,
+   "edge_share": 0.019
+  },
+  "unmatched": {
+   "nodes": 1310,
+   "edges": 1746,
+   "edge_share": 0.453
+  }
+ },
+ "canonical_concepts_used": 84,
+ "concepts_with_icd11": 31,
+ "edges_reaching_icd11": 787,
+ "icd_blocklist": {
+  "prabala": "adjective 'strong'",
+  "śānti": "'pacification'",
+  "roga": "generic 'disease'",
+  "śleṣmahara": "'phlegm-removing' (an action)",
+  "śvāsakuṭhāra": "a formula name",
+  "śvitrahara": "'curing leucoderma' (an action)",
+  "mūtra": "'urine'",
+  "śvasana": "'breathing'",
+  "kapha": "a dosha, not a disorder",
+  "tridoṣa": "the three doshas, not a disorder",
+  "mūtradoṣa": "vague 'urinary fault'"
+ }
+}

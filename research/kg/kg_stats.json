@@ -5,43 +5,57 @@
  },
  "nodes": {
   "Formula": 701,
-  "Ingredient": 2197,
-  "Indication": 1608
+  "Ingredient": 2213,
+  "Indication": 1320
  },
  "edges": {
   "CONTAINS": 10062,
   "MENTIONS": 177,
   "TAKEN_WITH": 650,
-  "TREATS": 3855,
+  "TREATS": 3802,
   "USES_IN_PREPARATION": 827
  },
  "edges_by_method": {
-  "model": 12450,
-  "gold": 3121
+  "model": 12396,
+  "gold": 3122
  },
  "ingredients": {
-  "listed_canonical": 578,
-  "unlisted_clusters": 1619,
-  "edges_to_listed": 7938,
+  "listed_canonical": 574,
+  "unlisted_clusters": 1639,
+  "edges_to_listed": 7821,
   "edges_to_ingredients": 11716,
   "by_match": {
-   "unmatched": 3778,
+   "unmatched": 3895,
    "T0": 5410,
    "T1": 1648,
    "T2": 522,
    "T1+T2": 112,
-   "T1+T3": 57,
-   "T3": 189
+   "T1+T3": 45,
+   "T3": 84
   },
-  "in_reference_list": 575,
-  "with_category": 767,
+  "in_reference_list": 571,
+  "with_category": 763,
   "with_latin": 41,
   "with_powo": 36,
-  "sanskrit_derived": 485
+  "sanskrit_derived": 486
  },
  "indications": {
-  "closed_core": 84,
-  "with_icd11_tm2": 35
+  "canonical_concepts": 84,
+  "unlisted_clusters": 1236,
+  "closed_core": 66,
+  "with_icd11_tm2": 31,
+  "treats_edges": 3802,
+  "treats_to_canonical": 2071,
+  "treats_reaching_icd11": 792,
+  "by_match": {
+   "unmatched": 1731,
+   "N0": 1780,
+   "N4": 135,
+   "N2": 42,
+   "N1": 105,
+   "N1+N2": 4,
+   "N3": 5
+  }
  },
  "formulas_with_dosage_text": 339,
  "formulas_with_metric_dose": {
@@ -112,64 +126,64 @@
  ],
  "top_indications": [
   [
+   "ජ්වර",
+   128
+  ],
+  [
    "කාස",
-   103
+   114
   ],
   [
    "ශ්වාස",
-   81
-  ],
-  [
-   "පාණ්ඩු",
-   60
+   94
   ],
   [
    "ගුල්ම",
-   59
-  ],
-  [
-   "අර්ශස්",
-   56
-  ],
-  [
-   "ජ්වර",
-   52
-  ],
-  [
-   "කුෂ්ඨ",
-   50
-  ],
-  [
-   "වාත",
-   49
-  ],
-  [
-   "ග්‍රහණි",
-   49
-  ],
-  [
-   "ශෝථ",
-   48
+   65
   ],
   [
    "අතීසාර",
-   47
+   64
   ],
   [
-   "අරුචි",
-   44
+   "අර්ශස්",
+   63
   ],
   [
-   "උදර",
-   41
+   "පාණ්ඩු",
+   61
+  ],
+  [
+   "ග්‍රහණි",
+   60
   ],
   [
    "ප්‍රමේහ",
-   38
+   57
   ],
   [
-   "ක්ෂය",
-   37
+   "රක්තපිත්ත",
+   55
+  ],
+  [
+   "වාත",
+   54
+  ],
+  [
+   "ශෝථ",
+   54
+  ],
+  [
+   "කුෂ්ඨ",
+   53
+  ],
+  [
+   "අරුචි",
+   52
+  ],
+  [
+   "උදර",
+   47
   ]
  ],
  "expected_precision": {
