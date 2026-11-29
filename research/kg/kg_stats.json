@@ -3,75 +3,76 @@
   "model": 561,
   "gold": 140
  },
- "model_extractor": "akshara-BiLSTM cross-fit",
+ "model_extractor": "byt5-base cross-fit (calibrated)",
  "edges_by_confidence": {
-  "<0.5": 0,
-  "0.5-0.8": 0,
-  "0.8-0.95": 0,
-  ">=0.95": 3122
+  "<0.5": 642,
+  "0.5-0.8": 1633,
+  "0.8-0.95": 2644,
+  ">=0.95": 10497
  },
  "nodes": {
   "Formula": 701,
-  "Ingredient": 2213,
-  "Indication": 1320
+  "Ingredient": 2212,
+  "Indication": 1233
  },
  "edges": {
-  "CONTAINS": 10062,
-  "MENTIONS": 177,
-  "TAKEN_WITH": 650,
-  "TREATS": 3802,
-  "USES_IN_PREPARATION": 827
+  "CONTAINS": 9932,
+  "TAKEN_WITH": 698,
+  "TREATS": 3629,
+  "MENTIONS": 191,
+  "USES_IN_PREPARATION": 966
  },
  "edges_by_method": {
-  "model": 12396,
-  "gold": 3122
+  "model": 12293,
+  "gold": 3123
  },
  "ingredients": {
   "listed_canonical": 574,
-  "unlisted_clusters": 1639,
-  "edges_to_listed": 7821,
-  "edges_to_ingredients": 11716,
+  "unlisted_clusters": 1638,
+  "edges_to_listed": 7835,
+  "edges_to_ingredients": 11787,
   "by_match": {
-   "unmatched": 3895,
-   "T0": 5410,
-   "T1": 1648,
-   "T2": 522,
-   "T1+T2": 112,
-   "T1+T3": 45,
-   "T3": 84
+   "unmatched": 3952,
+   "T0": 5416,
+   "T1": 1654,
+   "T2": 526,
+   "T3": 85,
+   "T1+T2": 108,
+   "T1+T3": 46
   },
-  "in_reference_list": 571,
-  "with_category": 763,
-  "with_latin": 41,
-  "with_powo": 36,
-  "sanskrit_derived": 486
+  "in_reference_list": 572,
+  "with_category": 784,
+  "with_latin": 43,
+  "with_powo": 37,
+  "sanskrit_derived": 472
  },
  "indications": {
-  "canonical_concepts": 84,
-  "unlisted_clusters": 1236,
+  "canonical_concepts": 155,
+  "unlisted_clusters": 1078,
   "closed_core": 66,
-  "with_icd11_tm2": 31,
-  "treats_edges": 3802,
-  "treats_to_canonical": 2071,
-  "treats_reaching_icd11": 792,
+  "with_icd11_tm2": 124,
+  "treats_edges": 3629,
+  "treats_to_canonical": 2198,
+  "treats_reaching_icd11": 1481,
   "by_match": {
-   "unmatched": 1731,
-   "N0": 1780,
-   "N4": 135,
-   "N2": 42,
-   "N1": 105,
+   "unmatched": 1431,
+   "N0": 1761,
+   "N4": 130,
+   "N2": 43,
+   "N1": 102,
+   "N5": 152,
    "N1+N2": 4,
-   "N3": 5
+   "N3": 6
   }
  },
  "contains_with_quantity": {
-  "null": 7378,
-  "equal parts (preparation text)": 399,
-  "equal parts": 1679,
-  "own": 211,
-  "each": 395
+  "null": 7231,
+  "equal parts (preparation text)": 395,
+  "equal parts": 1702,
+  "own": 215,
+  "each": 389
  },
- "contains_with_metric_amount": 502,
+ "contains_with_metric_amount": 495,
  "formulas_with_dosage_text": 339,
  "formulas_with_metric_dose": {
   "g": 148,
@@ -80,15 +81,15 @@
  "top_ingredients": [
   [
    "ඉඟුරු",
-   265
+   260
   ],
   [
    "තිප්පිලි",
-   236
+   232
   ],
   [
    "මී පැණි",
-   179
+   180
   ],
   [
    "අරළු",
@@ -96,57 +97,57 @@
   ],
   [
    "ගම්මිරිස්",
-   162
+   160
   ],
   [
    "වැල්මී",
-   149
+   151
   ],
   [
    "කලාඳුරු අල",
-   147
+   146
   ],
   [
    "නෙල්ලි",
-   120
-  ],
-  [
-   "ජලය",
    117
   ],
   [
-   "ගිතෙල්",
-   108
+   "ජලය",
+   110
   ],
   [
    "දේවදාර",
    107
   ],
   [
+   "ගිතෙල්",
+   104
+  ],
+  [
    "කොත්තමල්ලි",
    104
   ],
   [
-   "තලතෙල්",
-   103
-  ],
-  [
    "අසමෝදගම්",
-   103
+   102
   ],
   [
-   "රසකිඳ",
-   100
+   "සීනි",
+   99
+  ],
+  [
+   "තලතෙල්",
+   99
   ]
  ],
  "top_indications": [
   [
    "ජ්වර",
-   128
+   122
   ],
   [
    "කාස",
-   114
+   116
   ],
   [
    "ශ්වාස",
@@ -157,20 +158,20 @@
    65
   ],
   [
-   "අතීසාර",
+   "අර්ශස්",
    64
   ],
   [
-   "අර්ශස්",
+   "අතීසාර",
    63
   ],
   [
-   "පාණ්ඩු",
-   61
+   "ග්‍රහණි",
+   59
   ],
   [
-   "ග්‍රහණි",
-   60
+   "පාණ්ඩු",
+   59
   ],
   [
    "ප්‍රමේහ",
@@ -181,24 +182,24 @@
    55
   ],
   [
-   "වාත",
-   54
-  ],
-  [
-   "ශෝථ",
-   54
-  ],
-  [
-   "කුෂ්ඨ",
-   53
-  ],
-  [
    "අරුචි",
    52
   ],
   [
+   "වාත",
+   51
+  ],
+  [
+   "කුෂ්ඨ",
+   51
+  ],
+  [
+   "ශෝථ",
+   50
+  ],
+  [
    "උදර",
-   47
+   45
   ]
  ],
  "expected_precision": {

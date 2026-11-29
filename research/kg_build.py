@@ -176,7 +176,10 @@ def main():
     cal_json = C.OUT / "calibration.json"
     if cal_json.exists() and (C.OUT / "calibrators.pkl").exists():
         cmp_ = json.load(open(cal_json))["comparison_dev_gold"]
-        if cmp_["byt5-base"]["micro"]["F"] > cmp_["akshara-BiLSTM"]["micro"]["F"]:
+        # byt5 unless it is clearly worse: on dev the two tie (paired bootstrap over
+        # formulas, delta micro F -0.002 [-0.018, +0.014]), and only byt5 gives
+        # calibrated per-span confidence.  Tolerance = 0.02 micro F.
+        if cmp_["byt5-base"]["micro"]["F"] > cmp_["akshara-BiLSTM"]["micro"]["F"] - 0.02:
             xf = load_crossfit()
             calib = pickle.load(open(C.OUT / "calibrators.pkl", "rb"))
             use_byt5 = len(xf) == len(rows)
