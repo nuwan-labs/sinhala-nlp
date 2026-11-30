@@ -6,7 +6,7 @@
    three-column flow (ingredients → formulas → indications), the graph's own shape. */
 :root {
   --bg: #eef2ef; --surface: #fbfcfb; --ink: #18211d; --muted: #5a6760; --line: #d3dbd6; --hover: #e3e9e5;
-  --ing: #2c7a4b; --ind: #a83c39; --frm: #3a4d96; --gold: #8a6a12;
+  --ing: #2c7a4b; --ind: #a83c39; --frm: #3a4d96; --gold: #8a6a12; --cmp: #7a4b9c; --gen: #0f727c;
   --sans: "IBM Plex Sans", "Noto Sans Sinhala", system-ui, sans-serif;
   --si: "Noto Sans Sinhala", "IBM Plex Sans", system-ui, sans-serif;
   --display: "Noto Serif Sinhala", "Noto Sans Sinhala", Georgia, serif;
@@ -14,12 +14,26 @@
 }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
   --bg: #111613; --surface: #181e1b; --ink: #e3eae6; --muted: #92a199; --line: #2a332e; --hover: #222a26;
-  --ing: #6cc390; --ind: #ec8a83; --frm: #96a8f0; --gold: #d8b45a; color-scheme: dark } }
+  --ing: #6cc390; --ind: #ec8a83; --frm: #96a8f0; --gold: #d8b45a; --cmp: #c49ae6; --gen: #5cc8d2; color-scheme: dark } }
 :root[data-theme="dark"] {
   --bg: #111613; --surface: #181e1b; --ink: #e3eae6; --muted: #92a199; --line: #2a332e; --hover: #222a26;
-  --ing: #6cc390; --ind: #ec8a83; --frm: #96a8f0; --gold: #d8b45a; color-scheme: dark }
+  --ing: #6cc390; --ind: #ec8a83; --frm: #96a8f0; --gold: #d8b45a; --cmp: #c49ae6; --gen: #5cc8d2; color-scheme: dark }
 
 * { box-sizing: border-box }
+.idcard { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 10px 22px; margin-top: 14px; padding: 14px 16px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface) }
+.idcard div { min-width: 0 }
+.idcard .k { font-size: 11.5px; letter-spacing: .06em; text-transform: uppercase; color: var(--muted) }
+.idcard .v { margin-top: 2px; overflow-wrap: anywhere }
+.tag { display: inline-block; font: 500 11.5px/1 var(--sans); padding: 4px 7px; border-radius: 999px; border: 1px solid var(--c, var(--line)); color: var(--c, var(--muted)); margin: 0 4px 4px 0 }
+.tag.on { background: var(--c); color: var(--surface) }
+.tier-confirmed { --c: var(--ing) } .tier-curated { --c: var(--gold) } .tier-candidate { --c: var(--muted) }
+.uses { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 22px }
+.uses ul { margin: 0; padding-left: 18px } .uses li { margin: 2px 0 }
+.note { font-size: 12.5px; color: var(--muted); max-width: 72ch }
+.partbar { display: flex; flex-wrap: wrap; gap: 0; margin: 4px 0 10px }
+.partbar button { font: inherit; font-size: 12px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); padding: 3px 9px; margin: 0 6px 6px 0; border-radius: 999px; cursor: pointer }
+.partbar button[aria-pressed="true"] { background: var(--cmp); border-color: var(--cmp); color: var(--surface) }
+.ext a { margin-right: 8px; font-size: 12.5px }
 body { background: var(--bg); color: var(--ink); font: 14px/1.5 var(--sans); margin: 0 }
 a { color: inherit }
 button, input, select { font: inherit; color: inherit }
@@ -118,16 +132,18 @@ td a:hover { border-color: currentColor }
 <header class="top">
   <h1><a href="#">Ayurvedic Formula Atlas</a></h1>
   <span class="sub" id="sub">Loading the graph…</span>
-  <div class="legend"><span style="--c:var(--ing)">Ingredient</span><span style="--c:var(--frm)">Formula</span><span style="--c:var(--ind)">Indication</span></div>
+  <div class="legend"><span style="--c:var(--ing)">Ingredient</span><span style="--c:var(--frm)">Formula</span><span style="--c:var(--ind)">Indication</span><span style="--c:var(--cmp)">Compound</span><span style="--c:var(--gen)">Gene</span></div>
 </header>
 <div class="wrap">
   <aside class="rail">
-    <input id="q" type="search" placeholder="Search Sinhala, IAST, Latin or ICD code" autocomplete="off" aria-label="Search the graph">
+    <input id="q" type="search" placeholder="Search Sinhala, IAST, Latin, ICD code, compound or gene" autocomplete="off" aria-label="Search the graph">
     <div class="chips" role="group" aria-label="Entity type">
       <button class="chip" id="t-all" data-t="" aria-pressed="true">All</button>
       <button class="chip" id="t-f" data-t="f" aria-pressed="false">Formulas</button>
       <button class="chip" id="t-i" data-t="i" aria-pressed="false">Ingredients</button>
       <button class="chip" id="t-d" data-t="d" aria-pressed="false">Indications</button>
+      <button class="chip" id="t-c" data-t="c" aria-pressed="false">Compounds</button>
+      <button class="chip" id="t-g" data-t="g" aria-pressed="false">Genes</button>
     </div>
     <div class="filters">
       <label for="conf">Min. confidence <input id="conf" type="range" min="0" max="0.95" step="0.05" value="0"><output id="confv">0.00</output></label>
@@ -141,6 +157,7 @@ td a:hover { border-color: currentColor }
 
 <script>
 const KIND = ["contains", "taken with", "used in preparation", "mentions", "treats"];
+const COL = { f: "var(--frm)", i: "var(--ing)", d: "var(--ind)", c: "var(--cmp)", g: "var(--gen)" };
 const CAT = { plant: "plant", mineral: "mineral", animal_origin: "animal origin", prepared: "prepared", metal: "metal" };
 let G, byF, byI, byD, index, state = { t: "", conf: 0, gold: false, q: "" };
 const $ = s => document.querySelector(s);
@@ -155,14 +172,25 @@ function confCell(e) {
   return `<span class="conf" style="--c:var(--frm);--w:${Math.round(e[3] * 100)}%"><i></i>${e[3].toFixed(2)}</span>`;
 }
 
+let S = null, cIng, gComp;
 async function load() {
-  const r = await fetch("kg.json");
+  const [r, rs] = await Promise.all([fetch("kg.json"), fetch("science.json").catch(() => null)]);
   G = await r.json();
+  try { if (rs && rs.ok) S = await rs.json(); } catch (e) { S = null; }
   byF = G.F.map(() => []); byI = G.I.map(() => []); byD = G.D.map(() => []);
   for (const e of G.E) { byF[e[0]].push(e); (e[1] === 4 ? byD : byI)[e[2]].push(e); }
+  if (S) {
+    cIng = S.C.map(() => []); gComp = S.genes.map(() => []);
+    for (const [k, v] of Object.entries(S.ing)) for (const [c, m] of v.compounds) cIng[c].push([+k, m]);
+    S.C.forEach((c, i) => c[5].forEach(g => gComp[g].push(i)));
+  }
   index = [];
   G.F.forEach((f, k) => index.push({ t: "f", k, label: f[1] || f[0], sub: `${f[0]} · p.${f[3]}${f[4] ? " · " + f[4] : ""}`, n: byF[k].length, key: fold([f[0], f[1], f[2], f[4]].join(" ")) }));
-  G.I.forEach((x, k) => index.push({ t: "i", k, label: x[0], sub: [x[1], x[5] || x[4]].filter(Boolean).join(" · "), n: x[7], key: fold([x[0], x[1], x[4], x[5], ...(x[8] || [])].join(" ")) }));
+  G.I.forEach((x, k) => { const s = S && S.ing[k]; index.push({ t: "i", k, label: x[0], sub: [x[1], s ? s.taxon : (x[5] || x[4])].filter(Boolean).join(" · "), n: x[7], key: fold([x[0], x[1], x[4], x[5], ...(x[8] || []), s && s.taxon, s && s.family, s && s.common_en].join(" ")) }); });
+  if (S) {
+    S.C.forEach((c, k) => { if (cIng[k].length) index.push({ t: "c", k, label: c[0], sub: `${cIng[k].length} ingredient${cIng[k].length > 1 ? "s" : ""} · ${c[5].length} targets`, n: cIng[k].length, key: fold([c[0], c[1], c[2], c[3], c[4]].join(" ")) }); });
+    S.genes.forEach((g, k) => index.push({ t: "g", k, label: g, sub: `${gComp[k].length} compounds`, n: gComp[k].length, key: fold(g) }));
+  }
   G.D.forEach((x, k) => index.push({ t: "d", k, label: x[0], sub: [x[1], x[3] && `${x[3]} ${(x[4] || "").replace(" (TM2)", "")}`].filter(Boolean).join(" · "), n: x[6], key: fold([x[0], x[1], x[3], x[4], ...(x[7] || [])].join(" ")) }));
   const m = G.meta;
   $("#sub").textContent = `${G.F.length} formulas · ${G.I.length.toLocaleString()} ingredients · ${G.D.length.toLocaleString()} indications · ${G.E.length.toLocaleString()} edges`;
@@ -175,7 +203,7 @@ function search() {
   hits.sort((a, b) => (q ? (b.key.startsWith(q) - a.key.startsWith(q)) : 0) || b.n - a.n);
   const shown = hits.slice(0, 60), cur = location.hash.slice(1);
   $("#res").innerHTML = shown.map(x => {
-    const c = x.t === "f" ? "var(--frm)" : x.t === "i" ? "var(--ing)" : "var(--ind)";
+    const c = COL[x.t];
     return `<li><a href="${href(x.t, x.k)}" class="${cur === x.t + "-" + x.k ? "on" : ""}"><span class="dot" style="--c:${c}"></span><span class="rl"><b>${esc(x.label)}</b><i>${esc(x.sub)}</i></span><span class="n">${x.n}</span></a></li>`;
   }).join("");
   $("#rhint").textContent = hits.length > 60 ? `Showing 60 of ${hits.length.toLocaleString()} matches, most connected first.` : hits.length ? `${hits.length} matches.` : "No matches. Try IAST without diacritics, e.g. jvara.";
@@ -191,7 +219,7 @@ function flow(cols, links) {
   cols.forEach((c, ci) => svg += `<text class="ct" x="${xs[ci] + colW / 2}" y="18" text-anchor="middle">${esc(c.title.toUpperCase())}</text>`);
   for (const [a, ia, b, ib, conf, kind] of links) {
     const x1 = xs[a] + colW, y1 = ypos[a][ia] + 11, x2 = xs[b], y2 = ypos[b][ib] + 11, mx = (x1 + x2) / 2;
-    const col = kind === "d" ? "var(--ind)" : kind === "i" ? "var(--ing)" : "var(--frm)";
+    const col = COL[kind] || "var(--frm)";
     svg += `<path d="M${x1},${y1} C${mx},${y1} ${mx},${y2} ${x2},${y2}" stroke="${col}" stroke-width="1.3" opacity="${(0.18 + 0.6 * conf).toFixed(2)}"></path>`;
   }
   cols.forEach((c, ci) => c.items.forEach((it, i) => {
@@ -279,14 +307,128 @@ function viewHome() {
   return `<div class="eyebrow">Sinhala Ayurvedic pharmacopoeia</div><h2 class="ent" style="font-family:var(--sans);font-weight:600">${G.F.length} formulas, linked to what goes in them and what they treat</h2>
   <p class="lede">Search on the left in Sinhala, in IAST without diacritics (<b>jvara</b>, <b>kasaya</b>), by Latin name or by an ICD-11 code (<b>SM3B</b>). Each page shows the entity's neighbourhood as three columns: ingredients, formulas, indications. ${m.formulas_by_entity_source.gold} formulas are hand-annotated; the other ${m.formulas_by_entity_source.model} come from the ${esc(m.model_extractor)} model, and every model edge carries its calibrated confidence. Use the slider to hide weaker edges.</p>
   <div class="tiles">${tile(ing.edges_to_ingredients.toLocaleString(), "ingredient edges")}${tile(Math.round(100 * ing.edges_to_listed / ing.edges_to_ingredients) + "%", "of them to listed materia medica")}${tile(ind.treats_edges.toLocaleString(), "treats edges")}${tile(Math.round(100 * ind.treats_reaching_icd11 / ind.treats_edges) + "%", "of them reach ICD-11 TM2")}${tile((m.edges_by_confidence[">=0.95"]).toLocaleString(), "edges at confidence ≥ 0.95")}</div>
-  <div class="cols2"><section class="block"><h3>Most used ingredients</h3>${bars(topI, "i")}</section><section class="block"><h3>Most treated indications</h3>${bars(topD, "d")}</section></div>`;
+  <div class="cols2"><section class="block"><h3>Most used ingredients</h3>${bars(topI, "i")}</section><section class="block"><h3>Most treated indications</h3>${bars(topD, "d")}</section></div>
+  ${S ? homeScience() : ""}`;
+}
+function homeScience() {
+  const ids = Object.keys(S.ing).map(Number), conf = ids.filter(i => S.ing[i].tier !== "candidate");
+  const fChem = G.F.filter((_, f) => byF[f].some(e => e[1] !== 4 && S.ing[e[2]] && S.ing[e[2]].compounds.length)).length;
+  const topG = S.genes.map((_, k) => ({ k, n: new Set(gComp[k].flatMap(c => cIng[c].map(x => x[0]))).size })).sort((a, b) => b.n - a.n).slice(0, 15);
+  const tile = (v, k) => `<div class="tile"><div class="v">${v}</div><div class="k">${k}</div></div>`;
+  return `<section class="block"><h3>Science layer</h3>
+  <p class="lede">Ingredients are linked to a botanical taxon when instituteofayurveda.org, Flora of Sri Lanka, Wikidata or Monier-Williams agree; the taxon is linked to IMPPAT phytochemicals (by plant part) and their reported human target genes. Indications link to MONDO / HPO through their ICD-11 TM2 code. Private research view: IMPPAT is CC BY-NC-ND and both Sri Lankan sources are all-rights-reserved.</p>
+  <div class="tiles">${tile(conf.length, "ingredients with a confirmed taxon")}${tile(ids.length - conf.length, "single-source candidates")}${tile(fChem, "formulas with chemistry linked")}${tile(S.C.filter((_, k) => cIng[k].length).length.toLocaleString(), "phytochemicals")}${tile(S.genes.length.toLocaleString(), "human target genes")}${tile(Object.keys(S.ind).length, "indications with MONDO / HPO")}</div>
+  <div class="cols2"><section class="block"><h3>Genes reached by the most ingredients</h3>${geneBars(topG, 0, "Bar: number of identified ingredients containing a compound reported to interact with the gene.")}</section>
+  <section class="block"><h3>Identity precision</h3><p class="note">${esc(S.notes.identity_precision)}. Candidate identities are shown but marked; non-plant substances and named mixtures are not yet resolved.</p></section></div></section>`;
 }
 
+/* ---------- science layer ---------- */
+const partsOf = m => S.parts.filter((_, i) => m & (1 << i));
+const extC = c => [c[2] && `<a href="https://pubchem.ncbi.nlm.nih.gov/compound/${c[2]}" target="_blank" rel="noopener">PubChem</a>`,
+  c[3] && `<a href="https://www.ebi.ac.uk/chembl/explore/compound/${c[3]}" target="_blank" rel="noopener">ChEMBL</a>`,
+  c[4] && `<a href="https://www.ebi.ac.uk/chebi/searchId.do?chebiId=${c[4]}" target="_blank" rel="noopener">ChEBI</a>`].filter(Boolean).join(" ");
+const geneBars = (rows, total, unit) => { const max = Math.max(1, ...rows.map(r => r.n)); return `<div class="bars">${rows.map(r => `<div class="bar"><a href="${href("g", r.k)}" style="--c:var(--gen);--w:${(100 * r.n / max).toFixed(1)}%;font-family:var(--mono)">${esc(S.genes[r.k])}</a><span class="n">${r.n}${total ? "/" + total : ""}</span></div>`).join("")}</div>${unit ? `<p class="note">${unit}</p>` : ""}`; };
+function genesOfIng(k) { const s = new Set(); for (const [c] of S.ing[k].compounds) for (const g of S.C[c][5]) s.add(g); return s; }
+let partSel = null;
+function compoundTable(k) {
+  const v = S.ing[k], rows = v.compounds.filter(([, m]) => partSel == null || (m & (1 << partSel)));
+  const shown = rows.slice(0, 150);
+  return `<div class="tbl"><table><thead><tr><th>Compound</th><th>Plant parts (IMPPAT)</th><th>Targets</th><th>Links</th></tr></thead><tbody>${shown.map(([c, m]) => `<tr><td><a href="${href("c", c)}">${esc(S.C[c][0])}</a></td><td class="muted">${esc(partsOf(m).join(", "))}</td><td class="n">${S.C[c][5].length || ""}</td><td class="ext">${extC(S.C[c])}</td></tr>`).join("")}</tbody></table></div>${rows.length > shown.length ? `<p class="note">Showing 150 of ${rows.length}, compounds with known targets first.</p>` : ""}`;
+}
+function sciIngredient(k) {
+  if (!S) return "";
+  const v = S.ing[k];
+  if (!v) return `<section class="block"><h3>Botanical identity</h3><p class="note">Not resolved yet. Identity mapping covers the 400 most used ingredients; non-plant substances (honey, ghee, minerals) and named mixtures are still to be curated.</p></section>`;
+  const tierTxt = { confirmed: "confirmed by ≥ 2 independent sources", candidate: "single source — treat as a candidate", curated: "curated correction" }[v.tier];
+  const pc = new Map(); for (const [, m] of v.compounds) partsOf(m).forEach(p => pc.set(p, (pc.get(p) || 0) + 1));
+  const gc = new Map(); for (const [c] of v.compounds) for (const g of S.C[c][5]) gc.set(g, (gc.get(g) || 0) + 1);
+  const gtop = [...gc].map(([k2, n]) => ({ k: k2, n })).sort((a, b) => b.n - a.n).slice(0, 20);
+  const fs = [...new Set(byI[k].map(e => e[0]))];
+  const kgTreats = aggregate(fs.flatMap(f => byF[f].filter(e => e[1] === 4)), e => e[2]).slice(0, 14);
+  return `<section class="block"><h3>Botanical identity</h3>
+  <div class="idcard"><div><div class="k">Taxon</div><div class="v"><i>${esc(v.taxon)}</i>${v.common_en ? ` · ${esc(v.common_en)}` : ""}</div></div>
+  <div><div class="k">Family</div><div class="v">${esc(v.family || "—")}</div></div>
+  <div><div class="k">Confidence</div><div class="v"><span class="tag tier-${v.tier}">${v.tier}</span> <span class="muted">${tierTxt}</span></div></div>
+  <div><div class="k">Sources</div><div class="v">${v.sources.map(s => `<span class="tag">${esc(s)}</span>`).join("")}</div></div>
+  <div><div class="k">In Sri Lanka</div><div class="v">${esc([v.lk_origin, v.lk_conservation].filter(Boolean).join(" · ") || "—")}${v.iucn ? `<div class="muted">IUCN global: ${esc(v.iucn)}</div>` : ""}</div></div>
+  <div><div class="k">References</div><div class="v ext">${[v.imppat && `<a href="https://cb.imsc.res.in/imppat/phytochemical/${encodeURIComponent(v.taxon)}" target="_blank" rel="noopener">IMPPAT</a>`, v.ioa_url && `<a href="${esc(v.ioa_url)}" target="_blank" rel="noopener">Institute of Ayurveda</a>`, v.flora_url && `<a href="${esc(v.flora_url)}" target="_blank" rel="noopener">Flora of Sri Lanka</a>`].filter(Boolean).join(" ") || "—"}</div></div></div>
+  ${v.override ? `<p class="note">Curation note: ${esc(v.override)}</p>` : ""}${v.alts && v.alts.length ? `<p class="note">Other species proposed by a minority of sources: <i>${esc(v.alts.join(", "))}</i></p>` : ""}</section>
+  <section class="block"><h3>Traditional use, three views</h3><div class="uses">
+  <div><div class="eyebrow" style="--c:var(--ind)">What its formulas treat (this KG)</div>${kgTreats.length ? bars(kgTreats, "d", fs.length) : `<p class="note">No indication edges.</p>`}</div>
+  <div><div class="eyebrow">IMPPAT therapeutic uses</div>${v.imppat_uses.length ? `<ul>${v.imppat_uses.slice(0, 18).map(u => `<li>${esc(u)}</li>`).join("")}</ul>` : `<p class="note">None listed.</p>`}</div>
+  <div><div class="eyebrow">Institute of Ayurveda (Sri Lanka)</div>${v.ioa_treats.length ? `<ul>${v.ioa_treats.map(u => `<li>${esc(u)}</li>`).join("")}</ul>${v.ioa_parts.length ? `<p class="note">Parts used: ${esc(v.ioa_parts.join(", "))}</p>` : ""}` : `<p class="note">None listed.</p>`}</div></div></section>
+  <section class="block"><h3>Phytochemicals (${v.compounds.length})</h3>${v.compounds.length ? `<div class="partbar" role="group" aria-label="Filter by plant part"><button data-part="" aria-pressed="${partSel == null}">All parts</button>${[...pc].sort((a, b) => b[1] - a[1]).map(([p, n]) => `<button data-part="${S.parts.indexOf(p)}" aria-pressed="${partSel === S.parts.indexOf(p)}">${esc(p)} · ${n}</button>`).join("")}</div><div id="ctab">${compoundTable(k)}</div>` : `<p class="note">IMPPAT has no phytochemical data for this taxon.</p>`}</section>
+  ${gtop.length ? `<section class="block"><h3>Human target genes of its compounds</h3>${geneBars(gtop, 0, "Bar length: number of its compounds with a reported interaction (IMPPAT, from ChEMBL / NPASS and other sources). A reported interaction is not evidence of a clinical effect.")}</section>` : ""}`;
+}
+function sciFormula(k) {
+  if (!S) return "";
+  const ings = [...new Set(byF[k].filter(e => e[1] !== 4 && vis(e)).map(e => e[2]))], known = ings.filter(i => S.ing[i]);
+  if (!ings.length) return "";
+  const comps = new Set(), gcount = new Map();
+  for (const i of known) { for (const [c] of S.ing[i].compounds) comps.add(c); for (const g of genesOfIng(i)) gcount.set(g, (gcount.get(g) || 0) + 1); }
+  const gtop = [...gcount].map(([g, n]) => ({ k: g, n })).sort((a, b) => b.n - a.n).slice(0, 20);
+  return `<section class="block"><h3>Chemistry profile</h3>
+  <div class="tiles"><div class="tile"><div class="v">${known.length}/${ings.length}</div><div class="k">ingredients with a botanical identity</div></div><div class="tile"><div class="v">${comps.size.toLocaleString()}</div><div class="k">phytochemicals across them</div></div><div class="tile"><div class="v">${gcount.size.toLocaleString()}</div><div class="k">human target genes</div></div></div>
+  <div class="tbl"><table><thead><tr><th>Ingredient</th><th>Taxon</th><th>Identity</th><th>Compounds</th><th>Genes</th></tr></thead><tbody>${ings.map(i => { const v = S.ing[i]; return `<tr><td class="si"><a href="${href("i", i)}">${esc(G.I[i][0])}</a></td><td>${v ? `<i>${esc(v.taxon)}</i>` : `<span class="muted">not resolved</span>`}</td><td>${v ? `<span class="tag tier-${v.tier}">${v.tier}</span>` : ""}</td><td class="n">${v ? v.compounds.length : ""}</td><td class="n">${v ? genesOfIng(i).size : ""}</td></tr>`; }).join("")}</tbody></table></div>
+  ${gtop.length ? `<h3 style="margin-top:18px">Genes targeted by compounds of several ingredients</h3>${geneBars(gtop, known.length, "Bar: how many of the formula's identified ingredients contain a compound reported to interact with the gene. Convergence across ingredients is a hypothesis to examine, not a demonstrated mechanism.")}` : ""}</section>`;
+}
+function sciIndication(k) {
+  if (!S) return "";
+  const b = S.ind[k];
+  const fs = [...new Set(byD[k].filter(vis).map(e => e[0]))];
+  const gcount = new Map();
+  for (const f of fs) { const gs = new Set(); for (const e of byF[f]) if (e[1] !== 4 && S.ing[e[2]]) genesOfIng(e[2]).forEach(g => gs.add(g)); gs.forEach(g => gcount.set(g, (gcount.get(g) || 0) + 1)); }
+  const gtop = [...gcount].map(([g, n]) => ({ k: g, n })).sort((a, b) => b.n - a.n).slice(0, 20);
+  return `<section class="block"><h3>Biomedical counterpart</h3>${b ? `<p><span class="tag">${esc(b[2])}Match</span> <a class="code" href="https://www.ebi.ac.uk/ols4/search?q=${encodeURIComponent(b[0])}" target="_blank" rel="noopener">${esc(b[0])}</a> ${esc(b[1])}</p><p class="note">Mapped from the ICD-11 TM2 code by hand; traditional concepts are defined within Ayurveda, so no exact match is asserted.</p>` : `<p class="note">No MONDO / HPO counterpart: either the indication has no ICD-11 TM2 code yet, or its TM2 entry (such as a doṣa pattern) has no biomedical equivalent.</p>`}</section>
+  ${gtop.length ? `<section class="block"><h3>Genes most often targeted across its formulas</h3>${geneBars(gtop, fs.length, "Bar: number of formulas for this indication with at least one identified ingredient whose compounds are reported to interact with the gene. Gene–disease associations are not yet linked, so this shows candidates only.")}</section>` : ""}`;
+}
+function viewCompound(k) {
+  const c = S.C[k], ings = cIng[k];
+  const fs = aggregate(ings.flatMap(([i]) => byI[i].filter(vis)), e => e[0]).slice(0, 40);
+  const treats = aggregate(fs.flatMap(r => byF[r.k].filter(e => e[1] === 4 && vis(e))), e => e[2]).slice(0, 15);
+  return `<div class="eyebrow" style="--c:var(--cmp)">Phytochemical · ${esc(c[6])}</div><h2 class="ent" style="font-family:var(--sans)">${esc(c[0])}</h2>
+  <div class="facts">${c[1] ? `<span>InChIKey <b class="code">${esc(c[1])}</b></span>` : ""}<span class="ext">${extC(c)}</span></div>
+  <div class="cols2"><section class="block"><h3>Found in (${ings.length})</h3><div class="tbl"><table><thead><tr><th>Ingredient</th><th>Taxon</th><th>Parts</th></tr></thead><tbody>${ings.map(([i, m]) => `<tr><td class="si"><a href="${href("i", i)}">${esc(G.I[i][0])}</a></td><td><i>${esc(S.ing[i].taxon)}</i></td><td class="muted">${esc(partsOf(m).join(", "))}</td></tr>`).join("")}</tbody></table></div></section>
+  <section class="block"><h3>Target genes (${c[5].length})</h3>${c[5].length ? `<div>${c[5].map(g => `<a class="tag" style="--c:var(--gen);text-decoration:none" href="${href("g", g)}">${esc(S.genes[g])}</a>`).join("")}</div>` : `<p class="note">No reported human targets.</p>`}</section></div>
+  <div class="cols2"><section class="block"><h3>Formulas containing these ingredients</h3>${fs.length ? `<div class="bars">${fs.slice(0, 15).map(r => `<div class="bar"><a href="${href("f", r.k)}" style="--c:var(--frm);--w:100%">${esc(G.F[r.k][1] || G.F[r.k][0])}</a><span class="n">${G.F[r.k][0]}</span></div>`).join("")}</div>` : ""}</section>
+  <section class="block"><h3>What those formulas treat</h3>${bars(treats, "d", fs.length)}</section></div>`;
+}
+function viewGene(k) {
+  const comps = gComp[k], ingAgg = new Map();
+  for (const c of comps) for (const [i] of cIng[c]) ingAgg.set(i, (ingAgg.get(i) || 0) + 1);
+  const ings = [...ingAgg].map(([i, n]) => ({ k: i, n })).sort((a, b) => b.n - a.n);
+  const fAgg = aggregate(ings.flatMap(r => byI[r.k].filter(vis)), e => e[0]);
+  const treats = aggregate(fAgg.flatMap(r => byF[r.k].filter(e => e[1] === 4 && vis(e))), e => e[2]).slice(0, 15);
+  const L = comps.slice(0, 22).map(c => ({ label: S.C[c][0], href: href("c", c), c: "var(--cmp)" }));
+  const M = ings.slice(0, 24).map(r => ({ label: G.I[r.k][0], href: href("i", r.k), c: "var(--ing)", cnt: r.n, tip: S.ing[r.k].taxon }));
+  const R = fAgg.slice(0, 24).map(r => ({ label: G.F[r.k][1] || G.F[r.k][0], href: href("f", r.k), c: "var(--frm)", tip: G.F[r.k][0] }));
+  const mi = new Map(ings.slice(0, 24).map((r, i) => [r.k, i])), ri = new Map(fAgg.slice(0, 24).map((r, i) => [r.k, i])), links = [];
+  comps.slice(0, 22).forEach((c, a) => cIng[c].forEach(([i]) => mi.has(i) && links.push([0, a, 1, mi.get(i), 0.6, "c"])));
+  ings.slice(0, 24).forEach((r, a) => byI[r.k].forEach(e => ri.has(e[0]) && vis(e) && links.push([1, a, 2, ri.get(e[0]), e[3], "i"])));
+  return `<div class="eyebrow" style="--c:var(--gen)">Human gene</div><h2 class="ent" style="font-family:var(--mono)">${esc(S.genes[k])}</h2>
+  <div class="facts"><span><b>${comps.length}</b> compounds</span><span><b>${ings.length}</b> ingredients</span><span><b>${fAgg.length}</b> formulas</span><span class="ext"><a href="https://www.genecards.org/cgi-bin/carddisp.pl?gene=${encodeURIComponent(S.genes[k])}" target="_blank" rel="noopener">GeneCards</a><a href="https://platform.opentargets.org/search?q=${encodeURIComponent(S.genes[k])}" target="_blank" rel="noopener">Open Targets</a></span></div>
+  ${flow([{ title: "Compounds", items: L }, { title: "Ingredients", items: M }, { title: "Formulas", items: R.length ? R : [{ label: "none", href: "#", c: "var(--line)" }] }], links)}
+  <div class="cols2"><section class="block"><h3>Ingredients, by number of compounds</h3><div class="bars">${ings.slice(0, 15).map(r => `<div class="bar"><a href="${href("i", r.k)}" style="--c:var(--ing);--w:${(100 * r.n / ings[0].n).toFixed(1)}%">${esc(G.I[r.k][0])} <i class="muted" style="font-family:var(--sans)">${esc(S.ing[r.k].taxon)}</i></a><span class="n">${r.n}</span></div>`).join("")}</div></section>
+  <section class="block"><h3>Indications of those formulas</h3>${bars(treats, "d", fAgg.length)}</section></div>`;
+}
+
+document.addEventListener("click", ev => {
+  const b = ev.target.closest(".partbar button"); if (!b) return;
+  partSel = b.dataset.part === "" ? null : +b.dataset.part;
+  const m = /^i-(\d+)$/.exec(location.hash.slice(1)); if (!m) return;
+  document.querySelectorAll(".partbar button").forEach(x => x.setAttribute("aria-pressed", x === b));
+  $("#ctab").innerHTML = compoundTable(+m[1]);
+});
+
 function route() {
-  const h = location.hash.slice(1), m = /^([fid])-(\d+)$/.exec(h), main = $("#main");
+  const h = location.hash.slice(1), m = /^([fidcg])-(\d+)$/.exec(h), main = $("#main");
   if (!G) return;
-  if (m && (m[1] === "f" ? G.F : m[1] === "i" ? G.I : G.D)[+m[2]]) {
-    main.innerHTML = (m[1] === "f" ? viewFormula : m[1] === "i" ? viewIngredient : viewIndication)(+m[2]);
+  const tbl = m && { f: G.F, i: G.I, d: G.D, c: S && S.C, g: S && S.genes }[m[1]];
+  if (m && tbl && tbl[+m[2]] != null) {
+    const k = +m[2];
+    if (m[1] === "i" && (!main.dataset.k || main.dataset.k !== h)) partSel = null;
+    main.dataset.k = h;
+    main.innerHTML = { f: () => viewFormula(k) + sciFormula(k), i: () => viewIngredient(k) + sciIngredient(k), d: () => viewIndication(k) + sciIndication(k), c: () => viewCompound(k), g: () => viewGene(k) }[m[1]]();
   } else main.innerHTML = viewHome();
   document.querySelectorAll(".results a").forEach(a => a.classList.toggle("on", a.getAttribute("href") === "#" + h));
   if (m) window.scrollTo({ top: 0 });
