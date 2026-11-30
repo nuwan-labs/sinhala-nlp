@@ -26,9 +26,9 @@ for name in ["Contents 1", "Contents 2", "Contents 3", "Figure Index 1", "Table 
     if ps.hasByName(name):
         st = ps.getByName(name)
         st.CharFontName = "Arial"; st.CharHeight = 12.0
-        st.ParaBottomMargin = 0
+        st.ParaBottomMargin = 100
         if name in ("Contents 1", "TOC1"):
-            st.CharWeight = 150.0; st.ParaTopMargin = 60
+            st.CharWeight = 150.0; st.ParaTopMargin = 200
 for _ in range(2):
     doc.getTextFields().refresh()
     idx = doc.getDocumentIndexes()

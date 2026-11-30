@@ -29,12 +29,12 @@ function runs(text, base = {}) {
   if (last < text.length) out.push(new TextRun({ text: text.slice(last), ...base }));
   return out;
 }
-const P = (text, o = {}) => new Paragraph({ children: runs(text), alignment: AlignmentType.JUSTIFIED, spacing: { after: 120 }, ...o });
+const P = (text, o = {}) => new Paragraph({ children: runs(text), alignment: AlignmentType.JUSTIFIED, spacing: { after: 200 }, ...o });
 const H1 = (text, brk = true) => new Paragraph({ heading: HeadingLevel.HEADING_1, children: [new TextRun(text)], pageBreakBefore: brk, spacing: brk ? undefined : { before: 360, after: 240 } });
 const H2 = (text) => new Paragraph({ heading: HeadingLevel.HEADING_2, children: [new TextRun(text)] });
 const H3 = (text) => new Paragraph({ heading: HeadingLevel.HEADING_3, children: [new TextRun(text)] });
-const B = (text, lvl = 0) => new Paragraph({ children: runs(text), numbering: { reference: "bullets", level: lvl }, alignment: AlignmentType.JUSTIFIED, spacing: { after: 60 } });
-const N = (text, ref = "nums") => new Paragraph({ children: runs(text), numbering: { reference: ref, level: 0 }, alignment: AlignmentType.JUSTIFIED, spacing: { after: 60 } });
+const B = (text, lvl = 0) => new Paragraph({ children: runs(text), numbering: { reference: "bullets", level: lvl }, alignment: AlignmentType.JUSTIFIED, spacing: { after: 120 } });
+const N = (text, ref = "nums") => new Paragraph({ children: runs(text), numbering: { reference: ref, level: 0 }, alignment: AlignmentType.JUSTIFIED, spacing: { after: 120 } });
 // Short caption titles: these alone appear in the List of Figures / List of Tables.
 // The longer descriptive text is set as a separate note paragraph under the caption.
 const SHORT = {
@@ -61,8 +61,8 @@ function caption(label, text, key) {
   const short = SHORT[k];
   if (!short) throw new Error("no short caption for " + k);
   const cap = new Paragraph({
-    style: "Caption", alignment: AlignmentType.CENTER, keepLines: true, keepNext: label === "Table",
-    spacing: { before: 80, after: label === "Figure" ? 40 : 60 },
+    style: "Caption", alignment: AlignmentType.CENTER, keepLines: true, keepNext: true,
+    spacing: { before: label === "Table" ? 240 : 120, after: 60 },
     children: [new TextRun({ text: `${label} ` }), new SequentialIdentifier(label), new TextRun({ text: ". " }), ...runs(short)],
   });
   const norm = (x) => x.replace(/[.\s]+$/, "").toLowerCase();
@@ -75,7 +75,7 @@ function caption(label, text, key) {
     if (!/[.!?]$/.test(text)) text += ".";
   }
   const note = new Paragraph({ alignment: AlignmentType.CENTER, keepNext: label === "Table", keepLines: true,
-    spacing: { after: label === "Figure" ? 200 : 80, line: 276 }, children: runs(text) });
+    spacing: { after: label === "Figure" ? 280 : 120, line: 240 }, children: runs(text) });
   return [cap, note];
 }
 function figure(key, file, widthIn, text) {
@@ -83,7 +83,7 @@ function figure(key, file, widthIn, text) {
   const png = buf; const w = png.readUInt32BE(16), h = png.readUInt32BE(20);
   const wpx = widthIn * 96, hpx = Math.round(wpx * h / w);
   if (FIG.indexOf(key) < 0) throw new Error("unknown figure " + key);
-  return [new Paragraph({ alignment: AlignmentType.CENTER, keepNext: true, spacing: { before: 120, line: 240, lineRule: D.LineRuleType ? D.LineRuleType.AUTO : "auto" }, children: [new ImageRun({ type: "png", data: buf, transformation: { width: wpx, height: hpx } })] }),
+  return [new Paragraph({ alignment: AlignmentType.CENTER, keepNext: true, spacing: { before: 240, line: 240, lineRule: D.LineRuleType ? D.LineRuleType.AUTO : "auto" }, children: [new ImageRun({ type: "png", data: buf, transformation: { width: wpx, height: hpx } })] }),
           ...caption("Figure", text, key)];
 }
 const border = { style: BorderStyle.SINGLE, size: 4, color: "808080" };
@@ -104,7 +104,7 @@ function table(key, text, header, rows, widths, opt = {}) {
       rows: [new TableRow({ tableHeader: true, children: header.map((h, i) => cell(h, i, true)) }),
              ...rows.map((r) => new TableRow({ cantSplit: true, children: r.map((c, i) => cell(c, i, false)) }))],
     }),
-    new Paragraph({ spacing: { after: 120 }, children: [] })];
+    new Paragraph({ spacing: { after: 160 }, children: [] })];
 }
 // a "figure" built from a bordered table (for Sinhala text that the plotting library cannot render)
 function textFigure(key, rows, text) {
@@ -153,7 +153,7 @@ const toc = [
   new Paragraph({ spacing: { before: 360, after: 240 }, children: [new TextRun({ text: "List of Abbreviations", bold: true, size: 24 })] }),
 ];
 const abbrev = [["AC1", "Gwet's first-order agreement coefficient"], ["BiLSTM", "bidirectional long short-term memory network"], ["BPE", "byte-pair encoding"], ["CI", "confidence interval (95% throughout)"], ["F", "F-measure (harmonic mean of precision and recall)"], ["IAST", "International Alphabet of Sanskrit Transliteration"], ["ICD-11 TM2", "International Classification of Diseases, 11th revision, Traditional Medicine Module 2"], ["IND / ING", "indication / ingredient entity types"], ["JSD", "Jensen–Shannon divergence"], ["LNRE", "large number of rare events (word-frequency models)"], ["MW", "Monier-Williams Sanskrit–English Dictionary"], ["NER", "named entity recognition"], ["OCR", "optical character recognition"], ["PU", "positive–unlabelled (learning)"], ["RQ", "research question"]];
-const abbrevParas = abbrev.map(([a, b]) => new Paragraph({ tabStops: [{ type: TabStopType.LEFT, position: 2200 }], indent: { left: 2200, hanging: 2200 }, spacing: { after: 40 }, children: [new TextRun({ text: a, bold: true }), new TextRun({ text: `\t${b}` })] }));
+const abbrevParas = abbrev.map(([a, b]) => new Paragraph({ tabStops: [{ type: TabStopType.LEFT, position: 2200 }], indent: { left: 2200, hanging: 2200 }, spacing: { after: 100 }, children: [new TextRun({ text: a, bold: true }), new TextRun({ text: `\t${b}` })] }));
 // ------------------------------------------------------------------ Chapter 1
 const ch1 = [
   H1("1 Introduction"),
@@ -193,7 +193,7 @@ const ch1 = [
 ];
 // ------------------------------------------------------------------ Chapter 2
 const ch2 = [
-  H1("2 Literature Review", false),
+  H1("2 Literature Review"),
   P("Section 2.1 introduces the theories the study rests on. Section 2.2 reviews existing work in four strands: Sinhala language processing, segmentation of abugida scripts, distantly supervised extraction, and cross-lingual transfer. Section 2.3 compares the main prior work (" + t("litcompare") + "), Section 2.4 states the gaps, and Section 2.5 sets out the theoretical framework and the variables of each question."),
   H2("2.1 Overview of Relevant Theories and Concepts"),
   P("Three bodies of theory frame the study. **Sublanguage theory** holds that language used within a narrow domain behaves as a restricted system, with a closed vocabulary, a small set of constructions and semantic classes that do not mix (Grishman and Kittredge, 1986). **Lexical statistics** supplies the means to measure such restriction when vocabulary depends on sample size, through LNRE models of the frequency distribution (Baayen, 2001). **Information-theoretic views of tokenization** treat a segmentation as a channel whose efficiency, measured by the Rényi entropy of its unit distribution, may predict how well a model learns from it (Zouhar et al., 2023). The extraction questions draw on **distant supervision**, which derives noisy labels from existing structure (Mintz et al., 2009), and on **cross-lingual transfer**, in which a model's pretraining language aids a related target (Pires et al., 2019)."),
@@ -243,7 +243,7 @@ ch2.push(
 );
 // ------------------------------------------------------------------ Chapter 3
 const ch3 = [
-  H1("3 Research Methodology", false),
+  H1("3 Research Methodology"),
   H2("3.1 Research Methodology and Design"),
   P("The research is experimental, and the methodology is quantitative and comparative. Each question is answered by a measurement against a baseline or a control, with a decision rule and a negative outcome fixed before the analysis (Dror et al., 2018). " + t("rqmap") + " summarises the design for each question."),
 ];
@@ -322,19 +322,19 @@ ch3.push(
 );
 // ------------------------------------------------------------------ Chapter 4
 const ch4 = [
-  H1("4 Research Design", false),
+  H1("4 Research Design"),
   P(f("design") + " shows the high-level design. A single structured corpus feeds four analyses that run in sequence: RQ1 describes the material, RQ2 fixes the representation, RQ3 extracts with it, and RQ4 reuses the extraction harness with different encoders. The knowledge graph will be assembled from the RQ3 extractions."),
-  ...figure("design", "report/fig/fig_design.png", 5.2, "High-level research design: one structured corpus feeds the four research questions in sequence, with external baselines for RQ1 and gold evaluation sets for RQ2–RQ4."),
+  ...figure("design", "report/fig/fig_design.png", 6.0, "High-level research design: one structured corpus feeds the four research questions in sequence, with external baselines for RQ1 and gold evaluation sets for RQ2–RQ4."),
   H2("4.1 Data Splits and Evaluation Protocol"),
   P(f("protocol") + " shows how the 701 formulas are split. The protocol was fixed after a pilot and before any reported run."),
   B("**RQ2** trains on 561 formulas and selects on the development gold."),
   B("**RQ3 and RQ4 (planned)** train on 641 formulas (development formulas included, with their distant labels only) and are scored once on the blind test gold."),
   B("**Epoch budget.** 30 epochs, pre-registered from the pilot plateau. Epochs 20 and 40 are recorded only as a sensitivity check."),
-  ...figure("protocol", "report/fig/fig_protocol.png", 5.6, "Data splits and evaluation protocol. RQ2 decisions use the development gold; the RQ3 and RQ4 answers (planned) use the blind test gold, scored once."),
+  ...figure("protocol", "report/fig/fig_protocol.png", 6.3, "Data splits and evaluation protocol. RQ2 decisions use the development gold; the RQ3 and RQ4 answers (planned) use the blind test gold, scored once."),
 ];
 // ------------------------------------------------------------------ Chapter 5
 const ch5 = [
-  H1("5 Preliminary Results and Discussion", false),
+  H1("5 Preliminary Results and Discussion"),
   P("This chapter reports the results of Phases 1 and 2: the register analysis (RQ1), the segmentation study (RQ2), and the pilot of distantly supervised extraction that RQ2's extraction harness depends on. RQ3 and RQ4 are planned (Chapter 6). The RQ2 outcome is scored on the development gold, which was model pre-annotated and verified by the author; a second-annotator agreement study is pending (Section 5.4)."),
   H2("5.1 RQ1: The Register Is a Sublanguage, by Measure"),
   P(t("rq1lex") + " and " + f("rq1") + " give the word-level lexical results. At half the register's size the register has 4,351–4,563 word types, against 7,143–9,217 in Wikipedia and 7,362–7,895 in news. Its productivity P is about half that of either baseline, and its Heaps exponent is lower. The near-topic Health register of sinhala-commons (7,325–7,623 types; P 0.205–0.217) is far less restricted than the formula register. **The restriction therefore belongs to the formula register, not to medical subject matter.**"),
@@ -346,7 +346,7 @@ ch5.push(...table("rq1lex", "RQ1 lexical measures at word level (95% document-su
   ["Forms per stem", "1.116–1.129", "1.186–1.236", "1.219–1.245", "—", "restricted"],
 ], [1700, 1450, 1450, 1450, 1500, 1476]));
 ch5.push(
-  ...figure("rq1", "report/fig/fig_rq1.png", 5.2, "RQ1 lexical intervals at word level: the formula register against four general-domain Sinhala baselines, including the near-topic Health register (document subsampling at N/2)."),
+  ...figure("rq1", "report/fig/fig_rq1.png", 6.0, "RQ1 lexical intervals at word level: the formula register against four general-domain Sinhala baselines, including the near-topic Health register (document subsampling at N/2)."),
   P("The verdict depends on the unit. The register is restricted on every measure at word and stem level. At *akṣara* level it is restricted on V, β and α but not on productivity: its interval for P [0.0030, 0.0037] overlaps that of news [0.0034, 0.0042]. Under the strict all-units rule, the verdict on P is therefore *not restricted*. The vocabulary is closed in words, while new syllable types keep appearing about as often as in news. This fits a Sanskrit-heavy register that coins long compounds from an ordinary syllable inventory. It also shows that the counting unit matters for abugidas, which no previous sublanguage study has had to address. The administrative control (parliamentary order papers, deduplicated to 11,432 tokens because 55% of its lines were verbatim repeats) is more restricted than the register at matched size (V = 2,288 against 2,944; P = 0.063 against 0.156), so the formula register sits between general Sinhala and boilerplate administrative text."),
 );
 ch5.push(...table("rq1cons", "RQ1 constructional and semantic restriction (95% intervals for the register).", ["Measure", "Register", "Wikipedia", "News"], [
@@ -359,7 +359,7 @@ ch5.push(
   P("Both constructions are restricted against both baselines (" + t("rq1cons") + "), and against the commons baselines (Health: 6–9% closer coverage, 5–8% of sentences with long verb chains). The closing predicate {si:නස යි} (“destroys”) alone closes 259 of 1,366 indication clauses. The semantic classes are separated beyond what both the layout and ordinary topical variation produce: only 16% of indication word types ever occur in the ingredient field. OCR errors inflate the register's vocabulary, so they work against the restriction verdict. On the 151 formulas with no OCR-suspect token, V, P and β remain restricted. **RQ1 answer:** restricted lexically at word and stem level, constructionally and semantically, but not in syllable-level productivity; reported by measure as the proposal specifies."),
   H2("5.2 RQ2: The Intrinsic Measure Cannot Be Separated from Granularity"),
   P("Segmentation matters, but only slightly. Across the 27 segmentations, a one-way analysis of variance gives F = 3.72 (p = 2.3 × 10⁻⁵), yet the between-segmentation standard deviation (0.0074) is about the size of the seed standard deviation (0.0066). F peaks at medium granularity (about 1.5–3 units per word) and falls at both extremes, words and bytes (" + f("rq2") + ")."),
-  ...figure("rq2", "report/fig/fig_rq2.png", 4.9, "RQ2: development F of the 27 segmentations (3 seeds) against granularity (left) and Rényi efficiency (right). F peaks at medium granularity; in this sweep Rényi efficiency moves almost in lockstep with granularity, so the two cannot be separated."),
+  ...figure("rq2", "report/fig/fig_rq2.png", 6.3, "RQ2: development F of the 27 segmentations (3 seeds) against granularity (left) and Rényi efficiency (right). F peaks at medium granularity; in this sweep Rényi efficiency moves almost in lockstep with granularity, so the two cannot be separated."),
 );
 ch5.push(...table("rq2", "RQ2 correlation between Rényi efficiency and development F (Spearman ρ, 95% bootstrap intervals).", ["Subset", "Raw ρ", "Partial ρ | length, vocabulary", "Length-only proxy"], [
   ["Primary: BPE + Wikipedia, 6 sizes", "0.83 [0.00, 1.00]", "not computable (ranks identical to units per word)", "−0.28 [−0.38, 1.00]"],
@@ -378,17 +378,17 @@ ch5.push(
     ["Share of tokens labelled", "69%", "85%"],
     ["Token accuracy in labelled regions", "0.923", "0.955"],
   ], [4200, 2400, 2426]),
-  ...figure("pilot", "report/fig/fig_pilot.png", 4.4, "Pilot before the repair: micro-F against the distant labels (dashed) keeps rising while micro-F against the development gold (solid) stays near 0.65 and, for three of the four segmentations, falls after the first few epochs."),
+  ...figure("pilot", "report/fig/fig_pilot.png", 5.8, "Pilot before the repair: micro-F against the distant labels (dashed) keeps rising while micro-F against the development gold (solid) stays near 0.65 and, for three of the four segmentations, falls after the first few epochs."),
   H2("5.4 Threats to Validity"),
-  B("**Single verified annotator.** The development gold was pre-annotated by a large language model and verified by the author alone, so it shares its span conventions with the distant-label rules and has no agreement estimate yet. Model pre-annotation can rival crowd workers on some tasks but must be validated against human judgement (Gilardi et al., 2023; Tan et al., 2024; Bavaresco et al., 2025). A second-annotator agreement study (Gwet's AC1) is the first item of remaining work, and the test set for RQ3 and RQ4 will be verified in the same way before it is used."),
-  B("**Development fitting.** The distant-label repairs were informed by the development set, so their measured quality there is optimistic; the fresh test set guards RQ3 and RQ4 against this."),
+  B("**Single verified annotator.** The development gold was pre-annotated by a large language model and verified by the author alone, so it shares span conventions with the distant-label rules and has no agreement estimate yet; such annotation must be validated against human judgement (Gilardi et al., 2023; Tan et al., 2024; Bavaresco et al., 2025). A second-annotator study (Gwet's AC1) is the first remaining task, and the test set will be verified the same way before use."),
+  B("**Development fitting.** The label repairs were informed by the development set, so their quality there is optimistic; the fresh test set guards RQ3 and RQ4."),
   B("**Small evaluation sets.** The development set has 80 formulas and the test set 60, so intervals will be wide for the indication class; RQ3 will report its minimum detectable difference."),
   B("**RQ2 design.** In a natural vocabulary-size sweep the intrinsic measure and granularity move together, so the sweep cannot separate them; the redesign in Chapter 6 addresses this."),
   B("**OCR noise and a single source.** OCR errors affect all measures (RQ1 is conservative under them), and the findings describe this register in this pharmacopoeia, not Sinhala medical text in general."),
 );
 // ------------------------------------------------------------------ Chapter 6
 const ch6 = [
-  H1("6 Evaluation Plan", false),
+  H1("6 Evaluation Plan"),
   P("The evaluation plan follows the proposal. Each claim has a measurement, a comparison, and a negative outcome fixed in advance. Resources are judged by coverage and agreement rather than by a decision rule (" + t("evalplan") + ")."),
 ];
 ch6.push(...table("evalplan", "Evaluation plan: what is evaluated, how, against what, and its status at the interim stage.", ["Item", "Metric", "Benchmark / data", "Status"], [
@@ -397,16 +397,15 @@ ch6.push(...table("evalplan", "Evaluation plan: what is evaluated, how, against 
   ["RQ3 class openness", "Entity P/R/F by class × list × seen × field position; frequency strata; overlap match; paired bootstrap ΔF; minimum detectable difference", "Blind test gold (60 formulas, human-verified)", "Planned (Jan–Mar)"],
   ["RQ4 transfer", "Model × etymology interaction with CI; within-type and unseen-only; label-flip sensitivity", "Blind test gold; MW etymology labels (spot-checked)", "Planned (Feb–Mar)"],
   ["Gold reliability", "Human verification; raw agreement and Gwet's AC1", "All test indication spans + 20% of ingredients; second annotator on 15–20 dev formulas from a blank export", "Planned (Dec–Jan)"],
-  ["Distant labels", "F of distant labels against gold", "Dev gold", "Done (0.907 ING / 0.896 IND)"],
   ["Knowledge graph", "Coverage of canonical / externally linked nodes; precision of merges on manual checks", "All 701 formulas", "Planned after RQ3 (Mar–Apr)"],
 ], [2100, 2700, 2300, 1926], { size: 18 }));
 ch6.push(
   H2("6.1 Remaining Evaluation"),
-  P("Gold verification and the RQ3 and RQ4 analyses follow Section 3.7. In the **RQ2 redesign**, six to eight tokenizers at fixed vocabulary sizes are trained on different data (register only; register plus 10% or 100% Wikipedia; Wikipedia only), so that Rényi efficiency varies while granularity is held constant (Goldman et al., 2024). Each is scored with three seeds; the test is a partial correlation with permutation inference, with Shannon efficiency as a second intrinsic measure. The analysis plan is fixed before the runs. All benchmark data is in hand, every reported number regenerates with one command, and the GPU runs fit the allocated compute."),
+  P("Gold verification and the RQ3 and RQ4 analyses follow Section 3.7. In the **RQ2 redesign**, six to eight tokenizers at fixed vocabulary sizes are trained on different data (register only; register plus 10% or 100% Wikipedia; Wikipedia only), so that Rényi efficiency varies while granularity is held constant (Goldman et al., 2024). Each is scored with three seeds and tested by partial correlation with permutation inference. All benchmark data is in hand and every number regenerates with one command."),
 );
 // ------------------------------------------------------------------ Chapter 7
 const ch7 = [
-  H1("7 Current Progress and Project Timeline", false),
+  H1("7 Current Progress and Project Timeline"),
   P("Phases 1 and 2 are complete as planned, and Phase 3 has begun: the guidelines, the development set, the pilot and the repaired distant labels are in place, and the test set has been drawn (" + t("progress") + ", " + f("timeline") + "). An independent critical review with stress tests was carried out on the work so far; its corrections are reflected in Chapter 5. One Phase 1 item is still open: the annotation exercise has not yet been validated by a second human annotator, and this is the first task for December."),
 ];
 ch7.push(...table("progress", "Progress against the proposal's phases and deliverables.", ["Phase / deliverable (proposal)", "Planned months", "Status at interim", "Evidence"], [
@@ -419,7 +418,7 @@ ch7.push(...table("progress", "Progress against the proposal's phases and delive
   ["D5: cleaned corpus and reference lists", "—", "Built; release pending rights", "Rights of the source to be confirmed"],
 ], [2500, 1400, 2300, 2826], { size: 18 }));
 ch7.push(
-  ...figure("timeline", "report/fig/fig_timeline.png", 5.0, "Project timeline: the proposal's planned phases (light bars) and work completed by the interim stage (dark bars), with the remaining work for December 2026 to July 2027."),
+  ...figure("timeline", "report/fig/fig_timeline.png", 6.3, "Project timeline: the proposal's planned phases (light bars) and work completed by the interim stage (dark bars), with the remaining work for December 2026 to July 2027."),
   H2("7.1 Refined Plan for the Remaining Period"),
   B("**December 2026 – January 2027:** human verification of the test gold (the development gold is verified); second-annotator agreement study (Gwet's AC1); the RQ2 redesign runs (about one GPU hour)."),
   B("**January – March 2027:** distantly supervised extraction and the RQ3 analysis on the verified test set; the RQ4 encoder comparison and interaction analysis."),
@@ -485,9 +484,9 @@ const refs = [
   "Zouhar, V., Meister, C., Gastaldi, J.L., Du, L., Sachan, M. and Cotterell, R. (2023) 'Tokenization and the noiseless channel', in *Proceedings of the 61st Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)*. Toronto: Association for Computational Linguistics, pp. 5184–5207.",
 ];
 refs.sort((a, b) => a.localeCompare(b, "en", { sensitivity: "base" }));
-const refSection = [H1("References", false), ...refs.map((r) => new Paragraph({ children: runs(r), alignment: AlignmentType.LEFT, indent: { left: 567, hanging: 567 }, spacing: { after: 0, line: 240 } }))];
+const refSection = [H1("References"), ...refs.map((r) => new Paragraph({ children: runs(r), alignment: AlignmentType.LEFT, indent: { left: 567, hanging: 567 }, spacing: { after: 160, line: 240 } }))];
 // ====================================================================== document
-const heading = (size) => ({ run: { font: FONT, size, bold: true, color: "000000" }, paragraph: { spacing: { before: 280, after: 140 }, keepNext: true, keepLines: true } });
+const heading = (size) => ({ run: { font: FONT, size, bold: true, color: "000000" }, paragraph: { spacing: { before: 360, after: 160 }, keepNext: true, keepLines: true } });
 const doc = new Document({
   creator: "M.B.N.S. Medawaththa", title: TITLE, features: { updateFields: true },
   styles: {
@@ -500,9 +499,9 @@ const doc = new Document({
     paragraphStyles: [
       { id: "TableofFigures", name: "table of figures", basedOn: "Normal", next: "Normal", run: { font: FONT, size: 24 },
         paragraph: { spacing: { before: 0, after: 120, line: 276 }, indent: { left: 1134, hanging: 1134 } } },
-      { id: "TOC1", name: "toc 1", basedOn: "Normal", next: "Normal", run: { font: FONT, size: 24, bold: true }, paragraph: { spacing: { before: 60, after: 0, line: 240 } } },
-      { id: "TOC2", name: "toc 2", basedOn: "Normal", next: "Normal", run: { font: FONT, size: 24 }, paragraph: { spacing: { after: 0, line: 240 }, indent: { left: 400 } } },
-      { id: "TOC3", name: "toc 3", basedOn: "Normal", next: "Normal", run: { font: FONT, size: 24 }, paragraph: { spacing: { after: 0, line: 240 }, indent: { left: 800 } } },
+      { id: "TOC1", name: "toc 1", basedOn: "Normal", next: "Normal", run: { font: FONT, size: 24, bold: true }, paragraph: { spacing: { before: 160, after: 60, line: 240 } } },
+      { id: "TOC2", name: "toc 2", basedOn: "Normal", next: "Normal", run: { font: FONT, size: 24 }, paragraph: { spacing: { after: 60, line: 240 }, indent: { left: 400 } } },
+      { id: "TOC3", name: "toc 3", basedOn: "Normal", next: "Normal", run: { font: FONT, size: 24 }, paragraph: { spacing: { after: 60, line: 240 }, indent: { left: 800 } } },
       { id: "Caption", name: "Caption", basedOn: "Normal", next: "Normal", quickFormat: true,
       run: { font: FONT, size: 24, italics: false, bold: false }, paragraph: { spacing: { before: 80, after: 200, line: 276 } } }],
   },
