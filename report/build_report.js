@@ -29,7 +29,7 @@ function runs(text, base = {}) {
   if (last < text.length) out.push(new TextRun({ text: text.slice(last), ...base }));
   return out;
 }
-const P = (text, o = {}) => new Paragraph({ children: runs(text), alignment: AlignmentType.JUSTIFIED, spacing: { after: 200 }, ...o });
+const P = (text, o = {}) => new Paragraph({ children: runs(text), alignment: AlignmentType.JUSTIFIED, spacing: { after: 160 }, ...o });
 const H1 = (text, brk = true) => new Paragraph({ heading: HeadingLevel.HEADING_1, children: [new TextRun(text)], pageBreakBefore: brk, spacing: brk ? undefined : { before: 360, after: 240 } });
 const H2 = (text) => new Paragraph({ heading: HeadingLevel.HEADING_2, children: [new TextRun(text)] });
 const H3 = (text) => new Paragraph({ heading: HeadingLevel.HEADING_3, children: [new TextRun(text)] });
@@ -92,7 +92,7 @@ function table(key, text, header, rows, widths, opt = {}) {
   if (TAB.indexOf(key) < 0) throw new Error("unknown table " + key);
   const total = widths.reduce((a, b) => a + b, 0);
   const sz = 24; // 12 pt throughout, per the dissertation structure
-  const together = rows.length <= 8; // keep short tables on one page
+  const together = rows.length <= 10; // keep short tables on one page
   const cell = (txt, i, head, keep) => new TableCell({
     borders, width: { size: widths[i], type: WidthType.DXA },
     shading: head ? { fill: "DCE6F0", type: ShadingType.CLEAR, color: "auto" } : undefined,
@@ -475,7 +475,7 @@ const doc = new Document({
   creator: "M.B.N.S. Medawaththa", title: TITLE, features: { updateFields: true },
   styles: {
     default: {
-      document: { run: { font: FONT, size: 24 }, paragraph: { spacing: { line: 240 } } },
+      document: { run: { font: FONT, size: 24 }, paragraph: { spacing: { line: 360 } } },
       heading1: { run: { font: FONT, size: 24, bold: true, color: "000000" }, paragraph: { spacing: { before: 0, after: 240 }, keepNext: true, outlineLevel: 0 } },
       heading2: { ...heading(24), paragraph: { ...heading(24).paragraph, outlineLevel: 1 } },
       heading3: { ...heading(24), paragraph: { ...heading(24).paragraph, outlineLevel: 2 } },
