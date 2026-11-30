@@ -86,7 +86,7 @@ function figure(key, file, widthIn, text) {
   return [new Paragraph({ alignment: AlignmentType.CENTER, keepNext: true, spacing: { before: 240, line: 240, lineRule: D.LineRuleType ? D.LineRuleType.AUTO : "auto" }, children: [new ImageRun({ type: "png", data: buf, transformation: { width: wpx, height: hpx } })] }),
           ...caption("Figure", text, key)];
 }
-const border = { style: BorderStyle.SINGLE, size: 4, color: "808080" };
+const border = { style: BorderStyle.SINGLE, size: 4, color: "000000" };
 const borders = { top: border, bottom: border, left: border, right: border };
 function table(key, text, header, rows, widths, opt = {}) {
   if (TAB.indexOf(key) < 0) throw new Error("unknown table " + key);
@@ -95,7 +95,6 @@ function table(key, text, header, rows, widths, opt = {}) {
   const together = rows.length <= 10; // keep short tables on one page
   const cell = (txt, i, head, keep) => new TableCell({
     borders, width: { size: widths[i], type: WidthType.DXA },
-    shading: head ? { fill: "DCE6F0", type: ShadingType.CLEAR, color: "auto" } : undefined,
     margins: { top: 60, bottom: 60, left: 90, right: 90 },
     children: String(txt).split("\n").map((line) => new Paragraph({ keepNext: keep || undefined, spacing: { after: 0, line: 240 }, children: runs(line, { size: sz, bold: head || undefined }) })),
   });
