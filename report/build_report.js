@@ -66,7 +66,7 @@ function caption(label, text, key) {
     children: [new TextRun({ text: `${label} ` }), new SequentialIdentifier(label), new TextRun({ text: ". " }), ...runs(short)],
   });
   const norm = (x) => x.replace(/[.\s]+$/, "").toLowerCase();
-  if (label === "Table" || norm(text) === norm(short)) return [cap]; // table captions: one line only
+  return [cap]; // captions are one line; descriptions belong in the text
   // drop a leading repeat of the short title from the note
   if (text.toLowerCase().startsWith(short.toLowerCase())) {
     text = text.slice(short.length).replace(/^[\s:.,;]+/, "").replace(/^\((.*)\)\.?$/, "$1");
@@ -255,7 +255,7 @@ ch3.push(...table("rqmap", "Methodological design per research question: measure
 ], [700, 2800, 2700, 2826], { size: 18 }));
 ch3.push(
   H2("3.2 Data Collection and Generation"),
-  P("OCR and layout parsing gave six fields per formula; deduplication left 701 formulas (" + t("corpus") + "). The closed indication set is the 84 terms in five or more formulas; ICD-11 TM2 is an external anchor (World Health Organization, 2025)."),
+  P("OCR and layout parsing gave six fields per formula; deduplication left 701 formulas (" + t("corpus") + "). " + f("formula") + " shows formula 37, {si:භූනිම්බාදි චූර්ණ} (*bhūnimbādi cūrṇa*, p. 236): eight Sanskrit-derived disease terms closed by one Sinhala verb, and five vernacular plant names. The closed indication set is the 84 terms in five or more formulas, anchored to ICD-11 TM2 (World Health Organization, 2025)."),
 );
 ch3.push(...table("corpus", "Corpus statistics of the formula section after cleaning.", ["Property", "Value"], [
   ["Formulas (named, deduplicated)", "701 (pp. 172–443)"],
