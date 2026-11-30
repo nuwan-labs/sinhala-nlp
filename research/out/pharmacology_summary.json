@@ -1,0 +1,2394 @@
+{
+ "method": "see research/pharmacology.py docstring; Open Targets Platform GraphQL (indirect associations), IMPPAT 3 targets",
+ "n_perm": 10000,
+ "thresholds": [
+  0.1,
+  0.3,
+  0.5
+ ],
+ "score_variants": [
+  "overall",
+  "nolit",
+  "clinical"
+ ],
+ "diseases": {
+  "mondo_hp_targets": 71,
+  "resolved_in_open_targets": 66,
+  "unresolved": [
+   "HP:0100247",
+   "HP:0007430",
+   "HP:0031500",
+   "MONDO:0021723",
+   "MONDO:0002769"
+  ],
+  "indication_nodes_in_scope": 100,
+  "imppat_target_gene_universe": 1940
+ },
+ "treats_mass": {
+  "treats_edges": 3629,
+  "no_icd11_tm2": 2148,
+  "tm2_but_no_ot_disease": 293,
+  "with_ot_disease": 1188,
+  "share_out_of_scope": 0.6726,
+  "formulas_with_treats": 654,
+  "formulas_with_in_scope_claim": 458
+ },
+ "main": {
+  "label": "main",
+  "tiers": [
+   "confirmed",
+   "curated"
+  ],
+  "funnel": {
+   "treats_edges": 3629,
+   "indication_has_ot_disease": 1188,
+   "formula_has_identified_ingredient": 1088,
+   "ingredient_has_imppat_targets": 1088,
+   "distinct_formula_disease_pairs": 1065
+  },
+  "overall": {
+   "overall@0.1": {
+    "observed_rate": 0.9089,
+    "null_rate": 0.906,
+    "null_95ci": [
+     0.9023,
+     0.9099
+    ],
+    "enrichment": 1.0032,
+    "p_empirical": 0.116,
+    "background_rate_all_formulas": 0.9026,
+    "n_diseases_q05": 0,
+    "n_diseases_tested": 64
+   },
+   "overall@0.3": {
+    "observed_rate": 0.8629,
+    "null_rate": 0.8575,
+    "null_95ci": [
+     0.8526,
+     0.862
+    ],
+    "enrichment": 1.0063,
+    "p_empirical": 0.0098,
+    "background_rate_all_formulas": 0.854,
+    "n_diseases_q05": 0,
+    "n_diseases_tested": 64
+   },
+   "overall@0.5": {
+    "observed_rate": 0.6432,
+    "null_rate": 0.6378,
+    "null_95ci": [
+     0.6329,
+     0.6432
+    ],
+    "enrichment": 1.0084,
+    "p_empirical": 0.0337,
+    "background_rate_all_formulas": 0.6336,
+    "n_diseases_q05": 0,
+    "n_diseases_tested": 64
+   },
+   "overall@score": {
+    "observed_rate": 0.5133,
+    "null_rate": 0.5108,
+    "null_95ci": [
+     0.5086,
+     0.513
+    ],
+    "enrichment": 1.0048,
+    "p_empirical": 0.0148,
+    "background_rate_all_formulas": 0.508,
+    "n_diseases_q05": 0,
+    "n_diseases_tested": 64
+   },
+   "nolit@0.1": {
+    "observed_rate": 0.9568,
+    "null_rate": 0.9521,
+    "null_95ci": [
+     0.9465,
+     0.9568
+    ],
+    "enrichment": 1.0049,
+    "p_empirical": 0.0533,
+    "background_rate_all_formulas": 0.9472,
+    "n_diseases_q05": 0,
+    "n_diseases_tested": 64
+   },
+   "nolit@0.3": {
+    "observed_rate": 0.9174,
+    "null_rate": 0.9147,
+    "null_95ci": [
+     0.9108,
+     0.9183
+    ],
+    "enrichment": 1.0029,
+    "p_empirical": 0.1379,
+    "background_rate_all_formulas": 0.9118,
+    "n_diseases_q05": 0,
+    "n_diseases_tested": 64
+   },
+   "nolit@0.5": {
+    "observed_rate": 0.8723,
+    "null_rate": 0.8728,
+    "null_95ci": [
+     0.8667,
+     0.8789
+    ],
+    "enrichment": 0.9994,
+    "p_empirical": 0.6282,
+    "background_rate_all_formulas": 0.8674,
+    "n_diseases_q05": 0,
+    "n_diseases_tested": 64
+   },
+   "nolit@score": {
+    "observed_rate": 0.7874,
+    "null_rate": 0.7843,
+    "null_95ci": [
+     0.7811,
+     0.7873
+    ],
+    "enrichment": 1.004,
+    "p_empirical": 0.0222,
+    "background_rate_all_formulas": 0.7805,
+    "n_diseases_q05": 0,
+    "n_diseases_tested": 64
+   },
+   "clinical@0.1": {
+    "observed_rate": 0.9174,
+    "null_rate": 0.9156,
+    "null_95ci": [
+     0.9117,
+     0.9192
+    ],
+    "enrichment": 1.0019,
+    "p_empirical": 0.2563,
+    "background_rate_all_formulas": 0.9115,
+    "n_diseases_q05": 0,
+    "n_diseases_tested": 64
+   },
+   "clinical@0.3": {
+    "observed_rate": 0.8789,
+    "null_rate": 0.8806,
+    "null_95ci": [
+     0.877,
+     0.8845
+    ],
+    "enrichment": 0.998,
+    "p_empirical": 0.8776,
+    "background_rate_all_formulas": 0.8773,
+    "n_diseases_q05": 0,
+    "n_diseases_tested": 64
+   },
+   "clinical@0.5": {
+    "observed_rate": 0.8085,
+    "null_rate": 0.8095,
+    "null_95ci": [
+     0.8056,
+     0.8131
+    ],
+    "enrichment": 0.9987,
+    "p_empirical": 0.7874,
+    "background_rate_all_formulas": 0.8065,
+    "n_diseases_q05": 0,
+    "n_diseases_tested": 64
+   },
+   "clinical@score": {
+    "observed_rate": 0.7382,
+    "null_rate": 0.7389,
+    "null_95ci": [
+     0.7363,
+     0.7414
+    ],
+    "enrichment": 0.9992,
+    "p_empirical": 0.6891,
+    "background_rate_all_formulas": 0.7359,
+    "n_diseases_q05": 0,
+    "n_diseases_tested": 64
+   },
+   "geneset@0.3": {
+    "observed_rate": 2.1788,
+    "null_rate": 2.166,
+    "null_95ci": [
+     2.0823,
+     2.2544
+    ],
+    "enrichment": 1.0059,
+    "p_empirical": 0.3831,
+    "background_rate_all_formulas": 2.2017,
+    "n_diseases_q05": 0,
+    "n_diseases_tested": 64
+   },
+   "geneset_p05@0.3": {
+    "observed_rate": 0.4638,
+    "null_rate": 0.4677,
+    "null_95ci": [
+     0.4507,
+     0.4845
+    ],
+    "enrichment": 0.9917,
+    "p_empirical": 0.6937,
+    "background_rate_all_formulas": 0.4644,
+    "n_diseases_q05": 0,
+    "n_diseases_tested": 64
+   }
+  },
+  "per_disease": null,
+  "tested_pairs": 1065
+ },
+ "sensitivity": {
+  "with_candidate_tier": {
+   "label": "with_candidate_tier",
+   "tiers": [
+    "confirmed",
+    "curated",
+    "candidate"
+   ],
+   "funnel": {
+    "treats_edges": 3629,
+    "indication_has_ot_disease": 1188,
+    "formula_has_identified_ingredient": 1113,
+    "ingredient_has_imppat_targets": 1113,
+    "distinct_formula_disease_pairs": 1090
+   },
+   "overall": {
+    "overall@0.1": {
+     "observed_rate": 0.9128,
+     "null_rate": 0.9101,
+     "null_95ci": [
+      0.9064,
+      0.9138
+     ],
+     "enrichment": 1.003,
+     "p_empirical": 0.0915,
+     "background_rate_all_formulas": 0.9064,
+     "n_diseases_q05": 0,
+     "n_diseases_tested": 64
+    },
+    "overall@0.3": {
+     "observed_rate": 0.8679,
+     "null_rate": 0.8633,
+     "null_95ci": [
+      0.8596,
+      0.867
+     ],
+     "enrichment": 1.0053,
+     "p_empirical": 0.0084,
+     "background_rate_all_formulas": 0.8595,
+     "n_diseases_q05": 0,
+     "n_diseases_tested": 64
+    },
+    "overall@0.5": {
+     "observed_rate": 0.6495,
+     "null_rate": 0.6433,
+     "null_95ci": [
+      0.6385,
+      0.6486
+     ],
+     "enrichment": 1.0097,
+     "p_empirical": 0.0097,
+     "background_rate_all_formulas": 0.6387,
+     "n_diseases_q05": 0,
+     "n_diseases_tested": 64
+    },
+    "overall@score": {
+     "observed_rate": 0.5176,
+     "null_rate": 0.5155,
+     "null_95ci": [
+      0.5135,
+      0.5176
+     ],
+     "enrichment": 1.0041,
+     "p_empirical": 0.0222,
+     "background_rate_all_formulas": 0.5126,
+     "n_diseases_q05": 0,
+     "n_diseases_tested": 64
+    },
+    "nolit@0.1": {
+     "observed_rate": 0.9587,
+     "null_rate": 0.9557,
+     "null_95ci": [
+      0.9514,
+      0.9596
+     ],
+     "enrichment": 1.0031,
+     "p_empirical": 0.1302,
+     "background_rate_all_formulas": 0.9511,
+     "n_diseases_q05": 0,
+     "n_diseases_tested": 64
+    },
+    "nolit@0.3": {
+     "observed_rate": 0.9211,
+     "null_rate": 0.9188,
+     "null_95ci": [
+      0.9156,
+      0.922
+     ],
+     "enrichment": 1.0025,
+     "p_empirical": 0.1225,
+     "background_rate_all_formulas": 0.9153,
+     "n_diseases_q05": 0,
+     "n_diseases_tested": 64
+    },
+    "nolit@0.5": {
+     "observed_rate": 0.8771,
+     "null_rate": 0.878,
+     "null_95ci": [
+      0.8725,
+      0.8835
+     ],
+     "enrichment": 0.9989,
+     "p_empirical": 0.6993,
+     "background_rate_all_formulas": 0.8723,
+     "n_diseases_q05": 0,
+     "n_diseases_tested": 64
+    },
+    "nolit@score": {
+     "observed_rate": 0.7921,
+     "null_rate": 0.7894,
+     "null_95ci": [
+      0.7866,
+      0.792
+     ],
+     "enrichment": 1.0035,
+     "p_empirical": 0.0207,
+     "background_rate_all_formulas": 0.7854,
+     "n_diseases_q05": 0,
+     "n_diseases_tested": 64
+    },
+    "clinical@0.1": {
+     "observed_rate": 0.922,
+     "null_rate": 0.9202,
+     "null_95ci": [
+      0.9165,
+      0.9229
+     ],
+     "enrichment": 1.002,
+     "p_empirical": 0.1869,
+     "background_rate_all_formulas": 0.916,
+     "n_diseases_q05": 0,
+     "n_diseases_tested": 64
+    },
+    "clinical@0.3": {
+     "observed_rate": 0.8835,
+     "null_rate": 0.8862,
+     "null_95ci": [
+      0.8835,
+      0.889
+     ],
+     "enrichment": 0.9969,
+     "p_empirical": 0.9834,
+     "background_rate_all_formulas": 0.8824,
+     "n_diseases_q05": 0,
+     "n_diseases_tested": 64
+    },
+    "clinical@0.5": {
+     "observed_rate": 0.8147,
+     "null_rate": 0.8169,
+     "null_95ci": [
+      0.8138,
+      0.8193
+     ],
+     "enrichment": 0.9972,
+     "p_empirical": 0.961,
+     "background_rate_all_formulas": 0.8132,
+     "n_diseases_q05": 0,
+     "n_diseases_tested": 64
+    },
+    "clinical@score": {
+     "observed_rate": 0.7439,
+     "null_rate": 0.7449,
+     "null_95ci": [
+      0.7429,
+      0.7467
+     ],
+     "enrichment": 0.9986,
+     "p_empirical": 0.8598,
+     "background_rate_all_formulas": 0.7415,
+     "n_diseases_q05": 0,
+     "n_diseases_tested": 64
+    },
+    "geneset@0.3": {
+     "observed_rate": 2.2198,
+     "null_rate": 2.1891,
+     "null_95ci": [
+      2.1073,
+      2.2723
+     ],
+     "enrichment": 1.0141,
+     "p_empirical": 0.2328,
+     "background_rate_all_formulas": 2.2281,
+     "n_diseases_q05": 0,
+     "n_diseases_tested": 64
+    },
+    "geneset_p05@0.3": {
+     "observed_rate": 0.4853,
+     "null_rate": 0.4832,
+     "null_95ci": [
+      0.4661,
+      0.5
+     ],
+     "enrichment": 1.0045,
+     "p_empirical": 0.4217,
+     "background_rate_all_formulas": 0.4799,
+     "n_diseases_q05": 0,
+     "n_diseases_tested": 64
+    }
+   },
+   "per_disease": null
+  },
+  "gold_treats_only": {
+   "label": "gold_treats_only",
+   "tiers": [
+    "confirmed",
+    "curated"
+   ],
+   "funnel": {
+    "treats_edges": 738,
+    "indication_has_ot_disease": 250,
+    "formula_has_identified_ingredient": 237,
+    "ingredient_has_imppat_targets": 237,
+    "distinct_formula_disease_pairs": 234
+   },
+   "overall": {
+    "overall@0.1": {
+     "observed_rate": 0.9188,
+     "null_rate": 0.914,
+     "null_95ci": [
+      0.906,
+      0.9188
+     ],
+     "enrichment": 1.0052,
+     "p_empirical": 0.2624,
+     "background_rate_all_formulas": 0.9079,
+     "n_diseases_q05": 0,
+     "n_diseases_tested": 47
+    },
+    "overall@0.3": {
+     "observed_rate": 0.8846,
+     "null_rate": 0.8803,
+     "null_95ci": [
+      0.8718,
+      0.8846
+     ],
+     "enrichment": 1.0049,
+     "p_empirical": 0.295,
+     "background_rate_all_formulas": 0.8747,
+     "n_diseases_q05": 0,
+     "n_diseases_tested": 47
+    },
+    "overall@0.5": {
+     "observed_rate": 0.688,
+     "null_rate": 0.6822,
+     "null_95ci": [
+      0.6709,
+      0.6923
+     ],
+     "enrichment": 1.0085,
+     "p_empirical": 0.2236,
+     "background_rate_all_formulas": 0.6755,
+     "n_diseases_q05": 0,
+     "n_diseases_tested": 47
+    },
+    "overall@score": {
+     "observed_rate": 0.5288,
+     "null_rate": 0.527,
+     "null_95ci": [
+      0.5234,
+      0.53
+     ],
+     "enrichment": 1.0036,
+     "p_empirical": 0.1521,
+     "background_rate_all_formulas": 0.5228,
+     "n_diseases_q05": 0,
+     "n_diseases_tested": 47
+    },
+    "nolit@0.1": {
+     "observed_rate": 0.9615,
+     "null_rate": 0.9562,
+     "null_95ci": [
+      0.9444,
+      0.9658
+     ],
+     "enrichment": 1.0055,
+     "p_empirical": 0.3024,
+     "background_rate_all_formulas": 0.9476,
+     "n_diseases_q05": 0,
+     "n_diseases_tested": 47
+    },
+    "nolit@0.3": {
+     "observed_rate": 0.9231,
+     "null_rate": 0.9183,
+     "null_95ci": [
+      0.9103,
+      0.9231
+     ],
+     "enrichment": 1.0052,
+     "p_empirical": 0.2621,
+     "background_rate_all_formulas": 0.9128,
+     "n_diseases_q05": 0,
+     "n_diseases_tested": 47
+    },
+    "nolit@0.5": {
+     "observed_rate": 0.8932,
+     "null_rate": 0.8908,
+     "null_95ci": [
+      0.8803,
+      0.9017
+     ],
+     "enrichment": 1.0027,
+     "p_empirical": 0.4957,
+     "background_rate_all_formulas": 0.8835,
+     "n_diseases_q05": 0,
+     "n_diseases_tested": 47
+    },
+    "nolit@score": {
+     "observed_rate": 0.8135,
+     "null_rate": 0.8098,
+     "null_95ci": [
+      0.8038,
+      0.815
+     ],
+     "enrichment": 1.0046,
+     "p_empirical": 0.106,
+     "background_rate_all_formulas": 0.8032,
+     "n_diseases_q05": 0,
+     "n_diseases_tested": 47
+    },
+    "clinical@0.1": {
+     "observed_rate": 0.9103,
+     "null_rate": 0.9092,
+     "null_95ci": [
+      0.906,
+      0.9103
+     ],
+     "enrichment": 1.0012,
+     "p_empirical": 0.7722,
+     "background_rate_all_formulas": 0.9036,
+     "n_diseases_q05": 0,
+     "n_diseases_tested": 47
+    },
+    "clinical@0.3": {
+     "observed_rate": 0.8889,
+     "null_rate": 0.893,
+     "null_95ci": [
+      0.8846,
+      0.8974
+     ],
+     "enrichment": 0.9954,
+     "p_empirical": 0.9334,
+     "background_rate_all_formulas": 0.8851,
+     "n_diseases_q05": 0,
+     "n_diseases_tested": 47
+    },
+    "clinical@0.5": {
+     "observed_rate": 0.8462,
+     "null_rate": 0.8497,
+     "null_95ci": [
+      0.8419,
+      0.8547
+     ],
+     "enrichment": 0.9958,
+     "p_empirical": 0.909,
+     "background_rate_all_formulas": 0.842,
+     "n_diseases_q05": 0,
+     "n_diseases_tested": 47
+    },
+    "clinical@score": {
+     "observed_rate": 0.7707,
+     "null_rate": 0.773,
+     "null_95ci": [
+      0.7675,
+      0.7767
+     ],
+     "enrichment": 0.9971,
+     "p_empirical": 0.8259,
+     "background_rate_all_formulas": 0.7665,
+     "n_diseases_q05": 0,
+     "n_diseases_tested": 47
+    },
+    "geneset@0.3": {
+     "observed_rate": 2.2502,
+     "null_rate": 2.378,
+     "null_95ci": [
+      2.2096,
+      2.5556
+     ],
+     "enrichment": 0.9463,
+     "p_empirical": 0.9296,
+     "background_rate_all_formulas": 2.4882,
+     "n_diseases_q05": 0,
+     "n_diseases_tested": 47
+    },
+    "geneset_p05@0.3": {
+     "observed_rate": 0.5,
+     "null_rate": 0.5292,
+     "null_95ci": [
+      0.4957,
+      0.5641
+     ],
+     "enrichment": 0.9448,
+     "p_empirical": 0.9617,
+     "background_rate_all_formulas": 0.519,
+     "n_diseases_q05": 0,
+     "n_diseases_tested": 47
+    }
+   },
+   "per_disease": null
+  }
+ },
+ "edge_status": {
+  "out_of_scope_no_biomedical_counterpart": 2441,
+  "untestable_no_identified_ingredient_with_targets": 100,
+  "path_not_above_null": 942,
+  "no_path@0.3": 146
+ },
+ "diseases_beating_null": {
+  "overall@0.3_q<0.05": 0,
+  "overall@score_q<0.05": 0,
+  "geneset@0.3_q<0.05": 0,
+  "either": 0,
+  "tested": 64
+ },
+ "pair_status": {
+  "supported": 29,
+  "untestable_enriched": 300,
+  "untested_hypothesis_path_not_specific": 48,
+  "other": 739,
+  "untested_hypothesis_no_path": 25,
+  "mechanism_without_corpus_enrichment": 374,
+  "untestable": 2163
+ },
+ "untestable_enriched_reasons": {
+  "non-botanical (animal_origin)": 13,
+  "no identity": 220,
+  "candidate tier only": 38,
+  "non-botanical (None)": 6,
+  "non-botanical (mineral)": 13,
+  "no IMPPAT compounds with targets": 10
+ },
+ "n_pairs_k>=2": 3678,
+ "top_supported_diseases": [],
+ "top_untested_diseases": [
+  {
+   "disease": "Fever",
+   "ot": "HP_0001945",
+   "indications": [
+    "jvara",
+    "kaphajvara"
+   ],
+   "sinhala": [
+    "ජ්වර",
+    "කඵජ්වර"
+   ],
+   "n_formulas": 116,
+   "obs@0.3": 1.0,
+   "null@0.3": 0.9945,
+   "q@0.3": 1.0,
+   "score_obs": 0.6092,
+   "score_null": 0.6065,
+   "q_score": 1.0,
+   "q_nolit@0.3": 1.0,
+   "q_clinical@0.1": 1.0,
+   "geneset_obs": 5.2183,
+   "geneset_null": 5.1355,
+   "geneset_enrichment": 1.0161,
+   "q_geneset": 1.0
+  },
+  {
+   "disease": "Cough",
+   "ot": "HP_0012735",
+   "indications": [
+    "kāsa"
+   ],
+   "sinhala": [
+    "කාස"
+   ],
+   "n_formulas": 109,
+   "obs@0.3": 1.0,
+   "null@0.3": 0.9945,
+   "q@0.3": 1.0,
+   "score_obs": 0.6048,
+   "score_null": 0.6014,
+   "q_score": 1.0,
+   "q_nolit@0.3": 1.0,
+   "q_clinical@0.1": 1.0,
+   "geneset_obs": 5.0105,
+   "geneset_null": 4.7079,
+   "geneset_enrichment": 1.0643,
+   "q_geneset": 0.6421
+  },
+  {
+   "disease": "Dyspnea",
+   "ot": "HP_0002094",
+   "indications": [
+    "śvāsa"
+   ],
+   "sinhala": [
+    "ශ්වාස"
+   ],
+   "n_formulas": 88,
+   "obs@0.3": 1.0,
+   "null@0.3": 0.9888,
+   "q@0.3": 1.0,
+   "score_obs": 0.3692,
+   "score_null": 0.3658,
+   "q_score": 1.0,
+   "q_nolit@0.3": 1.0,
+   "q_clinical@0.1": 1.0,
+   "geneset_obs": 0.844,
+   "geneset_null": 0.771,
+   "geneset_enrichment": 1.0946,
+   "q_geneset": 1.0
+  },
+  {
+   "disease": "hemorrhoid",
+   "ot": "MONDO_0004872",
+   "indications": [
+    "arśas"
+   ],
+   "sinhala": [
+    "අර්ශස්"
+   ],
+   "n_formulas": 57,
+   "obs@0.3": 1.0,
+   "null@0.3": 1.0,
+   "q@0.3": 1.0,
+   "score_obs": 0.5913,
+   "score_null": 0.5903,
+   "q_score": 1.0,
+   "q_nolit@0.3": 1.0,
+   "q_clinical@0.1": 1.0,
+   "geneset_obs": 1.5096,
+   "geneset_null": 1.5924,
+   "geneset_enrichment": 0.948,
+   "q_geneset": 1.0
+  },
+  {
+   "disease": "Polyuria",
+   "ot": "HP_0000103",
+   "indications": [
+    "prameha",
+    "śuklameha",
+    "sikatāmeha",
+    "hasti meha",
+    "lālā meha",
+    "śukrameha",
+    "śukra meha"
+   ],
+   "sinhala": [
+    "ප්‍රමේහ",
+    "ශුක්ලමේහ",
+    "සිකතාමේහ",
+    "හස්ති මේහ",
+    "ලාලා මේහ",
+    "ශුක්‍රමේහ",
+    "ශුක්‍ර මේහ"
+   ],
+   "n_formulas": 49,
+   "obs@0.3": 0.9796,
+   "null@0.3": 0.9889,
+   "q@0.3": 1.0,
+   "score_obs": 0.5531,
+   "score_null": 0.5582,
+   "q_score": 1.0,
+   "q_nolit@0.3": 1.0,
+   "q_clinical@0.1": 1.0,
+   "geneset_obs": 0.0751,
+   "geneset_null": 0.0956,
+   "geneset_enrichment": 0.7859,
+   "q_geneset": 1.0
+  },
+  {
+   "disease": "integumentary system disorder",
+   "ot": "MONDO_0002051",
+   "indications": [
+    "kuṣṭha",
+    "maṇḍalakuṣṭha",
+    "udumbarakuṣṭha",
+    "maṇḍala kuṣṭha"
+   ],
+   "sinhala": [
+    "කුෂ්ඨ",
+    "මණ්ඩලකුෂ්ඨ",
+    "උදුම්බරකුෂ්ඨ",
+    "මණ්ඩල කුෂ්ඨ"
+   ],
+   "n_formulas": 47,
+   "obs@0.3": 1.0,
+   "null@0.3": 1.0,
+   "q@0.3": 1.0,
+   "score_obs": 0.92,
+   "score_null": 0.9207,
+   "q_score": 1.0,
+   "q_nolit@0.3": 1.0,
+   "q_clinical@0.1": 1.0,
+   "geneset_obs": 4.8461,
+   "geneset_null": 5.1885,
+   "geneset_enrichment": 0.934,
+   "q_geneset": 1.0
+  },
+  {
+   "disease": "Ascites",
+   "ot": "HP_0001541",
+   "indications": [
+    "udara"
+   ],
+   "sinhala": [
+    "උදර"
+   ],
+   "n_formulas": 43,
+   "obs@0.3": 1.0,
+   "null@0.3": 0.9885,
+   "q@0.3": 1.0,
+   "score_obs": 0.3618,
+   "score_null": 0.3598,
+   "q_score": 1.0,
+   "q_nolit@0.3": 1.0,
+   "q_clinical@0.1": 1.0,
+   "geneset_obs": 0.5989,
+   "geneset_null": 0.6584,
+   "geneset_enrichment": 0.9096,
+   "q_geneset": 1.0
+  },
+  {
+   "disease": "Abdominal pain",
+   "ot": "HP_0002027",
+   "indications": [
+    "śūla"
+   ],
+   "sinhala": [
+    "ශූල"
+   ],
+   "n_formulas": 38,
+   "obs@0.3": 0.9737,
+   "null@0.3": 0.9944,
+   "q@0.3": 1.0,
+   "score_obs": 0.3617,
+   "score_null": 0.3676,
+   "q_score": 1.0,
+   "q_nolit@0.3": 1.0,
+   "q_clinical@0.1": 1.0,
+   "geneset_obs": 2.1862,
+   "geneset_null": 2.1593,
+   "geneset_enrichment": 1.0125,
+   "q_geneset": 1.0
+  },
+  {
+   "disease": "Jaundice",
+   "ot": "HP_0000952",
+   "indications": [
+    "kāmalā",
+    "halīmaka",
+    "kumbha kāmalā"
+   ],
+   "sinhala": [
+    "කාමලා",
+    "හලීමක",
+    "කුම්භ කාමලා"
+   ],
+   "n_formulas": 35,
+   "obs@0.3": 1.0,
+   "null@0.3": 0.9887,
+   "q@0.3": 1.0,
+   "score_obs": 0.5032,
+   "score_null": 0.5006,
+   "q_score": 1.0,
+   "q_nolit@0.3": 1.0,
+   "q_clinical@0.1": 1.0,
+   "geneset_obs": 0.4693,
+   "geneset_null": 0.4298,
+   "geneset_enrichment": 1.0919,
+   "q_geneset": 0.6735
+  },
+  {
+   "disease": "rheumatoid arthritis",
+   "ot": "MONDO_0008383",
+   "indications": [
+    "vātarakta",
+    "kroṣṭuka śīrṣa"
+   ],
+   "sinhala": [
+    "වාතරක්ත",
+    "ක්‍රොෂ්ටුක ශීර්ෂ"
+   ],
+   "n_formulas": 33,
+   "obs@0.3": 1.0,
+   "null@0.3": 1.0,
+   "q@0.3": 1.0,
+   "score_obs": 0.697,
+   "score_null": 0.703,
+   "q_score": 1.0,
+   "q_nolit@0.3": 1.0,
+   "q_clinical@0.1": 1.0,
+   "geneset_obs": 1.8973,
+   "geneset_null": 1.9194,
+   "geneset_enrichment": 0.9885,
+   "q_geneset": 1.0
+  },
+  {
+   "disease": "dyspepsia",
+   "ot": "MONDO_0002268",
+   "indications": [
+    "ajīrṇa",
+    "amlapitta"
+   ],
+   "sinhala": [
+    "අජීර්ණ",
+    "අම්ලපිත්ත"
+   ],
+   "n_formulas": 32,
+   "obs@0.3": 1.0,
+   "null@0.3": 1.0,
+   "q@0.3": 1.0,
+   "score_obs": 0.5584,
+   "score_null": 0.5599,
+   "q_score": 1.0,
+   "q_nolit@0.3": 1.0,
+   "q_clinical@0.1": 1.0,
+   "geneset_obs": 1.1041,
+   "geneset_null": 1.4853,
+   "geneset_enrichment": 0.7434,
+   "q_geneset": 1.0
+  },
+  {
+   "disease": "rheumatic disorder",
+   "ot": "MONDO_0005554",
+   "indications": [
+    "āmavāta"
+   ],
+   "sinhala": [
+    "ආමවාත"
+   ],
+   "n_formulas": 30,
+   "obs@0.3": 1.0,
+   "null@0.3": 1.0,
+   "q@0.3": 1.0,
+   "score_obs": 0.8757,
+   "score_null": 0.8722,
+   "q_score": 1.0,
+   "q_nolit@0.3": 1.0,
+   "q_clinical@0.1": 1.0,
+   "geneset_obs": 1.6756,
+   "geneset_null": 1.5361,
+   "geneset_enrichment": 1.0908,
+   "q_geneset": 1.0
+  },
+  {
+   "disease": "rhinitis",
+   "ot": "MONDO_0003014",
+   "indications": [
+    "pratiśyāya",
+    "pīnasa",
+    "pīnas"
+   ],
+   "sinhala": [
+    "ප්‍රතිශ්‍යාය",
+    "පීනස",
+    "පීනස්"
+   ],
+   "n_formulas": 26,
+   "obs@0.3": 1.0,
+   "null@0.3": 1.0,
+   "q@0.3": 1.0,
+   "score_obs": 0.6486,
+   "score_null": 0.6496,
+   "q_score": 1.0,
+   "q_nolit@0.3": 1.0,
+   "q_clinical@0.1": 1.0,
+   "geneset_obs": 4.2028,
+   "geneset_null": 4.2475,
+   "geneset_enrichment": 0.9895,
+   "q_geneset": 1.0
+  },
+  {
+   "disease": "psychotic disorder",
+   "ot": "MONDO_0005485",
+   "indications": [
+    "unmāda"
+   ],
+   "sinhala": [
+    "උන්මාද"
+   ],
+   "n_formulas": 26,
+   "obs@0.3": 1.0,
+   "null@0.3": 1.0,
+   "q@0.3": 1.0,
+   "score_obs": 0.749,
+   "score_null": 0.7477,
+   "q_score": 1.0,
+   "q_nolit@0.3": 1.0,
+   "q_clinical@0.1": 1.0,
+   "geneset_obs": 5.537,
+   "geneset_null": 5.0972,
+   "geneset_enrichment": 1.0863,
+   "q_geneset": 1.0
+  },
+  {
+   "disease": "helminthiasis",
+   "ot": "MONDO_0004664",
+   "indications": [
+    "kṛmi"
+   ],
+   "sinhala": [
+    "කෘමි"
+   ],
+   "n_formulas": 25,
+   "obs@0.3": 0.0,
+   "null@0.3": 0.0,
+   "q@0.3": 1.0,
+   "score_obs": 0.256,
+   "score_null": 0.263,
+   "q_score": 1.0,
+   "q_nolit@0.3": 1.0,
+   "q_clinical@0.1": 1.0,
+   "geneset_obs": 0.0,
+   "geneset_null": 0.0,
+   "geneset_enrichment": null,
+   "q_geneset": 1.0
+  },
+  {
+   "disease": "Anal fistula",
+   "ot": "HP_0010447",
+   "indications": [
+    "bhagandara"
+   ],
+   "sinhala": [
+    "භගන්දර"
+   ],
+   "n_formulas": 23,
+   "obs@0.3": 0.0,
+   "null@0.3": 0.0,
+   "q@0.3": 1.0,
+   "score_obs": 0.0327,
+   "score_null": 0.0327,
+   "q_score": 1.0,
+   "q_nolit@0.3": 1.0,
+   "q_clinical@0.1": 1.0,
+   "geneset_obs": 0.0,
+   "geneset_null": 0.0,
+   "geneset_enrichment": null,
+   "q_geneset": 1.0
+  },
+  {
+   "disease": "Polydipsia",
+   "ot": "HP_0001959",
+   "indications": [
+    "tṛṣṇā"
+   ],
+   "sinhala": [
+    "තෘෂ්ණා"
+   ],
+   "n_formulas": 21,
+   "obs@0.3": 0.0,
+   "null@0.3": 0.0,
+   "q@0.3": 1.0,
+   "score_obs": 0.0759,
+   "score_null": 0.0741,
+   "q_score": 1.0,
+   "q_nolit@0.3": 1.0,
+   "q_clinical@0.1": 1.0,
+   "geneset_obs": 0.0,
+   "geneset_null": 0.0,
+   "geneset_enrichment": null,
+   "q_geneset": 1.0
+  },
+  {
+   "disease": "Recurrent fever",
+   "ot": "HP_0001954",
+   "indications": [
+    "viṣamajvara",
+    "cāturthaka"
+   ],
+   "sinhala": [
+    "විෂමජ්වර",
+    "චාතුර්ථක"
+   ],
+   "n_formulas": 19,
+   "obs@0.3": 0.0,
+   "null@0.3": 0.0,
+   "q@0.3": 1.0,
+   "score_obs": 0.001,
+   "score_null": 0.0012,
+   "q_score": 1.0,
+   "q_nolit@0.3": 1.0,
+   "q_clinical@0.1": 1.0,
+   "geneset_obs": 0.0,
+   "geneset_null": 0.0,
+   "geneset_enrichment": null,
+   "q_geneset": 1.0
+  },
+  {
+   "disease": "vibrio infectious disease",
+   "ot": "MONDO_0007014",
+   "indications": [
+    "jvarātīsāra",
+    "visūcikā"
+   ],
+   "sinhala": [
+    "ජ්වරාතීසාර",
+    "විසූචිකා"
+   ],
+   "n_formulas": 19,
+   "obs@0.3": 1.0,
+   "null@0.3": 0.9766,
+   "q@0.3": 1.0,
+   "score_obs": 0.3696,
+   "score_null": 0.3618,
+   "q_score": 1.0,
+   "q_nolit@0.3": 1.0,
+   "q_clinical@0.1": 1.0,
+   "geneset_obs": 1.0564,
+   "geneset_null": 1.2026,
+   "geneset_enrichment": 0.8785,
+   "q_geneset": 1.0
+  },
+  {
+   "disease": "Vertigo",
+   "ot": "HP_0002321",
+   "indications": [
+    "bhrama"
+   ],
+   "sinhala": [
+    "භ්‍රම"
+   ],
+   "n_formulas": 18,
+   "obs@0.3": 1.0,
+   "null@0.3": 0.999,
+   "q@0.3": 1.0,
+   "score_obs": 0.5676,
+   "score_null": 0.5631,
+   "q_score": 1.0,
+   "q_nolit@0.3": 1.0,
+   "q_clinical@0.1": 1.0,
+   "geneset_obs": 0.7633,
+   "geneset_null": 0.8623,
+   "geneset_enrichment": 0.8853,
+   "q_geneset": 1.0
+  }
+ ],
+ "top_supported_pairs": [
+  {
+   "surface": "වැල්මදට",
+   "iast": "vælmadaṭa",
+   "taxon": "Rubia cordifolia",
+   "disease_label": "psychotic disorder",
+   "k_formulas": 7,
+   "expected": 2.2402,
+   "co_enrichment": 3.1248,
+   "q_cooccur": 0.0591,
+   "best_gene": "DRD2",
+   "best_score": 0.749,
+   "n_genes_score>=0.3": 51,
+   "n_target_genes": 288,
+   "q_gene": 1.35e-12,
+   "status": "supported",
+   "why_untestable": null
+  },
+  {
+   "surface": "ඉඟුරු",
+   "iast": "in̆guru",
+   "taxon": "Zingiber officinale",
+   "disease_label": "rhinitis",
+   "k_formulas": 18,
+   "expected": 11.0044,
+   "co_enrichment": 1.6357,
+   "q_cooccur": 0.0671,
+   "best_gene": "CHRM3",
+   "best_score": 0.651,
+   "n_genes_score>=0.3": 25,
+   "n_target_genes": 349,
+   "q_gene": 7.06e-08,
+   "status": "supported",
+   "why_untestable": null
+  },
+  {
+   "surface": "මානෙල් අල",
+   "iast": "mānel ala",
+   "taxon": "Nymphaea nouchali",
+   "disease_label": "psychotic disorder",
+   "k_formulas": 6,
+   "expected": 0.8253,
+   "co_enrichment": 7.2698,
+   "q_cooccur": 0.0114,
+   "best_gene": "DRD2",
+   "best_score": 0.749,
+   "n_genes_score>=0.3": 38,
+   "n_target_genes": 244,
+   "q_gene": 8.28e-08,
+   "status": "supported",
+   "why_untestable": null
+  },
+  {
+   "surface": "පද්මකාෂ්ඨ",
+   "iast": "padmakāṣṭha",
+   "taxon": "Prunus cerasoides",
+   "disease_label": "Fever",
+   "k_formulas": 11,
+   "expected": 5.7314,
+   "co_enrichment": 1.9192,
+   "q_cooccur": 0.0975,
+   "best_gene": "PTGS2",
+   "best_score": 0.6093,
+   "n_genes_score>=0.3": 25,
+   "n_target_genes": 607,
+   "q_gene": 9.96e-08,
+   "status": "supported",
+   "why_untestable": null
+  },
+  {
+   "surface": "තිප්පිලි",
+   "iast": "tippili",
+   "taxon": "Piper longum",
+   "disease_label": "Cough",
+   "k_formulas": 53,
+   "expected": 39.5109,
+   "co_enrichment": 1.3414,
+   "q_cooccur": 0.0426,
+   "best_gene": "TRPV1",
+   "best_score": 0.6048,
+   "n_genes_score>=0.3": 18,
+   "n_target_genes": 244,
+   "q_gene": 1.33e-07,
+   "status": "supported",
+   "why_untestable": null
+  },
+  {
+   "surface": "සුදුහඳුන්",
+   "iast": "suduhan̆dun",
+   "taxon": "Santalum album",
+   "disease_label": "psychotic disorder",
+   "k_formulas": 14,
+   "expected": 3.4192,
+   "co_enrichment": 4.0945,
+   "q_cooccur": 0.000701,
+   "best_gene": "DRD2",
+   "best_score": 0.749,
+   "n_genes_score>=0.3": 35,
+   "n_target_genes": 238,
+   "q_gene": 1.41e-06,
+   "status": "supported",
+   "why_untestable": null
+  },
+  {
+   "surface": "කපුකිනිස්ස",
+   "iast": "kapukinissa",
+   "taxon": "Abelmoschus moschatus",
+   "disease_label": "Cough",
+   "k_formulas": 7,
+   "expected": 2.786,
+   "co_enrichment": 2.5125,
+   "q_cooccur": 0.0792,
+   "best_gene": "PTGS2",
+   "best_score": 0.6012,
+   "n_genes_score>=0.3": 16,
+   "n_target_genes": 243,
+   "q_gene": 4.91e-06,
+   "status": "supported",
+   "why_untestable": null
+  },
+  {
+   "surface": "සිවිය",
+   "iast": "siviya",
+   "taxon": "Piper wallichii",
+   "disease_label": "hemorrhoid",
+   "k_formulas": 13,
+   "expected": 6.5677,
+   "co_enrichment": 1.9794,
+   "q_cooccur": 0.0782,
+   "best_gene": "ADRA1A",
+   "best_score": 0.5913,
+   "n_genes_score>=0.3": 10,
+   "n_target_genes": 177,
+   "q_gene": 1.56e-05,
+   "status": "supported",
+   "why_untestable": null
+  },
+  {
+   "surface": "කහ",
+   "iast": "kaha",
+   "taxon": "Curcuma longa",
+   "disease_label": "hemorrhoid",
+   "k_formulas": 9,
+   "expected": 3.9127,
+   "co_enrichment": 2.3002,
+   "q_cooccur": 0.0867,
+   "best_gene": "ADRA1A",
+   "best_score": 0.5913,
+   "n_genes_score>=0.3": 13,
+   "n_target_genes": 370,
+   "q_gene": 3.41e-05,
+   "status": "supported",
+   "why_untestable": null
+  },
+  {
+   "surface": "දැත්ත",
+   "iast": "dætta",
+   "taxon": "Boehmeria nivea",
+   "disease_label": "integumentary system disorder",
+   "k_formulas": 9,
+   "expected": 2.7249,
+   "co_enrichment": 3.3029,
+   "q_cooccur": 0.0264,
+   "best_gene": "TYR",
+   "best_score": 0.9075,
+   "n_genes_score>=0.3": 137,
+   "n_target_genes": 347,
+   "q_gene": 0.000144,
+   "status": "supported",
+   "why_untestable": null
+  },
+  {
+   "surface": "ඉරමුසු",
+   "iast": "iramusu",
+   "taxon": "Hemidesmus indicus",
+   "disease_label": "psychotic disorder",
+   "k_formulas": 6,
+   "expected": 1.5917,
+   "co_enrichment": 3.7695,
+   "q_cooccur": 0.0523,
+   "best_gene": "DRD2",
+   "best_score": 0.749,
+   "n_genes_score>=0.3": 54,
+   "n_target_genes": 557,
+   "q_gene": 0.00016,
+   "status": "supported",
+   "why_untestable": null
+  },
+  {
+   "surface": "තිප්පිලි මුල්",
+   "iast": "tippili mul",
+   "taxon": "Piper longum",
+   "disease_label": "Abdominal pain",
+   "k_formulas": 10,
+   "expected": 4.6943,
+   "co_enrichment": 2.1302,
+   "q_cooccur": 0.0979,
+   "best_gene": "PPARA",
+   "best_score": 0.3696,
+   "n_genes_score>=0.3": 5,
+   "n_target_genes": 244,
+   "q_gene": 0.000225,
+   "status": "supported",
+   "why_untestable": null
+  },
+  {
+   "surface": "වැල්මදට",
+   "iast": "vælmadaṭa",
+   "taxon": "Rubia cordifolia",
+   "disease_label": "frozen shoulder",
+   "k_formulas": 3,
+   "expected": 0.4148,
+   "co_enrichment": 7.2316,
+   "q_cooccur": 0.0654,
+   "best_gene": "NR3C1",
+   "best_score": 0.6257,
+   "n_genes_score>=0.3": 8,
+   "n_target_genes": 288,
+   "q_gene": 0.000862,
+   "status": "supported",
+   "why_untestable": null
+  },
+  {
+   "surface": "පද්මකාෂ්ඨ",
+   "iast": "padmakāṣṭha",
+   "taxon": "Prunus cerasoides",
+   "disease_label": "psychotic disorder",
+   "k_formulas": 5,
+   "expected": 1.238,
+   "co_enrichment": 4.0388,
+   "q_cooccur": 0.0671,
+   "best_gene": "DRD2",
+   "best_score": 0.749,
+   "n_genes_score>=0.3": 54,
+   "n_target_genes": 607,
+   "q_gene": 0.00157,
+   "status": "supported",
+   "why_untestable": null
+  },
+  {
+   "surface": "නෙළුම්",
+   "iast": "neḷum",
+   "taxon": "Nelumbo nucifera",
+   "disease_label": "psychotic disorder",
+   "k_formulas": 4,
+   "expected": 0.5306,
+   "co_enrichment": 7.5391,
+   "q_cooccur": 0.0329,
+   "best_gene": "DRD2",
+   "best_score": 0.749,
+   "n_genes_score>=0.3": 57,
+   "n_target_genes": 654,
+   "q_gene": 0.00163,
+   "status": "supported",
+   "why_untestable": null
+  },
+  {
+   "surface": "හාතාවාරිය",
+   "iast": "hātāvāriya",
+   "taxon": "Asparagus racemosus",
+   "disease_label": "psychotic disorder",
+   "k_formulas": 11,
+   "expected": 2.5349,
+   "co_enrichment": 4.3394,
+   "q_cooccur": 0.00318,
+   "best_gene": "DRD2",
+   "best_score": 0.749,
+   "n_genes_score>=0.3": 40,
+   "n_target_genes": 405,
+   "q_gene": 0.00176,
+   "status": "supported",
+   "why_untestable": null
+  },
+  {
+   "surface": "දියමිත්ත",
+   "iast": "diyamitta",
+   "taxon": "Cissampelos pareira",
+   "disease_label": "hemorrhoid",
+   "k_formulas": 15,
+   "expected": 7.9651,
+   "co_enrichment": 1.8832,
+   "q_cooccur": 0.0737,
+   "best_gene": "ADRA1D",
+   "best_score": 0.5913,
+   "n_genes_score>=0.3": 6,
+   "n_target_genes": 120,
+   "q_gene": 0.00338,
+   "status": "supported",
+   "why_untestable": null
+  },
+  {
+   "surface": "කුප්පමේනිය",
+   "iast": "kuppameniya",
+   "taxon": "Acalypha indica",
+   "disease_label": "cataract",
+   "k_formulas": 3,
+   "expected": 0.1747,
+   "co_enrichment": 17.175,
+   "q_cooccur": 0.0249,
+   "best_gene": "PTGS2",
+   "best_score": 0.5778,
+   "n_genes_score>=0.3": 15,
+   "n_target_genes": 339,
+   "q_gene": 0.00353,
+   "status": "supported",
+   "why_untestable": null
+  },
+  {
+   "surface": "රත්හඳුන්",
+   "iast": "rathan̆dun",
+   "taxon": "Pterocarpus santalinus",
+   "disease_label": "rheumatoid arthritis",
+   "k_formulas": 8,
+   "expected": 3.3122,
+   "co_enrichment": 2.4153,
+   "q_cooccur": 0.0979,
+   "best_gene": "NR3C1",
+   "best_score": 0.6393,
+   "n_genes_score>=0.3": 21,
+   "n_target_genes": 318,
+   "q_gene": 0.00659,
+   "status": "supported",
+   "why_untestable": null
+  },
+  {
+   "surface": "අරළු",
+   "iast": "araḷu",
+   "taxon": "Terminalia chebula",
+   "disease_label": "rheumatoid arthritis",
+   "k_formulas": 16,
+   "expected": 9.048,
+   "co_enrichment": 1.7683,
+   "q_cooccur": 0.0782,
+   "best_gene": "NR3C1",
+   "best_score": 0.6393,
+   "n_genes_score>=0.3": 27,
+   "n_target_genes": 466,
+   "q_gene": 0.00808,
+   "status": "supported",
+   "why_untestable": null
+  }
+ ],
+ "top_untested_pairs": [
+  {
+   "surface": "කොත්තමල්ලි",
+   "iast": "kottamalli",
+   "taxon": "Coriandrum sativum",
+   "disease_label": "Fever",
+   "k_formulas": 32,
+   "expected": 22.107,
+   "co_enrichment": 1.4475,
+   "q_cooccur": 0.0725,
+   "best_gene": "PTGS2",
+   "best_score": 0.6093,
+   "n_genes_score>=0.3": 13,
+   "n_target_genes": 640,
+   "q_gene": 0.301,
+   "status": "untested_hypothesis_path_not_specific",
+   "why_untestable": null
+  },
+  {
+   "surface": "අරළු",
+   "iast": "araḷu",
+   "taxon": "Terminalia chebula",
+   "disease_label": "hemorrhoid",
+   "k_formulas": 27,
+   "expected": 15.6507,
+   "co_enrichment": 1.7252,
+   "q_cooccur": 0.0269,
+   "best_gene": "ADRA1A",
+   "best_score": 0.5913,
+   "n_genes_score>=0.3": 8,
+   "n_target_genes": 466,
+   "q_gene": 0.149,
+   "status": "untested_hypothesis_path_not_specific",
+   "why_untestable": null
+  },
+  {
+   "surface": "කොත්තමල්ලි",
+   "iast": "kottamalli",
+   "taxon": "Coriandrum sativum",
+   "disease_label": "Dyspnea",
+   "k_formulas": 25,
+   "expected": 16.6245,
+   "co_enrichment": 1.5038,
+   "q_cooccur": 0.0929,
+   "best_gene": "CHRM3",
+   "best_score": 0.3696,
+   "n_genes_score>=0.3": 6,
+   "n_target_genes": 640,
+   "q_gene": 0.402,
+   "status": "untested_hypothesis_path_not_specific",
+   "why_untestable": null
+  },
+  {
+   "surface": "ගම්මිරිස්",
+   "iast": "gammiris",
+   "taxon": "Piper nigrum",
+   "disease_label": "Ascites",
+   "k_formulas": 20,
+   "expected": 11.1026,
+   "co_enrichment": 1.8014,
+   "q_cooccur": 0.0426,
+   "best_gene": "AVPR2",
+   "best_score": 0.3627,
+   "n_genes_score>=0.3": 3,
+   "n_target_genes": 410,
+   "q_gene": 0.158,
+   "status": "untested_hypothesis_path_not_specific",
+   "why_untestable": null
+  },
+  {
+   "surface": "නෙල්ලි",
+   "iast": "nelli",
+   "taxon": "Phyllanthus emblica",
+   "disease_label": "Polyuria",
+   "k_formulas": 20,
+   "expected": 11.0786,
+   "co_enrichment": 1.8053,
+   "q_cooccur": 0.0442,
+   "best_gene": "CHRM3",
+   "best_score": 0.5645,
+   "n_genes_score>=0.3": 10,
+   "n_target_genes": 666,
+   "q_gene": 1.0,
+   "status": "untested_hypothesis_path_not_specific",
+   "why_untestable": null
+  },
+  {
+   "surface": "වළඟසාල්",
+   "iast": "vaḷan̆gasāl",
+   "taxon": "Embelia ribes",
+   "disease_label": "hemorrhoid",
+   "k_formulas": 19,
+   "expected": 10.3406,
+   "co_enrichment": 1.8374,
+   "q_cooccur": 0.0468,
+   "best_gene": "SMAD3",
+   "best_score": 0.4366,
+   "n_genes_score>=0.3": 2,
+   "n_target_genes": 72,
+   "q_gene": 0.302,
+   "status": "untested_hypothesis_path_not_specific",
+   "why_untestable": null
+  },
+  {
+   "surface": "කලාඳුරු අල",
+   "iast": "kalān̆duru ala",
+   "taxon": "Cyperus rotundus",
+   "disease_label": "Jaundice",
+   "k_formulas": 18,
+   "expected": 9.2904,
+   "co_enrichment": 1.9375,
+   "q_cooccur": 0.0335,
+   "best_gene": "UGT1A1",
+   "best_score": 0.5032,
+   "n_genes_score>=0.3": 1,
+   "n_target_genes": 556,
+   "q_gene": 0.475,
+   "status": "untested_hypothesis_path_not_specific",
+   "why_untestable": null
+  },
+  {
+   "surface": "බුළු",
+   "iast": "buḷu",
+   "taxon": "Terminalia bellirica",
+   "disease_label": "Polyuria",
+   "k_formulas": 17,
+   "expected": 7.9869,
+   "co_enrichment": 2.1285,
+   "q_cooccur": 0.0298,
+   "best_gene": "CHRM3",
+   "best_score": 0.5645,
+   "n_genes_score>=0.3": 8,
+   "n_target_genes": 390,
+   "q_gene": 0.859,
+   "status": "untested_hypothesis_path_not_specific",
+   "why_untestable": null
+  },
+  {
+   "surface": "රත්නිටුල්",
+   "iast": "ratniṭul",
+   "taxon": "Plumbago indica",
+   "disease_label": "hemorrhoid",
+   "k_formulas": 16,
+   "expected": 5.869,
+   "co_enrichment": 2.7262,
+   "q_cooccur": 0.00849,
+   "best_gene": "NR3C1",
+   "best_score": 0.5668,
+   "n_genes_score>=0.3": 5,
+   "n_target_genes": 212,
+   "q_gene": 0.122,
+   "status": "untested_hypothesis_path_not_specific",
+   "why_untestable": null
+  },
+  {
+   "surface": "වළඟසාල්",
+   "iast": "vaḷan̆gasāl",
+   "taxon": "Embelia ribes",
+   "disease_label": "integumentary system disorder",
+   "k_formulas": 16,
+   "expected": 8.4017,
+   "co_enrichment": 1.9044,
+   "q_cooccur": 0.0584,
+   "best_gene": "BLM",
+   "best_score": 0.8671,
+   "n_genes_score>=0.3": 20,
+   "n_target_genes": 72,
+   "q_gene": 0.977,
+   "status": "untested_hypothesis_path_not_specific",
+   "why_untestable": null
+  },
+  {
+   "surface": "රසකිඳ",
+   "iast": "rasakin̆da",
+   "taxon": "Tinospora sinensis",
+   "disease_label": "rheumatoid arthritis",
+   "k_formulas": 15,
+   "expected": 6.059,
+   "co_enrichment": 2.4757,
+   "q_cooccur": 0.0211,
+   "best_gene": "NR3C1",
+   "best_score": 0.6393,
+   "n_genes_score>=0.3": 13,
+   "n_target_genes": 226,
+   "q_gene": 0.107,
+   "status": "untested_hypothesis_path_not_specific",
+   "why_untestable": null
+  },
+  {
+   "surface": "වළඟසාල්",
+   "iast": "vaḷan̆gasāl",
+   "taxon": "Embelia ribes",
+   "disease_label": "Ascites",
+   "k_formulas": 15,
+   "expected": 7.2707,
+   "co_enrichment": 2.0631,
+   "q_cooccur": 0.0442,
+   "best_gene": "CXCL8",
+   "best_score": 0.0244,
+   "n_genes_score>=0.3": 0,
+   "n_target_genes": 72,
+   "q_gene": 1.0,
+   "status": "untested_hypothesis_no_path",
+   "why_untestable": null
+  },
+  {
+   "surface": "ඉඟුරු",
+   "iast": "in̆guru",
+   "taxon": "Zingiber officinale",
+   "disease_label": "vibrio infectious disease",
+   "k_formulas": 14,
+   "expected": 8.2533,
+   "co_enrichment": 1.6963,
+   "q_cooccur": 0.0863,
+   "best_gene": "MMP1",
+   "best_score": 0.3696,
+   "n_genes_score>=0.3": 1,
+   "n_target_genes": 349,
+   "q_gene": 0.792,
+   "status": "untested_hypothesis_path_not_specific",
+   "why_untestable": null
+  },
+  {
+   "surface": "හාතාවාරිය",
+   "iast": "hātāvāriya",
+   "taxon": "Asparagus racemosus",
+   "disease_label": "rheumatoid arthritis",
+   "k_formulas": 12,
+   "expected": 3.4738,
+   "co_enrichment": 3.4544,
+   "q_cooccur": 0.00849,
+   "best_gene": "JAK1",
+   "best_score": 0.7187,
+   "n_genes_score>=0.3": 19,
+   "n_target_genes": 405,
+   "q_gene": 0.196,
+   "status": "untested_hypothesis_path_not_specific",
+   "why_untestable": null
+  },
+  {
+   "surface": "රත්නිටුල්",
+   "iast": "ratniṭul",
+   "taxon": "Plumbago indica",
+   "disease_label": "Ascites",
+   "k_formulas": 12,
+   "expected": 4.1266,
+   "co_enrichment": 2.9079,
+   "q_cooccur": 0.022,
+   "best_gene": "NR3C1",
+   "best_score": 0.2587,
+   "n_genes_score>=0.3": 0,
+   "n_target_genes": 212,
+   "q_gene": 1.0,
+   "status": "untested_hypothesis_no_path",
+   "why_untestable": null
+  },
+  {
+   "surface": "ධාතකී",
+   "iast": "dhātakī",
+   "taxon": "Woodfordia fruticosa",
+   "disease_label": "hemorrhoid",
+   "k_formulas": 12,
+   "expected": 4.4716,
+   "co_enrichment": 2.6836,
+   "q_cooccur": 0.0258,
+   "best_gene": "ADRA1A",
+   "best_score": 0.5913,
+   "n_genes_score>=0.3": 8,
+   "n_target_genes": 612,
+   "q_gene": 0.391,
+   "status": "untested_hypothesis_path_not_specific",
+   "why_untestable": null
+  },
+  {
+   "surface": "කලාඳුරු අල",
+   "iast": "kalān̆duru ala",
+   "taxon": "Cyperus rotundus",
+   "disease_label": "Vertigo",
+   "k_formulas": 12,
+   "expected": 5.0218,
+   "co_enrichment": 2.3896,
+   "q_cooccur": 0.0305,
+   "best_gene": "HRH1",
+   "best_score": 0.5676,
+   "n_genes_score>=0.3": 4,
+   "n_target_genes": 556,
+   "q_gene": 0.506,
+   "status": "untested_hypothesis_path_not_specific",
+   "why_untestable": null
+  },
+  {
+   "surface": "සිවිය",
+   "iast": "siviya",
+   "taxon": "Piper wallichii",
+   "disease_label": "Ascites",
+   "k_formulas": 12,
+   "expected": 4.6179,
+   "co_enrichment": 2.5986,
+   "q_cooccur": 0.0309,
+   "best_gene": "ADRA1A",
+   "best_score": 0.3261,
+   "n_genes_score>=0.3": 1,
+   "n_target_genes": 177,
+   "q_gene": 0.585,
+   "status": "untested_hypothesis_path_not_specific",
+   "why_untestable": null
+  },
+  {
+   "surface": "වැල්මදට",
+   "iast": "vælmadaṭa",
+   "taxon": "Rubia cordifolia",
+   "disease_label": "Polyuria",
+   "k_formulas": 12,
+   "expected": 4.8952,
+   "co_enrichment": 2.4514,
+   "q_cooccur": 0.0392,
+   "best_gene": "CHRM3",
+   "best_score": 0.5645,
+   "n_genes_score>=0.3": 7,
+   "n_target_genes": 288,
+   "q_gene": 0.622,
+   "status": "untested_hypothesis_path_not_specific",
+   "why_untestable": null
+  },
+  {
+   "surface": "කලාඳුරු අල",
+   "iast": "kalān̆duru ala",
+   "taxon": "Cyperus rotundus",
+   "disease_label": "vibrio infectious disease",
+   "k_formulas": 12,
+   "expected": 5.2729,
+   "co_enrichment": 2.2758,
+   "q_cooccur": 0.0392,
+   "best_gene": "MMP1",
+   "best_score": 0.3696,
+   "n_genes_score>=0.3": 3,
+   "n_target_genes": 556,
+   "q_gene": 0.17,
+   "status": "untested_hypothesis_path_not_specific",
+   "why_untestable": null
+  },
+  {
+   "surface": "තිප්පිලි මුල්",
+   "iast": "tippili mul",
+   "taxon": "Piper longum",
+   "disease_label": "Ascites",
+   "k_formulas": 12,
+   "expected": 4.9127,
+   "co_enrichment": 2.4427,
+   "q_cooccur": 0.0393,
+   "best_gene": "ADRA1D",
+   "best_score": 0.3261,
+   "n_genes_score>=0.3": 2,
+   "n_target_genes": 244,
+   "q_gene": 0.252,
+   "status": "untested_hypothesis_path_not_specific",
+   "why_untestable": null
+  },
+  {
+   "surface": "වළඟසාල්",
+   "iast": "vaḷan̆gasāl",
+   "taxon": "Embelia ribes",
+   "disease_label": "Anal fistula",
+   "k_formulas": 11,
+   "expected": 3.8777,
+   "co_enrichment": 2.8367,
+   "q_cooccur": 0.0249,
+   "best_gene": "MAPK1",
+   "best_score": 0.0074,
+   "n_genes_score>=0.3": 0,
+   "n_target_genes": 72,
+   "q_gene": 1.0,
+   "status": "untested_hypothesis_no_path",
+   "why_untestable": null
+  },
+  {
+   "surface": "දැත්ත",
+   "iast": "dætta",
+   "taxon": "Boehmeria nivea",
+   "disease_label": "hemorrhoid",
+   "k_formulas": 10,
+   "expected": 3.3537,
+   "co_enrichment": 2.9818,
+   "q_cooccur": 0.0269,
+   "best_gene": "ADRA1A",
+   "best_score": 0.5913,
+   "n_genes_score>=0.3": 7,
+   "n_target_genes": 347,
+   "q_gene": 0.102,
+   "status": "untested_hypothesis_path_not_specific",
+   "why_untestable": null
+  },
+  {
+   "surface": "කොත්තමල්ලි",
+   "iast": "kottamalli",
+   "taxon": "Coriandrum sativum",
+   "disease_label": "Polydipsia",
+   "k_formulas": 10,
+   "expected": 3.8908,
+   "co_enrichment": 2.5701,
+   "q_cooccur": 0.0426,
+   "best_gene": "GLP1R",
+   "best_score": 0.0759,
+   "n_genes_score>=0.3": 0,
+   "n_target_genes": 640,
+   "q_gene": 1.0,
+   "status": "untested_hypothesis_no_path",
+   "why_untestable": null
+  },
+  {
+   "surface": "රසකිඳ",
+   "iast": "rasakin̆da",
+   "taxon": "Tinospora sinensis",
+   "disease_label": "Anal fistula",
+   "k_formulas": 10,
+   "expected": 3.9301,
+   "co_enrichment": 2.5444,
+   "q_cooccur": 0.0442,
+   "best_gene": "NOX4",
+   "best_score": 0.0115,
+   "n_genes_score>=0.3": 0,
+   "n_target_genes": 226,
+   "q_gene": 1.0,
+   "status": "untested_hypothesis_no_path",
+   "why_untestable": null
+  },
+  {
+   "surface": "කලාඳුරු අල",
+   "iast": "kalān̆duru ala",
+   "taxon": "Cyperus rotundus",
+   "disease_label": "urolithiasis",
+   "k_formulas": 10,
+   "expected": 4.2686,
+   "co_enrichment": 2.3427,
+   "q_cooccur": 0.0483,
+   "best_gene": "ABCG2",
+   "best_score": 0.5318,
+   "n_genes_score>=0.3": 10,
+   "n_target_genes": 556,
+   "q_gene": 0.545,
+   "status": "untested_hypothesis_path_not_specific",
+   "why_untestable": null
+  },
+  {
+   "surface": "ධාතකී",
+   "iast": "dhātakī",
+   "taxon": "Woodfordia fruticosa",
+   "disease_label": "Polyuria",
+   "k_formulas": 10,
+   "expected": 4.1223,
+   "co_enrichment": 2.4258,
+   "q_cooccur": 0.0585,
+   "best_gene": "CHRM3",
+   "best_score": 0.5645,
+   "n_genes_score>=0.3": 10,
+   "n_target_genes": 612,
+   "q_gene": 1.0,
+   "status": "untested_hypothesis_path_not_specific",
+   "why_untestable": null
+  },
+  {
+   "surface": "නෙල්ලි",
+   "iast": "nelli",
+   "taxon": "Phyllanthus emblica",
+   "disease_label": "Anal fistula",
+   "k_formulas": 10,
+   "expected": 4.5066,
+   "co_enrichment": 2.219,
+   "q_cooccur": 0.0758,
+   "best_gene": "JAK1",
+   "best_score": 0.037,
+   "n_genes_score>=0.3": 0,
+   "n_target_genes": 666,
+   "q_gene": 1.0,
+   "status": "untested_hypothesis_no_path",
+   "why_untestable": null
+  },
+  {
+   "surface": "සුදුහඳුන්",
+   "iast": "suduhan̆dun",
+   "taxon": "Santalum album",
+   "disease_label": "Polydipsia",
+   "k_formulas": 9,
+   "expected": 2.786,
+   "co_enrichment": 3.2304,
+   "q_cooccur": 0.0279,
+   "best_gene": "GLP1R",
+   "best_score": 0.0759,
+   "n_genes_score>=0.3": 0,
+   "n_target_genes": 238,
+   "q_gene": 1.0,
+   "status": "untested_hypothesis_no_path",
+   "why_untestable": null
+  },
+  {
+   "surface": "බුළු",
+   "iast": "buḷu",
+   "taxon": "Terminalia bellirica",
+   "disease_label": "Anal fistula",
+   "k_formulas": 9,
+   "expected": 3.2489,
+   "co_enrichment": 2.7702,
+   "q_cooccur": 0.0442,
+   "best_gene": "NOX4",
+   "best_score": 0.0115,
+   "n_genes_score>=0.3": 0,
+   "n_target_genes": 390,
+   "q_gene": 1.0,
+   "status": "untested_hypothesis_no_path",
+   "why_untestable": null
+  }
+ ],
+ "top_untestable_pairs": [
+  {
+   "surface": "වැල්මී",
+   "iast": "vælmī",
+   "taxon": "Glycyrrhiza glabra",
+   "disease_label": "Fever",
+   "k_formulas": 37,
+   "expected": 27.0197,
+   "co_enrichment": 1.3694,
+   "q_cooccur": 0.0863,
+   "best_gene": null,
+   "best_score": null,
+   "n_genes_score>=0.3": null,
+   "n_target_genes": null,
+   "q_gene": null,
+   "status": "untestable_enriched",
+   "why_untestable": "candidate tier only"
+  },
+  {
+   "surface": "කටුකරෝසන",
+   "iast": "kaṭukarosana",
+   "taxon": "Neopicrorhiza scrophulariiflora",
+   "disease_label": "Fever",
+   "k_formulas": 28,
+   "expected": 18.286,
+   "co_enrichment": 1.5312,
+   "q_cooccur": 0.0587,
+   "best_gene": null,
+   "best_score": null,
+   "n_genes_score>=0.3": null,
+   "n_target_genes": null,
+   "q_gene": null,
+   "status": "untestable_enriched",
+   "why_untestable": "candidate tier only"
+  },
+  {
+   "surface": "තේජපත්‍ර",
+   "iast": "tejapatra",
+   "taxon": null,
+   "disease_label": "Cough",
+   "k_formulas": 21,
+   "expected": 10.6376,
+   "co_enrichment": 1.9741,
+   "q_cooccur": 0.022,
+   "best_gene": null,
+   "best_score": null,
+   "n_genes_score>=0.3": null,
+   "n_target_genes": null,
+   "q_gene": null,
+   "status": "untestable_enriched",
+   "why_untestable": "no identity"
+  },
+  {
+   "surface": "දේවදාර",
+   "iast": "devadāra",
+   "taxon": null,
+   "disease_label": "Ascites",
+   "k_formulas": 15,
+   "expected": 7.9585,
+   "co_enrichment": 1.8848,
+   "q_cooccur": 0.0706,
+   "best_gene": null,
+   "best_score": null,
+   "n_genes_score>=0.3": null,
+   "n_target_genes": null,
+   "q_gene": null,
+   "status": "untestable_enriched",
+   "why_untestable": "no identity"
+  },
+  {
+   "surface": "සිරිතේක්කු",
+   "iast": "siritekku",
+   "taxon": null,
+   "disease_label": "Cough",
+   "k_formulas": 14,
+   "expected": 5.8253,
+   "co_enrichment": 2.4033,
+   "q_cooccur": 0.0216,
+   "best_gene": null,
+   "best_score": null,
+   "n_genes_score>=0.3": null,
+   "n_target_genes": null,
+   "q_gene": null,
+   "status": "untestable_enriched",
+   "why_untestable": "no identity"
+  },
+  {
+   "surface": "වැල්මී",
+   "iast": "vælmī",
+   "taxon": "Glycyrrhiza glabra",
+   "disease_label": "psychotic disorder",
+   "k_formulas": 14,
+   "expected": 5.8362,
+   "co_enrichment": 2.3988,
+   "q_cooccur": 0.0236,
+   "best_gene": null,
+   "best_score": null,
+   "n_genes_score>=0.3": null,
+   "n_target_genes": null,
+   "q_gene": null,
+   "status": "untestable_enriched",
+   "why_untestable": "candidate tier only"
+  },
+  {
+   "surface": "කර්කටකශෘංගි",
+   "iast": "karkaṭakaśṛṃgi",
+   "taxon": null,
+   "disease_label": "Cough",
+   "k_formulas": 14,
+   "expected": 6.0786,
+   "co_enrichment": 2.3032,
+   "q_cooccur": 0.0249,
+   "best_gene": null,
+   "best_score": null,
+   "n_genes_score>=0.3": null,
+   "n_target_genes": null,
+   "q_gene": null,
+   "status": "untestable_enriched",
+   "why_untestable": "no identity"
+  },
+  {
+   "surface": "කර්කටකශෘංගි",
+   "iast": "karkaṭakaśṛṃgi",
+   "taxon": null,
+   "disease_label": "Dyspnea",
+   "k_formulas": 13,
+   "expected": 4.9258,
+   "co_enrichment": 2.6392,
+   "q_cooccur": 0.0211,
+   "best_gene": null,
+   "best_score": null,
+   "n_genes_score>=0.3": null,
+   "n_target_genes": null,
+   "q_gene": null,
+   "status": "untestable_enriched",
+   "why_untestable": "no identity"
+  },
+  {
+   "surface": "පත්පාඩගම්",
+   "iast": "patpāḍagam",
+   "taxon": "Hypertelis cerviana",
+   "disease_label": "Fever",
+   "k_formulas": 13,
+   "expected": 6.2773,
+   "co_enrichment": 2.071,
+   "q_cooccur": 0.0454,
+   "best_gene": null,
+   "best_score": null,
+   "n_genes_score>=0.3": null,
+   "n_target_genes": null,
+   "q_gene": null,
+   "status": "untestable_enriched",
+   "why_untestable": "candidate tier only"
+  },
+  {
+   "surface": "තිපල්",
+   "iast": "tipal",
+   "taxon": null,
+   "disease_label": "integumentary system disorder",
+   "k_formulas": 12,
+   "expected": 6.0175,
+   "co_enrichment": 1.9942,
+   "q_cooccur": 0.0887,
+   "best_gene": null,
+   "best_score": null,
+   "n_genes_score>=0.3": null,
+   "n_target_genes": null,
+   "q_gene": null,
+   "status": "untestable_enriched",
+   "why_untestable": "no identity"
+  },
+  {
+   "surface": "තිරැස්සවාලු",
+   "iast": "tiræssavālu",
+   "taxon": null,
+   "disease_label": "integumentary system disorder",
+   "k_formulas": 11,
+   "expected": 3.4061,
+   "co_enrichment": 3.2295,
+   "q_cooccur": 0.0194,
+   "best_gene": null,
+   "best_score": null,
+   "n_genes_score>=0.3": null,
+   "n_target_genes": null,
+   "q_gene": null,
+   "status": "untestable_enriched",
+   "why_untestable": "no identity"
+  },
+  {
+   "surface": "හීන් එන්සාල්",
+   "iast": "hīn ensāl",
+   "taxon": null,
+   "disease_label": "Polyuria",
+   "k_formulas": 11,
+   "expected": 3.8646,
+   "co_enrichment": 2.8463,
+   "q_cooccur": 0.0258,
+   "best_gene": null,
+   "best_score": null,
+   "n_genes_score>=0.3": null,
+   "n_target_genes": null,
+   "q_gene": null,
+   "status": "untestable_enriched",
+   "why_untestable": "no identity"
+  },
+  {
+   "surface": "වැල්මී",
+   "iast": "vælmī",
+   "taxon": "Glycyrrhiza glabra",
+   "disease_label": "Vertigo",
+   "k_formulas": 11,
+   "expected": 4.3231,
+   "co_enrichment": 2.5444,
+   "q_cooccur": 0.0314,
+   "best_gene": null,
+   "best_score": null,
+   "n_genes_score>=0.3": null,
+   "n_target_genes": null,
+   "q_gene": null,
+   "status": "untestable_enriched",
+   "why_untestable": "candidate tier only"
+  },
+  {
+   "surface": "සිරිතේක්කු",
+   "iast": "siritekku",
+   "taxon": null,
+   "disease_label": "Dyspnea",
+   "k_formulas": 11,
+   "expected": 4.7205,
+   "co_enrichment": 2.3302,
+   "q_cooccur": 0.0468,
+   "best_gene": null,
+   "best_score": null,
+   "n_genes_score>=0.3": null,
+   "n_target_genes": null,
+   "q_gene": null,
+   "status": "untestable_enriched",
+   "why_untestable": "no identity"
+  },
+  {
+   "surface": "ප්‍රියංගු",
+   "iast": "priyaṃgu",
+   "taxon": null,
+   "disease_label": "Polyuria",
+   "k_formulas": 10,
+   "expected": 2.0611,
+   "co_enrichment": 4.8517,
+   "q_cooccur": 0.00162,
+   "best_gene": null,
+   "best_score": null,
+   "n_genes_score>=0.3": null,
+   "n_target_genes": null,
+   "q_gene": null,
+   "status": "untestable_enriched",
+   "why_untestable": "no identity"
+  },
+  {
+   "surface": "ගජතිප්පිලි",
+   "iast": "gajatippili",
+   "taxon": null,
+   "disease_label": "hemorrhoid",
+   "k_formulas": 10,
+   "expected": 4.0524,
+   "co_enrichment": 2.4677,
+   "q_cooccur": 0.0545,
+   "best_gene": null,
+   "best_score": null,
+   "n_genes_score>=0.3": null,
+   "n_target_genes": null,
+   "q_gene": null,
+   "status": "untestable_enriched",
+   "why_untestable": "no identity"
+  },
+  {
+   "surface": "අසමෝදගම්",
+   "iast": "asamodagam",
+   "taxon": null,
+   "disease_label": "helminthiasis",
+   "k_formulas": 10,
+   "expected": 4.1441,
+   "co_enrichment": 2.4131,
+   "q_cooccur": 0.0558,
+   "best_gene": null,
+   "best_score": null,
+   "n_genes_score>=0.3": null,
+   "n_target_genes": null,
+   "q_gene": null,
+   "status": "untestable_enriched",
+   "why_untestable": "no identity"
+  },
+  {
+   "surface": "දේවදාර",
+   "iast": "devadāra",
+   "taxon": null,
+   "disease_label": "psychotic disorder",
+   "k_formulas": 10,
+   "expected": 4.7751,
+   "co_enrichment": 2.0942,
+   "q_cooccur": 0.0974,
+   "best_gene": null,
+   "best_score": null,
+   "n_genes_score>=0.3": null,
+   "n_target_genes": null,
+   "q_gene": null,
+   "status": "untestable_enriched",
+   "why_untestable": "no identity"
+  },
+  {
+   "surface": "දේවදාර",
+   "iast": "devadāra",
+   "taxon": null,
+   "disease_label": "hemiplegia",
+   "k_formulas": 8,
+   "expected": 2.1223,
+   "co_enrichment": 3.7695,
+   "q_cooccur": 0.0211,
+   "best_gene": null,
+   "best_score": null,
+   "n_genes_score>=0.3": null,
+   "n_target_genes": null,
+   "q_gene": null,
+   "status": "untestable_enriched",
+   "why_untestable": "no identity"
+  },
+  {
+   "surface": "තලා",
+   "iast": "talā",
+   "taxon": null,
+   "disease_label": "Polyuria",
+   "k_formulas": 8,
+   "expected": 2.0611,
+   "co_enrichment": 3.8814,
+   "q_cooccur": 0.022,
+   "best_gene": null,
+   "best_score": null,
+   "n_genes_score>=0.3": null,
+   "n_target_genes": null,
+   "q_gene": null,
+   "status": "untestable_enriched",
+   "why_untestable": "no identity"
+  }
+ ],
+ "part_matching": {
+  "best_paths@0.3": 942,
+  "part_matched": 318
+ },
+ "licence": "IMPPAT 3 CC BY-NC-ND 4.0: compound-level detail only in pharmacology_claims_private.json (git-ignored)",
+ "sensitivity_diseases_beating_null": {
+  "main": {
+   "overall@0.3": 0,
+   "overall@score": 0,
+   "nolit@0.3": 0,
+   "clinical@0.1": 0,
+   "geneset@0.3": 0,
+   "geneset_p05@0.3": 0
+  },
+  "with_candidate_tier": {
+   "overall@0.3": 0,
+   "overall@score": 0,
+   "nolit@0.3": 0,
+   "clinical@0.1": 0,
+   "geneset@0.3": 0,
+   "geneset_p05@0.3": 0
+  },
+  "gold_treats_only": {
+   "overall@0.3": 0,
+   "overall@score": 0,
+   "nolit@0.3": 0,
+   "clinical@0.1": 0,
+   "geneset@0.3": 0,
+   "geneset_p05@0.3": 0
+  }
+ }
+}

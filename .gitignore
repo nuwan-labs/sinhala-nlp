@@ -25,3 +25,4 @@ research/out/runs/
 research/kg/bridge_compounds.json
 research/kg/web/science.json
 research/out/llm/prod_gen_*.jsonl
+research/kg/pharmacology_claims_private.json
