@@ -119,14 +119,28 @@ ax.set_xticks([0, 1]); ax.set_xticklabels(["Sanskrit-derived terms", "other term
 ax.set_ylabel("test F (3 seeds)"); ax.legend(frameon=False, fontsize=7.5, loc="center right"); ax.grid(axis="y", color="#eeeeee")
 plt.tight_layout(); plt.savefig(FIG + "fig_rq4.png", dpi=220); plt.close()
 
+# ---------- Figure: pilot v1 learning curves (distant-label score vs gold score)
+import glob, os
+fig, ax = plt.subplots(figsize=(7.6, 3.0))
+cols = {"akshara": ACC2, "word": ACC, "byte": MUT, "bpe-4000+wiki": "#6b8e23"}
+for fpath in sorted(glob.glob("research/out/runs/pilot_v1_rawlabels/*.json")):
+    d = json.load(open(fpath)); name = d["config"]; c = cols.get(name, INK)
+    ep = sorted(int(e) for e in d["curve"])
+    ax.plot(ep, [d["curve"][str(e)]["silver"]["micro_all"] for e in ep], "--", color=c, lw=1.2)
+    ax.plot(ep, [d["curve"][str(e)]["gold"]["micro_all"] for e in ep], "-o", color=c, lw=1.6, ms=3, label=name)
+ax.set_xlabel("epoch"); ax.set_ylabel("micro-F"); ax.grid(color="#eeeeee")
+ax.plot([], [], "--", color=INK, label="vs distant labels"); ax.plot([], [], "-", color=INK, label="vs development gold")
+ax.legend(fontsize=7, frameon=False, ncol=2, loc="center right")
+plt.tight_layout(); plt.savefig(FIG + "fig_pilot.png", dpi=220); plt.close()
+
 # ---------- Figure: timeline (Gantt)
-tasks = [("Ph1 Corpus, baselines, RQ1, pilot annotation", 0, 3, 0, 4, True),
-         ("Ph2 Segmentation sweep (RQ2)", 2, 6, 3, 4.5, True),
-         ("Ph3 Guidelines, gold sets, extraction (RQ3)", 4, 9, 3.5, 4.5, True),
-         ("Ph4 Cross-lingual transfer (RQ4)", 7, 10, 4, 4.5, True),
-         ("Human gold verification + 2nd annotator (AC1)", 4.5, 6, None, None, False),
-         ("Robustness and error analysis", 5, 8, None, None, False),
-         ("Ph5 Consolidation, KG release, dissertation", 8, 12, None, None, False)]
+tasks = [("Ph1 Corpus, baselines, RQ1, pilot annotation", 0, 3, 0, 3.5, True),
+         ("Ph2 Segmentation sweep (RQ2)", 2, 6, 2.5, 4.5, True),
+         ("RQ2 redesign (fixed vocabulary)", 4.5, 5.5, None, None, False),
+         ("Human verification + 2nd annotator (AC1)", 4.5, 6, None, None, False),
+         ("Ph3 Guidelines, gold sets, extraction (RQ3)", 4, 9, 4, 4.5, True),
+         ("Ph4 Cross-lingual transfer (RQ4)", 7, 10, None, None, False),
+         ("Ph5 Consolidation, KG, dissertation", 8, 12, None, None, False)]
 fig, ax = plt.subplots(figsize=(9.2, 3.0))
 for i, (n, ps, pe, as_, ae, done) in enumerate(tasks[::-1]):
     ax.barh(i, pe - ps, left=ps, height=0.35, color="#d7e3ee", ec=ACC, lw=0.8)

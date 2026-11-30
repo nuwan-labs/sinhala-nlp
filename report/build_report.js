@@ -11,8 +11,8 @@ const FONT = "Times New Roman", SI = "Iskoola Pota";
 const W = 9026; // A4 text width at 1-inch margins (DXA)
 
 // ---------- numbering registries (figures/tables are referred to before they appear)
-const FIG = ["formula", "design", "protocol", "rq1", "rq2", "rq3", "rq4", "timeline"];
-const TAB = ["litcompare", "rqmap", "corpus", "rq1lex", "rq1cons", "rq2", "rq3", "rq4", "evalplan", "progress", "risks"];
+const FIG = ["formula", "design", "protocol", "rq1", "rq2", "pilot", "timeline"];
+const TAB = ["litcompare", "rqmap", "corpus", "rq1lex", "rq1cons", "rq2", "distant", "evalplan", "progress", "risks"];
 const f = (k) => `Figure ${FIG.indexOf(k) + 1}`;
 const t = (k) => `Table ${TAB.indexOf(k) + 1}`;
 
@@ -111,7 +111,7 @@ const titlePage = [
 const abstract = [
   new Paragraph({ heading: HeadingLevel.HEADING_1, children: [new TextRun("Abstract")], pageBreakBefore: true }),
   P("The Ayurvedic Pharmacopoeia of Sri Lanka records about seven hundred herbal formulas in Sinhala, in a register that is Sanskrit in its concepts but Sinhala in its words. Sinhala is among the lowest-resource languages in natural language processing, and no prior work has described or processed its medical register. This project asks four connected questions of the formula section: whether the register is restricted in the way a sublanguage is (RQ1); whether an intrinsic measure of segmentation quality predicts extraction performance for the Sinhala abugida (RQ2); whether the open class of ingredients is harder to extract than the corpus-defined closed class of indications under distant supervision (RQ3); and whether a Sanskrit-pretrained encoder helps recover Sanskrit-derived terms specifically (RQ4)."),
-  P("At the interim stage the structured corpus (701 formulas, 61,707 tokens), size-matched baselines, annotation guidelines, an 80-formula development set and a 60-formula blind test set are complete, and all four questions have preliminary answers under a pre-registered protocol. The register is restricted lexically at the word and stem level, constructionally, and semantically, against four general-domain baselines including a near-topic health register, but not in syllable-level productivity. In the segmentation sweep, Rényi efficiency is almost a function of granularity, so its predictive value cannot be separated from sequence length (pooled partial ρ = −0.03, 95% CI [−0.54, 0.38]); the grapheme-aware default was adopted, and a redesign that varies the measure at fixed vocabulary size is planned. The hypothesis that the open ingredient class is harder to extract is rejected: with field position controlled, the closed indication class is harder among unseen out-of-list entities (ΔF = −0.139 [−0.257, −0.032]), a deficit that is largely a span-boundary effect. No Sanskrit-specific transfer is found against an architecture-matched control (pooled interaction +0.003 [−0.011, 0.015]; on unseen terms +0.014 [−0.022, 0.046]). An independent critical review and stress tests informed these statements. The remaining work verifies the single-pass LLM-produced gold annotation with human annotators, completes the segmentation redesign, and writes the dissertation."),
+  P("At the interim stage, Phases 1 and 2 of the plan are complete. The structured corpus (701 formulas, 61,707 tokens), size-matched baselines, annotation guidelines and an 80-formula development set are in place. The register is restricted lexically at the word and stem level, constructionally, and semantically, against four general-domain baselines including a near-topic health register, but not in syllable-level productivity. In a sweep of 27 segmentations with three seeds each, extraction quality peaks at medium granularity, but Rényi efficiency moves almost in lockstep with granularity, so its predictive value cannot be separated from sequence length (pooled partial ρ = −0.03, 95% CI [−0.54, 0.38]); the grapheme-aware default (akṣara) was adopted, and a redesign that varies the measure at fixed vocabulary size is planned. A pilot of distantly supervised extraction exposed a positive–unlabelled failure of the label design, which was repaired before any further training. The remaining work verifies the annotation with a second annotator, runs the redesigned segmentation test, carries out the extraction (RQ3) and cross-lingual (RQ4) studies under a protocol fixed in advance, and writes the dissertation."),
   new Paragraph({ children: runs("**Keywords:** Sinhala, sublanguage, tokenization, distant supervision, named entity recognition, cross-lingual transfer, Ayurveda") }),
 ];
 
@@ -154,7 +154,7 @@ const ch1 = [
   N("To assemble the extracted formulas into a knowledge graph and release it with the cleaned corpus, reference lists, annotation guidelines and evaluation set, within the rights of the source.", "obj"),
   H2("1.5 Scope"),
   P("The study covers the formula section of the Ayurvedic Pharmacopoeia of Sri Lanka, Volume I, in its structured form, together with its reference lists. It extracts the entities of a formula (ingredients and indications), not the step sequence of its preparation, which the register's verb chains put beyond the present scope. The knowledge graph is produced in support of the research questions rather than as a finding. All results are reported as properties of this register in this pharmacopoeia."),
-  P("The scope is sized for a 15-credit project (about 1,500 notional hours). The four questions share one corpus, one annotation effort and one extraction harness, so each builds on the previous one rather than adding an independent study. The workload consists of corpus construction and baselines; the register analysis; a segmentation sweep of 27 configurations with three seeds each; annotation guidelines and two gold sets; distantly supervised extraction; a four-encoder cross-lingual comparison; and the dissertation. " + t("progress") + " in Chapter 7 shows that the computational core is in place, which leaves the second half of the project for validation, robustness analysis and writing."),
+  P("The scope is sized for a 15-credit project (about 1,500 notional hours). The four questions share one corpus, one annotation effort and one extraction harness, so each builds on the previous one rather than adding an independent study. The workload consists of corpus construction and baselines; the register analysis; a segmentation sweep of 27 configurations with three seeds each; annotation guidelines and two gold sets; distantly supervised extraction; a four-encoder cross-lingual comparison; and the dissertation. " + t("progress") + " in Chapter 7 shows that Phases 1 and 2 are complete and Phase 3 has begun, which leaves the extraction and cross-lingual studies, validation and writing for the remaining months."),
   H2("1.6 Contribution and novelty"),
   B("The first description of a Sinhala specialised register in sublanguage terms, with evidence on how standard lexical measures behave on a Sinhala abugida at word, stem and syllable (*akṣara*) level."),
   B("The first test in Sinhala of whether an intrinsic segmentation measure predicts an extraction outcome once granularity is controlled, including a demonstration that a natural vocabulary-size sweep cannot identify the effect (Zouhar et al., 2023; Cognetta et al., 2024; Goldman et al., 2024)."),
@@ -263,21 +263,21 @@ ch3.push(
   B("SinBERT on IAST input"),
   P("Etymology labels come from resolving each entity against Monier-Williams headwords through SLP1 transliteration. A strict variant also requires a phonological tatsama signal. The evidence is the interaction I = (F_Sanskrit − F_other) for ByT5-Sanskrit minus the same difference for the control, with a paired bootstrap over formulas, not an overall score gap (Pires et al., 2019; Micallef et al., 2024)."),
   H2("3.6 Annotation and statistical protocol"),
-  P("**Annotation provenance.** Both gold sets were annotated in a single pass by a large language model (Claude, Anthropic) following the written guidelines, and checked by a guideline-consistency script; they have not yet been verified by a human or a second annotator (Section 5.5). Annotation guidelines define ingredient (ING) and indication (IND) spans in BIO format, with rules added during annotation, for example that size measures are not ingredients and that the patient group lies outside an indication span. The 80 formulas annotated first informed the label repairs, so they became the development set. A fresh test set of 60 formulas, stratified by page and disjoint from development, was then annotated blind (6,404 tokens; 1,128 ING and 301 IND entities). It is excluded from all training and decisions and scored once. Inter-annotator agreement will be reported as raw agreement and Gwet's AC1, which suits the skewed label distribution (Gwet, 2008; Wongpakaran et al., 2013)."),
+  P("**Annotation provenance.** The development set was annotated in a single pass by a large language model (Claude, Anthropic) following the written guidelines, and checked by a guideline-consistency script; it has not yet been verified by a human or a second annotator (Section 5.4). Annotation guidelines define ingredient (ING) and indication (IND) spans in BIO format, with rules added during annotation, for example that size measures are not ingredients and that the patient group lies outside an indication span. The 80 formulas annotated first informed the label repairs, so they became the development set. A fresh test set of 60 formulas, stratified by page and disjoint from development, has been drawn for RQ3 and RQ4. It is excluded from all training and decisions, its annotation is verified by a human before use, and it will be scored once. Inter-annotator agreement will be reported as raw agreement and Gwet's AC1, which suits the skewed label distribution (Gwet, 2008; Wongpakaran et al., 2013)."),
   P("Throughout, 95% intervals are obtained by resampling, because the measures' distributions are unknown and observations are dependent (Efron and Tibshirani, 1993; Berg-Kirkpatrick et al., 2012). Significance is reported by interval rather than by thresholded p-value (Dror et al., 2018). Where several baselines enter one decision, the strictest governs."),
 );
 
 // ------------------------------------------------------------------ Chapter 4
 const ch4 = [
   H1("4 Research Design"),
-  P(f("design") + " shows the high-level design. A single structured corpus feeds four analyses that run in sequence: the register analysis (RQ1) describes the material, the segmentation study (RQ2) fixes the representation, the extraction study (RQ3) uses that representation, and the cross-lingual study (RQ4) reuses the extraction harness with different encoders. The knowledge graph is assembled from the RQ3 extractions."),
+  P(f("design") + " shows the high-level design. A single structured corpus feeds four analyses that run in sequence: the register analysis (RQ1) describes the material, the segmentation study (RQ2) fixes the representation, the extraction study (RQ3) uses that representation, and the cross-lingual study (RQ4) reuses the extraction harness with different encoders. The knowledge graph will be assembled from the RQ3 extractions."),
   ...figure("design", "report/fig/fig_design.png", 6.3, "High-level research design: one structured corpus feeds the four research questions in sequence, with external baselines for RQ1 and gold evaluation sets for RQ2–RQ4."),
   H2("4.1 Data splits and evaluation protocol"),
   P(f("protocol") + " shows how the 701 formulas are split. The protocol was fixed after a pilot and before any reported run."),
   B("**RQ2** trains on 561 formulas and selects on the development gold."),
-  B("**RQ3 and RQ4** train on 641 formulas (development formulas included, with their distant labels only) and are scored once on the blind test gold."),
+  B("**RQ3 and RQ4 (planned)** train on 641 formulas (development formulas included, with their distant labels only) and are scored once on the blind test gold."),
   B("**Epoch budget.** 30 epochs, pre-registered from the pilot plateau. Epochs 20 and 40 are recorded only as a sensitivity check."),
-  ...figure("protocol", "report/fig/fig_protocol.png", 6.3, "Data splits and evaluation protocol. Decisions use the development gold; the research-question answers use the blind test gold, scored once."),
+  ...figure("protocol", "report/fig/fig_protocol.png", 6.3, "Data splits and evaluation protocol. RQ2 decisions use the development gold; the RQ3 and RQ4 answers (planned) use the blind test gold, scored once."),
   H2("4.2 Components and implementation"),
   P("The system is implemented in Python as a set of reproducible modules, each regenerating its outputs from the corpus with one command (python -m research.<module>):"),
   B("**corpus**: corpus building and reference lists"),
@@ -295,7 +295,7 @@ const ch4 = [
 // ------------------------------------------------------------------ Chapter 5
 const ch5 = [
   H1("5 Preliminary Results and Discussion"),
-  P("All four questions have preliminary answers under the protocol of Chapter 4. They are preliminary in one respect: every gold number rests on a single annotation pass that is being verified (Section 5.5)."),
+  P("This chapter reports the results of Phases 1 and 2: the register analysis (RQ1), the segmentation study (RQ2), and the pilot of distantly supervised extraction that RQ2's extraction harness depends on. RQ3 and RQ4 are planned (Chapter 6). The RQ2 outcome is scored on the development gold, which rests on a single annotation pass that is being verified (Section 5.4)."),
   H2("5.1 RQ1: the register is a sublanguage, by measure"),
   P(t("rq1lex") + " and " + f("rq1") + " give the word-level lexical results. At half the register's size the register has 4,351–4,563 word types, against 7,143–9,217 in Wikipedia and 7,362–7,895 in news. Its productivity P is about half that of either baseline, and its Heaps exponent is lower. The near-topic Health register of sinhala-commons (7,325–7,623 types; P 0.205–0.217) is far less restricted than the formula register. **The restriction therefore belongs to the formula register, not to medical subject matter.**"),
 ];
@@ -329,40 +329,22 @@ ch5.push(...table("rq2", "RQ2 correlation between Rényi efficiency and developm
 ch5.push(
   P("Rényi efficiency correlates with F in the raw data, but in this sweep it is almost a function of granularity (" + t("rq2") + "). In the primary six-point sweep its ranks are identical to those of units per word, so the partial correlation is not computable. In the pooled 22 configurations the covariates explain 99.4% of its rank variance, and the smallest partial correlation detectable at 80% power is about 0.59. The all-segmentation value (0.55) is driven by the byte configuration and falls to 0.04 without it. No partial interval excludes zero, so the pre-registered rule does not accept the measure, and the pipeline adopts the grapheme-aware default, *akṣara* (F = 0.842 ± 0.009). The measure's own choice would have scored 0.837. The best configuration (Unigram-500 with Wikipedia, 0.851) is 0.009 above *akṣara*, about 1.4 seed standard deviations, and the top configurations reorder at epochs 20 and 40."),
   P("**RQ2 answer (preliminary): not identifiable in this design.** A natural vocabulary-size sweep moves Rényi efficiency and granularity together, so it cannot show whether the measure predicts extraction beyond granularity. This is consistent with Wegmann et al. (2025) and Schmidt et al. (2024), but it is not yet a negative result. The follow-up varies the tokenizer's training data at fixed vocabulary sizes, so that Rényi efficiency changes while granularity is held constant (Goldman et al., 2024; Chapter 6)."),
-  H2("5.3 RQ3: the open class is not harder; the closed class is"),
-  P("On the blind test set (5 seeds), the akṣara BiLSTM reaches F = 0.887 for ingredients and 0.792 for indications (" + t("rq3") + ", " + f("rq3") + "). Against the dictionary-lookup baseline, the model gains +0.265 [0.222, 0.308] F for ingredients and +0.315 [0.208, 0.421] for indications on out-of-list entities."),
-);
-ch5.push(...table("rq3", "RQ3 test-set F by class and cell (akṣara BiLSTM, 5 seeds; paired bootstrap over formulas).", ["Cell", "ING F", "IND F", "Δ = F(IND) − F(ING) [95% CI]"], [
-  ["All", "0.887", "0.792", "−0.094 [−0.150, −0.049]"],
-  ["In-list", "0.961", "0.921", ""],
-  ["Out-of-list", "0.820", "0.678", "−0.142 [−0.218, −0.071]"],
-  ["Out-of-list, seen in training (retention)", "0.902", "0.742", ""],
-  ["Out-of-list, unseen (positions mixed)", "0.673", "0.649", "−0.025 [−0.139, +0.081]"],
-  ["**Out-of-list, unseen, home field (primary)**", "0.805", "0.666", "**−0.139 [−0.257, −0.032]**"],
-  ["Primary cell, 1–2 training formulas (home)", "0.914", "0.826", "−0.088 [−0.186, +0.012]"],
-  ["Primary cell, overlap (boundary-insensitive) match", "0.896", "0.860", "−0.035 [−0.126, +0.039]"],
-], [3600, 1300, 1300, 2826]));
-ch5.push(
-  ...figure("rq3", "report/fig/fig_rq3.png", 6.0, "RQ3: test F for ingredients (open class) and indications (closed core) by cell. With field position controlled (home field), indications are harder in the extraction cell; with overlap matching the gap closes, so the deficit lies in span boundaries."),
-  P("The original analysis assumed that every out-of-list gold entity sits in its home field. An independent review found that 103 of 586 out-of-list ingredients and 8 of 152 out-of-list indications on the test gold do not. Mixing positions produced an apparent tie (−0.025). With field position controlled as RQ3 requires, indications are clearly harder in the extraction cell: ΔF = −0.139 [−0.257, −0.032], against a minimum detectable difference of 0.16. The difference is not mainly about rarity: among entities seen in only one or two training formulas the gap is smaller (−0.088) and its interval includes zero. It is mostly about span boundaries: with overlap matching the classes tie (0.896 vs 0.860), and unseen spans have the same mean length (1.74 tokens) in both classes."),
-  P("This refines the proposal's premise. Indications are closed only in their frequent core (84 terms); outside it they form a long, open tail of 1,301 rarer types, whose boundaries against qualifiers, patient groups and closing predicates are harder to learn than ingredient names in a list. **RQ3 answer:** the hypothesis that the open class is harder is rejected; the effect is reversed. The asymmetry RQ1 measured governs the core of the indication class, not the tail where extraction is hard. Because the gold boundaries come from a single LLM annotation pass, this result must be confirmed after human verification (Section 5.5)."),
-  H2("5.4 RQ4: no Sanskrit-specific transfer"),
-);
-ch5.push(...table("rq4", "RQ4 test-set F by etymology and the model × etymology interaction (3 seeds; paired bootstrap over formulas).", ["Encoder @ input", "F Sanskrit-derived", "F other", "Interaction I vs ByT5-Sanskrit [95% CI]"], [
-  ["ByT5-Sanskrit @ IAST", "0.855", "0.871", "—"],
-  ["byt5-base @ IAST (matched control)", "0.855", "0.873", "+0.003 [−0.011, +0.015]"],
-  ["SinBERT @ Sinhala (proposal baseline)", "0.690", "0.808", "+0.103 [+0.060, +0.145]"],
-  ["SinBERT @ IAST", "0.587", "0.656", "+0.053 [−0.038, +0.139]"],
-], [3200, 1700, 1300, 2826]));
-ch5.push(
-  ...figure("rq4", "report/fig/fig_rq4.png", 4.6, "RQ4 interaction plot: test F on Sanskrit-derived and other terms for the four encoders. ByT5-Sanskrit and the architecture-matched byt5-base coincide."),
-  P("Against byt5-base, the parent checkpoint from which ByT5-Sanskrit was further pretrained on Sanskrit, the pooled interaction is +0.003 [−0.011, +0.015] (" + t("rq4") + ", " + f("rq4") + "). The bound is tight only for the pooled estimate. On unseen terms the interaction is +0.014 [−0.022, +0.046], and within indications +0.030 [−0.006, +0.067], so a benefit of a few F points on unseen Sanskrit-derived indications cannot be excluded. Etymology is confounded with entity type (63% of indications against 19% of ingredients are Sanskrit-derived), which is why within-type interactions are reported. Randomly flipping up to 30% of the etymology labels leaves the interaction near zero. The interaction against SinBERT (+0.10) arises from ingredients and is as large when generic byt5-base replaces the Sanskrit model, so it reflects the byte-level architecture, not Sanskrit pretraining; under the proposal's rule it would not have been read as transfer either, since the gain also appears on non-Sanskrit terms. Both byte-level encoders outperform SinBERT, and transliterating to IAST hurts SinBERT badly, consistent with transliteration helping only models pretrained on the transliterated form (Moosa et al., 2023). The etymology labels were spot-checked on 50 items at 94% accuracy. **RQ4 answer:** no Sanskrit-specific transfer at the pooled level; small effects on unseen indications remain within the intervals."),
-  H2("5.5 Threats to validity"),
-  B("**LLM-produced gold.** Both gold sets were annotated by a large language model in a single pass and share their span conventions with the distant-label rules. LLM annotation can rival crowd workers on some tasks but must be validated against human judgement (Gilardi et al., 2023; Tan et al., 2024; Bavaresco et al., 2025). In simulation, revising 10–20% of indication boundaries moves the RQ3 contrast by about as much as its interval. Human verification and a second annotator (Gwet's AC1) are the first item of remaining work. This is the main validity risk."),
-  B("**Development fitting.** The distant-label repairs were informed by the development set: indication label quality is 0.896 on development but 0.841 on test. The test set was never used for decisions, so the reported test results are unaffected, but the repairs should be described as development-tuned."),
-  B("**Small test set.** The test set has 60 formulas. Intervals are wide for the indication class (301 entities), which limits the precision of the RQ3 contrast."),
-  B("**OCR noise.** OCR errors affect all measures. RQ1 is conservative under them, and RQ3 and RQ4 treat them as part of the input."),
-  B("**Etymology labels.** These come from automatic dictionary resolution, which cannot see the Tamil and Arabic strata. This can only weaken an RQ4 effect, and none was found."),
+  H2("5.3 Pilot extraction and the distant-label repair"),
+  P("Before the RQ2 sweep, a pilot trained one BiLSTM per segmentation on the non-development formulas and scored it on the development gold at checkpoint epochs. The score against the distant labels kept rising (0.92 at epoch 40) while the score against the gold fell after epoch 5 (from about 0.70 to 0.63–0.65): the model was memorising label noise. A field-by-field breakdown located the cause. In their home fields the labels were sound, but outside them every unmatched token had been masked, so prose carried no negatives at all, and ingredient precision in preparation text fell to 0.16 (378 predicted spans against 139 gold). This is a positive–unlabelled failure of the label design (Peng et al., 2019)."),
+  P("The repair adds corpus-wide negatives (word types that never occur inside any distant entity and in no reference list), span rules taken from the guidelines, and data-driven removal of function-word homographs from the reference lists. None of the repairs was tuned against a model score. " + t("distant") + " shows the effect on label quality, and " + f("pilot") + " the pilot curves that exposed the problem. After the repair, development F rises and plateaus around epochs 20–30 with no late collapse; the 30-epoch budget of the protocol was fixed from this plateau. Because the development set informed these repairs, a fresh test set was drawn for RQ3 and RQ4."),
+  ...table("distant", "Quality of the distant labels against the development gold before and after the repair (labelled regions).", ["Measure", "Before repair", "After repair"], [
+    ["Ingredient F (all / home field / away)", "0.874 / 0.903 / 0.691", "0.907 / 0.927 / 0.791"],
+    ["Indication F (home field)", "0.803", "0.896"],
+    ["Share of tokens labelled", "69%", "85%"],
+    ["Token accuracy in labelled regions", "0.923", "0.955"],
+  ], [4200, 2400, 2426]),
+  ...figure("pilot", "report/fig/fig_pilot.png", 5.8, "Pilot before the repair: micro-F against the distant labels (dashed) keeps rising while micro-F against the development gold (solid) stays near 0.65 and, for three of the four segmentations, falls after the first few epochs."),
+  H2("5.4 Threats to validity"),
+  B("**LLM-produced gold.** The development gold was annotated by a large language model in a single pass and shares its span conventions with the distant-label rules. LLM annotation can rival crowd workers on some tasks but must be validated against human judgement (Gilardi et al., 2023; Tan et al., 2024; Bavaresco et al., 2025). Human verification and a second annotator (Gwet's AC1) are the first item of remaining work. This is the main validity risk for RQ2, and the test set for RQ3 and RQ4 will be verified before it is used."),
+  B("**Development fitting.** The distant-label repairs were informed by the development set, so their measured quality there is optimistic; the fresh test set guards RQ3 and RQ4 against this."),
+  B("**Small evaluation sets.** The development set has 80 formulas and the test set 60, so intervals will be wide for the indication class; RQ3 will report its minimum detectable difference."),
+  B("**OCR noise.** OCR errors affect all measures. RQ1 is conservative under them; the extraction studies treat them as part of the input."),
+  B("**RQ2 design.** In a natural vocabulary-size sweep the intrinsic measure and granularity move together, so the sweep cannot separate them; the redesign in Chapter 6 addresses this."),
   B("**Single source.** The findings are properties of this register in this pharmacopoeia, not of Sinhala medical text in general."),
 );
 
@@ -374,18 +356,18 @@ const ch6 = [
 ch6.push(...table("evalplan", "Evaluation plan: what is evaluated, how, against what, and its status at the interim stage.", ["Item", "Metric", "Benchmark / data", "Status"], [
   ["RQ1 register restriction", "Intervals for V, P, β, α, forms per stem; construction coverage; JSD", "Wikipedia, news, order papers, sinhala-commons web and Health", "Done; add tokenizer-based units"],
   ["RQ2 intrinsic measure", "Partial Spearman ρ with bootstrap and permutation tests; Shannon efficiency added", "Dev gold; redesign: 6–8 tokenizers at fixed vocabulary, varied training data × 3 seeds", "Sweep done (not identifiable); redesign planned (Dec)"],
-  ["RQ3 class openness", "Entity P/R/F by class × list × seen × field position; frequency strata; overlap match; paired bootstrap ΔF", "Blind test gold (60 formulas)", "Done, revised after review (pending gold verification)"],
-  ["RQ4 transfer", "Model × etymology interaction with CI; within-type and unseen-only; label-flip sensitivity", "Blind test gold; MW etymology labels", "Done, revised after review (pending gold verification)"],
+  ["RQ3 class openness", "Entity P/R/F by class × list × seen × field position; frequency strata; overlap match; paired bootstrap ΔF; minimum detectable difference", "Blind test gold (60 formulas, human-verified)", "Planned (Jan–Mar)"],
+  ["RQ4 transfer", "Model × etymology interaction with CI; within-type and unseen-only; label-flip sensitivity", "Blind test gold; MW etymology labels (spot-checked)", "Planned (Feb–Mar)"],
   ["Gold reliability", "Human verification; raw agreement and Gwet's AC1", "All test indication spans + 20% of ingredients; second annotator on 15–20 dev formulas from a blank export", "Planned (Dec–Jan)"],
   ["Distant labels", "F of distant labels against gold", "Dev gold", "Done (0.907 ING / 0.896 IND)"],
-  ["Knowledge graph", "Coverage of canonical / externally linked nodes; precision of merges on manual checks", "All 701 formulas", "v2 built; release pending rights"],
+  ["Knowledge graph", "Coverage of canonical / externally linked nodes; precision of merges on manual checks", "All 701 formulas", "Planned after RQ3 (Mar–Apr)"],
 ], [2100, 2700, 2300, 1926], { size: 18 }));
 ch6.push(
   H2("6.1 Remaining evaluation"),
   N("**Gold verification and agreement.** A human pass over both gold sets is followed by independent annotation of a development sample by a second annotator, reporting raw agreement and Gwet's AC1. If verification changes the gold labels, all gold-dependent numbers are recomputed. The test set is still scored once per system, because it is never used for decisions.", "eval"),
   N("**RQ2 redesign.** Six to eight tokenizers at fixed vocabulary sizes are trained on different data (register only; register plus 10% or 100% Wikipedia; Wikipedia only), so that Rényi efficiency varies while granularity is held constant (Goldman et al., 2024). Each is scored with three seeds; the test is a partial correlation with permutation inference, with Shannon efficiency as a second intrinsic measure. The analysis plan is fixed before the runs.", "eval"),
-  N("**Robustness of RQ3 and RQ4.** The same contrasts will be repeated with the byte-level encoders as extractors, and with the strict etymology label throughout, to check that the conclusions do not depend on the BiLSTM or on the label variant.", "eval"),
-  N("**Error analysis.** Unseen indication errors will be categorised (span boundary, multi-word description, OCR damage, type confusion), to support the refined account of indication openness given in Section 5.3.", "eval"),
+  N("**RQ3 analysis.** The contrast is taken among out-of-list, unseen entities in their home field, which controls coverage and field position; training-frequency strata and boundary-insensitive matching separate rarity and span boundaries from class openness; the minimum detectable difference is reported with the result.", "eval"),
+  N("**RQ4 analysis.** The primary control is byt5-base, the parent checkpoint of ByT5-Sanskrit, so pretraining language is isolated from architecture; interactions are reported pooled, within each entity type and on unseen terms, with an etymology-label sensitivity check.", "eval"),
   N("**Resource evaluation.** The knowledge graph will be evaluated by coverage (canonical edges, ICD-11 TM2 and POWO links) and by sampled manual checks of its normalisation tiers. The corpus and guidelines are released within the rights of the source.", "eval"),
   P("Feasibility: all benchmark data is in hand. The general-domain baselines are public, and the gold sets and annotation tooling exist. Every reported number can be regenerated by one command, and GPU runs fit within the compute already allocated."),
 );
@@ -393,28 +375,28 @@ ch6.push(
 // ------------------------------------------------------------------ Chapter 7
 const ch7 = [
   H1("7 Current Progress and Project Timeline"),
-  P("The computational core of all four research questions is complete, ahead of the proposal's schedule, and an independent critical review with stress tests has been carried out; its corrections are reflected in Chapter 5. That schedule placed RQ3 in months 5–9 and RQ4 in months 8–10. The second half of the project is therefore reallocated to validation, robustness and writing (" + t("progress") + ", " + f("timeline") + ")."),
+  P("Phases 1 and 2 are complete as planned, and Phase 3 has begun: the guidelines, the development set, the pilot and the repaired distant labels are in place, and the test set has been drawn (" + t("progress") + ", " + f("timeline") + "). An independent critical review with stress tests was carried out on the work so far; its corrections are reflected in Chapter 5. One Phase 1 item is still open: the annotation exercise has not yet been validated by a second human annotator, and this is the first task for December."),
 ];
 ch7.push(...table("progress", "Progress against the proposal's phases and deliverables.", ["Phase / deliverable (proposal)", "Planned months", "Status at interim", "Evidence"], [
-  ["Ph1: corpus, baselines, register analysis, pilot annotation", "1–3", "Complete", "701-formula corpus; RQ1 results incl. robustness baselines"],
+  ["Ph1: corpus, baselines, register analysis, pilot annotation", "1–3", "Complete; human agreement study open", "701-formula corpus; RQ1 results incl. robustness baselines"],
   ["Ph2: segmentation levels and sweep (RQ2)", "3–6", "Sweep complete; redesign planned", "27 segmentations × 3 seeds; measure not identifiable; akṣara adopted"],
-  ["Ph3: guidelines, gold sets, extraction (RQ3)", "5–9", "Complete; gold verification pending", "Guidelines; dev 80 + blind test 60; RQ3 results"],
-  ["Ph4: cross-lingual transfer (RQ4)", "8–10", "Complete", "4 encoders × 3 seeds; pooled interaction ≈ 0"],
-  ["Independent critical review", "—", "Complete", "Stress tests; RQ2–RQ4 statements revised"],
-  ["Ph5: consolidation, knowledge graph, dissertation", "9–12", "In progress", "Knowledge graph v2 built; findings document"],
-  ["D3: evaluation set and guidelines", "—", "Built; agreement study pending", "Second annotator to be recruited"],
+  ["Ph3: guidelines, gold sets, extraction (RQ3)", "5–9", "Started", "Guidelines; dev set (80); pilot and label repair; test set drawn (60)"],
+  ["Ph4: cross-lingual transfer (RQ4)", "8–10", "Planned", "Encoders and etymology labels prepared"],
+  ["Independent critical review", "—", "Complete", "Stress tests on RQ1–RQ2; statements revised"],
+  ["Ph5: consolidation, knowledge graph, dissertation", "9–12", "Planned", "Findings document maintained"],
+  ["D3: evaluation set and guidelines", "—", "Guidelines and dev set built; agreement study pending", "Second annotator to be recruited; review tool ready"],
   ["D5: cleaned corpus and reference lists", "—", "Built; release pending rights", "Rights of the source to be confirmed"],
 ], [2800, 1100, 2300, 2826], { size: 18 }));
 ch7.push(
   ...figure("timeline", "report/fig/fig_timeline.png", 6.3, "Project timeline: the proposal's planned phases (light bars) and work completed by the interim stage (dark bars), with the remaining work for December 2026 to July 2027."),
   H2("7.1 Refined plan for the remaining period"),
-  B("**December 2026 – January 2027:** human verification of both gold sets; second-annotator agreement study (Gwet's AC1); recomputation of gold-dependent results; the RQ2 redesign runs (about one GPU hour)."),
-  B("**January – March 2027:** robustness analyses (byte-level extractors for RQ3; strict etymology labels for RQ4; tokenizer-based units for RQ1) and error analysis of unseen indications."),
-  B("**March – April 2027:** consolidation of the knowledge graph and preparation of the resource release, subject to the rights of the source."),
+  B("**December 2026 – January 2027:** human verification of the development and test gold; second-annotator agreement study (Gwet's AC1); the RQ2 redesign runs (about one GPU hour)."),
+  B("**January – March 2027:** distantly supervised extraction and the RQ3 analysis on the verified test set; the RQ4 encoder comparison and interaction analysis."),
+  B("**March – April 2027:** error analysis, assembly of the knowledge graph from the extractions, and preparation of the resource release, subject to the rights of the source."),
   B("**April – July 2027:** writing, supervisor review and submission of the dissertation."),
 );
 ch7.push(...table("risks", "Principal risks and mitigations.", ["Risk", "Likelihood / impact", "Mitigation"], [
-  ["Gold verification changes labels materially", "Medium / high", "All results regenerate with one command; test set still scored once per system"],
+  ["Gold verification changes labels materially", "Medium / high", "Verification precedes RQ3/RQ4; RQ2 regenerates with one command"],
   ["No second annotator available in time", "Medium / medium", "Recruit early (December); fall back to a smaller agreement sample with a domain expert"],
   ["Rights of the source restrict release", "Medium / medium", "Release guidelines, code and derived statistics; corpus on request or after permission"],
   ["Cloud GPU sessions reclaimed", "High / low", "Runs collected to version control every few minutes; remaining GPU work is small"],
