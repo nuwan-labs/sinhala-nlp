@@ -28,7 +28,7 @@ from .translit import to_iast
 KG = C.ROOT / "research" / "kg"
 CACHE = C.DATA / "external" / "identity_cache.json"
 H = {"User-Agent": "AcademicKGBuilder/0.1 (low-volume academic research; python-requests)"}
-TOP = 400
+TOP = int(__import__("os").environ.get("ID_TOP", "100000"))   # all ingredients by default
 
 
 def top_ingredients(n=TOP):
@@ -241,10 +241,14 @@ OVERRIDE = {"තල": ("Sesamum indicum", "in formulas තල is sesame, not the
             "ත්‍රායමාණා": (None, "Monier-Williams 'Ficus heterophylla' is not the Ayurvedic trāyamāṇā (Gentiana kurroo)"),
             "අවරිය": (None, "single IoA species (I. hirsuta); Ayurvedic avariya is usually Indigofera tinctoria"),
             "ඉකිරි": (None, "single IoA species (Acanthus); Ayurvedic ikiri is usually Hygrophila"),
-            "බැබිල": (None, "single IoA species; usage points to Sida")}
+            "බැබිල": (None, "single IoA species; usage points to Sida"),
+            "බාලා": ("Sida cordifolia", "Ayurvedic bālā is Sida cordifolia, not Nothopegia (homonym)"),
+            "කාශ": ("Saccharum spontaneum", "kāśa is the grass Saccharum spontaneum, not Casuarina (homonym)")}
 
 
 def resolve():
+    global SUBWD
+    SUBWD = json.load(open(C.DATA / "lexicons" / "curated_substances_wikidata.json"))
     ings, tot = top_ingredients()
     cache = json.load(open(CACHE))
     ioa, flora, imp = load_ioa(), load_flora(), load_imppat()
@@ -282,8 +286,14 @@ def resolve():
         status = "unresolved" if not ranked else "unique" if len(ranked) == 1 else \
             "majority" if len(ranked[0][1]["sources"]) > len(ranked[1][1]["sources"]) else "ambiguous"
         prim = ranked[0][0] if ranked and status != "ambiguous" else None
-        nsrc = len(ranked[0][1]["sources"] - {"IoA-Sanskrit"} | ({"IoA-Sanskrit"} if "IoA" not in ranked[0][1]["sources"] else set())) if ranked else 0
+        srcs = set(ranked[0][1]["sources"]) if ranked else set()
+        if "IoA" in srcs:
+            srcs.discard("IoA-Sanskrit")        # same website: Sinhala and Sanskrit names count once
+        nsrc = len(srcs)
         tier = None if not prim else "confirmed" if nsrc >= 2 else "candidate"
+        from . import curated_identity as K
+        if x["surface"] in K.PLANTS and not (prim and tier == "confirmed"):
+            prim, tier, status = K.PLANTS[x["surface"]], "curated", "curated"
         if x["surface"] in OVERRIDE:
             prim, why = OVERRIDE[x["surface"]]
             tier, status = ("curated", "curated") if prim else (None, "rejected")
@@ -291,12 +301,20 @@ def resolve():
         rec = {"id": x["id"], "surface": x["surface"], "iast": to_iast(x["surface"]), "category": x.get("category"),
                "n_edges": x["n_edges"], "status": status, "tier": tier, "taxon": prim,
                "override": OVERRIDE.get(x["surface"], (None, None))[1],
-               "imppat": imp.get(prim, [None])[0] if prim else None,
+               "imppat": imp.get(prim, [None])[0] if prim else None, "curated_imppat_found": (prim in imp) if tier == "curated" else None,
                "family": imp[prim][2] if prim in imp else None,
                "candidates": [{"taxon": k, "names": sorted(v["names"]), "sources": sorted(v["sources"]),
                                "imppat": imp.get(k, [None])[0]} for k, v in ranked]}
         if rec["tier"] is None:
             rec["taxon"] = rec["imppat"] = rec["family"] = None
+        sub = K.SUBSTANCES.get(x["surface"])
+        if sub and rec["tier"] is None:
+            w = SUBWD.get(sub[0], {})
+            rec.update(tier="substance", status="substance", substance={"label": sub[0], "kind": sub[1], "wikidata": w.get("qid"), "chebi": w.get("chebi")})
+        if x["surface"] in K.SAME_AS:
+            rec.update(tier="substance", status="substance", substance={"label": "kajjalī (mercury + sulphur)", "kind": "mineral", "parts_of": K.SAME_AS[x["surface"]]})
+        if x["surface"] in K.MIXTURES:
+            rec.update(tier="mixture", status="mixture", constituents=K.MIXTURES[x["surface"]])
         out.append(rec); cov[status] += x["n_edges"]
     res = {"n_ingredients": len(out), "edge_share_of_all_ingredient_edges": round(sum(r["n_edges"] for r in out) / tot, 3),
            "by_status_nodes": Counter(r["status"] for r in out),
@@ -304,7 +322,8 @@ def resolve():
            "with_imppat": sum(1 for r in out if r["imppat"]),
            "by_tier_nodes": Counter(r["tier"] for r in out),
            "by_tier_edge_share": {k: round(sum(r["n_edges"] for r in out if r["tier"] == k) / tot, 3)
-                                  for k in ("confirmed", "candidate", "curated")},
+                                  for k in ("confirmed", "candidate", "curated", "substance", "mixture")},
+           "curated_plants_not_in_imppat": sorted({r["taxon"] for r in out if r["tier"] == "curated" and not r["imppat"]}),
            "sources_used": Counter(s for r in out for c in r["candidates"][:1] for s in c["sources"])}
     C.dump({"summary": res, "map": out}, KG / "identity_map.json")
     print(json.dumps(res, indent=1, ensure_ascii=False))

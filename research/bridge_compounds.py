@@ -46,13 +46,27 @@ def lotus_counts(taxa):
 
 
 def main():
-    idm = {r["id"]: r for r in json.load(open(KG / "identity_map.json"))["map"] if r["tier"] in ("confirmed", "curated")}
-    plant_ids = {r["imppat"] for r in idm.values() if r["imppat"]}
+    full = json.load(open(KG / "identity_map.json"))["map"]
+    idm = {r["id"]: r for r in full if r["tier"] in ("confirmed", "curated")}
+    by_surface = {r["surface"]: r for r in full if r["tier"] in ("confirmed", "curated")}
+    for r in full:                      # named mixtures inherit their constituents' plants
+        if r["tier"] == "mixture":
+            parts = [by_surface[c] for c in r.get("constituents", []) if c in by_surface and by_surface[c].get("imppat")]
+            if parts:
+                idm[r["id"]] = dict(r, imppat="+".join(p["imppat"] for p in parts), taxon=" + ".join(p["taxon"] for p in parts))
+    plant_ids = {p for r in idm.values() if r["imppat"] for p in r["imppat"].split("+")}
     assoc = defaultdict(lambda: defaultdict(set))           # plant -> part -> {phyid}
     for r in tsv("IMPPAT_Phytochemical_Plant_Association.tsv"):
         if r["Plant_identifier"] in plant_ids:
             assoc[r["Plant_identifier"]][r["Plant_part"] or "unspecified"].add(r["IMPPAT_Phytochemical_identifier"])
     used = {p for d in assoc.values() for s in d.values() for p in s}
+
+    def merged(pid):
+        out = defaultdict(set)
+        for p in (pid or "").split("+"):
+            for part, s in assoc.get(p, {}).items():
+                out[part] |= s
+        return out
     chem = {r["IMPPAT_Phytochemical_identifier"]: {"name": r["Phytochemical name_standardised"], "inchikey": r["InChIKey"],
                                                     "pubchem": r["Pubchem_CID"], "chembl": r["ChEMBL"], "chebi": r["ChEBI"]}
             for r in tsv("Chemical_Information_IMPPAT_Phytochemicals.tsv") if r["IMPPAT_Phytochemical_identifier"] in used}
@@ -69,7 +83,7 @@ def main():
         if not r:
             continue
         stats["edges_with_taxon"] += 1
-        d = assoc.get(r["imppat"], {})
+        d = merged(r["imppat"])
         if not d:
             continue
         want = set().union(*[PART.get(p, set()) for p in (e.get("part") or [])]) if e.get("part") else set()
@@ -85,8 +99,8 @@ def main():
                             "n_compounds_with_targets": sum(1 for p in phy if targets.get(p)),
                             "n_target_genes": len(tg), "top_targets": tg.most_common(15),
                             "compounds": sorted(phy), "lotus_compounds_wikidata": lotus.get(r["taxon"])}
-    fids_any = {e["src"] for e in edges if e["dst"] in idm and assoc.get(idm[e["dst"]]["imppat"])}
-    res = {"n_taxa_confirmed": len(idm), "n_taxa_with_imppat_compounds": sum(1 for r in idm.values() if assoc.get(r["imppat"])),
+    fids_any = {e["src"] for e in edges if e["dst"] in idm and merged(idm[e["dst"]]["imppat"])}
+    res = {"n_taxa_confirmed": len(idm), "n_taxa_with_imppat_compounds": sum(1 for r in idm.values() if merged(r["imppat"])),
            "edge_coverage": {k: stats[k] for k in stats} | {
                "share_with_taxon": round(stats["edges_with_taxon"] / stats["ingredient_edges"], 3),
                "share_with_compounds": round(stats["edges_with_compounds"] / stats["ingredient_edges"], 3),

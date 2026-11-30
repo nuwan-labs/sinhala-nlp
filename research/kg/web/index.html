@@ -339,7 +339,20 @@ function sciIngredient(k) {
   if (!S) return "";
   const v = S.ing[k];
   if (!v) return `<section class="block"><h3>Botanical identity</h3><p class="note">Not resolved yet. Identity mapping covers the 400 most used ingredients; non-plant substances (honey, ghee, minerals) and named mixtures are still to be curated.</p></section>`;
-  const tierTxt = { confirmed: "confirmed by ≥ 2 independent sources", candidate: "single source — treat as a candidate", curated: "curated correction" }[v.tier];
+  if (v.tier === "substance" && v.substance) {
+    const s = v.substance;
+    return `<section class="block"><h3>Substance identity</h3><div class="idcard"><div><div class="k">Substance</div><div class="v">${esc(s.label)}</div></div><div><div class="k">Kind</div><div class="v">${esc(s.kind)}</div></div>
+    <div><div class="k">References</div><div class="v ext">${[s.wikidata && `<a href="https://www.wikidata.org/wiki/${s.wikidata}" target="_blank" rel="noopener">Wikidata ${s.wikidata}</a>`, s.chebi && `<a href="https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:${s.chebi}" target="_blank" rel="noopener">ChEBI ${s.chebi}</a>`].filter(Boolean).join(" ") || "—"}</div></div>
+    <div><div class="k">Confidence</div><div class="v"><span class="tag tier-curated">curated</span></div></div></div>
+    ${s.parts_of ? `<p class="note">Prepared from: ${esc(s.parts_of.join(" + "))}</p>` : ""}<p class="note">Non-plant materia medica. Processing (śodhana, bhasma) changes the chemistry, so no compound or target data is attached.</p></section>`;
+  }
+  const mix = v.tier === "mixture" ? `<section class="block"><h3>Named mixture</h3><p>${(v.constituents || []).map(([s, i]) => i != null ? `<a class="tag" style="--c:var(--ing);text-decoration:none" href="${href("i", i)}">${esc(s)}</a>` : `<span class="tag">${esc(s)}</span>`).join(" ")}</p><p class="note">Compounds and targets below are the union of its identified constituents.</p></section>` : "";
+  if (v.tier === "mixture") {
+    const gcm = new Map(); for (const [c] of v.compounds) for (const g of S.C[c][5]) gcm.set(g, (gcm.get(g) || 0) + 1);
+    const gt = [...gcm].map(([k2, n]) => ({ k: k2, n })).sort((a, b) => b.n - a.n).slice(0, 20);
+    return mix + `<section class="block"><h3>Phytochemicals (${v.compounds.length})</h3>${v.compounds.length ? `<div id="ctab">${compoundTable(k)}</div>` : `<p class="note">No constituent has IMPPAT data.</p>`}</section>${gt.length ? `<section class="block"><h3>Human target genes of its compounds</h3>${geneBars(gt, 0, "")}</section>` : ""}`;
+  }
+  const tierTxt = { confirmed: "confirmed by ≥ 2 independent sources", candidate: "single source — treat as a candidate", curated: "curated identity (annotator A; verify)" }[v.tier];
   const pc = new Map(); for (const [, m] of v.compounds) partsOf(m).forEach(p => pc.set(p, (pc.get(p) || 0) + 1));
   const gc = new Map(); for (const [c] of v.compounds) for (const g of S.C[c][5]) gc.set(g, (gc.get(g) || 0) + 1);
   const gtop = [...gc].map(([k2, n]) => ({ k: k2, n })).sort((a, b) => b.n - a.n).slice(0, 20);

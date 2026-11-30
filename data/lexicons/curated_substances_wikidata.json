@@ -1,0 +1,183 @@
+{
+ "alcoholic beverage": {
+  "qid": "Q154",
+  "chebi": null,
+  "desc": "drink containing alcohols, typically ethanol",
+  "sitelinks": 147
+ },
+ "iron": {
+  "qid": "Q677",
+  "chebi": "82664",
+  "desc": "chemical element with symbol Fe and atomic number 26",
+  "sitelinks": 255
+ },
+ "copper": {
+  "qid": "Q753",
+  "chebi": "28694",
+  "desc": "chemical element with symbol Cu and atomic number 29",
+  "sitelinks": 232
+ },
+ "sulfur": {
+  "qid": "Q682",
+  "chebi": "33403",
+  "desc": "chemical element with symbol S and atomic number 16",
+  "sitelinks": 198
+ },
+ "water": {
+  "qid": "Q283",
+  "chebi": "15377",
+  "desc": "chemical compound whose molecules are formed by two hydrogen atoms and one oxygen atom",
+  "sitelinks": 332
+ },
+ "gold": {
+  "qid": "Q897",
+  "chebi": "29287",
+  "desc": "chemical element with symbol Au and atomic number 79; a dense, malleable, and corrosion-resistant precious metal widely used as currency, in jewelry, electronics, and as a financial reserve asset",
+  "sitelinks": 277
+ },
+ "mercury": {
+  "qid": "Q925",
+  "chebi": "16170",
+  "desc": "chemical element with symbol Hg and atomic number 80",
+  "sitelinks": 187
+ },
+ "orpiment": {
+  "qid": "Q419183",
+  "chebi": null,
+  "desc": "sulfide mineral",
+  "sitelinks": 52
+ },
+ "goat milk": {
+  "qid": "Q1418287",
+  "chebi": null,
+  "desc": "liquid food produced by female goats",
+  "sitelinks": 36
+ },
+ "silver": {
+  "qid": "Q1090",
+  "chebi": "9141",
+  "desc": "chemical element with symbol Ag and atomic number 47",
+  "sitelinks": 240
+ },
+ "honey": {
+  "qid": "Q10987",
+  "chebi": null,
+  "desc": "sweet food made by bees mostly using nectar from flowers",
+  "sitelinks": 221
+ },
+ "shilajit": {
+  "qid": "Q1821095",
+  "chebi": null,
+  "desc": "thick, sticky tar-like substance",
+  "sitelinks": 37
+ },
+ "pearl": {
+  "qid": "Q43436",
+  "chebi": null,
+  "desc": "hard object produced within the soft tissue of a living shelled mollusc",
+  "sitelinks": 121
+ },
+ "tin": {
+  "qid": "Q1096",
+  "chebi": "27007",
+  "desc": "chemical element with symbol Sn and atomic number 50",
+  "sitelinks": 193
+ },
+ "ghee": {
+  "qid": "Q323225",
+  "chebi": null,
+  "desc": "a sort of clarified butter",
+  "sitelinks": 73
+ },
+ "musk": {
+  "qid": "Q323461",
+  "chebi": null,
+  "desc": "class of aromatic substances used of perfumes, originally from scent glands of animals",
+  "sitelinks": 55
+ },
+ "cow's milk": {
+  "qid": "Q10988133",
+  "chebi": null,
+  "desc": "milk produced by female cattle",
+  "sitelinks": 21
+ },
+ "chalcopyrite": {
+  "qid": "Q111044",
+  "chebi": null,
+  "desc": "sulfide mineral",
+  "sitelinks": 62
+ },
+ "potassium carbonate": {
+  "qid": "Q379885",
+  "chebi": "131526",
+  "desc": "chemical compound",
+  "sitelinks": 65
+ },
+ "borax": {
+  "qid": "Q5319",
+  "chebi": null,
+  "desc": "boron compound, a salt of boric acid",
+  "sitelinks": 69
+ },
+ "camphor": {
+  "qid": "Q181559",
+  "chebi": "36773",
+  "desc": "group of stereoisomers",
+  "sitelinks": 77
+ },
+ "milk": {
+  "qid": "Q8495",
+  "chebi": null,
+  "desc": "white liquid produced by the mammary glands of mammals",
+  "sitelinks": 255
+ },
+ "sugar": {
+  "qid": "Q11002",
+  "chebi": null,
+  "desc": "short-chain, water-soluble carbohydrate",
+  "sitelinks": 212
+ },
+ "mica": {
+  "qid": "Q114675",
+  "chebi": null,
+  "desc": "group of phyllosilicate minerals",
+  "sitelinks": 82
+ },
+ "halite": {
+  "qid": "Q5314",
+  "chebi": "46715",
+  "desc": "mineral form of sodium chloride",
+  "sitelinks": 80
+ },
+ "breast milk": {
+  "qid": "Q22728",
+  "chebi": null,
+  "desc": "milk produced by the mammary glands in the breast of a human female",
+  "sitelinks": 77
+ },
+ "cinnabar": {
+  "qid": "Q104614",
+  "chebi": null,
+  "desc": "mercury sulfide mineral",
+  "sitelinks": 70
+ },
+ "realgar": {
+  "qid": "Q109746",
+  "chebi": null,
+  "desc": "arsenic sulfide mineral",
+  "sitelinks": 50
+ },
+ "alum": {
+  "qid": "Q190527",
+  "chebi": null,
+  "desc": "family of double sulfate salts of monovalent and trivalent cations",
+  "sitelinks": 71
+ },
+ "black salt": {
+  "qid": "Q1572414",
+  "chebi": null,
+  "desc": "pungent-smelling salt",
+  "sitelinks": null,
+  "via": "kala namak"
+ }
+}

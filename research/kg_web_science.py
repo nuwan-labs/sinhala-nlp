@@ -44,7 +44,12 @@ def main():
         b = binomial(r.get("botanical_name"))
         if b and b not in flora:
             flora[b] = r
-    plant_ids = {r["imppat"] for r in idm.values() if r.get("imppat") and r.get("tier")}
+    by_surface = {r["surface"]: r for r in idm.values() if r.get("tier") in ("confirmed", "curated")}
+    for r in idm.values():
+        if r.get("tier") == "mixture":
+            cs = [by_surface[c] for c in r.get("constituents", []) if c in by_surface and by_surface[c].get("imppat")]
+            r["imppat"] = "+".join(c["imppat"] for c in cs) or None
+    plant_ids = {p for r in idm.values() if r.get("imppat") and r.get("tier") for p in r["imppat"].split("+")}
     plants = {r["Plant_identifier"]: r for r in tsv("Plant_Information_IMPPAT.tsv") if r["Plant_identifier"] in plant_ids}
     assoc = defaultdict(lambda: defaultdict(set))
     for r in tsv("IMPPAT_Phytochemical_Plant_Association.tsv"):
@@ -76,7 +81,10 @@ def main():
             continue
         b = r["taxon"]; pl = plants.get(r.get("imppat") or "", {})
         io, fl = ioa.get(b, {}), flora.get(b, {})
-        d = assoc.get(r.get("imppat") or "", {})
+        d = defaultdict(set)
+        for pid in (r.get("imppat") or "").split("+"):
+            for ph, xs in assoc.get(pid, {}).items():
+                d[ph] |= xs
         cl = sorted(([cidx[p], sum(1 << pidx[x] for x in xs)] for p, xs in d.items()),
                     key=lambda x: (-len(comp[x[0]][5]), comp[x[0]][0]))
         srcs = r["candidates"][0]["sources"] if r["candidates"] else []
@@ -89,9 +97,11 @@ def main():
             "lk_origin": fl.get("origin") or (io.get("native_distribution_status") or [None])[0],
             "ioa_url": io.get("url"), "flora_url": fl.get("url"),
             "ioa_treats": io.get("treatment_for") or [], "ioa_parts": io.get("parts_used_in_treatment") or [],
-            "imppat_uses": uses.get(r.get("imppat") or "", [])[:40],
+            "imppat_uses": [] if "+" in (r.get("imppat") or "") else uses.get(r.get("imppat") or "", [])[:40],
             "compounds": cl,
             "alts": [c["taxon"] for c in r["candidates"][1:4]],
+            "substance": r.get("substance"),
+            "constituents": [[c, ii.get(by_surface[c]["id"]) if c in by_surface else None] for c in r.get("constituents", [])],
         }
     bio = json.load(open(KG / "tm2_bio_map.json"))["map"]
     ind = {}
