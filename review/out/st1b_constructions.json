@@ -1,0 +1,23 @@
+{
+ "n_ayurveda_web_sentences": 2032,
+ "closer_top10_k2": {
+  "register": 0.3857979502196193,
+  "ayurveda_web_ci": [
+   0.05710102489019034,
+   0.07101024890190337
+  ],
+  "matched_count": 1366
+ },
+ "process_chains": {
+  "register_share3": 0.37590711175616837,
+  "ayurveda_web_share3_ci": [
+   0.10881712626995646,
+   0.14952830188679248
+  ],
+  "register_top20_cov": 0.918757467144564,
+  "ayurveda_web_top20_cov_ci": [
+   0.5653793896066581,
+   0.6257252263217685
+  ]
+ }
+}
