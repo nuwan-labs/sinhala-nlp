@@ -22,3 +22,4 @@ analysis_code.zip
 data/external/
 # GPU run outputs are added explicitly once complete
 research/out/runs/
+research/kg/bridge_compounds.json

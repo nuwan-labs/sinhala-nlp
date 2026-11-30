@@ -1,0 +1,18 @@
+{
+ "n_taxa_confirmed": 96,
+ "n_taxa_with_imppat_compounds": 90,
+ "edge_coverage": {
+  "ingredient_edges": 11596,
+  "edges_with_taxon": 3005,
+  "edges_with_compounds": 2935,
+  "edges_part_matched": 568,
+  "share_with_taxon": 0.259,
+  "share_with_compounds": 0.253,
+  "part_matched_share_of_compound_edges": 0.194
+ },
+ "formulas_with_any_compound_linked": 621,
+ "distinct_compounds": 3045,
+ "distinct_target_genes": 1250,
+ "lotus_taxa_found": 78,
+ "licence": "IMPPAT 3: CC BY-NC-ND 4.0 (keep private; publish IDs/counts only)"
+}
