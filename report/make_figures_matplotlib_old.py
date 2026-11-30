@@ -1,4 +1,4 @@
-"""Figures for the interim report (regenerated from research/out/*.json)."""
+"""Superseded by report/make_figures.R (the report figures are drawn in R). Kept for reference only."""
 import json
 import matplotlib
 matplotlib.use("Agg")

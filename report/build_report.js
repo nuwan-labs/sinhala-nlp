@@ -307,7 +307,7 @@ ch3.push(
 const ch4 = [
   H1("4 Research Design"),
   P(f("design") + " shows the design: one corpus feeds RQ1–RQ4 in sequence, and the knowledge graph is built from RQ3's output."),
-  ...figure("design", "report/fig/fig_design.png", 6.0, "High-level research design"),
+  ...figure("design", "report/fig/fig_design.png", 6.3, "High-level research design"),
   H2("4.1 Data Splits and Evaluation Protocol"),
   P(f("protocol") + " shows the splits, fixed after the pilot and before any reported run."),
   B("**RQ2** trains on 561 formulas and selects on the development gold."),
@@ -329,7 +329,7 @@ ch5.push(...table("rq1lex", "RQ1 lexical measures at word level (95% document-su
   ["Forms per stem", "1.116–1.129", "1.186–1.236", "1.219–1.245", "—", "restricted"],
 ], [1700, 1450, 1450, 1450, 1500, 1476]));
 ch5.push(
-  ...figure("rq1", "report/fig/fig_rq1.png", 6.0, "RQ1 lexical intervals at word level"),
+  ...figure("rq1", "report/fig/fig_rq1.png", 6.3, "RQ1 lexical intervals at word level"),
   P("At *akṣara* level productivity is not restricted (P [0.0030, 0.0037] overlaps news [0.0034, 0.0042]): words are closed but syllable types keep appearing, so the counting unit matters for abugidas. The order papers are more restricted still (V 2,288 against 2,944)."),
 );
 ch5.push(...table("rq1cons", "RQ1 constructional and semantic restriction (95% intervals for the register).", ["Measure", "Register", "Wikipedia", "News"], [
@@ -361,7 +361,7 @@ ch5.push(
     ["Share of tokens labelled", "69%", "85%"],
     ["Token accuracy in labelled regions", "0.923", "0.955"],
   ], [4200, 2400, 2426]),
-  ...figure("pilot", "report/fig/fig_pilot.png", 5.8, "Pilot learning curves before the distant-label repair"),
+  ...figure("pilot", "report/fig/fig_pilot.png", 6.3, "Pilot learning curves before the distant-label repair"),
   H2("5.4 Threats to Validity"),
   B("**Single verified annotator.** The development gold was model pre-annotated and author-verified; it needs a second annotator (Gilardi et al., 2023; Tan et al., 2024; Bavaresco et al., 2025)."),
   B("**Development fitting.** The label repairs saw the development set; the fresh test set guards RQ3 and RQ4."),
