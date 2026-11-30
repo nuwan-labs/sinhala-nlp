@@ -1,0 +1,8026 @@
+{
+ "summary": {
+  "n_ingredients": 400,
+  "edge_share_of_all_ingredient_edges": 0.786,
+  "by_status_nodes": {
+   "unique": 133,
+   "unresolved": 232,
+   "majority": 12,
+   "ambiguous": 17,
+   "rejected": 4,
+   "curated": 2
+  },
+  "by_status_edge_share": {
+   "unique": 0.352,
+   "unresolved": 0.359,
+   "majority": 0.028,
+   "ambiguous": 0.04,
+   "rejected": 0.006,
+   "curated": 0.002
+  },
+  "with_imppat": 131,
+  "by_tier_nodes": {
+   "confirmed": 94,
+   "candidate": 51,
+   "null": 253,
+   "curated": 2
+  },
+  "by_tier_edge_share": {
+   "confirmed": 0.256,
+   "candidate": 0.124,
+   "curated": 0.002
+  },
+  "sources_used": {
+   "FloraLK": 78,
+   "IoA": 132,
+   "Wikidata": 37,
+   "IoA-Sanskrit": 20,
+   "MW+POWO": 9,
+   "Wikidata-sa": 4
+  }
+ },
+ "map": [
+  {
+   "id": "ing:ඉඟුරු",
+   "surface": "ඉඟුරු",
+   "iast": "in̆guru",
+   "category": "plant",
+   "n_edges": 260,
+   "status": "unique",
+   "tier": "confirmed",
+   "taxon": "Zingiber officinale",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID003293",
+   "family": "Zingiberaceae",
+   "candidates": [
+    {
+     "taxon": "Zingiber officinale",
+     "names": [
+      "Zingiber officinale"
+     ],
+     "sources": [
+      "FloraLK",
+      "IoA",
+      "Wikidata"
+     ],
+     "imppat": "IMPPAT3_PLTID003293"
+    }
+   ]
+  },
+  {
+   "id": "ing:තිප්පිලි",
+   "surface": "තිප්පිලි",
+   "iast": "tippili",
+   "category": "plant",
+   "n_edges": 232,
+   "status": "unique",
+   "tier": "candidate",
+   "taxon": "Piper longum",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID002364",
+   "family": "Piperaceae",
+   "candidates": [
+    {
+     "taxon": "Piper longum",
+     "names": [
+      "Piper longum"
+     ],
+     "sources": [
+      "IoA"
+     ],
+     "imppat": "IMPPAT3_PLTID002364"
+    }
+   ]
+  },
+  {
+   "id": "ing:මී පැණි",
+   "surface": "මී පැණි",
+   "iast": "mī pæṇi",
+   "category": "animal_origin",
+   "n_edges": 180,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:අරළු",
+   "surface": "අරළු",
+   "iast": "araḷu",
+   "category": "plant",
+   "n_edges": 163,
+   "status": "majority",
+   "tier": "confirmed",
+   "taxon": "Terminalia chebula",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID003058",
+   "family": "Combretaceae",
+   "candidates": [
+    {
+     "taxon": "Terminalia chebula",
+     "names": [
+      "Terminalia chebula"
+     ],
+     "sources": [
+      "FloraLK",
+      "IoA",
+      "Wikidata"
+     ],
+     "imppat": "IMPPAT3_PLTID003058"
+    },
+    {
+     "taxon": "Ailanthus excelsa",
+     "names": [
+      "Ailanthus excelsa"
+     ],
+     "sources": [
+      "IoA-Sanskrit"
+     ],
+     "imppat": "IMPPAT3_PLTID000123"
+    },
+    {
+     "taxon": "Oroxylum indicum",
+     "names": [
+      "Oroxylum indicum"
+     ],
+     "sources": [
+      "IoA-Sanskrit"
+     ],
+     "imppat": "IMPPAT3_PLTID002206"
+    }
+   ]
+  },
+  {
+   "id": "ing:ගම්මිරිස්",
+   "surface": "ගම්මිරිස්",
+   "iast": "gammiris",
+   "category": "plant",
+   "n_edges": 160,
+   "status": "unique",
+   "tier": "confirmed",
+   "taxon": "Piper nigrum",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID002366",
+   "family": "Piperaceae",
+   "candidates": [
+    {
+     "taxon": "Piper nigrum",
+     "names": [
+      "Piper nigrum"
+     ],
+     "sources": [
+      "FloraLK",
+      "IoA",
+      "Wikidata"
+     ],
+     "imppat": "IMPPAT3_PLTID002366"
+    }
+   ]
+  },
+  {
+   "id": "ing:වැල්මී",
+   "surface": "වැල්මී",
+   "iast": "vælmī",
+   "category": "plant",
+   "n_edges": 151,
+   "status": "unique",
+   "tier": "candidate",
+   "taxon": "Glycyrrhiza glabra",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID001479",
+   "family": "Leguminosae",
+   "candidates": [
+    {
+     "taxon": "Glycyrrhiza glabra",
+     "names": [
+      "Glycyrrhiza glabra"
+     ],
+     "sources": [
+      "IoA"
+     ],
+     "imppat": "IMPPAT3_PLTID001479"
+    }
+   ]
+  },
+  {
+   "id": "ing:කලාඳුරු අල",
+   "surface": "කලාඳුරු අල",
+   "iast": "kalān̆duru ala",
+   "category": "plant",
+   "n_edges": 146,
+   "status": "unique",
+   "tier": "candidate",
+   "taxon": "Cyperus rotundus",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID000992",
+   "family": "Cyperaceae",
+   "candidates": [
+    {
+     "taxon": "Cyperus rotundus",
+     "names": [
+      "Cyperus rotundus"
+     ],
+     "sources": [
+      "IoA"
+     ],
+     "imppat": "IMPPAT3_PLTID000992"
+    }
+   ]
+  },
+  {
+   "id": "ing:නෙල්ලි",
+   "surface": "නෙල්ලි",
+   "iast": "nelli",
+   "category": "plant",
+   "n_edges": 117,
+   "status": "unique",
+   "tier": "confirmed",
+   "taxon": "Phyllanthus emblica",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID002318",
+   "family": "Phyllanthaceae",
+   "candidates": [
+    {
+     "taxon": "Phyllanthus emblica",
+     "names": [
+      "Phyllanthus emblica"
+     ],
+     "sources": [
+      "FloraLK",
+      "IoA",
+      "Wikidata"
+     ],
+     "imppat": "IMPPAT3_PLTID002318"
+    }
+   ]
+  },
+  {
+   "id": "ing:ජලය",
+   "surface": "ජලය",
+   "iast": "jalaya",
+   "category": null,
+   "n_edges": 110,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:දේවදාර",
+   "surface": "දේවදාර",
+   "iast": "devadāra",
+   "category": "plant",
+   "n_edges": 107,
+   "status": "ambiguous",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": [
+    {
+     "taxon": "Erythroxylum monogynum",
+     "names": [
+      "Erythroxylum monogynum"
+     ],
+     "sources": [
+      "IoA"
+     ],
+     "imppat": "IMPPAT3_PLTID001246"
+    },
+    {
+     "taxon": "Monoon longifolium",
+     "names": [
+      "Monoon longifolium"
+     ],
+     "sources": [
+      "IoA"
+     ],
+     "imppat": null
+    }
+   ]
+  },
+  {
+   "id": "ing:ගිතෙල්",
+   "surface": "ගිතෙල්",
+   "iast": "gitel",
+   "category": "animal_origin",
+   "n_edges": 104,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:කොත්තමල්ලි",
+   "surface": "කොත්තමල්ලි",
+   "iast": "kottamalli",
+   "category": "plant",
+   "n_edges": 104,
+   "status": "unique",
+   "tier": "confirmed",
+   "taxon": "Coriandrum sativum",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID000825",
+   "family": "Apiaceae",
+   "candidates": [
+    {
+     "taxon": "Coriandrum sativum",
+     "names": [
+      "Coriandrum sativum"
+     ],
+     "sources": [
+      "FloraLK",
+      "IoA",
+      "Wikidata"
+     ],
+     "imppat": "IMPPAT3_PLTID000825"
+    }
+   ]
+  },
+  {
+   "id": "ing:අසමෝදගම්",
+   "surface": "අසමෝදගම්",
+   "iast": "asamodagam",
+   "category": "plant",
+   "n_edges": 102,
+   "status": "ambiguous",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": [
+    {
+     "taxon": "Modesciadium involucratum",
+     "names": [
+      "Modesciadium involucratum"
+     ],
+     "sources": [
+      "IoA"
+     ],
+     "imppat": null
+    },
+    {
+     "taxon": "Psammogeton involucratus",
+     "names": [
+      "Psammogeton involucratus"
+     ],
+     "sources": [
+      "FloraLK"
+     ],
+     "imppat": null
+    }
+   ]
+  },
+  {
+   "id": "ing:සීනි",
+   "surface": "සීනි",
+   "iast": "sīni",
+   "category": "ingredient",
+   "n_edges": 99,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:තලතෙල්",
+   "surface": "තලතෙල්",
+   "iast": "talatel",
+   "category": null,
+   "n_edges": 99,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:රසකිඳ",
+   "surface": "රසකිඳ",
+   "iast": "rasakin̆da",
+   "category": "plant",
+   "n_edges": 97,
+   "status": "unique",
+   "tier": "confirmed",
+   "taxon": "Tinospora sinensis",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID003105",
+   "family": "Menispermaceae",
+   "candidates": [
+    {
+     "taxon": "Tinospora sinensis",
+     "names": [
+      "Tinospora cordifolia"
+     ],
+     "sources": [
+      "FloraLK",
+      "IoA",
+      "Wikidata"
+     ],
+     "imppat": "IMPPAT3_PLTID003105"
+    }
+   ]
+  },
+  {
+   "id": "ing:වදකහ",
+   "surface": "වදකහ",
+   "iast": "vadakaha",
+   "category": "plant",
+   "n_edges": 96,
+   "status": "unique",
+   "tier": "confirmed",
+   "taxon": "Acorus calamus",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID000067",
+   "family": "Acoraceae",
+   "candidates": [
+    {
+     "taxon": "Acorus calamus",
+     "names": [
+      "Acorus calamus"
+     ],
+     "sources": [
+      "IoA",
+      "Wikidata"
+     ],
+     "imppat": "IMPPAT3_PLTID000067"
+    }
+   ]
+  },
+  {
+   "id": "ing:කටුකරෝසන",
+   "surface": "කටුකරෝසන",
+   "iast": "kaṭukarosana",
+   "category": "plant",
+   "n_edges": 91,
+   "status": "unique",
+   "tier": "candidate",
+   "taxon": "Neopicrorhiza scrophulariiflora",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID002136",
+   "family": "Plantaginaceae",
+   "candidates": [
+    {
+     "taxon": "Neopicrorhiza scrophulariiflora",
+     "names": [
+      "Neopicrorhiza scrophulariiflora"
+     ],
+     "sources": [
+      "IoA"
+     ],
+     "imppat": "IMPPAT3_PLTID002136"
+    }
+   ]
+  },
+  {
+   "id": "ing:කුරුඳු",
+   "surface": "කුරුඳු",
+   "iast": "kurun̆du",
+   "category": "plant",
+   "n_edges": 91,
+   "status": "unique",
+   "tier": "confirmed",
+   "taxon": "Cinnamomum verum",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID000709",
+   "family": "Lauraceae",
+   "candidates": [
+    {
+     "taxon": "Cinnamomum verum",
+     "names": [
+      "Cinnamomum verum"
+     ],
+     "sources": [
+      "FloraLK",
+      "IoA"
+     ],
+     "imppat": "IMPPAT3_PLTID000709"
+    }
+   ]
+  },
+  {
+   "id": "ing:සුදුහඳුන්",
+   "surface": "සුදුහඳුන්",
+   "iast": "suduhan̆dun",
+   "category": "plant",
+   "n_edges": 90,
+   "status": "unique",
+   "tier": "confirmed",
+   "taxon": "Santalum album",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID002722",
+   "family": "Santalaceae",
+   "candidates": [
+    {
+     "taxon": "Santalum album",
+     "names": [
+      "Santalum album"
+     ],
+     "sources": [
+      "FloraLK",
+      "IoA"
+     ],
+     "imppat": "IMPPAT3_PLTID002722"
+    }
+   ]
+  },
+  {
+   "id": "ing:ගන්ධක",
+   "surface": "ගන්ධක",
+   "iast": "gandhaka",
+   "category": null,
+   "n_edges": 90,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:කළුදුරු",
+   "surface": "කළුදුරු",
+   "iast": "kaḷuduru",
+   "category": "plant",
+   "n_edges": 89,
+   "status": "ambiguous",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": [
+    {
+     "taxon": "Bunium persicum",
+     "names": [
+      "Bunium persicum"
+     ],
+     "sources": [
+      "Wikidata"
+     ],
+     "imppat": "IMPPAT3_PLTID000516"
+    },
+    {
+     "taxon": "Elwendia persica",
+     "names": [
+      "Elwendia persica"
+     ],
+     "sources": [
+      "Wikidata"
+     ],
+     "imppat": null
+    }
+   ]
+  },
+  {
+   "id": "ing:වළඟසාල්",
+   "surface": "වළඟසාල්",
+   "iast": "vaḷan̆gasāl",
+   "category": "plant",
+   "n_edges": 89,
+   "status": "unique",
+   "tier": "confirmed",
+   "taxon": "Embelia ribes",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID001193",
+   "family": "Primulaceae",
+   "candidates": [
+    {
+     "taxon": "Embelia ribes",
+     "names": [
+      "Embelia ribes"
+     ],
+     "sources": [
+      "FloraLK",
+      "IoA"
+     ],
+     "imppat": "IMPPAT3_PLTID001193"
+    }
+   ]
+  },
+  {
+   "id": "ing:කොහොඹ",
+   "surface": "කොහොඹ",
+   "iast": "kohom̆ba",
+   "category": "plant",
+   "n_edges": 87,
+   "status": "unique",
+   "tier": "confirmed",
+   "taxon": "Azadirachta indica",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID000388",
+   "family": "Meliaceae",
+   "candidates": [
+    {
+     "taxon": "Azadirachta indica",
+     "names": [
+      "Azadirachta indica"
+     ],
+     "sources": [
+      "FloraLK",
+      "IoA",
+      "Wikidata"
+     ],
+     "imppat": "IMPPAT3_PLTID000388"
+    }
+   ]
+  },
+  {
+   "id": "ing:කරාබු",
+   "surface": "කරාබු",
+   "iast": "karābu",
+   "category": "plant",
+   "n_edges": 84,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:සුදුදුරු",
+   "surface": "සුදුදුරු",
+   "iast": "sududuru",
+   "category": "plant",
+   "n_edges": 83,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:බුළු",
+   "surface": "බුළු",
+   "iast": "buḷu",
+   "category": "ingredient",
+   "n_edges": 83,
+   "status": "unique",
+   "tier": "confirmed",
+   "taxon": "Terminalia bellirica",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID003055",
+   "family": "Combretaceae",
+   "candidates": [
+    {
+     "taxon": "Terminalia bellirica",
+     "names": [
+      "Terminalia bellirica"
+     ],
+     "sources": [
+      "FloraLK",
+      "IoA"
+     ],
+     "imppat": "IMPPAT3_PLTID003055"
+    }
+   ]
+  },
+  {
+   "id": "ing:එලකිරී",
+   "surface": "එලකිරී",
+   "iast": "elakirī",
+   "category": "animal_origin",
+   "n_edges": 76,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:සාදික්කා",
+   "surface": "සාදික්කා",
+   "iast": "sādikkā",
+   "category": "plant",
+   "n_edges": 73,
+   "status": "unique",
+   "tier": "candidate",
+   "taxon": "Myristica fragrans",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID002116",
+   "family": "Myristicaceae",
+   "candidates": [
+    {
+     "taxon": "Myristica fragrans",
+     "names": [
+      "Myristica fragrans"
+     ],
+     "sources": [
+      "IoA"
+     ],
+     "imppat": "IMPPAT3_PLTID002116"
+    }
+   ]
+  },
+  {
+   "id": "ing:සුදු ලූනු",
+   "surface": "සුදු ලූනු",
+   "iast": "sudu lūnu",
+   "category": "plant",
+   "n_edges": 72,
+   "status": "unique",
+   "tier": "confirmed",
+   "taxon": "Allium sativum",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID000155",
+   "family": "Amaryllidaceae",
+   "candidates": [
+    {
+     "taxon": "Allium sativum",
+     "names": [
+      "Allium sativum"
+     ],
+     "sources": [
+      "IoA",
+      "Wikidata"
+     ],
+     "imppat": "IMPPAT3_PLTID000155"
+    }
+   ]
+  },
+  {
+   "id": "ing:හාතාවාරිය",
+   "surface": "හාතාවාරිය",
+   "iast": "hātāvāriya",
+   "category": "plant",
+   "n_edges": 72,
+   "status": "majority",
+   "tier": "confirmed",
+   "taxon": "Asparagus racemosus",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID000359",
+   "family": "Asparagaceae",
+   "candidates": [
+    {
+     "taxon": "Asparagus racemosus",
+     "names": [
+      "Asparagus racemosus"
+     ],
+     "sources": [
+      "FloraLK",
+      "IoA"
+     ],
+     "imppat": "IMPPAT3_PLTID000359"
+    },
+    {
+     "taxon": "Asparagus falcatus",
+     "names": [
+      "Asparagus falcatus"
+     ],
+     "sources": [
+      "IoA"
+     ],
+     "imppat": null
+    },
+    {
+     "taxon": "Asparagus gonoclados",
+     "names": [
+      "Asparagus gonoclados"
+     ],
+     "sources": [
+      "IoA"
+     ],
+     "imppat": "IMPPAT3_PLTID000357"
+    }
+   ]
+  },
+  {
+   "id": "ing:දියමිත්ත",
+   "surface": "දියමිත්ත",
+   "iast": "diyamitta",
+   "category": "plant",
+   "n_edges": 67,
+   "status": "unique",
+   "tier": "confirmed",
+   "taxon": "Cissampelos pareira",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID000712",
+   "family": "Menispermaceae",
+   "candidates": [
+    {
+     "taxon": "Cissampelos pareira",
+     "names": [
+      "Cissampelos pareira"
+     ],
+     "sources": [
+      "FloraLK",
+      "IoA"
+     ],
+     "imppat": "IMPPAT3_PLTID000712"
+    }
+   ]
+  },
+  {
+   "id": "ing:එන්සාල්",
+   "surface": "එන්සාල්",
+   "iast": "ensāl",
+   "category": "plant",
+   "n_edges": 64,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:තිපල්",
+   "surface": "තිපල්",
+   "iast": "tipal",
+   "category": null,
+   "n_edges": 64,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:ලෞහ",
+   "surface": "ලෞහ",
+   "iast": "lauha",
+   "category": "mineral",
+   "n_edges": 64,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:රසදිය",
+   "surface": "රසදිය",
+   "iast": "rasadiya",
+   "category": "mineral",
+   "n_edges": 62,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:තිප්පිලි මුල්",
+   "surface": "තිප්පිලි මුල්",
+   "iast": "tippili mul",
+   "category": "plant",
+   "n_edges": 61,
+   "status": "unique",
+   "tier": "candidate",
+   "taxon": "Piper longum",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID002364",
+   "family": "Piperaceae",
+   "candidates": [
+    {
+     "taxon": "Piper longum",
+     "names": [
+      "Piper longum"
+     ],
+     "sources": [
+      "IoA"
+     ],
+     "imppat": "IMPPAT3_PLTID002364"
+    }
+   ]
+  },
+  {
+   "id": "ing:රත්හඳුන්",
+   "surface": "රත්හඳුන්",
+   "iast": "rathan̆dun",
+   "category": "plant",
+   "n_edges": 60,
+   "status": "unique",
+   "tier": "confirmed",
+   "taxon": "Pterocarpus santalinus",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID002510",
+   "family": "Leguminosae",
+   "candidates": [
+    {
+     "taxon": "Pterocarpus santalinus",
+     "names": [
+      "Pterocarpus santalinus"
+     ],
+     "sources": [
+      "IoA",
+      "Wikidata"
+     ],
+     "imppat": "IMPPAT3_PLTID002510"
+    }
+   ]
+  },
+  {
+   "id": "ing:සිවිය",
+   "surface": "සිවිය",
+   "iast": "siviya",
+   "category": "plant",
+   "n_edges": 58,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:කටුවැල්බටු",
+   "surface": "කටුවැල්බටු",
+   "iast": "kaṭuvælbaṭu",
+   "category": "plant",
+   "n_edges": 57,
+   "status": "unique",
+   "tier": "confirmed",
+   "taxon": "Solanum virginianum",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID002887",
+   "family": "Solanaceae",
+   "candidates": [
+    {
+     "taxon": "Solanum virginianum",
+     "names": [
+      "Solanum virginianum"
+     ],
+     "sources": [
+      "FloraLK",
+      "IoA"
+     ],
+     "imppat": "IMPPAT3_PLTID002887"
+    }
+   ]
+  },
+  {
+   "id": "ing:නික",
+   "surface": "නික",
+   "iast": "nika",
+   "category": "plant",
+   "n_edges": 55,
+   "status": "unique",
+   "tier": "confirmed",
+   "taxon": "Vitex negundo",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID003237",
+   "family": "Lamiaceae",
+   "candidates": [
+    {
+     "taxon": "Vitex negundo",
+     "names": [
+      "Vitex negundo"
+     ],
+     "sources": [
+      "FloraLK",
+      "IoA"
+     ],
+     "imppat": "IMPPAT3_PLTID003237"
+    }
+   ]
+  },
+  {
+   "id": "ing:රත්නිටුල්",
+   "surface": "රත්නිටුල්",
+   "iast": "ratniṭul",
+   "category": "plant",
+   "n_edges": 54,
+   "status": "unique",
+   "tier": "confirmed",
+   "taxon": "Plumbago indica",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID002406",
+   "family": "Plumbaginaceae",
+   "candidates": [
+    {
+     "taxon": "Plumbago indica",
+     "names": [
+      "Plumbago indica"
+     ],
+     "sources": [
+      "FloraLK",
+      "IoA"
+     ],
+     "imppat": "IMPPAT3_PLTID002406"
+    }
+   ]
+  },
+  {
+   "id": "ing:වසාවාසි",
+   "surface": "වසාවාසි",
+   "iast": "vasāvāsi",
+   "category": "plant",
+   "n_edges": 53,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:ශතපුෂ්ප",
+   "surface": "ශතපුෂ්ප",
+   "iast": "śatapuṣpa",
+   "category": "ingredient",
+   "n_edges": 52,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:ආඩතෝඩා",
+   "surface": "ආඩතෝඩා",
+   "iast": "āḍatoḍā",
+   "category": "plant",
+   "n_edges": 51,
+   "status": "unique",
+   "tier": "confirmed",
+   "taxon": "Justicia adhatoda",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID001783",
+   "family": "Acanthaceae",
+   "candidates": [
+    {
+     "taxon": "Justicia adhatoda",
+     "names": [
+      "Justicia adhatoda"
+     ],
+     "sources": [
+      "FloraLK",
+      "IoA"
+     ],
+     "imppat": "IMPPAT3_PLTID001783"
+    }
+   ]
+  },
+  {
+   "id": "ing:වැල්මදට",
+   "surface": "වැල්මදට",
+   "iast": "vælmadaṭa",
+   "category": "plant",
+   "n_edges": 50,
+   "status": "unique",
+   "tier": "candidate",
+   "taxon": "Rubia cordifolia",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID002650",
+   "family": "Rubiaceae",
+   "candidates": [
+    {
+     "taxon": "Rubia cordifolia",
+     "names": [
+      "Rubia cordifolia"
+     ],
+     "sources": [
+      "IoA"
+     ],
+     "imppat": "IMPPAT3_PLTID002650"
+    }
+   ]
+  },
+  {
+   "id": "ing:තේජපත්‍ර",
+   "surface": "තේජපත්‍ර",
+   "iast": "tejapatra",
+   "category": "plant",
+   "n_edges": 50,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:මුද්දරප්පලම්",
+   "surface": "මුද්දරප්පලම්",
+   "iast": "muddarappalam",
+   "category": "plant",
+   "n_edges": 49,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:ඉරමුසු",
+   "surface": "ඉරමුසු",
+   "iast": "iramusu",
+   "category": "plant",
+   "n_edges": 48,
+   "status": "unique",
+   "tier": "confirmed",
+   "taxon": "Hemidesmus indicus",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID001566",
+   "family": "Apocynaceae",
+   "candidates": [
+    {
+     "taxon": "Hemidesmus indicus",
+     "names": [
+      "Hemidesmus indicus"
+     ],
+     "sources": [
+      "FloraLK",
+      "IoA",
+      "Wikidata"
+     ],
+     "imppat": "IMPPAT3_PLTID001566"
+    }
+   ]
+  },
+  {
+   "id": "ing:බෙලි",
+   "surface": "බෙලි",
+   "iast": "beli",
+   "category": "plant",
+   "n_edges": 47,
+   "status": "unique",
+   "tier": "confirmed",
+   "taxon": "Aegle marmelos",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID000097",
+   "family": "Rutaceae",
+   "candidates": [
+    {
+     "taxon": "Aegle marmelos",
+     "names": [
+      "Aegle marmelos"
+     ],
+     "sources": [
+      "FloraLK",
+      "IoA"
+     ],
+     "imppat": "IMPPAT3_PLTID000097"
+    }
+   ]
+  },
+  {
+   "id": "ing:සවිඳලුණු",
+   "surface": "සවිඳලුණු",
+   "iast": "savin̆daluṇu",
+   "category": null,
+   "n_edges": 46,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:ඉරිවේරිය",
+   "surface": "ඉරිවේරිය",
+   "iast": "iriveriya",
+   "category": "plant",
+   "n_edges": 45,
+   "status": "unique",
+   "tier": "candidate",
+   "taxon": "Coleus hadiensis",
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": [
+    {
+     "taxon": "Coleus hadiensis",
+     "names": [
+      "Coleus hadiensis"
+     ],
+     "sources": [
+      "IoA"
+     ],
+     "imppat": null
+    }
+   ]
+  },
+  {
+   "id": "ing:බැබිල",
+   "surface": "බැබිල",
+   "iast": "bæbila",
+   "category": "ingredient",
+   "n_edges": 45,
+   "status": "rejected",
+   "tier": null,
+   "taxon": null,
+   "override": "single IoA species; usage points to Sida",
+   "imppat": null,
+   "family": null,
+   "candidates": [
+    {
+     "taxon": "Hibiscus micranthus",
+     "names": [
+      "Hibiscus micranthus"
+     ],
+     "sources": [
+      "IoA"
+     ],
+     "imppat": "IMPPAT3_PLTID003587"
+    }
+   ]
+  },
+  {
+   "id": "ing:සාරණ",
+   "surface": "සාරණ",
+   "iast": "sāraṇa",
+   "category": "plant",
+   "n_edges": 42,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:පෙරුංකායම්",
+   "surface": "පෙරුංකායම්",
+   "iast": "peruṃkāyam",
+   "category": null,
+   "n_edges": 42,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:කහ",
+   "surface": "කහ",
+   "iast": "kaha",
+   "category": "plant",
+   "n_edges": 41,
+   "status": "unique",
+   "tier": "confirmed",
+   "taxon": "Curcuma longa",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID000933",
+   "family": "Zingiberaceae",
+   "candidates": [
+    {
+     "taxon": "Curcuma longa",
+     "names": [
+      "Curcuma longa"
+     ],
+     "sources": [
+      "FloraLK",
+      "IoA",
+      "Wikidata"
+     ],
+     "imppat": "IMPPAT3_PLTID000933"
+    }
+   ]
+  },
+  {
+   "id": "ing:ගුඩ",
+   "surface": "ගුඩ",
+   "iast": "guḍa",
+   "category": null,
+   "n_edges": 41,
+   "status": "unique",
+   "tier": "candidate",
+   "taxon": "Euphorbia neriifolia",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID001304",
+   "family": "Euphorbiaceae",
+   "candidates": [
+    {
+     "taxon": "Euphorbia neriifolia",
+     "names": [
+      "Euphorbia neriifolia"
+     ],
+     "sources": [
+      "IoA-Sanskrit"
+     ],
+     "imppat": "IMPPAT3_PLTID001304"
+    }
+   ]
+  },
+  {
+   "id": "ing:සහිඳලුණු",
+   "surface": "සහිඳලුණු",
+   "iast": "sahin̆daluṇu",
+   "category": null,
+   "n_edges": 40,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:අමුක්කරා",
+   "surface": "අමුක්කරා",
+   "iast": "amukkarā",
+   "category": "plant",
+   "n_edges": 40,
+   "status": "unique",
+   "tier": "confirmed",
+   "taxon": "Withania somnifera",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID003254",
+   "family": "Solanaceae",
+   "candidates": [
+    {
+     "taxon": "Withania somnifera",
+     "names": [
+      "Withania somnifera"
+     ],
+     "sources": [
+      "FloraLK",
+      "IoA",
+      "Wikidata"
+     ],
+     "imppat": "IMPPAT3_PLTID003254"
+    }
+   ]
+  },
+  {
+   "id": "ing:කොට්ට",
+   "surface": "කොට්ට",
+   "iast": "koṭṭa",
+   "category": "ingredient",
+   "n_edges": 40,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:දෙදුරු",
+   "surface": "දෙදුරු",
+   "iast": "deduru",
+   "category": null,
+   "n_edges": 39,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:ධාතකී",
+   "surface": "ධාතකී",
+   "iast": "dhātakī",
+   "category": null,
+   "n_edges": 39,
+   "status": "unique",
+   "tier": "confirmed",
+   "taxon": "Woodfordia fruticosa",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID003257",
+   "family": "Lythraceae",
+   "candidates": [
+    {
+     "taxon": "Woodfordia fruticosa",
+     "names": [
+      "Woodfordia fruticosa"
+     ],
+     "sources": [
+      "MW+POWO"
+     ],
+     "imppat": "IMPPAT3_PLTID003257"
+    }
+   ]
+  },
+  {
+   "id": "ing:නාමල්දෙණු",
+   "surface": "නාමල්දෙණු",
+   "iast": "nāmaldeṇu",
+   "category": "plant",
+   "n_edges": 39,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:හීන් එන්සාල්",
+   "surface": "හීන් එන්සාල්",
+   "iast": "hīn ensāl",
+   "category": "plant",
+   "n_edges": 39,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:සැවැන්දරා",
+   "surface": "සැවැන්දරා",
+   "iast": "sævændarā",
+   "category": "plant",
+   "n_edges": 38,
+   "status": "unique",
+   "tier": "confirmed",
+   "taxon": "Chrysopogon zizanioides",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID000689",
+   "family": "Poaceae",
+   "candidates": [
+    {
+     "taxon": "Chrysopogon zizanioides",
+     "names": [
+      "Chrysopogon zizanioides"
+     ],
+     "sources": [
+      "FloraLK",
+      "IoA",
+      "Wikidata"
+     ],
+     "imppat": "IMPPAT3_PLTID000689"
+    }
+   ]
+  },
+  {
+   "id": "ing:ගජතිප්පිලි",
+   "surface": "ගජතිප්පිලි",
+   "iast": "gajatippili",
+   "category": "plant",
+   "n_edges": 37,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:අරත්ත",
+   "surface": "අරත්ත",
+   "iast": "aratta",
+   "category": "plant",
+   "n_edges": 37,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:කිරි",
+   "surface": "කිරි",
+   "iast": "kiri",
+   "category": "animal_origin",
+   "n_edges": 36,
+   "status": "ambiguous",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": [
+    {
+     "taxon": "Ipomoea batatas",
+     "names": [
+      "Ipomoea batatas"
+     ],
+     "sources": [
+      "IoA-Sanskrit"
+     ],
+     "imppat": "IMPPAT3_PLTID001706"
+    },
+    {
+     "taxon": "Tamarix indica",
+     "names": [
+      "Tamarix indica"
+     ],
+     "sources": [
+      "FloraLK"
+     ],
+     "imppat": "IMPPAT3_PLTID003024"
+    }
+   ]
+  },
+  {
+   "id": "ing:තිරැස්සවාලු",
+   "surface": "තිරැස්සවාලු",
+   "iast": "tiræssavālu",
+   "category": "plant",
+   "n_edges": 36,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:බැවිල",
+   "surface": "බැවිල",
+   "iast": "bævila",
+   "category": null,
+   "n_edges": 36,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:බිංකොහොඹ",
+   "surface": "බිංකොහොඹ",
+   "iast": "biṃkohom̆ba",
+   "category": "plant",
+   "n_edges": 35,
+   "status": "unique",
+   "tier": "candidate",
+   "taxon": "Munronia pinnata",
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": [
+    {
+     "taxon": "Munronia pinnata",
+     "names": [
+      "Munronia pinnata"
+     ],
+     "sources": [
+      "IoA"
+     ],
+     "imppat": null
+    }
+   ]
+  },
+  {
+   "id": "ing:යවක්ෂාර",
+   "surface": "යවක්ෂාර",
+   "iast": "yavakṣāra",
+   "category": null,
+   "n_edges": 34,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:එළබටු",
+   "surface": "එළබටු",
+   "iast": "eḷabaṭu",
+   "category": "plant",
+   "n_edges": 34,
+   "status": "unique",
+   "tier": "candidate",
+   "taxon": "Solanum melongena",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID002875",
+   "family": "Solanaceae",
+   "candidates": [
+    {
+     "taxon": "Solanum melongena",
+     "names": [
+      "Solanum melongena"
+     ],
+     "sources": [
+      "IoA"
+     ],
+     "imppat": "IMPPAT3_PLTID002875"
+    }
+   ]
+  },
+  {
+   "id": "ing:තිකුළු",
+   "surface": "තිකුළු",
+   "iast": "tikuḷu",
+   "category": "plant",
+   "n_edges": 34,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:මී",
+   "surface": "මී",
+   "iast": "mī",
+   "category": null,
+   "n_edges": 33,
+   "status": "unique",
+   "tier": "candidate",
+   "taxon": "Madhuca longifolia",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID001963",
+   "family": "Sapotaceae",
+   "candidates": [
+    {
+     "taxon": "Madhuca longifolia",
+     "names": [
+      "Madhuca longifolia"
+     ],
+     "sources": [
+      "IoA"
+     ],
+     "imppat": "IMPPAT3_PLTID001963"
+    }
+   ]
+  },
+  {
+   "id": "ing:ජටාමාංස",
+   "surface": "ජටාමාංස",
+   "iast": "jaṭāmāṃsa",
+   "category": "plant",
+   "n_edges": 33,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:කුඹුරු",
+   "surface": "කුඹුරු",
+   "iast": "kum̆buru",
+   "category": "plant",
+   "n_edges": 32,
+   "status": "unique",
+   "tier": "confirmed",
+   "taxon": "Guilandina bonduc",
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": [
+    {
+     "taxon": "Guilandina bonduc",
+     "names": [
+      "Guilandina bonduc"
+     ],
+     "sources": [
+      "FloraLK"
+     ],
+     "imppat": null
+    }
+   ]
+  },
+  {
+   "id": "ing:එරඬු",
+   "surface": "එරඬු",
+   "iast": "eran̆ḍu",
+   "category": "ingredient",
+   "n_edges": 32,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:එරඬුතෙල්",
+   "surface": "එරඬුතෙල්",
+   "iast": "eran̆ḍutel",
+   "category": "plant",
+   "n_edges": 32,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:කෙළිඳ",
+   "surface": "කෙළිඳ",
+   "iast": "keḷin̆da",
+   "category": "plant",
+   "n_edges": 31,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:අතිවිඩයම්",
+   "surface": "අතිවිඩයම්",
+   "iast": "ativiḍayam",
+   "category": "plant",
+   "n_edges": 31,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:ත්‍රිකටු",
+   "surface": "ත්‍රිකටු",
+   "iast": "trikaṭu",
+   "category": null,
+   "n_edges": 31,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:අබ",
+   "surface": "අබ",
+   "iast": "aba",
+   "category": "plant",
+   "n_edges": 30,
+   "status": "unique",
+   "tier": "confirmed",
+   "taxon": "Brassica juncea",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID000487",
+   "family": "Brassicaceae",
+   "candidates": [
+    {
+     "taxon": "Brassica juncea",
+     "names": [
+      "Brassica juncea"
+     ],
+     "sources": [
+      "FloraLK",
+      "IoA"
+     ],
+     "imppat": "IMPPAT3_PLTID000487"
+    }
+   ]
+  },
+  {
+   "id": "ing:දැත්ත",
+   "surface": "දැත්ත",
+   "iast": "dætta",
+   "category": "plant",
+   "n_edges": 29,
+   "status": "unique",
+   "tier": "confirmed",
+   "taxon": "Boehmeria nivea",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID000472",
+   "family": "Urticaceae",
+   "candidates": [
+    {
+     "taxon": "Boehmeria nivea",
+     "names": [
+      "Boehmeria nivea"
+     ],
+     "sources": [
+      "FloraLK",
+      "IoA"
+     ],
+     "imppat": "IMPPAT3_PLTID000472"
+    }
+   ]
+  },
+  {
+   "id": "ing:වච්චනාවි",
+   "surface": "වච්චනාවි",
+   "iast": "vaccanāvi",
+   "category": "plant",
+   "n_edges": 29,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:පත්පාඩගම්",
+   "surface": "පත්පාඩගම්",
+   "iast": "patpāḍagam",
+   "category": "plant",
+   "n_edges": 28,
+   "status": "unique",
+   "tier": "candidate",
+   "taxon": "Hypertelis cerviana",
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": [
+    {
+     "taxon": "Hypertelis cerviana",
+     "names": [
+      "Hypertelis cerviana"
+     ],
+     "sources": [
+      "IoA"
+     ],
+     "imppat": null
+    }
+   ]
+  },
+  {
+   "id": "ing:හිඟුරු පියලි",
+   "surface": "හිඟුරු පියලි",
+   "iast": "hin̆guru piyali",
+   "category": "plant",
+   "n_edges": 28,
+   "status": "unique",
+   "tier": "candidate",
+   "taxon": "Kaempferia galanga",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID001794",
+   "family": "Zingiberaceae",
+   "candidates": [
+    {
+     "taxon": "Kaempferia galanga",
+     "names": [
+      "Kaempferia galanga"
+     ],
+     "sources": [
+      "IoA"
+     ],
+     "imppat": "IMPPAT3_PLTID001794"
+    }
+   ]
+  },
+  {
+   "id": "ing:ඉඟිනි ඇට",
+   "surface": "ඉඟිනි ඇට",
+   "iast": "in̆gini æṭa",
+   "category": "plant",
+   "n_edges": 27,
+   "status": "unique",
+   "tier": "confirmed",
+   "taxon": "Strychnos potatorum",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID002964",
+   "family": "Loganiaceae",
+   "candidates": [
+    {
+     "taxon": "Strychnos potatorum",
+     "names": [
+      "Strychnos potatorum"
+     ],
+     "sources": [
+      "FloraLK",
+      "IoA"
+     ],
+     "imppat": "IMPPAT3_PLTID002964"
+    }
+   ]
+  },
+  {
+   "id": "ing:කෙළිඳහාල්",
+   "surface": "කෙළිඳහාල්",
+   "iast": "keḷin̆dahāl",
+   "category": null,
+   "n_edges": 27,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:නාමල්",
+   "surface": "නාමල්",
+   "iast": "nāmal",
+   "category": null,
+   "n_edges": 27,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:පුස්කර",
+   "surface": "පුස්කර",
+   "iast": "puskara",
+   "category": null,
+   "n_edges": 26,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:සැවැන්දරා මුල්",
+   "surface": "සැවැන්දරා මුල්",
+   "iast": "sævændarā mul",
+   "category": "ingredient",
+   "n_edges": 26,
+   "status": "unique",
+   "tier": "confirmed",
+   "taxon": "Chrysopogon zizanioides",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID000689",
+   "family": "Poaceae",
+   "candidates": [
+    {
+     "taxon": "Chrysopogon zizanioides",
+     "names": [
+      "Chrysopogon zizanioides"
+     ],
+     "sources": [
+      "FloraLK",
+      "IoA",
+      "Wikidata"
+     ],
+     "imppat": "IMPPAT3_PLTID000689"
+    }
+   ]
+  },
+  {
+   "id": "ing:රත්නෙටොල්",
+   "surface": "රත්නෙටොල්",
+   "iast": "ratneṭol",
+   "category": "ingredient",
+   "n_edges": 26,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:පෙරුම්කායම්",
+   "surface": "පෙරුම්කායම්",
+   "iast": "perumkāyam",
+   "category": "plant",
+   "n_edges": 25,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:කර්කටකශෘංගි",
+   "surface": "කර්කටකශෘංගි",
+   "iast": "karkaṭakaśṛṃgi",
+   "category": "plant",
+   "n_edges": 25,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:සුවඳකොට්ටන්",
+   "surface": "සුවඳකොට්ටන්",
+   "iast": "suvan̆dakoṭṭan",
+   "category": null,
+   "n_edges": 25,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:සිරිතේක්කු",
+   "surface": "සිරිතේක්කු",
+   "iast": "siritekku",
+   "category": "plant",
+   "n_edges": 25,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:තාම්ර",
+   "surface": "තාම්ර",
+   "iast": "tāmra",
+   "category": null,
+   "n_edges": 25,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:තලා",
+   "surface": "තලා",
+   "iast": "talā",
+   "category": "plant",
+   "n_edges": 25,
+   "status": "ambiguous",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": [
+    {
+     "taxon": "Corypha umbraculifera",
+     "names": [
+      "Corypha umbraculifera"
+     ],
+     "sources": [
+      "FloraLK",
+      "IoA"
+     ],
+     "imppat": null
+    },
+    {
+     "taxon": "Sesamum indicum",
+     "names": [
+      "Sesamum indicum"
+     ],
+     "sources": [
+      "FloraLK",
+      "IoA"
+     ],
+     "imppat": "IMPPAT3_PLTID002819"
+    },
+    {
+     "taxon": "Ocimum americanum",
+     "names": [
+      "Ocimum americanum"
+     ],
+     "sources": [
+      "FloraLK"
+     ],
+     "imppat": "IMPPAT3_PLTID002165"
+    }
+   ]
+  },
+  {
+   "id": "ing:පල්මානික්කම්",
+   "surface": "පල්මානික්කම්",
+   "iast": "palmānikkam",
+   "category": "mineral",
+   "n_edges": 24,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:ද්‍රව්‍ය",
+   "surface": "ද්‍රව්‍ය",
+   "iast": "dravya",
+   "category": null,
+   "n_edges": 24,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:සුවසලුණු",
+   "surface": "සුවසලුණු",
+   "iast": "suvasaluṇu",
+   "category": "mineral",
+   "n_edges": 24,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:පද්මකාෂ්ඨ",
+   "surface": "පද්මකාෂ්ඨ",
+   "iast": "padmakāṣṭha",
+   "category": "plant",
+   "n_edges": 24,
+   "status": "unique",
+   "tier": "confirmed",
+   "taxon": "Prunus cerasoides",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID002482",
+   "family": "Rosaceae",
+   "candidates": [
+    {
+     "taxon": "Prunus cerasoides",
+     "names": [
+      "Prunus cerasoides"
+     ],
+     "sources": [
+      "IoA",
+      "MW+POWO"
+     ],
+     "imppat": "IMPPAT3_PLTID002482"
+    }
+   ]
+  },
+  {
+   "id": "ing:රසසින්දූර",
+   "surface": "රසසින්දූර",
+   "iast": "rasasindūra",
+   "category": null,
+   "n_edges": 24,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:රතුලූනු",
+   "surface": "රතුලූනු",
+   "iast": "ratulūnu",
+   "category": "plant",
+   "n_edges": 23,
+   "status": "unique",
+   "tier": "candidate",
+   "taxon": "Allium cepa",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID000153",
+   "family": "Amaryllidaceae",
+   "candidates": [
+    {
+     "taxon": "Allium cepa",
+     "names": [
+      "Allium cepa"
+     ],
+     "sources": [
+      "IoA"
+     ],
+     "imppat": "IMPPAT3_PLTID000153"
+    }
+   ]
+  },
+  {
+   "id": "ing:කෙළිඳසාල්",
+   "surface": "කෙළිඳසාල්",
+   "iast": "keḷin̆dasāl",
+   "category": null,
+   "n_edges": 23,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:මුරුංගා",
+   "surface": "මුරුංගා",
+   "iast": "muruṃgā",
+   "category": "plant",
+   "n_edges": 22,
+   "status": "unique",
+   "tier": "candidate",
+   "taxon": "Moringa oleifera",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID002092",
+   "family": "Moringaceae",
+   "candidates": [
+    {
+     "taxon": "Moringa oleifera",
+     "names": [
+      "Moringa oleifera"
+     ],
+     "sources": [
+      "IoA"
+     ],
+     "imppat": "IMPPAT3_PLTID002092"
+    }
+   ]
+  },
+  {
+   "id": "ing:කීකිරිඳිය",
+   "surface": "කීකිරිඳිය",
+   "iast": "kīkirin̆diya",
+   "category": "plant",
+   "n_edges": 22,
+   "status": "unique",
+   "tier": "confirmed",
+   "taxon": "Eclipta prostrata",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID001167",
+   "family": "Compositae",
+   "candidates": [
+    {
+     "taxon": "Eclipta prostrata",
+     "names": [
+      "Eclipta prostrata"
+     ],
+     "sources": [
+      "FloraLK",
+      "IoA"
+     ],
+     "imppat": "IMPPAT3_PLTID001167"
+    }
+   ]
+  },
+  {
+   "id": "ing:ශර්කරා",
+   "surface": "ශර්කරා",
+   "iast": "śarkarā",
+   "category": "plant",
+   "n_edges": 22,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:අභ්ර",
+   "surface": "අභ්ර",
+   "iast": "abhra",
+   "category": null,
+   "n_edges": 22,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:උළුහාල්",
+   "surface": "උළුහාල්",
+   "iast": "uḷuhāl",
+   "category": "plant",
+   "n_edges": 21,
+   "status": "unique",
+   "tier": "confirmed",
+   "taxon": "Trigonella foenum-graecum",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID003147",
+   "family": "Leguminosae",
+   "candidates": [
+    {
+     "taxon": "Trigonella foenum-graecum",
+     "names": [
+      "Trigonella foenum-graecum"
+     ],
+     "sources": [
+      "IoA",
+      "Wikidata"
+     ],
+     "imppat": "IMPPAT3_PLTID003147"
+    }
+   ]
+  },
+  {
+   "id": "ing:අගිල්",
+   "surface": "අගිල්",
+   "iast": "agil",
+   "category": "plant",
+   "n_edges": 21,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:මනෝසීල",
+   "surface": "මනෝසීල",
+   "iast": "manosīla",
+   "category": "mineral",
+   "n_edges": 20,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:ගූගුල්",
+   "surface": "ගූගුල්",
+   "iast": "gūgul",
+   "category": "plant",
+   "n_edges": 20,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:වෙනිවැල්කැට",
+   "surface": "වෙනිවැල්කැට",
+   "iast": "venivælkæṭa",
+   "category": null,
+   "n_edges": 20,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:ශයී",
+   "surface": "ශයී",
+   "iast": "śayī",
+   "category": "plant",
+   "n_edges": 20,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:ගොකටු",
+   "surface": "ගොකටු",
+   "iast": "gokaṭu",
+   "category": "plant",
+   "n_edges": 20,
+   "status": "ambiguous",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": [
+    {
+     "taxon": "Garcinia cambogioides",
+     "names": [
+      "Garcinia cambogioides"
+     ],
+     "sources": [
+      "FloraLK"
+     ],
+     "imppat": null
+    },
+    {
+     "taxon": "Garcinia morella",
+     "names": [
+      "Garcinia morella"
+     ],
+     "sources": [
+      "IoA"
+     ],
+     "imppat": "IMPPAT3_PLTID001421"
+    },
+    {
+     "taxon": "Garcinia spicata",
+     "names": [
+      "Garcinia spicata"
+     ],
+     "sources": [
+      "FloraLK"
+     ],
+     "imppat": "IMPPAT3_PLTID001424"
+    },
+    {
+     "taxon": "Pedalium murex",
+     "names": [
+      "Pedalium murex"
+     ],
+     "sources": [
+      "IoA"
+     ],
+     "imppat": "IMPPAT3_PLTID002266"
+    },
+    {
+     "taxon": "Tribulus terrestris",
+     "names": [
+      "Tribulus terrestris"
+     ],
+     "sources": [
+      "IoA"
+     ],
+     "imppat": "IMPPAT3_PLTID003133"
+    }
+   ]
+  },
+  {
+   "id": "ing:ලුණුවරණ",
+   "surface": "ලුණුවරණ",
+   "iast": "luṇuvaraṇa",
+   "category": "plant",
+   "n_edges": 20,
+   "status": "unique",
+   "tier": "confirmed",
+   "taxon": "Crateva adansonii",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID000852",
+   "family": "Capparaceae",
+   "candidates": [
+    {
+     "taxon": "Crateva adansonii",
+     "names": [
+      "Crateva adansonii"
+     ],
+     "sources": [
+      "FloraLK",
+      "IoA"
+     ],
+     "imppat": "IMPPAT3_PLTID000852"
+    }
+   ]
+  },
+  {
+   "id": "ing:දාරුහරිද්‍රා",
+   "surface": "දාරුහරිද්‍රා",
+   "iast": "dāruharidrā",
+   "category": "ingredient",
+   "n_edges": 20,
+   "status": "unique",
+   "tier": "candidate",
+   "taxon": "Berberis ceylanica",
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": [
+    {
+     "taxon": "Berberis ceylanica",
+     "names": [
+      "Berberis ceylanica"
+     ],
+     "sources": [
+      "IoA",
+      "IoA-Sanskrit"
+     ],
+     "imppat": null
+    }
+   ]
+  },
+  {
+   "id": "ing:දෙහි",
+   "surface": "දෙහි",
+   "iast": "dehi",
+   "category": "plant",
+   "n_edges": 19,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:කුප්පමේනිය",
+   "surface": "කුප්පමේනිය",
+   "iast": "kuppameniya",
+   "category": "plant",
+   "n_edges": 19,
+   "status": "unique",
+   "tier": "confirmed",
+   "taxon": "Acalypha indica",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID000040",
+   "family": "Euphorbiaceae",
+   "candidates": [
+    {
+     "taxon": "Acalypha indica",
+     "names": [
+      "Acalypha indica"
+     ],
+     "sources": [
+      "FloraLK",
+      "IoA",
+      "Wikidata"
+     ],
+     "imppat": "IMPPAT3_PLTID000040"
+    }
+   ]
+  },
+  {
+   "id": "ing:සාදිලිංගම්",
+   "surface": "සාදිලිංගම්",
+   "iast": "sādiliṃgam",
+   "category": null,
+   "n_edges": 19,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:ජයපාල",
+   "surface": "ජයපාල",
+   "iast": "jayapāla",
+   "category": "plant",
+   "n_edges": 19,
+   "status": "unique",
+   "tier": "candidate",
+   "taxon": "Croton tiglium",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID000904",
+   "family": "Euphorbiaceae",
+   "candidates": [
+    {
+     "taxon": "Croton tiglium",
+     "names": [
+      "Croton tiglium"
+     ],
+     "sources": [
+      "IoA",
+      "IoA-Sanskrit"
+     ],
+     "imppat": "IMPPAT3_PLTID000904"
+    }
+   ]
+  },
+  {
+   "id": "ing:දුම්මැල්ල",
+   "surface": "දුම්මැල්ල",
+   "iast": "dummælla",
+   "category": "plant",
+   "n_edges": 19,
+   "status": "unique",
+   "tier": "confirmed",
+   "taxon": "Trichosanthes cucumerina",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID003138",
+   "family": "Cucurbitaceae",
+   "candidates": [
+    {
+     "taxon": "Trichosanthes cucumerina",
+     "names": [
+      "Trichosanthes cucumerina"
+     ],
+     "sources": [
+      "FloraLK",
+      "IoA"
+     ],
+     "imppat": "IMPPAT3_PLTID003138"
+    }
+   ]
+  },
+  {
+   "id": "ing:බෙලිගැට",
+   "surface": "බෙලිගැට",
+   "iast": "beligæṭa",
+   "category": null,
+   "n_edges": 19,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:වියලිකහ",
+   "surface": "වියලිකහ",
+   "iast": "viyalikaha",
+   "category": null,
+   "n_edges": 19,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:උණකපුරු",
+   "surface": "උණකපුරු",
+   "iast": "uṇakapuru",
+   "category": "plant",
+   "n_edges": 19,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:ත්‍රිඵලා",
+   "surface": "ත්‍රිඵලා",
+   "iast": "triphalā",
+   "category": null,
+   "n_edges": 19,
+   "status": "ambiguous",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": [
+    {
+     "taxon": "Phyllanthus emblica",
+     "names": [
+      "Phyllanthus emblica"
+     ],
+     "sources": [
+      "MW+POWO"
+     ],
+     "imppat": "IMPPAT3_PLTID002318"
+    },
+    {
+     "taxon": "Terminalia chebula",
+     "names": [
+      "Terminalia chebula"
+     ],
+     "sources": [
+      "MW+POWO"
+     ],
+     "imppat": "IMPPAT3_PLTID003058"
+    }
+   ]
+  },
+  {
+   "id": "ing:කලාඳුරු",
+   "surface": "කලාඳුරු",
+   "iast": "kalān̆duru",
+   "category": "ingredient",
+   "n_edges": 18,
+   "status": "unique",
+   "tier": "candidate",
+   "taxon": "Cyperus rotundus",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID000992",
+   "family": "Cyperaceae",
+   "candidates": [
+    {
+     "taxon": "Cyperus rotundus",
+     "names": [
+      "Cyperus rotundus"
+     ],
+     "sources": [
+      "IoA"
+     ],
+     "imppat": "IMPPAT3_PLTID000992"
+    }
+   ]
+  },
+  {
+   "id": "ing:අත්තන",
+   "surface": "අත්තන",
+   "iast": "attana",
+   "category": "plant",
+   "n_edges": 18,
+   "status": "unique",
+   "tier": "confirmed",
+   "taxon": "Datura metel",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID001024",
+   "family": "Solanaceae",
+   "candidates": [
+    {
+     "taxon": "Datura metel",
+     "names": [
+      "Datura metel"
+     ],
+     "sources": [
+      "FloraLK"
+     ],
+     "imppat": "IMPPAT3_PLTID001024"
+    }
+   ]
+  },
+  {
+   "id": "ing:මිදි",
+   "surface": "මිදි",
+   "iast": "midi",
+   "category": "plant",
+   "n_edges": 18,
+   "status": "unique",
+   "tier": "confirmed",
+   "taxon": "Vitis vinifera",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID003242",
+   "family": "Vitaceae",
+   "candidates": [
+    {
+     "taxon": "Vitis vinifera",
+     "names": [
+      "Vitis vinifera"
+     ],
+     "sources": [
+      "FloraLK"
+     ],
+     "imppat": "IMPPAT3_PLTID003242"
+    }
+   ]
+  },
+  {
+   "id": "ing:තොටිල",
+   "surface": "තොටිල",
+   "iast": "toṭila",
+   "category": "plant",
+   "n_edges": 18,
+   "status": "unique",
+   "tier": "confirmed",
+   "taxon": "Oroxylum indicum",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID002206",
+   "family": "Bignoniaceae",
+   "candidates": [
+    {
+     "taxon": "Oroxylum indicum",
+     "names": [
+      "Oroxylum indicum"
+     ],
+     "sources": [
+      "FloraLK",
+      "IoA",
+      "Wikidata"
+     ],
+     "imppat": "IMPPAT3_PLTID002206"
+    }
+   ]
+  },
+  {
+   "id": "ing:ඔළිඳ",
+   "surface": "ඔළිඳ",
+   "iast": "oḷin̆da",
+   "category": "plant",
+   "n_edges": 17,
+   "status": "unique",
+   "tier": "confirmed",
+   "taxon": "Abrus precatorius",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID000008",
+   "family": "Leguminosae",
+   "candidates": [
+    {
+     "taxon": "Abrus precatorius",
+     "names": [
+      "Abrus precatorius"
+     ],
+     "sources": [
+      "FloraLK",
+      "IoA"
+     ],
+     "imppat": "IMPPAT3_PLTID000008"
+    }
+   ]
+  },
+  {
+   "id": "ing:වේලා",
+   "surface": "වේලා",
+   "iast": "velā",
+   "category": null,
+   "n_edges": 17,
+   "status": "ambiguous",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": [
+    {
+     "taxon": "Cleome gynandra",
+     "names": [
+      "Cleome gynandra"
+     ],
+     "sources": [
+      "IoA"
+     ],
+     "imppat": "IMPPAT3_PLTID000751"
+    },
+    {
+     "taxon": "Embelia ribes",
+     "names": [
+      "Embelia ribes"
+     ],
+     "sources": [
+      "IoA-Sanskrit"
+     ],
+     "imppat": "IMPPAT3_PLTID001193"
+    }
+   ]
+  },
+  {
+   "id": "ing:ප්‍රියංගු",
+   "surface": "ප්‍රියංගු",
+   "iast": "priyaṃgu",
+   "category": "plant",
+   "n_edges": 17,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:කිරිබදු",
+   "surface": "කිරිබදු",
+   "iast": "kiribadu",
+   "category": "plant",
+   "n_edges": 17,
+   "status": "unique",
+   "tier": "confirmed",
+   "taxon": "Ipomoea mauritiana",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID001716",
+   "family": "Convolvulaceae",
+   "candidates": [
+    {
+     "taxon": "Ipomoea mauritiana",
+     "names": [
+      "Ipomoea mauritiana"
+     ],
+     "sources": [
+      "FloraLK",
+      "IoA",
+      "Wikidata"
+     ],
+     "imppat": "IMPPAT3_PLTID001716"
+    }
+   ]
+  },
+  {
+   "id": "ing:කස්තුරි",
+   "surface": "කස්තුරි",
+   "iast": "kasturi",
+   "category": "animal_origin",
+   "n_edges": 17,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:ඇඹුල් දොඩම්",
+   "surface": "ඇඹුල් දොඩම්",
+   "iast": "æm̆bul doḍam",
+   "category": "plant",
+   "n_edges": 16,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:අමු ඉඟුරු",
+   "surface": "අමු ඉඟුරු",
+   "iast": "amu in̆guru",
+   "category": "plant",
+   "n_edges": 16,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:අසමෝද",
+   "surface": "අසමෝද",
+   "iast": "asamoda",
+   "category": null,
+   "n_edges": 16,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:අතිවිඩයන්",
+   "surface": "අතිවිඩයන්",
+   "iast": "ativiḍayan",
+   "category": null,
+   "n_edges": 16,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:දශමූල",
+   "surface": "දශමූල",
+   "iast": "daśamūla",
+   "category": null,
+   "n_edges": 16,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:ජීවක",
+   "surface": "ජීවක",
+   "iast": "jīvaka",
+   "category": "plant",
+   "n_edges": 16,
+   "status": "unique",
+   "tier": "candidate",
+   "taxon": "Dienia ophrydis",
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": [
+    {
+     "taxon": "Dienia ophrydis",
+     "names": [
+      "Dienia ophrydis"
+     ],
+     "sources": [
+      "IoA"
+     ],
+     "imppat": null
+    }
+   ]
+  },
+  {
+   "id": "ing:නෙළුම්",
+   "surface": "නෙළුම්",
+   "iast": "neḷum",
+   "category": "plant",
+   "n_edges": 16,
+   "status": "unique",
+   "tier": "confirmed",
+   "taxon": "Nelumbo nucifera",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID002131",
+   "family": "Nelumbonaceae",
+   "candidates": [
+    {
+     "taxon": "Nelumbo nucifera",
+     "names": [
+      "Nelumbo nucifera"
+     ],
+     "sources": [
+      "FloraLK",
+      "IoA",
+      "Wikidata"
+     ],
+     "imppat": "IMPPAT3_PLTID002131"
+    }
+   ]
+  },
+  {
+   "id": "ing:වතුර",
+   "surface": "වතුර",
+   "iast": "vatura",
+   "category": null,
+   "n_edges": 16,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:තුවරලා",
+   "surface": "තුවරලා",
+   "iast": "tuvaralā",
+   "category": "plant",
+   "n_edges": 16,
+   "status": "unique",
+   "tier": "candidate",
+   "taxon": "Valeriana jatamansi",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID003179",
+   "family": "Caprifoliaceae",
+   "candidates": [
+    {
+     "taxon": "Valeriana jatamansi",
+     "names": [
+      "Valeriana jatamansi"
+     ],
+     "sources": [
+      "IoA"
+     ],
+     "imppat": "IMPPAT3_PLTID003179"
+    }
+   ]
+  },
+  {
+   "id": "ing:බුලත්",
+   "surface": "බුලත්",
+   "iast": "bulat",
+   "category": "plant",
+   "n_edges": 15,
+   "status": "unique",
+   "tier": "confirmed",
+   "taxon": "Piper betle",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID002360",
+   "family": "Piperaceae",
+   "candidates": [
+    {
+     "taxon": "Piper betle",
+     "names": [
+      "Piper betle"
+     ],
+     "sources": [
+      "FloraLK",
+      "IoA",
+      "Wikidata"
+     ],
+     "imppat": "IMPPAT3_PLTID002360"
+    }
+   ]
+  },
+  {
+   "id": "ing:ඇහැළ",
+   "surface": "ඇහැළ",
+   "iast": "æhæḷa",
+   "category": null,
+   "n_edges": 15,
+   "status": "unique",
+   "tier": "confirmed",
+   "taxon": "Cassia fistula",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID000609",
+   "family": "Leguminosae",
+   "candidates": [
+    {
+     "taxon": "Cassia fistula",
+     "names": [
+      "Cassia fistula"
+     ],
+     "sources": [
+      "FloraLK",
+      "IoA"
+     ],
+     "imppat": "IMPPAT3_PLTID000609"
+    }
+   ]
+  },
+  {
+   "id": "ing:තනකිරි",
+   "surface": "තනකිරි",
+   "iast": "tanakiri",
+   "category": "animal_origin",
+   "n_edges": 15,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:සීනක්කාරම්",
+   "surface": "සීනක්කාරම්",
+   "iast": "sīnakkāram",
+   "category": null,
+   "n_edges": 15,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:කොල්ලු",
+   "surface": "කොල්ලු",
+   "iast": "kollu",
+   "category": "plant",
+   "n_edges": 15,
+   "status": "unique",
+   "tier": "candidate",
+   "taxon": "Macrotyloma uniflorum",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID001962",
+   "family": "Leguminosae",
+   "candidates": [
+    {
+     "taxon": "Macrotyloma uniflorum",
+     "names": [
+      "Macrotyloma uniflorum"
+     ],
+     "sources": [
+      "IoA"
+     ],
+     "imppat": "IMPPAT3_PLTID001962"
+    }
+   ]
+  },
+  {
+   "id": "ing:වාල්මොළඟු",
+   "surface": "වාල්මොළඟු",
+   "iast": "vālmoḷan̆gu",
+   "category": "plant",
+   "n_edges": 15,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:කංසා",
+   "surface": "කංසා",
+   "iast": "kaṃsā",
+   "category": "plant",
+   "n_edges": 15,
+   "status": "unique",
+   "tier": "candidate",
+   "taxon": "Cannabis sativa",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID000573",
+   "family": "Cannabaceae",
+   "candidates": [
+    {
+     "taxon": "Cannabis sativa",
+     "names": [
+      "Cannabis sativa"
+     ],
+     "sources": [
+      "IoA"
+     ],
+     "imppat": "IMPPAT3_PLTID000573"
+    }
+   ]
+  },
+  {
+   "id": "ing:පටෝල",
+   "surface": "පටෝල",
+   "iast": "paṭola",
+   "category": "ingredient",
+   "n_edges": 15,
+   "status": "unique",
+   "tier": "confirmed",
+   "taxon": "Trichosanthes cucumerina",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID003138",
+   "family": "Cucurbitaceae",
+   "candidates": [
+    {
+     "taxon": "Trichosanthes cucumerina",
+     "names": [
+      "Trichosanthes cucumerina"
+     ],
+     "sources": [
+      "IoA-Sanskrit",
+      "Wikidata-sa"
+     ],
+     "imppat": "IMPPAT3_PLTID003138"
+    }
+   ]
+  },
+  {
+   "id": "ing:මානෙල් අල",
+   "surface": "මානෙල් අල",
+   "iast": "mānel ala",
+   "category": "plant",
+   "n_edges": 15,
+   "status": "unique",
+   "tier": "confirmed",
+   "taxon": "Nymphaea nouchali",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID002154",
+   "family": "Nymphaeaceae",
+   "candidates": [
+    {
+     "taxon": "Nymphaea nouchali",
+     "names": [
+      "Nymphaea nouchali"
+     ],
+     "sources": [
+      "FloraLK",
+      "IoA"
+     ],
+     "imppat": "IMPPAT3_PLTID002154"
+    }
+   ]
+  },
+  {
+   "id": "ing:කඵල",
+   "surface": "කඵල",
+   "iast": "kaphala",
+   "category": "plant",
+   "n_edges": 15,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:කොට්ටම්",
+   "surface": "කොට්ටම්",
+   "iast": "koṭṭam",
+   "category": "plant",
+   "n_edges": 15,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:හීන් අරත්ත",
+   "surface": "හීන් අරත්ත",
+   "iast": "hīn aratta",
+   "category": "plant",
+   "n_edges": 14,
+   "status": "unique",
+   "tier": "candidate",
+   "taxon": "Alpinia calcarata",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID000170",
+   "family": "Zingiberaceae",
+   "candidates": [
+    {
+     "taxon": "Alpinia calcarata",
+     "names": [
+      "Alpinia calcarata"
+     ],
+     "sources": [
+      "IoA"
+     ],
+     "imppat": "IMPPAT3_PLTID000170"
+    }
+   ]
+  },
+  {
+   "id": "ing:අක්‍රපට්ටා",
+   "surface": "අක්‍රපට්ටා",
+   "iast": "akrapaṭṭā",
+   "category": null,
+   "n_edges": 14,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:වංඇපල",
+   "surface": "වංඇපල",
+   "iast": "vaṃæpala",
+   "category": null,
+   "n_edges": 14,
+   "status": "unique",
+   "tier": "confirmed",
+   "taxon": "Justicia adhatoda",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID001783",
+   "family": "Acanthaceae",
+   "candidates": [
+    {
+     "taxon": "Justicia adhatoda",
+     "names": [
+      "Justicia adhatoda"
+     ],
+     "sources": [
+      "Wikidata"
+     ],
+     "imppat": "IMPPAT3_PLTID001783"
+    }
+   ]
+  },
+  {
+   "id": "ing:භාර්ගී",
+   "surface": "භාර්ගී",
+   "iast": "bhārgī",
+   "category": null,
+   "n_edges": 14,
+   "status": "unique",
+   "tier": "candidate",
+   "taxon": "Clerodendrum indicum",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID000756",
+   "family": "Lamiaceae",
+   "candidates": [
+    {
+     "taxon": "Clerodendrum indicum",
+     "names": [
+      "Clerodendrum indicum"
+     ],
+     "sources": [
+      "IoA-Sanskrit"
+     ],
+     "imppat": "IMPPAT3_PLTID000756"
+    }
+   ]
+  },
+  {
+   "id": "ing:ශිලාජතු",
+   "surface": "ශිලාජතු",
+   "iast": "śilājatu",
+   "category": "mineral",
+   "n_edges": 14,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:කපුරු",
+   "surface": "කපුරු",
+   "iast": "kapuru",
+   "category": "plant",
+   "n_edges": 14,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:වංග",
+   "surface": "වංග",
+   "iast": "vaṃga",
+   "category": "mineral",
+   "n_edges": 14,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:රසදිය ගන්ධක",
+   "surface": "රසදිය ගන්ධක",
+   "iast": "rasadiya gandhaka",
+   "category": "mineral",
+   "n_edges": 14,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:වළඟසහල්",
+   "surface": "වළඟසහල්",
+   "iast": "vaḷan̆gasahal",
+   "category": null,
+   "n_edges": 14,
+   "status": "unique",
+   "tier": "confirmed",
+   "taxon": "Embelia tsjeriam-cottam",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID001194",
+   "family": "Primulaceae",
+   "candidates": [
+    {
+     "taxon": "Embelia tsjeriam-cottam",
+     "names": [
+      "Embelia tsjeriam-cottam"
+     ],
+     "sources": [
+      "FloraLK"
+     ],
+     "imppat": "IMPPAT3_PLTID001194"
+    }
+   ]
+  },
+  {
+   "id": "ing:කෝමාරිකා",
+   "surface": "කෝමාරිකා",
+   "iast": "komārikā",
+   "category": "plant",
+   "n_edges": 14,
+   "status": "unique",
+   "tier": "confirmed",
+   "taxon": "Aloe vera",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID000167",
+   "family": "Xanthorrhoeaceae",
+   "candidates": [
+    {
+     "taxon": "Aloe vera",
+     "names": [
+      "Aloe vera"
+     ],
+     "sources": [
+      "FloraLK",
+      "IoA",
+      "Wikidata"
+     ],
+     "imppat": "IMPPAT3_PLTID000167"
+    }
+   ]
+  },
+  {
+   "id": "ing:එළුකිරි",
+   "surface": "එළුකිරි",
+   "iast": "eḷukiri",
+   "category": "animal_origin",
+   "n_edges": 14,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:සූදුරු",
+   "surface": "සූදුරු",
+   "iast": "sūduru",
+   "category": null,
+   "n_edges": 14,
+   "status": "unique",
+   "tier": "confirmed",
+   "taxon": "Cuminum cyminum",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID000920",
+   "family": "Apiaceae",
+   "candidates": [
+    {
+     "taxon": "Cuminum cyminum",
+     "names": [
+      "Cuminum cyminum"
+     ],
+     "sources": [
+      "Wikidata"
+     ],
+     "imppat": "IMPPAT3_PLTID000920"
+    }
+   ]
+  },
+  {
+   "id": "ing:අබිං",
+   "surface": "අබිං",
+   "iast": "abiṃ",
+   "category": "ingredient",
+   "n_edges": 13,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:සස්සඳ",
+   "surface": "සස්සඳ",
+   "iast": "sassan̆da",
+   "category": "plant",
+   "n_edges": 13,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:වරා",
+   "surface": "වරා",
+   "iast": "varā",
+   "category": "plant",
+   "n_edges": 13,
+   "status": "majority",
+   "tier": "confirmed",
+   "taxon": "Calotropis gigantea",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID000558",
+   "family": "Apocynaceae",
+   "candidates": [
+    {
+     "taxon": "Calotropis gigantea",
+     "names": [
+      "Calotropis gigantea"
+     ],
+     "sources": [
+      "FloraLK",
+      "IoA"
+     ],
+     "imppat": "IMPPAT3_PLTID000558"
+    },
+    {
+     "taxon": "Calotropis procera",
+     "names": [
+      "Calotropis procera"
+     ],
+     "sources": [
+      "Wikidata"
+     ],
+     "imppat": "IMPPAT3_PLTID000559"
+    }
+   ]
+  },
+  {
+   "id": "ing:දෙළුම්",
+   "surface": "දෙළුම්",
+   "iast": "deḷum",
+   "category": "plant",
+   "n_edges": 13,
+   "status": "unique",
+   "tier": "confirmed",
+   "taxon": "Punica granatum",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID002527",
+   "family": "Lythraceae",
+   "candidates": [
+    {
+     "taxon": "Punica granatum",
+     "names": [
+      "Punica granatum"
+     ],
+     "sources": [
+      "FloraLK",
+      "IoA"
+     ],
+     "imppat": "IMPPAT3_PLTID002527"
+    }
+   ]
+  },
+  {
+   "id": "ing:වඳුරුමෑ ඇට",
+   "surface": "වඳුරුමෑ ඇට",
+   "iast": "van̆durumǣ æṭa",
+   "category": "ingredient",
+   "n_edges": 13,
+   "status": "unique",
+   "tier": "confirmed",
+   "taxon": "Mucuna pruriens",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID002100",
+   "family": "Leguminosae",
+   "candidates": [
+    {
+     "taxon": "Mucuna pruriens",
+     "names": [
+      "Mucuna pruriens"
+     ],
+     "sources": [
+      "FloraLK",
+      "IoA"
+     ],
+     "imppat": "IMPPAT3_PLTID002100"
+    }
+   ]
+  },
+  {
+   "id": "ing:ශඨි",
+   "surface": "ශඨි",
+   "iast": "śaṭhi",
+   "category": "ingredient",
+   "n_edges": 13,
+   "status": "unique",
+   "tier": "candidate",
+   "taxon": "Kaempferia galanga",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID001794",
+   "family": "Zingiberaceae",
+   "candidates": [
+    {
+     "taxon": "Kaempferia galanga",
+     "names": [
+      "Kaempferia galanga"
+     ],
+     "sources": [
+      "IoA-Sanskrit"
+     ],
+     "imppat": "IMPPAT3_PLTID001794"
+    }
+   ]
+  },
+  {
+   "id": "ing:කපුකිනිස්ස",
+   "surface": "කපුකිනිස්ස",
+   "iast": "kapukinissa",
+   "category": "plant",
+   "n_edges": 13,
+   "status": "majority",
+   "tier": "confirmed",
+   "taxon": "Abelmoschus moschatus",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID000004",
+   "family": "Malvaceae",
+   "candidates": [
+    {
+     "taxon": "Abelmoschus moschatus",
+     "names": [
+      "Abelmoschus moschatus"
+     ],
+     "sources": [
+      "FloraLK",
+      "IoA",
+      "Wikidata"
+     ],
+     "imppat": "IMPPAT3_PLTID000004"
+    },
+    {
+     "taxon": "Abelmoschus angulosus",
+     "names": [
+      "Abelmoschus angulosus"
+     ],
+     "sources": [
+      "IoA"
+     ],
+     "imppat": null
+    },
+    {
+     "taxon": "Triumfetta rhomboidea",
+     "names": [
+      "Triumfetta rhomboidea"
+     ],
+     "sources": [
+      "IoA"
+     ],
+     "imppat": "IMPPAT3_PLTID003152"
+    }
+   ]
+  },
+  {
+   "id": "ing:හපුෂා",
+   "surface": "හපුෂා",
+   "iast": "hapuṣā",
+   "category": "plant",
+   "n_edges": 13,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:බළල් ලුණු",
+   "surface": "බළල් ලුණු",
+   "iast": "baḷal luṇu",
+   "category": "mineral",
+   "n_edges": 13,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:ස්වර්ණමාක්ෂික",
+   "surface": "ස්වර්ණමාක්ෂික",
+   "iast": "svarṇamākṣika",
+   "category": null,
+   "n_edges": 13,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:රස ගන්ධක",
+   "surface": "රස ගන්ධක",
+   "iast": "rasa gandhaka",
+   "category": null,
+   "n_edges": 13,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:පාවට්ට",
+   "surface": "පාවට්ට",
+   "iast": "pāvaṭṭa",
+   "category": "plant",
+   "n_edges": 12,
+   "status": "unique",
+   "tier": "candidate",
+   "taxon": "Pavetta indica",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID002264",
+   "family": "Rubiaceae",
+   "candidates": [
+    {
+     "taxon": "Pavetta indica",
+     "names": [
+      "Pavetta indica"
+     ],
+     "sources": [
+      "IoA"
+     ],
+     "imppat": "IMPPAT3_PLTID002264"
+    }
+   ]
+  },
+  {
+   "id": "ing:වැල් තිබ්බටු",
+   "surface": "වැල් තිබ්බටු",
+   "iast": "væl tibbaṭu",
+   "category": "plant",
+   "n_edges": 12,
+   "status": "unique",
+   "tier": "confirmed",
+   "taxon": "Solanum trilobatum",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID002884",
+   "family": "Solanaceae",
+   "candidates": [
+    {
+     "taxon": "Solanum trilobatum",
+     "names": [
+      "Solanum trilobatum"
+     ],
+     "sources": [
+      "FloraLK",
+      "IoA"
+     ],
+     "imppat": "IMPPAT3_PLTID002884"
+    }
+   ]
+  },
+  {
+   "id": "ing:අබින්",
+   "surface": "අබින්",
+   "iast": "abin",
+   "category": "plant",
+   "n_edges": 12,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:හිරියල්",
+   "surface": "හිරියල්",
+   "iast": "hiriyal",
+   "category": "mineral",
+   "n_edges": 12,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:මදුරුතලා",
+   "surface": "මදුරුතලා",
+   "iast": "madurutalā",
+   "category": "plant",
+   "n_edges": 12,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:මාසක්කා",
+   "surface": "මාසක්කා",
+   "iast": "māsakkā",
+   "category": "plant",
+   "n_edges": 12,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:මඟුල්කරඳ",
+   "surface": "මඟුල්කරඳ",
+   "iast": "man̆gulkaran̆da",
+   "category": "plant",
+   "n_edges": 12,
+   "status": "unique",
+   "tier": "candidate",
+   "taxon": "Pongamia pinnata",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID002447",
+   "family": "Leguminosae",
+   "candidates": [
+    {
+     "taxon": "Pongamia pinnata",
+     "names": [
+      "Pongamia pinnata"
+     ],
+     "sources": [
+      "IoA"
+     ],
+     "imppat": "IMPPAT3_PLTID002447"
+    }
+   ]
+  },
+  {
+   "id": "ing:කරඳ",
+   "surface": "කරඳ",
+   "iast": "karan̆da",
+   "category": "ingredient",
+   "n_edges": 12,
+   "status": "unique",
+   "tier": "confirmed",
+   "taxon": "Pongamia pinnata",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID002447",
+   "family": "Leguminosae",
+   "candidates": [
+    {
+     "taxon": "Pongamia pinnata",
+     "names": [
+      "Pongamia pinnata"
+     ],
+     "sources": [
+      "FloraLK",
+      "IoA"
+     ],
+     "imppat": "IMPPAT3_PLTID002447"
+    }
+   ]
+  },
+  {
+   "id": "ing:කටුකරඬු",
+   "surface": "කටුකරඬු",
+   "iast": "kaṭukaran̆ḍu",
+   "category": null,
+   "n_edges": 12,
+   "status": "unique",
+   "tier": "candidate",
+   "taxon": "Barleria prionitis",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID000406",
+   "family": "Acanthaceae",
+   "candidates": [
+    {
+     "taxon": "Barleria prionitis",
+     "names": [
+      "Barleria prionitis"
+     ],
+     "sources": [
+      "IoA"
+     ],
+     "imppat": "IMPPAT3_PLTID000406"
+    }
+   ]
+  },
+  {
+   "id": "ing:පළොල්",
+   "surface": "පළොල්",
+   "iast": "paḷol",
+   "category": "plant",
+   "n_edges": 12,
+   "status": "unique",
+   "tier": "candidate",
+   "taxon": "Stereospermum chelonoides",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID002949",
+   "family": "Bignoniaceae",
+   "candidates": [
+    {
+     "taxon": "Stereospermum chelonoides",
+     "names": [
+      "Stereospermum chelonoides"
+     ],
+     "sources": [
+      "IoA"
+     ],
+     "imppat": "IMPPAT3_PLTID002949"
+    }
+   ]
+  },
+  {
+   "id": "ing:සුවඳකොට්ටම්",
+   "surface": "සුවඳකොට්ටම්",
+   "iast": "suvan̆dakoṭṭam",
+   "category": null,
+   "n_edges": 12,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:තැඹිලි වතුර",
+   "surface": "තැඹිලි වතුර",
+   "iast": "tæm̆bili vatura",
+   "category": "plant",
+   "n_edges": 12,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:අභ්රක",
+   "surface": "අභ්රක",
+   "iast": "abhraka",
+   "category": null,
+   "n_edges": 12,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:රජත",
+   "surface": "රජත",
+   "iast": "rajata",
+   "category": null,
+   "n_edges": 12,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:ස්වර්ණ",
+   "surface": "ස්වර්ණ",
+   "iast": "svarṇa",
+   "category": null,
+   "n_edges": 12,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:මේදා",
+   "surface": "මේදා",
+   "iast": "medā",
+   "category": "ingredient",
+   "n_edges": 12,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:පාවට්ටා",
+   "surface": "පාවට්ටා",
+   "iast": "pāvaṭṭā",
+   "category": null,
+   "n_edges": 11,
+   "status": "majority",
+   "tier": "confirmed",
+   "taxon": "Pavetta indica",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID002264",
+   "family": "Rubiaceae",
+   "candidates": [
+    {
+     "taxon": "Pavetta indica",
+     "names": [
+      "Pavetta indica"
+     ],
+     "sources": [
+      "IoA",
+      "Wikidata"
+     ],
+     "imppat": "IMPPAT3_PLTID002264"
+    },
+    {
+     "taxon": "Justicia adhatoda",
+     "names": [
+      "Adhatoda vasica"
+     ],
+     "sources": [
+      "Wikidata"
+     ],
+     "imppat": "IMPPAT3_PLTID001783"
+    }
+   ]
+  },
+  {
+   "id": "ing:ත්‍රිවර්ග",
+   "surface": "ත්‍රිවර්ග",
+   "iast": "trivarga",
+   "category": null,
+   "n_edges": 11,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:සූකිරි",
+   "surface": "සූකිරි",
+   "iast": "sūkiri",
+   "category": "plant",
+   "n_edges": 11,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:දෙහි ඇඹුලෙන්",
+   "surface": "දෙහි ඇඹුලෙන්",
+   "iast": "dehi æm̆bulen",
+   "category": "plant",
+   "n_edges": 11,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:රටඉඳි",
+   "surface": "රටඉඳි",
+   "iast": "raṭain̆di",
+   "category": "plant",
+   "n_edges": 11,
+   "status": "unique",
+   "tier": "candidate",
+   "taxon": "Phoenix dactylifera",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID002309",
+   "family": "Arecaceae",
+   "candidates": [
+    {
+     "taxon": "Phoenix dactylifera",
+     "names": [
+      "Phoenix dactylifera"
+     ],
+     "sources": [
+      "IoA"
+     ],
+     "imppat": "IMPPAT3_PLTID002309"
+    }
+   ]
+  },
+  {
+   "id": "ing:කාකෝලී",
+   "surface": "කාකෝලී",
+   "iast": "kākolī",
+   "category": null,
+   "n_edges": 11,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:මුක්තා",
+   "surface": "මුක්තා",
+   "iast": "muktā",
+   "category": null,
+   "n_edges": 11,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:හරිතාල",
+   "surface": "හරිතාල",
+   "iast": "haritāla",
+   "category": null,
+   "n_edges": 11,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:එරබදු",
+   "surface": "එරබදු",
+   "iast": "erabadu",
+   "category": "plant",
+   "n_edges": 11,
+   "status": "unique",
+   "tier": "candidate",
+   "taxon": "Erythrina variegata",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID001243",
+   "family": "Leguminosae",
+   "candidates": [
+    {
+     "taxon": "Erythrina variegata",
+     "names": [
+      "Erythrina variegata"
+     ],
+     "sources": [
+      "IoA"
+     ],
+     "imppat": "IMPPAT3_PLTID001243"
+    }
+   ]
+  },
+  {
+   "id": "ing:යොදා",
+   "surface": "යොදා",
+   "iast": "yodā",
+   "category": null,
+   "n_edges": 11,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:ටංකණ",
+   "surface": "ටංකණ",
+   "iast": "ṭaṃkaṇa",
+   "category": null,
+   "n_edges": 11,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:කළු ඉරමුසු",
+   "surface": "කළු ඉරමුසු",
+   "iast": "kaḷu iramusu",
+   "category": "ingredient",
+   "n_edges": 11,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:දෙහි ඇඹුල්",
+   "surface": "දෙහි ඇඹුල්",
+   "iast": "dehi æm̆bul",
+   "category": "plant",
+   "n_edges": 10,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:තල",
+   "surface": "තල",
+   "iast": "tala",
+   "category": "ingredient",
+   "n_edges": 10,
+   "status": "curated",
+   "tier": "curated",
+   "taxon": "Sesamum indicum",
+   "override": "in formulas තල is sesame, not the talipot palm",
+   "imppat": "IMPPAT3_PLTID002819",
+   "family": "Pedaliaceae",
+   "candidates": [
+    {
+     "taxon": "Corypha umbraculifera",
+     "names": [
+      "Corypha umbraculifera"
+     ],
+     "sources": [
+      "FloraLK",
+      "IoA",
+      "Wikidata"
+     ],
+     "imppat": null
+    },
+    {
+     "taxon": "Sesamum indicum",
+     "names": [
+      "Sesamum indicum"
+     ],
+     "sources": [
+      "FloraLK",
+      "IoA"
+     ],
+     "imppat": "IMPPAT3_PLTID002819"
+    },
+    {
+     "taxon": "Ocimum americanum",
+     "names": [
+      "Ocimum americanum"
+     ],
+     "sources": [
+      "FloraLK"
+     ],
+     "imppat": "IMPPAT3_PLTID002165"
+    }
+   ]
+  },
+  {
+   "id": "ing:කයිප්පු",
+   "surface": "කයිප්පු",
+   "iast": "kayippu",
+   "category": "plant",
+   "n_edges": 10,
+   "status": "unique",
+   "tier": "candidate",
+   "taxon": "Senegalia chundra",
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": [
+    {
+     "taxon": "Senegalia chundra",
+     "names": [
+      "Senegalia chundra"
+     ],
+     "sources": [
+      "IoA"
+     ],
+     "imppat": null
+    }
+   ]
+  },
+  {
+   "id": "ing:පැපිළිය",
+   "surface": "පැපිළිය",
+   "iast": "pæpiḷiya",
+   "category": "plant",
+   "n_edges": 10,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:කොට්ටන්",
+   "surface": "කොට්ටන්",
+   "iast": "koṭṭan",
+   "category": null,
+   "n_edges": 10,
+   "status": "unique",
+   "tier": "confirmed",
+   "taxon": "Terminalia catappa",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID003057",
+   "family": "Combretaceae",
+   "candidates": [
+    {
+     "taxon": "Terminalia catappa",
+     "names": [
+      "Terminalia catappa"
+     ],
+     "sources": [
+      "FloraLK",
+      "IoA"
+     ],
+     "imppat": "IMPPAT3_PLTID003057"
+    }
+   ]
+  },
+  {
+   "id": "ing:කෙළිඳ සහල්",
+   "surface": "කෙළිඳ සහල්",
+   "iast": "keḷin̆da sahal",
+   "category": "plant",
+   "n_edges": 10,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:රසකිද",
+   "surface": "රසකිද",
+   "iast": "rasakida",
+   "category": null,
+   "n_edges": 10,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:රත්කිහිරිය",
+   "surface": "රත්කිහිරිය",
+   "iast": "ratkihiriya",
+   "category": "plant",
+   "n_edges": 10,
+   "status": "unique",
+   "tier": "candidate",
+   "taxon": "Senegalia chundra",
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": [
+    {
+     "taxon": "Senegalia chundra",
+     "names": [
+      "Senegalia chundra"
+     ],
+     "sources": [
+      "IoA"
+     ],
+     "imppat": null
+    }
+   ]
+  },
+  {
+   "id": "ing:වෙනිවැල්ගිට",
+   "surface": "වෙනිවැල්ගිට",
+   "iast": "venivælgiṭa",
+   "category": "plant",
+   "n_edges": 10,
+   "status": "unique",
+   "tier": "confirmed",
+   "taxon": "Coscinium fenestratum",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID000844",
+   "family": "Menispermaceae",
+   "candidates": [
+    {
+     "taxon": "Coscinium fenestratum",
+     "names": [
+      "Coscinium fenestratum"
+     ],
+     "sources": [
+      "FloraLK",
+      "IoA"
+     ],
+     "imppat": "IMPPAT3_PLTID000844"
+    }
+   ]
+  },
+  {
+   "id": "ing:නෙරංචි",
+   "surface": "නෙරංචි",
+   "iast": "neraṃci",
+   "category": "plant",
+   "n_edges": 10,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:බිංතල්",
+   "surface": "බිංතල්",
+   "iast": "biṃtal",
+   "category": "plant",
+   "n_edges": 10,
+   "status": "unique",
+   "tier": "confirmed",
+   "taxon": "Curculigo orchioides",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID000928",
+   "family": "Hypoxidaceae",
+   "candidates": [
+    {
+     "taxon": "Curculigo orchioides",
+     "names": [
+      "Curculigo orchioides"
+     ],
+     "sources": [
+      "FloraLK"
+     ],
+     "imppat": "IMPPAT3_PLTID000928"
+    }
+   ]
+  },
+  {
+   "id": "ing:උක්හකුරු",
+   "surface": "උක්හකුරු",
+   "iast": "ukhakuru",
+   "category": "plant",
+   "n_edges": 10,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:වෙනිවැල්",
+   "surface": "වෙනිවැල්",
+   "iast": "venivæl",
+   "category": null,
+   "n_edges": 10,
+   "status": "unique",
+   "tier": "confirmed",
+   "taxon": "Coscinium fenestratum",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID000844",
+   "family": "Menispermaceae",
+   "candidates": [
+    {
+     "taxon": "Coscinium fenestratum",
+     "names": [
+      "Coscinium fenestratum"
+     ],
+     "sources": [
+      "FloraLK",
+      "IoA"
+     ],
+     "imppat": "IMPPAT3_PLTID000844"
+    }
+   ]
+  },
+  {
+   "id": "ing:පුහුල්",
+   "surface": "පුහුල්",
+   "iast": "puhul",
+   "category": "plant",
+   "n_edges": 10,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:වියලිඉඟුරු",
+   "surface": "වියලිඉඟුරු",
+   "iast": "viyaliin̆guru",
+   "category": null,
+   "n_edges": 10,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:රත්නෙටුල්",
+   "surface": "රත්නෙටුල්",
+   "iast": "ratneṭul",
+   "category": "ingredient",
+   "n_edges": 10,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:තාලිසපත්‍ර",
+   "surface": "තාලිසපත්‍ර",
+   "iast": "tālisapatra",
+   "category": null,
+   "n_edges": 10,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:සුරා",
+   "surface": "සුරා",
+   "iast": "surā",
+   "category": "plant",
+   "n_edges": 10,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:ජීවන්ති",
+   "surface": "ජීවන්ති",
+   "iast": "jīvanti",
+   "category": "plant",
+   "n_edges": 10,
+   "status": "majority",
+   "tier": "candidate",
+   "taxon": "Leptadenia reticulata",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID001865",
+   "family": "Apocynaceae",
+   "candidates": [
+    {
+     "taxon": "Leptadenia reticulata",
+     "names": [
+      "Leptadenia reticulata"
+     ],
+     "sources": [
+      "IoA",
+      "IoA-Sanskrit"
+     ],
+     "imppat": "IMPPAT3_PLTID001865"
+    },
+    {
+     "taxon": "Trema orientale",
+     "names": [
+      "Trema orientale"
+     ],
+     "sources": [
+      "IoA-Sanskrit"
+     ],
+     "imppat": null
+    }
+   ]
+  },
+  {
+   "id": "ing:පුෂ්කර",
+   "surface": "පුෂ්කර",
+   "iast": "puṣkara",
+   "category": null,
+   "n_edges": 10,
+   "status": "unique",
+   "tier": "confirmed",
+   "taxon": "Nelumbo nucifera",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID002131",
+   "family": "Nelumbonaceae",
+   "candidates": [
+    {
+     "taxon": "Nelumbo nucifera",
+     "names": [
+      "Nelumbo nucifera"
+     ],
+     "sources": [
+      "MW+POWO"
+     ],
+     "imppat": "IMPPAT3_PLTID002131"
+    }
+   ]
+  },
+  {
+   "id": "ing:ද්‍රව්‍ය කෂායෙහි",
+   "surface": "ද්‍රව්‍ය කෂායෙහි",
+   "iast": "dravya kaṣāyehi",
+   "category": null,
+   "n_edges": 10,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:බටු",
+   "surface": "බටු",
+   "iast": "baṭu",
+   "category": null,
+   "n_edges": 9,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:දොඩම්",
+   "surface": "දොඩම්",
+   "iast": "doḍam",
+   "category": "plant",
+   "n_edges": 9,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:කුඩුමිරිස",
+   "surface": "කුඩුමිරිස",
+   "iast": "kuḍumirisa",
+   "category": "plant",
+   "n_edges": 9,
+   "status": "unique",
+   "tier": "confirmed",
+   "taxon": "Zanthoxylum asiaticum",
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": [
+    {
+     "taxon": "Zanthoxylum asiaticum",
+     "names": [
+      "Zanthoxylum asiaticum"
+     ],
+     "sources": [
+      "FloraLK",
+      "IoA"
+     ],
+     "imppat": null
+    }
+   ]
+  },
+  {
+   "id": "ing:එළඟිතෙල්",
+   "surface": "එළඟිතෙල්",
+   "iast": "eḷan̆gitel",
+   "category": null,
+   "n_edges": 9,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:දිය",
+   "surface": "දිය",
+   "iast": "diya",
+   "category": null,
+   "n_edges": 9,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:සුවඳ කොට්ට",
+   "surface": "සුවඳ කොට්ට",
+   "iast": "suvan̆da koṭṭa",
+   "category": "plant",
+   "n_edges": 9,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:ගිතෙලින්",
+   "surface": "ගිතෙලින්",
+   "iast": "gitelin",
+   "category": null,
+   "n_edges": 9,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:ගල්",
+   "surface": "ගල්",
+   "iast": "gal",
+   "category": null,
+   "n_edges": 9,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:රිදී තුත්ත",
+   "surface": "රිදී තුත්ත",
+   "iast": "ridī tutta",
+   "category": "mineral",
+   "n_edges": 9,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:කොරාසානි",
+   "surface": "කොරාසානි",
+   "iast": "korāsāni",
+   "category": "plant",
+   "n_edges": 9,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:පොල්පලා",
+   "surface": "පොල්පලා",
+   "iast": "polpalā",
+   "category": "plant",
+   "n_edges": 9,
+   "status": "majority",
+   "tier": "confirmed",
+   "taxon": "Ouret lanata",
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": [
+    {
+     "taxon": "Ouret lanata",
+     "names": [
+      "Ouret lanata"
+     ],
+     "sources": [
+      "FloraLK",
+      "IoA"
+     ],
+     "imppat": null
+    },
+    {
+     "taxon": "Aerva javanica",
+     "names": [
+      "Aerva javanica"
+     ],
+     "sources": [
+      "IoA"
+     ],
+     "imppat": "IMPPAT3_PLTID000098"
+    },
+    {
+     "taxon": "Aerva lanata",
+     "names": [
+      "Aerva lanata"
+     ],
+     "sources": [
+      "Wikidata"
+     ],
+     "imppat": "IMPPAT3_PLTID000099"
+    }
+   ]
+  },
+  {
+   "id": "ing:සුවඳකොට්ට",
+   "surface": "සුවඳකොට්ට",
+   "iast": "suvan̆dakoṭṭa",
+   "category": "ingredient",
+   "n_edges": 9,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:බාලක",
+   "surface": "බාලක",
+   "iast": "bālaka",
+   "category": "plant",
+   "n_edges": 9,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:කුඹුක්",
+   "surface": "කුඹුක්",
+   "iast": "kum̆buk",
+   "category": "plant",
+   "n_edges": 9,
+   "status": "unique",
+   "tier": "confirmed",
+   "taxon": "Terminalia arjuna",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID003054",
+   "family": "Combretaceae",
+   "candidates": [
+    {
+     "taxon": "Terminalia arjuna",
+     "names": [
+      "Terminalia arjuna"
+     ],
+     "sources": [
+      "FloraLK",
+      "IoA",
+      "Wikidata"
+     ],
+     "imppat": "IMPPAT3_PLTID003054"
+    }
+   ]
+  },
+  {
+   "id": "ing:මීමල්",
+   "surface": "මීමල්",
+   "iast": "mīmal",
+   "category": null,
+   "n_edges": 9,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:උඳු",
+   "surface": "උඳු",
+   "iast": "un̆du",
+   "category": "plant",
+   "n_edges": 9,
+   "status": "unique",
+   "tier": "confirmed",
+   "taxon": "Vigna mungo",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID003221",
+   "family": "Leguminosae",
+   "candidates": [
+    {
+     "taxon": "Vigna mungo",
+     "names": [
+      "Vigna mungo"
+     ],
+     "sources": [
+      "Wikidata"
+     ],
+     "imppat": "IMPPAT3_PLTID003221"
+    }
+   ]
+  },
+  {
+   "id": "ing:අස්වැන්න",
+   "surface": "අස්වැන්න",
+   "iast": "asvænna",
+   "category": "plant",
+   "n_edges": 9,
+   "status": "unique",
+   "tier": "confirmed",
+   "taxon": "Alysicarpus vaginalis",
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": [
+    {
+     "taxon": "Alysicarpus vaginalis",
+     "names": [
+      "Alysicarpus vaginalis"
+     ],
+     "sources": [
+      "FloraLK",
+      "IoA"
+     ],
+     "imppat": null
+    }
+   ]
+  },
+  {
+   "id": "ing:හරන්කහ",
+   "surface": "හරන්කහ",
+   "iast": "harankaha",
+   "category": "plant",
+   "n_edges": 9,
+   "status": "unique",
+   "tier": "confirmed",
+   "taxon": "Curcuma zedoaria",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID000934",
+   "family": "Zingiberaceae",
+   "candidates": [
+    {
+     "taxon": "Curcuma zedoaria",
+     "names": [
+      "Curcuma zedoaria"
+     ],
+     "sources": [
+      "FloraLK"
+     ],
+     "imppat": "IMPPAT3_PLTID000934"
+    }
+   ]
+  },
+  {
+   "id": "ing:නාගබලා",
+   "surface": "නාගබලා",
+   "iast": "nāgabalā",
+   "category": "plant",
+   "n_edges": 9,
+   "status": "majority",
+   "tier": "candidate",
+   "taxon": "Sida spinosa",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID002838",
+   "family": "Malvaceae",
+   "candidates": [
+    {
+     "taxon": "Sida spinosa",
+     "names": [
+      "Sida spinosa"
+     ],
+     "sources": [
+      "IoA",
+      "IoA-Sanskrit"
+     ],
+     "imppat": "IMPPAT3_PLTID002838"
+    },
+    {
+     "taxon": "Canthium coromandelicum",
+     "names": [
+      "Canthium coromandelicum"
+     ],
+     "sources": [
+      "IoA-Sanskrit"
+     ],
+     "imppat": "IMPPAT3_PLTID000576"
+    },
+    {
+     "taxon": "Sida cordata",
+     "names": [
+      "Sida cordata"
+     ],
+     "sources": [
+      "IoA-Sanskrit"
+     ],
+     "imppat": "IMPPAT3_PLTID002835"
+    }
+   ]
+  },
+  {
+   "id": "ing:පාරද",
+   "surface": "පාරද",
+   "iast": "pārada",
+   "category": null,
+   "n_edges": 9,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:දළුක්",
+   "surface": "දළුක්",
+   "iast": "daḷuk",
+   "category": null,
+   "n_edges": 9,
+   "status": "unique",
+   "tier": "confirmed",
+   "taxon": "Euphorbia antiquorum",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID001286",
+   "family": "Euphorbiaceae",
+   "candidates": [
+    {
+     "taxon": "Euphorbia antiquorum",
+     "names": [
+      "Euphorbia antiquorum"
+     ],
+     "sources": [
+      "FloraLK",
+      "IoA"
+     ],
+     "imppat": "IMPPAT3_PLTID001286"
+    }
+   ]
+  },
+  {
+   "id": "ing:අමුකහ",
+   "surface": "අමුකහ",
+   "iast": "amukaha",
+   "category": "plant",
+   "n_edges": 9,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:කොල්ලන්",
+   "surface": "කොල්ලන්",
+   "iast": "kollan",
+   "category": "plant",
+   "n_edges": 9,
+   "status": "unique",
+   "tier": "confirmed",
+   "taxon": "Pogostemon heyneanus",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID002417",
+   "family": "Lamiaceae",
+   "candidates": [
+    {
+     "taxon": "Pogostemon heyneanus",
+     "names": [
+      "Pogostemon heyneanus"
+     ],
+     "sources": [
+      "FloraLK",
+      "IoA"
+     ],
+     "imppat": "IMPPAT3_PLTID002417"
+    }
+   ]
+  },
+  {
+   "id": "ing:ක්ෂීරකාකෝලී",
+   "surface": "ක්ෂීරකාකෝලී",
+   "iast": "kṣīrakākolī",
+   "category": "plant",
+   "n_edges": 9,
+   "status": "unique",
+   "tier": "candidate",
+   "taxon": "Gymnema lactiferum",
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": [
+    {
+     "taxon": "Gymnema lactiferum",
+     "names": [
+      "Gymnema lactiferum"
+     ],
+     "sources": [
+      "IoA-Sanskrit"
+     ],
+     "imppat": null
+    }
+   ]
+  },
+  {
+   "id": "ing:සුදු ඉරමුසු",
+   "surface": "සුදු ඉරමුසු",
+   "iast": "sudu iramusu",
+   "category": null,
+   "n_edges": 9,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:පොල්තෙල්",
+   "surface": "පොල්තෙල්",
+   "iast": "poltel",
+   "category": null,
+   "n_edges": 9,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:තෙල",
+   "surface": "තෙල",
+   "iast": "tela",
+   "category": null,
+   "n_edges": 9,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:මී තෙල්",
+   "surface": "මී තෙල්",
+   "iast": "mī tel",
+   "category": "plant",
+   "n_edges": 9,
+   "status": "unique",
+   "tier": "candidate",
+   "taxon": "Madhuca longifolia",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID001963",
+   "family": "Sapotaceae",
+   "candidates": [
+    {
+     "taxon": "Madhuca longifolia",
+     "names": [
+      "Madhuca longifolia"
+     ],
+     "sources": [
+      "IoA"
+     ],
+     "imppat": "IMPPAT3_PLTID001963"
+    }
+   ]
+  },
+  {
+   "id": "ing:සියඹලා",
+   "surface": "සියඹලා",
+   "iast": "siyam̆balā",
+   "category": "plant",
+   "n_edges": 8,
+   "status": "unique",
+   "tier": "confirmed",
+   "taxon": "Tamarindus indica",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID003020",
+   "family": "Leguminosae",
+   "candidates": [
+    {
+     "taxon": "Tamarindus indica",
+     "names": [
+      "Tamarindus indica"
+     ],
+     "sources": [
+      "IoA",
+      "Wikidata"
+     ],
+     "imppat": "IMPPAT3_PLTID003020"
+    }
+   ]
+  },
+  {
+   "id": "ing:ගල්නහර",
+   "surface": "ගල්නහර",
+   "iast": "galnahara",
+   "category": null,
+   "n_edges": 8,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:මීපුප්",
+   "surface": "මීපුප්",
+   "iast": "mīpup",
+   "category": null,
+   "n_edges": 8,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:නිල්මානෙල්",
+   "surface": "නිල්මානෙල්",
+   "iast": "nilmānel",
+   "category": "plant",
+   "n_edges": 8,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:එඬරු",
+   "surface": "එඬරු",
+   "iast": "en̆ḍaru",
+   "category": null,
+   "n_edges": 8,
+   "status": "unique",
+   "tier": "candidate",
+   "taxon": "Ricinus communis",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID002620",
+   "family": "Euphorbiaceae",
+   "candidates": [
+    {
+     "taxon": "Ricinus communis",
+     "names": [
+      "Ricinus communis"
+     ],
+     "sources": [
+      "IoA"
+     ],
+     "imppat": "IMPPAT3_PLTID002620"
+    }
+   ]
+  },
+  {
+   "id": "ing:රණවරා",
+   "surface": "රණවරා",
+   "iast": "raṇavarā",
+   "category": "plant",
+   "n_edges": 8,
+   "status": "unique",
+   "tier": "confirmed",
+   "taxon": "Senna auriculata",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID002798",
+   "family": "Leguminosae",
+   "candidates": [
+    {
+     "taxon": "Senna auriculata",
+     "names": [
+      "Senna auriculata"
+     ],
+     "sources": [
+      "FloraLK",
+      "IoA",
+      "Wikidata"
+     ],
+     "imppat": "IMPPAT3_PLTID002798"
+    }
+   ]
+  },
+  {
+   "id": "ing:ඇද්දෙමට ගෙඩි",
+   "surface": "ඇද්දෙමට ගෙඩි",
+   "iast": "æddemaṭa geḍi",
+   "category": "ingredient",
+   "n_edges": 8,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:දස",
+   "surface": "දස",
+   "iast": "dasa",
+   "category": null,
+   "n_edges": 8,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:ලෝඩ්ර",
+   "surface": "ලෝඩ්ර",
+   "iast": "loḍra",
+   "category": null,
+   "n_edges": 8,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:බාකුචි",
+   "surface": "බාකුචි",
+   "iast": "bākuci",
+   "category": "plant",
+   "n_edges": 8,
+   "status": "majority",
+   "tier": "candidate",
+   "taxon": "Cullen corylifolium",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID000918",
+   "family": "Leguminosae",
+   "candidates": [
+    {
+     "taxon": "Cullen corylifolium",
+     "names": [
+      "Cullen corylifolium"
+     ],
+     "sources": [
+      "IoA",
+      "IoA-Sanskrit"
+     ],
+     "imppat": "IMPPAT3_PLTID000918"
+    },
+    {
+     "taxon": "Cyamopsis tetragonoloba",
+     "names": [
+      "Cyamopsis tetragonoloba"
+     ],
+     "sources": [
+      "IoA-Sanskrit"
+     ],
+     "imppat": "IMPPAT3_PLTID000939"
+    }
+   ]
+  },
+  {
+   "id": "ing:චීන අල",
+   "surface": "චීන අල",
+   "iast": "cīna ala",
+   "category": "plant",
+   "n_edges": 8,
+   "status": "ambiguous",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": [
+    {
+     "taxon": "Gynura hispida",
+     "names": [
+      "Gynura hispida"
+     ],
+     "sources": [
+      "IoA"
+     ],
+     "imppat": null
+    },
+    {
+     "taxon": "Gynura pseudochina",
+     "names": [
+      "Gynura pseudochina"
+     ],
+     "sources": [
+      "IoA"
+     ],
+     "imppat": null
+    },
+    {
+     "taxon": "Smilax china",
+     "names": [
+      "Smilax china"
+     ],
+     "sources": [
+      "IoA"
+     ],
+     "imppat": "IMPPAT3_PLTID002854"
+    }
+   ]
+  },
+  {
+   "id": "ing:භල්ලාතක",
+   "surface": "භල්ලාතක",
+   "iast": "bhallātaka",
+   "category": "plant",
+   "n_edges": 8,
+   "status": "curated",
+   "tier": "curated",
+   "taxon": "Semecarpus anacardium",
+   "override": "bhallātaka is the marking nut, not cashew",
+   "imppat": "IMPPAT3_PLTID002786",
+   "family": "Anacardiaceae",
+   "candidates": [
+    {
+     "taxon": "Anacardium occidentale",
+     "names": [
+      "Anacardium occidentale"
+     ],
+     "sources": [
+      "Wikidata-sa"
+     ],
+     "imppat": "IMPPAT3_PLTID000207"
+    }
+   ]
+  },
+  {
+   "id": "ing:ස්වර්ජික්ෂාර",
+   "surface": "ස්වර්ජික්ෂාර",
+   "iast": "svarjikṣāra",
+   "category": "mineral",
+   "n_edges": 8,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:සෘෂභක",
+   "surface": "සෘෂභක",
+   "iast": "sṛṣabhaka",
+   "category": "plant",
+   "n_edges": 8,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:ශංඛ",
+   "surface": "ශංඛ",
+   "iast": "śaṃkha",
+   "category": null,
+   "n_edges": 8,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:අවරිය",
+   "surface": "අවරිය",
+   "iast": "avariya",
+   "category": "plant",
+   "n_edges": 8,
+   "status": "rejected",
+   "tier": null,
+   "taxon": null,
+   "override": "single IoA species (I. hirsuta); Ayurvedic avariya is usually Indigofera tinctoria",
+   "imppat": null,
+   "family": null,
+   "candidates": [
+    {
+     "taxon": "Indigofera hirsuta",
+     "names": [
+      "Indigofera hirsuta"
+     ],
+     "sources": [
+      "IoA"
+     ],
+     "imppat": "IMPPAT3_PLTID001686"
+    }
+   ]
+  },
+  {
+   "id": "ing:පුවක්",
+   "surface": "පුවක්",
+   "iast": "puvak",
+   "category": "plant",
+   "n_edges": 8,
+   "status": "unique",
+   "tier": "confirmed",
+   "taxon": "Areca catechu",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID000290",
+   "family": "Arecaceae",
+   "candidates": [
+    {
+     "taxon": "Areca catechu",
+     "names": [
+      "Areca catechu"
+     ],
+     "sources": [
+      "FloraLK",
+      "IoA"
+     ],
+     "imppat": "IMPPAT3_PLTID000290"
+    }
+   ]
+  },
+  {
+   "id": "ing:ත්‍රිජාත",
+   "surface": "ත්‍රිජාත",
+   "iast": "trijāta",
+   "category": null,
+   "n_edges": 8,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:ගලිස්",
+   "surface": "ගලිස්",
+   "iast": "galis",
+   "category": "plant",
+   "n_edges": 8,
+   "status": "unique",
+   "tier": "candidate",
+   "taxon": "Gardenia crameri",
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": [
+    {
+     "taxon": "Gardenia crameri",
+     "names": [
+      "Gardenia crameri"
+     ],
+     "sources": [
+      "IoA"
+     ],
+     "imppat": null
+    }
+   ]
+  },
+  {
+   "id": "ing:ටංගණ",
+   "surface": "ටංගණ",
+   "iast": "ṭaṃgaṇa",
+   "category": "mineral",
+   "n_edges": 8,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:ඒලවාලුක",
+   "surface": "ඒලවාලුක",
+   "iast": "elavāluka",
+   "category": null,
+   "n_edges": 8,
+   "status": "unique",
+   "tier": "candidate",
+   "taxon": "Gisekia pharnaceoides",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID001460",
+   "family": "Gisekiaceae",
+   "candidates": [
+    {
+     "taxon": "Gisekia pharnaceoides",
+     "names": [
+      "Gisekia pharnaceoides"
+     ],
+     "sources": [
+      "IoA-Sanskrit"
+     ],
+     "imppat": "IMPPAT3_PLTID001460"
+    }
+   ]
+  },
+  {
+   "id": "ing:මහාමේදා",
+   "surface": "මහාමේදා",
+   "iast": "mahāmedā",
+   "category": "ingredient",
+   "n_edges": 8,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:උක්පැණි",
+   "surface": "උක්පැණි",
+   "iast": "ukpæṇi",
+   "category": null,
+   "n_edges": 7,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:පඹුරු",
+   "surface": "පඹුරු",
+   "iast": "pam̆buru",
+   "category": "plant",
+   "n_edges": 7,
+   "status": "unique",
+   "tier": "confirmed",
+   "taxon": "Pamburus missionis",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID004082",
+   "family": "Rutaceae",
+   "candidates": [
+    {
+     "taxon": "Pamburus missionis",
+     "names": [
+      "Pamburus missionis"
+     ],
+     "sources": [
+      "FloraLK",
+      "IoA"
+     ],
+     "imppat": "IMPPAT3_PLTID004082"
+    }
+   ]
+  },
+  {
+   "id": "ing:කොසඹ",
+   "surface": "කොසඹ",
+   "iast": "kosam̆ba",
+   "category": "ingredient",
+   "n_edges": 7,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:සීනක්කාරං",
+   "surface": "සීනක්කාරං",
+   "iast": "sīnakkāraṃ",
+   "category": "mineral",
+   "n_edges": 7,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:අක්‍රපට්ට",
+   "surface": "අක්‍රපට්ට",
+   "iast": "akrapaṭṭa",
+   "category": null,
+   "n_edges": 7,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:තිවග",
+   "surface": "තිවග",
+   "iast": "tivaga",
+   "category": null,
+   "n_edges": 7,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:කහඹිලිය",
+   "surface": "කහඹිලිය",
+   "iast": "kaham̆biliya",
+   "category": null,
+   "n_edges": 7,
+   "status": "unique",
+   "tier": "confirmed",
+   "taxon": "Tragia involucrata",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID003122",
+   "family": "Euphorbiaceae",
+   "candidates": [
+    {
+     "taxon": "Tragia involucrata",
+     "names": [
+      "Tragia involucrata"
+     ],
+     "sources": [
+      "FloraLK"
+     ],
+     "imppat": "IMPPAT3_PLTID003122"
+    }
+   ]
+  },
+  {
+   "id": "ing:මලිතමල්",
+   "surface": "මලිතමල්",
+   "iast": "malitamal",
+   "category": "plant",
+   "n_edges": 7,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:ඉකිරි",
+   "surface": "ඉකිරි",
+   "iast": "ikiri",
+   "category": null,
+   "n_edges": 7,
+   "status": "rejected",
+   "tier": null,
+   "taxon": null,
+   "override": "single IoA species (Acanthus); Ayurvedic ikiri is usually Hygrophila",
+   "imppat": null,
+   "family": null,
+   "candidates": [
+    {
+     "taxon": "Acanthus ilicifolius",
+     "names": [
+      "Acanthus ilicifolius"
+     ],
+     "sources": [
+      "IoA"
+     ],
+     "imppat": "IMPPAT3_PLTID000043"
+    }
+   ]
+  },
+  {
+   "id": "ing:දුරාලභා",
+   "surface": "දුරාලභා",
+   "iast": "durālabhā",
+   "category": "plant",
+   "n_edges": 7,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:සෛන්ධව",
+   "surface": "සෛන්ධව",
+   "iast": "saindhava",
+   "category": null,
+   "n_edges": 7,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:ශටී",
+   "surface": "ශටී",
+   "iast": "śaṭī",
+   "category": null,
+   "n_edges": 7,
+   "status": "unique",
+   "tier": "candidate",
+   "taxon": "Kaempferia galanga",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID001794",
+   "family": "Zingiberaceae",
+   "candidates": [
+    {
+     "taxon": "Kaempferia galanga",
+     "names": [
+      "Kaempferia galanga"
+     ],
+     "sources": [
+      "IoA-Sanskrit"
+     ],
+     "imppat": "IMPPAT3_PLTID001794"
+    }
+   ]
+  },
+  {
+   "id": "ing:ඇත්තෝර",
+   "surface": "ඇත්තෝර",
+   "iast": "ættora",
+   "category": "plant",
+   "n_edges": 7,
+   "status": "majority",
+   "tier": "confirmed",
+   "taxon": "Senna alata",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID002796",
+   "family": "Leguminosae",
+   "candidates": [
+    {
+     "taxon": "Senna alata",
+     "names": [
+      "Senna alata"
+     ],
+     "sources": [
+      "FloraLK",
+      "IoA"
+     ],
+     "imppat": "IMPPAT3_PLTID002796"
+    },
+    {
+     "taxon": "Panicum repens",
+     "names": [
+      "Panicum repens"
+     ],
+     "sources": [
+      "IoA"
+     ],
+     "imppat": null
+    }
+   ]
+  },
+  {
+   "id": "ing:සිඳුවා",
+   "surface": "සිඳුවා",
+   "iast": "sin̆duvā",
+   "category": null,
+   "n_edges": 7,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:මෝරු",
+   "surface": "මෝරු",
+   "iast": "moru",
+   "category": "animal_origin",
+   "n_edges": 7,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:තලිස්පතුරු",
+   "surface": "තලිස්පතුරු",
+   "iast": "talispaturu",
+   "category": "plant",
+   "n_edges": 7,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:හිංගුල",
+   "surface": "හිංගුල",
+   "iast": "hiṃgula",
+   "category": "mineral",
+   "n_edges": 7,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:රස",
+   "surface": "රස",
+   "iast": "rasa",
+   "category": null,
+   "n_edges": 7,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:කජ්ජලි",
+   "surface": "කජ්ජලි",
+   "iast": "kajjali",
+   "category": null,
+   "n_edges": 7,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:අශ්වගන්ධා",
+   "surface": "අශ්වගන්ධා",
+   "iast": "aśvagandhā",
+   "category": null,
+   "n_edges": 7,
+   "status": "unique",
+   "tier": "confirmed",
+   "taxon": "Withania somnifera",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID003254",
+   "family": "Solanaceae",
+   "candidates": [
+    {
+     "taxon": "Withania somnifera",
+     "names": [
+      "Withania somnifera"
+     ],
+     "sources": [
+      "IoA-Sanskrit",
+      "MW+POWO"
+     ],
+     "imppat": "IMPPAT3_PLTID003254"
+    }
+   ]
+  },
+  {
+   "id": "ing:ස්වර්ණ භමය",
+   "surface": "ස්වර්ණ භමය",
+   "iast": "svarṇa bhamaya",
+   "category": null,
+   "n_edges": 7,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:කලුකැම්මේරිය",
+   "surface": "කලුකැම්මේරිය",
+   "iast": "kalukæmmeriya",
+   "category": "plant",
+   "n_edges": 7,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:කුංකුමප්පු",
+   "surface": "කුංකුමප්පු",
+   "iast": "kuṃkumappu",
+   "category": "ingredient",
+   "n_edges": 7,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:හරිද්‍රා",
+   "surface": "හරිද්‍රා",
+   "iast": "haridrā",
+   "category": null,
+   "n_edges": 7,
+   "status": "unique",
+   "tier": "confirmed",
+   "taxon": "Curcuma longa",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID000933",
+   "family": "Zingiberaceae",
+   "candidates": [
+    {
+     "taxon": "Curcuma longa",
+     "names": [
+      "Curcuma longa"
+     ],
+     "sources": [
+      "IoA-Sanskrit",
+      "Wikidata-sa"
+     ],
+     "imppat": "IMPPAT3_PLTID000933"
+    }
+   ]
+  },
+  {
+   "id": "ing:මහඑන්සාල්",
+   "surface": "මහඑන්සාල්",
+   "iast": "mahaensāl",
+   "category": "plant",
+   "n_edges": 7,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:මුද්ගපර්ණී",
+   "surface": "මුද්ගපර්ණී",
+   "iast": "mudgaparṇī",
+   "category": "plant",
+   "n_edges": 7,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:සමන්පිච්ච",
+   "surface": "සමන්පිච්ච",
+   "iast": "samanpicca",
+   "category": null,
+   "n_edges": 7,
+   "status": "ambiguous",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": [
+    {
+     "taxon": "Jasminum grandiflorum",
+     "names": [
+      "Jasminum grandiflorum"
+     ],
+     "sources": [
+      "FloraLK"
+     ],
+     "imppat": "IMPPAT3_PLTID001759"
+    },
+    {
+     "taxon": "Jasminum officinale",
+     "names": [
+      "Jasminum officinale"
+     ],
+     "sources": [
+      "IoA"
+     ],
+     "imppat": "IMPPAT3_PLTID001765"
+    }
+   ]
+  },
+  {
+   "id": "ing:ඇද්දෙමට",
+   "surface": "ඇද්දෙමට",
+   "iast": "æddemaṭa",
+   "category": "plant",
+   "n_edges": 7,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:වැටකේ අරළු",
+   "surface": "වැටකේ අරළු",
+   "iast": "væṭake araḷu",
+   "category": "plant",
+   "n_edges": 7,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:එළුමස්",
+   "surface": "එළුමස්",
+   "iast": "eḷumas",
+   "category": "animal_origin",
+   "n_edges": 7,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:ක්‍රිමිශත්‍රැ",
+   "surface": "ක්‍රිමිශත්‍රැ",
+   "iast": "krimiśatræ",
+   "category": null,
+   "n_edges": 6,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:මදටිය",
+   "surface": "මදටිය",
+   "iast": "madaṭiya",
+   "category": "plant",
+   "n_edges": 6,
+   "status": "unique",
+   "tier": "confirmed",
+   "taxon": "Adenanthera pavonina",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID000082",
+   "family": "Leguminosae",
+   "candidates": [
+    {
+     "taxon": "Adenanthera pavonina",
+     "names": [
+      "Adenanthera pavonina"
+     ],
+     "sources": [
+      "IoA",
+      "Wikidata"
+     ],
+     "imppat": "IMPPAT3_PLTID000082"
+    }
+   ]
+  },
+  {
+   "id": "ing:අමුඉඟුරු",
+   "surface": "අමුඉඟුරු",
+   "iast": "amuin̆guru",
+   "category": "ingredient",
+   "n_edges": 6,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:සන්නිනායම්",
+   "surface": "සන්නිනායම්",
+   "iast": "sannināyam",
+   "category": "plant",
+   "n_edges": 6,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:ඉඟුරු යුෂින්",
+   "surface": "ඉඟුරු යුෂින්",
+   "iast": "in̆guru yuṣin",
+   "category": "plant",
+   "n_edges": 6,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:ඉඟුරුපියලි",
+   "surface": "ඉඟුරුපියලි",
+   "iast": "in̆gurupiyali",
+   "category": "plant",
+   "n_edges": 6,
+   "status": "unique",
+   "tier": "candidate",
+   "taxon": "Kaempferia galanga",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID001794",
+   "family": "Zingiberaceae",
+   "candidates": [
+    {
+     "taxon": "Kaempferia galanga",
+     "names": [
+      "Kaempferia galanga"
+     ],
+     "sources": [
+      "IoA"
+     ],
+     "imppat": "IMPPAT3_PLTID001794"
+    }
+   ]
+  },
+  {
+   "id": "ing:කොල්ලං",
+   "surface": "කොල්ලං",
+   "iast": "kollaṃ",
+   "category": null,
+   "n_edges": 6,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:සුදු පාෂාණම්",
+   "surface": "සුදු පාෂාණම්",
+   "iast": "sudu pāṣāṇam",
+   "category": "mineral",
+   "n_edges": 6,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:අළුකෙහෙල්",
+   "surface": "අළුකෙහෙල්",
+   "iast": "aḷukehel",
+   "category": null,
+   "n_edges": 6,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:මාදම්",
+   "surface": "මාදම්",
+   "iast": "mādam",
+   "category": "plant",
+   "n_edges": 6,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:නුග",
+   "surface": "නුග",
+   "iast": "nuga",
+   "category": "plant",
+   "n_edges": 6,
+   "status": "ambiguous",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": [
+    {
+     "taxon": "Ficus benghalensis",
+     "names": [
+      "Ficus benghalensis"
+     ],
+     "sources": [
+      "Wikidata"
+     ],
+     "imppat": "IMPPAT3_PLTID001356"
+    },
+    {
+     "taxon": "Ficus heterophylla",
+     "names": [
+      "Ficus heterophylla"
+     ],
+     "sources": [
+      "IoA"
+     ],
+     "imppat": null
+    }
+   ]
+  },
+  {
+   "id": "ing:ඉඹුල් මැලියම්",
+   "surface": "ඉඹුල් මැලියම්",
+   "iast": "im̆bul mæliyam",
+   "category": "plant",
+   "n_edges": 6,
+   "status": "ambiguous",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": [
+    {
+     "taxon": "Bombax ceiba",
+     "names": [
+      "Bombax ceiba"
+     ],
+     "sources": [
+      "FloraLK"
+     ],
+     "imppat": "IMPPAT3_PLTID000477"
+    },
+    {
+     "taxon": "Ceiba pentandra",
+     "names": [
+      "Ceiba pentandra"
+     ],
+     "sources": [
+      "IoA"
+     ],
+     "imppat": "IMPPAT3_PLTID000630"
+    }
+   ]
+  },
+  {
+   "id": "ing:ග්රීවේර",
+   "surface": "ග්රීවේර",
+   "iast": "grīvera",
+   "category": null,
+   "n_edges": 6,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:මාදං",
+   "surface": "මාදං",
+   "iast": "mādaṃ",
+   "category": null,
+   "n_edges": 6,
+   "status": "unique",
+   "tier": "confirmed",
+   "taxon": "Syzygium cumini",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID002999",
+   "family": "Myrtaceae",
+   "candidates": [
+    {
+     "taxon": "Syzygium cumini",
+     "names": [
+      "Syzygium cumini"
+     ],
+     "sources": [
+      "IoA",
+      "Wikidata"
+     ],
+     "imppat": "IMPPAT3_PLTID002999"
+    }
+   ]
+  },
+  {
+   "id": "ing:ලෝ",
+   "surface": "ලෝ",
+   "iast": "lo",
+   "category": null,
+   "n_edges": 6,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:වැල්කහඹිලියා",
+   "surface": "වැල්කහඹිලියා",
+   "iast": "vælkaham̆biliyā",
+   "category": "plant",
+   "n_edges": 6,
+   "status": "ambiguous",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": [
+    {
+     "taxon": "Tragia hispida",
+     "names": [
+      "Tragia hispida"
+     ],
+     "sources": [
+      "IoA"
+     ],
+     "imppat": null
+    },
+    {
+     "taxon": "Tragia involucrata",
+     "names": [
+      "Tragia involucrata"
+     ],
+     "sources": [
+      "IoA"
+     ],
+     "imppat": "IMPPAT3_PLTID003122"
+    }
+   ]
+  },
+  {
+   "id": "ing:බිම්කොහොඹ",
+   "surface": "බිම්කොහොඹ",
+   "iast": "bimkohom̆ba",
+   "category": null,
+   "n_edges": 6,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:පොල්",
+   "surface": "පොල්",
+   "iast": "pol",
+   "category": null,
+   "n_edges": 6,
+   "status": "unique",
+   "tier": "confirmed",
+   "taxon": "Cocos nucifera",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID000775",
+   "family": "Arecaceae",
+   "candidates": [
+    {
+     "taxon": "Cocos nucifera",
+     "names": [
+      "Cocos nucifera"
+     ],
+     "sources": [
+      "FloraLK",
+      "IoA",
+      "Wikidata"
+     ],
+     "imppat": "IMPPAT3_PLTID000775"
+    }
+   ]
+  },
+  {
+   "id": "ing:හීන් නිදිකුම්බ",
+   "surface": "හීන් නිදිකුම්බ",
+   "iast": "hīn nidikumba",
+   "category": "plant",
+   "n_edges": 6,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:රසාඤ්ජන",
+   "surface": "රසාඤ්ජන",
+   "iast": "rasāñjana",
+   "category": "mineral",
+   "n_edges": 6,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:එන්සහල්",
+   "surface": "එන්සහල්",
+   "iast": "ensahal",
+   "category": null,
+   "n_edges": 6,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:සුගන්ධබාලා",
+   "surface": "සුගන්ධබාලා",
+   "iast": "sugandhabālā",
+   "category": "plant",
+   "n_edges": 6,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:ත්‍රිවෘත්",
+   "surface": "ත්‍රිවෘත්",
+   "iast": "trivṛt",
+   "category": null,
+   "n_edges": 6,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:කාඩි",
+   "surface": "කාඩි",
+   "iast": "kāḍi",
+   "category": null,
+   "n_edges": 6,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:හොර",
+   "surface": "හොර",
+   "iast": "hora",
+   "category": "plant",
+   "n_edges": 6,
+   "status": "unique",
+   "tier": "confirmed",
+   "taxon": "Dipterocarpus zeylanicus",
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": [
+    {
+     "taxon": "Dipterocarpus zeylanicus",
+     "names": [
+      "Dipterocarpus zeylanicus"
+     ],
+     "sources": [
+      "FloraLK",
+      "IoA",
+      "Wikidata"
+     ],
+     "imppat": null
+    }
+   ]
+  },
+  {
+   "id": "ing:තැඹිලි",
+   "surface": "තැඹිලි",
+   "iast": "tæm̆bili",
+   "category": "plant",
+   "n_edges": 6,
+   "status": "unique",
+   "tier": "candidate",
+   "taxon": "Cocos nucifera",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID000775",
+   "family": "Arecaceae",
+   "candidates": [
+    {
+     "taxon": "Cocos nucifera",
+     "names": [
+      "Cocos nucifera"
+     ],
+     "sources": [
+      "IoA"
+     ],
+     "imppat": "IMPPAT3_PLTID000775"
+    }
+   ]
+  },
+  {
+   "id": "ing:ශාලපර්ණි",
+   "surface": "ශාලපර්ණි",
+   "iast": "śālaparṇi",
+   "category": "ingredient",
+   "n_edges": 6,
+   "status": "majority",
+   "tier": "confirmed",
+   "taxon": "Pleurolobus gangeticus",
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": [
+    {
+     "taxon": "Pleurolobus gangeticus",
+     "names": [
+      "Pleurolobus gangeticus"
+     ],
+     "sources": [
+      "IoA",
+      "MW+POWO"
+     ],
+     "imppat": null
+    },
+    {
+     "taxon": "Pseudarthria viscida",
+     "names": [
+      "Pseudarthria viscida"
+     ],
+     "sources": [
+      "IoA-Sanskrit"
+     ],
+     "imppat": "IMPPAT3_PLTID002493"
+    }
+   ]
+  },
+  {
+   "id": "ing:ප්‍රවාල",
+   "surface": "ප්‍රවාල",
+   "iast": "pravāla",
+   "category": "mineral",
+   "n_edges": 6,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:කරිවිල",
+   "surface": "කරිවිල",
+   "iast": "karivila",
+   "category": "plant",
+   "n_edges": 6,
+   "status": "unique",
+   "tier": "confirmed",
+   "taxon": "Momordica charantia",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID002078",
+   "family": "Cucurbitaceae",
+   "candidates": [
+    {
+     "taxon": "Momordica charantia",
+     "names": [
+      "Momordica charantia"
+     ],
+     "sources": [
+      "FloraLK",
+      "IoA"
+     ],
+     "imppat": "IMPPAT3_PLTID002078"
+    }
+   ]
+  },
+  {
+   "id": "ing:කොබෝලීල",
+   "surface": "කොබෝලීල",
+   "iast": "kobolīla",
+   "category": "plant",
+   "n_edges": 6,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:නාග",
+   "surface": "නාග",
+   "iast": "nāga",
+   "category": null,
+   "n_edges": 6,
+   "status": "unique",
+   "tier": "candidate",
+   "taxon": "Mesua ferrea",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID002048",
+   "family": "Calophyllaceae",
+   "candidates": [
+    {
+     "taxon": "Mesua ferrea",
+     "names": [
+      "Mesua ferrea"
+     ],
+     "sources": [
+      "IoA-Sanskrit"
+     ],
+     "imppat": "IMPPAT3_PLTID002048"
+    }
+   ]
+  },
+  {
+   "id": "ing:යවකාරලුණු",
+   "surface": "යවකාරලුණු",
+   "iast": "yavakāraluṇu",
+   "category": null,
+   "n_edges": 6,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:මසන්",
+   "surface": "මසන්",
+   "iast": "masan",
+   "category": "plant",
+   "n_edges": 6,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:ගෙන්දගම්",
+   "surface": "ගෙන්දගම්",
+   "iast": "gendagam",
+   "category": null,
+   "n_edges": 6,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:බැගිනි",
+   "surface": "බැගිනි",
+   "iast": "bægini",
+   "category": null,
+   "n_edges": 6,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:ගොඩකදුරු",
+   "surface": "ගොඩකදුරු",
+   "iast": "goḍakaduru",
+   "category": "plant",
+   "n_edges": 6,
+   "status": "unique",
+   "tier": "confirmed",
+   "taxon": "Strychnos nux-vomica",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID002963",
+   "family": "Loganiaceae",
+   "candidates": [
+    {
+     "taxon": "Strychnos nux-vomica",
+     "names": [
+      "Strychnos nux-vomica"
+     ],
+     "sources": [
+      "FloraLK",
+      "IoA"
+     ],
+     "imppat": "IMPPAT3_PLTID002963"
+    }
+   ]
+  },
+  {
+   "id": "ing:ස්වර්ණ භම",
+   "surface": "ස්වර්ණ භම",
+   "iast": "svarṇa bhama",
+   "category": null,
+   "n_edges": 6,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:ලෝධි",
+   "surface": "ලෝධි",
+   "iast": "lodhi",
+   "category": null,
+   "n_edges": 6,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:මාෂපර්ණි",
+   "surface": "මාෂපර්ණි",
+   "iast": "māṣaparṇi",
+   "category": "plant",
+   "n_edges": 6,
+   "status": "unique",
+   "tier": "confirmed",
+   "taxon": "Teramnus labialis",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID003052",
+   "family": "Leguminosae",
+   "candidates": [
+    {
+     "taxon": "Teramnus labialis",
+     "names": [
+      "Teramnus labialis"
+     ],
+     "sources": [
+      "MW+POWO"
+     ],
+     "imppat": "IMPPAT3_PLTID003052"
+    }
+   ]
+  },
+  {
+   "id": "ing:ප්‍රසාරණී",
+   "surface": "ප්‍රසාරණී",
+   "iast": "prasāraṇī",
+   "category": "plant",
+   "n_edges": 6,
+   "status": "majority",
+   "tier": "candidate",
+   "taxon": "Paederia foetida",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID002222",
+   "family": "Rubiaceae",
+   "candidates": [
+    {
+     "taxon": "Paederia foetida",
+     "names": [
+      "Paederia foetida"
+     ],
+     "sources": [
+      "IoA",
+      "IoA-Sanskrit"
+     ],
+     "imppat": "IMPPAT3_PLTID002222"
+    },
+    {
+     "taxon": "Xenostegia tridentata",
+     "names": [
+      "Xenostegia tridentata"
+     ],
+     "sources": [
+      "IoA-Sanskrit"
+     ],
+     "imppat": null
+    }
+   ]
+  },
+  {
+   "id": "ing:උරුලෑ සට්ටම්",
+   "surface": "උරුලෑ සට්ටම්",
+   "iast": "urulǣ saṭṭam",
+   "category": "animal_origin",
+   "n_edges": 6,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:සපුමල්",
+   "surface": "සපුමල්",
+   "iast": "sapumal",
+   "category": null,
+   "n_edges": 6,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:එලගිතෙල්",
+   "surface": "එලගිතෙල්",
+   "iast": "elagitel",
+   "category": null,
+   "n_edges": 6,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:හිඟුරුපට",
+   "surface": "හිඟුරුපට",
+   "iast": "hin̆gurupaṭa",
+   "category": null,
+   "n_edges": 5,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:වෙඩි ලුණු",
+   "surface": "වෙඩි ලුණු",
+   "iast": "veḍi luṇu",
+   "category": "mineral",
+   "n_edges": 5,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:ගස්පෙනෙල",
+   "surface": "ගස්පෙනෙල",
+   "iast": "gaspenela",
+   "category": "plant",
+   "n_edges": 5,
+   "status": "unique",
+   "tier": "candidate",
+   "taxon": "Sapindus trifoliatus",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID002727",
+   "family": "Sapindaceae",
+   "candidates": [
+    {
+     "taxon": "Sapindus trifoliatus",
+     "names": [
+      "Sapindus trifoliatus"
+     ],
+     "sources": [
+      "IoA"
+     ],
+     "imppat": "IMPPAT3_PLTID002727"
+    }
+   ]
+  },
+  {
+   "id": "ing:දෙව්දුරු",
+   "surface": "දෙව්දුරු",
+   "iast": "devduru",
+   "category": "plant",
+   "n_edges": 5,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:මී පැණියෙන්",
+   "surface": "මී පැණියෙන්",
+   "iast": "mī pæṇiyen",
+   "category": null,
+   "n_edges": 5,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:දුම්මල",
+   "surface": "දුම්මල",
+   "iast": "dummala",
+   "category": "plant",
+   "n_edges": 5,
+   "status": "unique",
+   "tier": "candidate",
+   "taxon": "Shorea oblongifolia",
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": [
+    {
+     "taxon": "Shorea oblongifolia",
+     "names": [
+      "Shorea oblongifolia"
+     ],
+     "sources": [
+      "IoA"
+     ],
+     "imppat": null
+    }
+   ]
+  },
+  {
+   "id": "ing:රන්හිරියල්",
+   "surface": "රන්හිරියල්",
+   "iast": "ranhiriyal",
+   "category": null,
+   "n_edges": 5,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:පීතකරෝසන",
+   "surface": "පීතකරෝසන",
+   "iast": "pītakarosana",
+   "category": "plant",
+   "n_edges": 5,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:යකිනාරං",
+   "surface": "යකිනාරං",
+   "iast": "yakināraṃ",
+   "category": "plant",
+   "n_edges": 5,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:විෂ්ණුක්‍රාන්තිය",
+   "surface": "විෂ්ණුක්‍රාන්තිය",
+   "iast": "viṣṇukrāntiya",
+   "category": null,
+   "n_edges": 5,
+   "status": "unique",
+   "tier": "confirmed",
+   "taxon": "Evolvulus alsinoides",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID001326",
+   "family": "Convolvulaceae",
+   "candidates": [
+    {
+     "taxon": "Evolvulus alsinoides",
+     "names": [
+      "Evolvulus alsinoides"
+     ],
+     "sources": [
+      "MW+POWO"
+     ],
+     "imppat": "IMPPAT3_PLTID001326"
+    }
+   ]
+  },
+  {
+   "id": "ing:සැවැන්න",
+   "surface": "සැවැන්න",
+   "iast": "sævænna",
+   "category": null,
+   "n_edges": 5,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:සුවඳහොට",
+   "surface": "සුවඳහොට",
+   "iast": "suvan̆dahoṭa",
+   "category": null,
+   "n_edges": 5,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:විලඳ",
+   "surface": "විලඳ",
+   "iast": "vilan̆da",
+   "category": "plant",
+   "n_edges": 5,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:ලොත්",
+   "surface": "ලොත්",
+   "iast": "lot",
+   "category": "plant",
+   "n_edges": 5,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:හීන් ගොකටු",
+   "surface": "හීන් ගොකටු",
+   "iast": "hīn gokaṭu",
+   "category": "plant",
+   "n_edges": 5,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:අඹඇටමද",
+   "surface": "අඹඇටමද",
+   "iast": "am̆baæṭamada",
+   "category": "plant",
+   "n_edges": 5,
+   "status": "unique",
+   "tier": "confirmed",
+   "taxon": "Mangifera indica",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID001995",
+   "family": "Anacardiaceae",
+   "candidates": [
+    {
+     "taxon": "Mangifera indica",
+     "names": [
+      "Mangifera indica"
+     ],
+     "sources": [
+      "FloraLK",
+      "IoA"
+     ],
+     "imppat": "IMPPAT3_PLTID001995"
+    }
+   ]
+  },
+  {
+   "id": "ing:ලුණුවිල",
+   "surface": "ලුණුවිල",
+   "iast": "luṇuvila",
+   "category": "ingredient",
+   "n_edges": 5,
+   "status": "unique",
+   "tier": "confirmed",
+   "taxon": "Bacopa monnieri",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID000393",
+   "family": "Plantaginaceae",
+   "candidates": [
+    {
+     "taxon": "Bacopa monnieri",
+     "names": [
+      "Bacopa monnieri"
+     ],
+     "sources": [
+      "FloraLK",
+      "IoA"
+     ],
+     "imppat": "IMPPAT3_PLTID000393"
+    }
+   ]
+  },
+  {
+   "id": "ing:නෙළුම්ඊණු",
+   "surface": "නෙළුම්ඊණු",
+   "iast": "neḷumīṇu",
+   "category": null,
+   "n_edges": 5,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:පරූෂක",
+   "surface": "පරූෂක",
+   "iast": "parūṣaka",
+   "category": "plant",
+   "n_edges": 5,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:කිරිඅඟුන",
+   "surface": "කිරිඅඟුන",
+   "iast": "kirian̆guna",
+   "category": "plant",
+   "n_edges": 5,
+   "status": "ambiguous",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": [
+    {
+     "taxon": "Dregea volubilis",
+     "names": [
+      "Wattakaka volubilis"
+     ],
+     "sources": [
+      "IoA"
+     ],
+     "imppat": "IMPPAT3_PLTID001137"
+    },
+    {
+     "taxon": "Parsonsia alboflavescens",
+     "names": [
+      "Parsonsia alboflavescens"
+     ],
+     "sources": [
+      "IoA"
+     ],
+     "imppat": "IMPPAT3_PLTID002250"
+    }
+   ]
+  },
+  {
+   "id": "ing:ඇත්දෙමට",
+   "surface": "ඇත්දෙමට",
+   "iast": "ætdemaṭa",
+   "category": null,
+   "n_edges": 5,
+   "status": "unique",
+   "tier": "confirmed",
+   "taxon": "Gmelina arborea",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID001481",
+   "family": "Lamiaceae",
+   "candidates": [
+    {
+     "taxon": "Gmelina arborea",
+     "names": [
+      "Gmelina arborea"
+     ],
+     "sources": [
+      "FloraLK",
+      "IoA"
+     ],
+     "imppat": "IMPPAT3_PLTID001481"
+    }
+   ]
+  },
+  {
+   "id": "ing:දසමුල",
+   "surface": "දසමුල",
+   "iast": "dasamula",
+   "category": null,
+   "n_edges": 5,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:රුක්මල්",
+   "surface": "රුක්මල්",
+   "iast": "rukmal",
+   "category": "plant",
+   "n_edges": 5,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:ධාන්‍ය",
+   "surface": "ධාන්‍ය",
+   "iast": "dhānya",
+   "category": "plant",
+   "n_edges": 5,
+   "status": "unique",
+   "tier": "candidate",
+   "taxon": "Oryza sativa",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID002208",
+   "family": "Poaceae",
+   "candidates": [
+    {
+     "taxon": "Oryza sativa",
+     "names": [
+      "Oryza sativa"
+     ],
+     "sources": [
+      "IoA-Sanskrit"
+     ],
+     "imppat": "IMPPAT3_PLTID002208"
+    }
+   ]
+  },
+  {
+   "id": "ing:ගොංකැකිරි",
+   "surface": "ගොංකැකිරි",
+   "iast": "goṃkækiri",
+   "category": null,
+   "n_edges": 5,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:ත්‍රායමාණා",
+   "surface": "ත්‍රායමාණා",
+   "iast": "trāyamāṇā",
+   "category": "plant",
+   "n_edges": 5,
+   "status": "rejected",
+   "tier": null,
+   "taxon": null,
+   "override": "Monier-Williams 'Ficus heterophylla' is not the Ayurvedic trāyamāṇā (Gentiana kurroo)",
+   "imppat": null,
+   "family": null,
+   "candidates": [
+    {
+     "taxon": "Ficus heterophylla",
+     "names": [
+      "Ficus heterophylla"
+     ],
+     "sources": [
+      "MW+POWO"
+     ],
+     "imppat": null
+    }
+   ]
+  },
+  {
+   "id": "ing:බ්‍රාහ්මී",
+   "surface": "බ්‍රාහ්මී",
+   "iast": "brāhmī",
+   "category": "ingredient",
+   "n_edges": 5,
+   "status": "unique",
+   "tier": "confirmed",
+   "taxon": "Bacopa monnieri",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID000393",
+   "family": "Plantaginaceae",
+   "candidates": [
+    {
+     "taxon": "Bacopa monnieri",
+     "names": [
+      "Bacopa monnieri"
+     ],
+     "sources": [
+      "IoA-Sanskrit",
+      "Wikidata-sa"
+     ],
+     "imppat": "IMPPAT3_PLTID000393"
+    }
+   ]
+  },
+  {
+   "id": "ing:වෙනිවැල්වැට",
+   "surface": "වෙනිවැල්වැට",
+   "iast": "venivælvæṭa",
+   "category": null,
+   "n_edges": 5,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:මුරුවා",
+   "surface": "මුරුවා",
+   "iast": "muruvā",
+   "category": "plant",
+   "n_edges": 5,
+   "status": "unique",
+   "tier": "candidate",
+   "taxon": "Marsdenia tenacissima",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID002005",
+   "family": "Apocynaceae",
+   "candidates": [
+    {
+     "taxon": "Marsdenia tenacissima",
+     "names": [
+      "Marsdenia tenacissima"
+     ],
+     "sources": [
+      "IoA"
+     ],
+     "imppat": "IMPPAT3_PLTID002005"
+    }
+   ]
+  },
+  {
+   "id": "ing:ධන්වයාස",
+   "surface": "ධන්වයාස",
+   "iast": "dhanvayāsa",
+   "category": "plant",
+   "n_edges": 5,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:ශ්‍යාමා",
+   "surface": "ශ්‍යාමා",
+   "iast": "śyāmā",
+   "category": null,
+   "n_edges": 5,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:දේවදුරු",
+   "surface": "දේවදුරු",
+   "iast": "devaduru",
+   "category": null,
+   "n_edges": 5,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:නික කොල",
+   "surface": "නික කොල",
+   "iast": "nika kola",
+   "category": "plant",
+   "n_edges": 5,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:මූර්වා",
+   "surface": "මූර්වා",
+   "iast": "mūrvā",
+   "category": "ingredient",
+   "n_edges": 5,
+   "status": "ambiguous",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": [
+    {
+     "taxon": "Argyreia nervosa",
+     "names": [
+      "Argyreia nervosa"
+     ],
+     "sources": [
+      "IoA-Sanskrit"
+     ],
+     "imppat": "IMPPAT3_PLTID000295"
+    },
+    {
+     "taxon": "Chonemorpha fragrans",
+     "names": [
+      "Chonemorpha fragrans"
+     ],
+     "sources": [
+      "IoA-Sanskrit"
+     ],
+     "imppat": "IMPPAT3_PLTID000678"
+    },
+    {
+     "taxon": "Clematis gouriana",
+     "names": [
+      "Clematis gouriana"
+     ],
+     "sources": [
+      "IoA-Sanskrit"
+     ],
+     "imppat": "IMPPAT3_PLTID000746"
+    }
+   ]
+  },
+  {
+   "id": "ing:සිවංගුරු",
+   "surface": "සිවංගුරු",
+   "iast": "sivaṃguru",
+   "category": "mineral",
+   "n_edges": 5,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:එලඉඹුල් මැලියම්",
+   "surface": "එලඉඹුල් මැලියම්",
+   "iast": "elaim̆bul mæliyam",
+   "category": "plant",
+   "n_edges": 5,
+   "status": "ambiguous",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": [
+    {
+     "taxon": "Bombax ceiba",
+     "names": [
+      "Bombax ceiba"
+     ],
+     "sources": [
+      "IoA"
+     ],
+     "imppat": "IMPPAT3_PLTID000477"
+    },
+    {
+     "taxon": "Cochlospermum religiosum",
+     "names": [
+      "Cochlospermum religiosum"
+     ],
+     "sources": [
+      "IoA"
+     ],
+     "imppat": "IMPPAT3_PLTID000774"
+    }
+   ]
+  },
+  {
+   "id": "ing:කාන්ත ලෞහ",
+   "surface": "කාන්ත ලෞහ",
+   "iast": "kānta lauha",
+   "category": "mineral",
+   "n_edges": 5,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:ශංඛපුෂ්පී",
+   "surface": "ශංඛපුෂ්පී",
+   "iast": "śaṃkhapuṣpī",
+   "category": null,
+   "n_edges": 5,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:ගැටතුඹ",
+   "surface": "ගැටතුඹ",
+   "iast": "gæṭatum̆ba",
+   "category": "plant",
+   "n_edges": 5,
+   "status": "ambiguous",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": [
+    {
+     "taxon": "Leucas biflora",
+     "names": [
+      "Leucas biflora"
+     ],
+     "sources": [
+      "IoA"
+     ],
+     "imppat": null
+    },
+    {
+     "taxon": "Leucas zeylanica",
+     "names": [
+      "Leucas zeylanica"
+     ],
+     "sources": [
+      "IoA"
+     ],
+     "imppat": null
+    }
+   ]
+  },
+  {
+   "id": "ing:කපු",
+   "surface": "කපු",
+   "iast": "kapu",
+   "category": null,
+   "n_edges": 5,
+   "status": "unique",
+   "tier": "confirmed",
+   "taxon": "Gossypium arboreum",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID001494",
+   "family": "Malvaceae",
+   "candidates": [
+    {
+     "taxon": "Gossypium arboreum",
+     "names": [
+      "Gossypium arboreum"
+     ],
+     "sources": [
+      "FloraLK",
+      "IoA"
+     ],
+     "imppat": "IMPPAT3_PLTID001494"
+    }
+   ]
+  },
+  {
+   "id": "ing:යමානි",
+   "surface": "යමානි",
+   "iast": "yamāni",
+   "category": null,
+   "n_edges": 5,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:ලාක්ෂා",
+   "surface": "ලාක්ෂා",
+   "iast": "lākṣā",
+   "category": null,
+   "n_edges": 5,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:අබතෙල්",
+   "surface": "අබතෙල්",
+   "iast": "abatel",
+   "category": "plant",
+   "n_edges": 5,
+   "status": "unique",
+   "tier": "confirmed",
+   "taxon": "Brassica juncea",
+   "override": null,
+   "imppat": "IMPPAT3_PLTID000487",
+   "family": "Brassicaceae",
+   "candidates": [
+    {
+     "taxon": "Brassica juncea",
+     "names": [
+      "Brassica juncea"
+     ],
+     "sources": [
+      "FloraLK",
+      "IoA"
+     ],
+     "imppat": "IMPPAT3_PLTID000487"
+    }
+   ]
+  },
+  {
+   "id": "ing:මුරාමාංසි",
+   "surface": "මුරාමාංසි",
+   "iast": "murāmāṃsi",
+   "category": "plant",
+   "n_edges": 5,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:බින්තල්",
+   "surface": "බින්තල්",
+   "iast": "bintal",
+   "category": null,
+   "n_edges": 5,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:ගෝමූත්‍ර",
+   "surface": "ගෝමූත්‍ර",
+   "iast": "gomūtra",
+   "category": "animal_origin",
+   "n_edges": 5,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:වචනාවි",
+   "surface": "වචනාවි",
+   "iast": "vacanāvi",
+   "category": null,
+   "n_edges": 5,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  },
+  {
+   "id": "ing:සෘද්ධි",
+   "surface": "සෘද්ධි",
+   "iast": "sṛddhi",
+   "category": null,
+   "n_edges": 5,
+   "status": "unresolved",
+   "tier": null,
+   "taxon": null,
+   "override": null,
+   "imppat": null,
+   "family": null,
+   "candidates": []
+  }
+ ]
+}
