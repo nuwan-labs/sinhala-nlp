@@ -1,0 +1,161 @@
+{
+ "primary_bpe_mix": {
+  "n": 6,
+  "partial_rho": -0.007130136104902284,
+  "classical_p": 0.9928698638950977,
+  "permutation_p": 0.979004199160168,
+  "partial_kendall_on_residuals": 0.3333333333333333,
+  "R2_renyi_ranks_on_covariates": 1.0,
+  "partial_rho_shannon": 0.8664233019923309,
+  "partial_rho_by_epoch": {
+   "20": 0.02823157501632388,
+   "30": -0.007130136104902284,
+   "40": 1.0
+  },
+  "loo_range": [
+   -0.18108981823174405,
+   1.0
+  ],
+  "loo_most_influential": [
+   [
+    "bpe-500+wiki",
+    1.0
+   ],
+   [
+    "bpe-1000+wiki",
+    -0.18108981823174405
+   ],
+   [
+    "bpe-2000+wiki",
+    -0.18108981823174405
+   ]
+  ],
+  "min_detectable_partial_r_80pct_power": 0.9926547588414595,
+  "R2_F_on_quadratic_log_granularity": 0.8814435272994866,
+  "spearman_renyi_vs_quadratic_residual": -0.3714285714285715
+ },
+ "pooled_subword_22": {
+  "n": 22,
+  "partial_rho": -0.03063771397043161,
+  "classical_p": 0.8979724197227639,
+  "permutation_p": 0.8930213957208558,
+  "partial_kendall_on_residuals": -0.12554112554112554,
+  "R2_renyi_ranks_on_covariates": 0.9939245766496304,
+  "partial_rho_shannon": 0.2470293280050076,
+  "partial_rho_by_epoch": {
+   "20": 0.03544782644336681,
+   "30": -0.03063771397043161,
+   "40": -0.11975994572089042
+  },
+  "loo_range": [
+   -0.2406607439382103,
+   0.14998762635551985
+  ],
+  "loo_most_influential": [
+   [
+    "unigram-2000",
+    -0.2406607439382103
+   ],
+   [
+    "unigram-500",
+    0.14998762635551985
+   ],
+   [
+    "bpe-1000+wiki",
+    0.09605948852186695
+   ]
+  ],
+  "hierarchical_boot_ci(config+seed)": [
+   -0.46290895885384803,
+   0.3544638919200592
+  ],
+  "min_detectable_partial_r_80pct_power": 0.5911839833526782,
+  "R2_F_on_quadratic_log_granularity": 0.35731729104128496,
+  "spearman_renyi_vs_quadratic_residual": 0.016374929418407683
+ },
+ "all_27": {
+  "n": 27,
+  "partial_rho": 0.5523000591662516,
+  "classical_p": 0.004200268850468063,
+  "permutation_p": 0.004799040191961607,
+  "partial_kendall_on_residuals": 0.2934472934472935,
+  "R2_renyi_ranks_on_covariates": 0.813522843606409,
+  "partial_rho_shannon": 0.5804126424828918,
+  "partial_rho_by_epoch": {
+   "20": 0.7544699741498976,
+   "30": 0.5523000591662516,
+   "40": 0.5775120546630224
+  },
+  "loo_range": [
+   0.04345777246765763,
+   0.6032112143527515
+  ],
+  "loo_most_influential": [
+   [
+    "byte",
+    0.04345777246765763
+   ],
+   [
+    "bpe-500",
+    0.6032112143527515
+   ],
+   [
+    "unigram-500",
+    0.5972631544889031
+   ]
+  ],
+  "hierarchical_boot_ci(config+seed)": [
+   -0.3277935703066661,
+   0.827518899980224
+  ],
+  "min_detectable_partial_r_80pct_power": 0.5351255042517952,
+  "R2_F_on_quadratic_log_granularity": 0.6793034398124094,
+  "spearman_renyi_vs_quadratic_residual": -0.006715506715506716
+ },
+ "all_minus_byte_26": {
+  "n": 26,
+  "partial_rho": 0.04345777246765763,
+  "classical_p": 0.8402073737447933,
+  "permutation_p": 0.8400319936012798,
+  "partial_kendall_on_residuals": -0.05846153846153847,
+  "R2_renyi_ranks_on_covariates": 0.9910523504273504,
+  "partial_rho_shannon": 0.337587624288104,
+  "partial_rho_by_epoch": {
+   "20": 0.3071156303135163,
+   "30": 0.04345777246765763,
+   "40": 0.11344091983620316
+  },
+  "loo_range": [
+   -0.15568736289791976,
+   0.15034188943459914
+  ],
+  "loo_most_influential": [
+   [
+    "codepoint",
+    -0.15568736289791976
+   ],
+   [
+    "unigram-500+wiki",
+    -0.1220049258106988
+   ],
+   [
+    "bpe-500",
+    0.15034188943459914
+   ]
+  ],
+  "hierarchical_boot_ci(config+seed)": [
+   -0.45666867520390236,
+   0.525093996360513
+  ],
+  "min_detectable_partial_r_80pct_power": 0.5450809287304436,
+  "R2_F_on_quadratic_log_granularity": 0.47233832212709503,
+  "spearman_renyi_vs_quadratic_residual": -0.008547008547008546
+ },
+ "outcome_reliability_mean_of_3_seeds": 0.73127074989705,
+ "attenuation_factor_sqrt_reliability": 0.8551437013140247,
+ "regret": {
+  "oracle_minus_akshara": 0.009220989547644609,
+  "oracle_minus_intrinsic_choice": 0.014011178244327627,
+  "seed_sd": 0.006618730278357289
+ }
+}
