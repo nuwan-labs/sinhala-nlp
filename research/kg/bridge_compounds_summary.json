@@ -1,18 +1,18 @@
 {
- "n_taxa_confirmed": 96,
- "n_taxa_with_imppat_compounds": 90,
+ "n_taxa_confirmed": 119,
+ "n_taxa_with_imppat_compounds": 109,
  "edge_coverage": {
   "ingredient_edges": 11596,
-  "edges_with_taxon": 3005,
-  "edges_with_compounds": 2935,
-  "edges_part_matched": 568,
-  "share_with_taxon": 0.259,
-  "share_with_compounds": 0.253,
-  "part_matched_share_of_compound_edges": 0.194
+  "edges_with_taxon": 3928,
+  "edges_with_compounds": 3794,
+  "edges_part_matched": 627,
+  "share_with_taxon": 0.339,
+  "share_with_compounds": 0.327,
+  "part_matched_share_of_compound_edges": 0.165
  },
- "formulas_with_any_compound_linked": 621,
- "distinct_compounds": 3045,
- "distinct_target_genes": 1250,
- "lotus_taxa_found": 78,
+ "formulas_with_any_compound_linked": 641,
+ "distinct_compounds": 3381,
+ "distinct_target_genes": 1289,
+ "lotus_taxa_found": 68,
  "licence": "IMPPAT 3: CC BY-NC-ND 4.0 (keep private; publish IDs/counts only)"
 }

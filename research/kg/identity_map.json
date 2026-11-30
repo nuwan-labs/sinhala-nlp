@@ -4,35 +4,35 @@
   "edge_share_of_all_ingredient_edges": 0.786,
   "by_status_nodes": {
    "unique": 133,
-   "unresolved": 232,
-   "majority": 12,
+   "unresolved": 225,
+   "majority": 19,
    "ambiguous": 17,
    "rejected": 4,
    "curated": 2
   },
   "by_status_edge_share": {
-   "unique": 0.352,
-   "unresolved": 0.359,
-   "majority": 0.028,
+   "unique": 0.359,
+   "unresolved": 0.344,
+   "majority": 0.036,
    "ambiguous": 0.04,
    "rejected": 0.006,
    "curated": 0.002
   },
-  "with_imppat": 131,
+  "with_imppat": 137,
   "by_tier_nodes": {
-   "confirmed": 94,
-   "candidate": 51,
-   "null": 253,
+   "confirmed": 117,
+   "null": 246,
+   "candidate": 35,
    "curated": 2
   },
   "by_tier_edge_share": {
-   "confirmed": 0.256,
-   "candidate": 0.124,
+   "confirmed": 0.335,
+   "candidate": 0.06,
    "curated": 0.002
   },
   "sources_used": {
-   "FloraLK": 78,
-   "IoA": 132,
+   "FloraLK": 109,
+   "IoA": 130,
    "Wikidata": 37,
    "IoA-Sanskrit": 20,
    "MW+POWO": 9,
@@ -74,7 +74,7 @@
    "category": "plant",
    "n_edges": 232,
    "status": "unique",
-   "tier": "candidate",
+   "tier": "confirmed",
    "taxon": "Piper longum",
    "override": null,
    "imppat": "IMPPAT3_PLTID002364",
@@ -86,6 +86,7 @@
       "Piper longum"
      ],
      "sources": [
+      "FloraLK",
       "IoA"
      ],
      "imppat": "IMPPAT3_PLTID002364"
@@ -212,7 +213,7 @@
    "category": "plant",
    "n_edges": 146,
    "status": "unique",
-   "tier": "candidate",
+   "tier": "confirmed",
    "taxon": "Cyperus rotundus",
    "override": null,
    "imppat": "IMPPAT3_PLTID000992",
@@ -224,6 +225,7 @@
       "Cyperus rotundus"
      ],
      "sources": [
+      "FloraLK",
       "IoA"
      ],
      "imppat": "IMPPAT3_PLTID000992"
@@ -284,6 +286,16 @@
    "imppat": null,
    "family": null,
    "candidates": [
+    {
+     "taxon": "Cedrus deodara",
+     "names": [
+      "Cedrus deodara"
+     ],
+     "sources": [
+      "FloraLK"
+     ],
+     "imppat": "IMPPAT3_PLTID000628"
+    },
     {
      "taxon": "Erythroxylum monogynum",
      "names": [
@@ -456,6 +468,7 @@
       "Acorus calamus"
      ],
      "sources": [
+      "FloraLK",
       "IoA",
       "Wikidata"
      ],
@@ -717,7 +730,7 @@
    "category": "plant",
    "n_edges": 73,
    "status": "unique",
-   "tier": "candidate",
+   "tier": "confirmed",
    "taxon": "Myristica fragrans",
    "override": null,
    "imppat": "IMPPAT3_PLTID002116",
@@ -729,6 +742,7 @@
       "Myristica fragrans"
      ],
      "sources": [
+      "FloraLK",
       "IoA"
      ],
      "imppat": "IMPPAT3_PLTID002116"
@@ -896,7 +910,7 @@
    "category": "plant",
    "n_edges": 61,
    "status": "unique",
-   "tier": "candidate",
+   "tier": "confirmed",
    "taxon": "Piper longum",
    "override": null,
    "imppat": "IMPPAT3_PLTID002364",
@@ -908,6 +922,7 @@
       "Piper longum"
      ],
      "sources": [
+      "FloraLK",
       "IoA"
      ],
      "imppat": "IMPPAT3_PLTID002364"
@@ -946,13 +961,24 @@
    "iast": "siviya",
    "category": "plant",
    "n_edges": 58,
-   "status": "unresolved",
-   "tier": null,
-   "taxon": null,
+   "status": "unique",
+   "tier": "confirmed",
+   "taxon": "Piper wallichii",
    "override": null,
-   "imppat": null,
-   "family": null,
-   "candidates": []
+   "imppat": "IMPPAT3_PLTID002374",
+   "family": "Piperaceae",
+   "candidates": [
+    {
+     "taxon": "Piper wallichii",
+     "names": [
+      "Piper wallichii"
+     ],
+     "sources": [
+      "FloraLK"
+     ],
+     "imppat": "IMPPAT3_PLTID002374"
+    }
+   ]
   },
   {
    "id": "ing:කටුවැල්බටු",
@@ -1093,7 +1119,7 @@
    "category": "plant",
    "n_edges": 50,
    "status": "unique",
-   "tier": "candidate",
+   "tier": "confirmed",
    "taxon": "Rubia cordifolia",
    "override": null,
    "imppat": "IMPPAT3_PLTID002650",
@@ -1105,6 +1131,7 @@
       "Rubia cordifolia"
      ],
      "sources": [
+      "FloraLK",
       "IoA"
      ],
      "imppat": "IMPPAT3_PLTID002650"
@@ -1213,7 +1240,7 @@
    "category": "plant",
    "n_edges": 45,
    "status": "unique",
-   "tier": "candidate",
+   "tier": "confirmed",
    "taxon": "Coleus hadiensis",
    "override": null,
    "imppat": null,
@@ -1225,6 +1252,7 @@
       "Coleus hadiensis"
      ],
      "sources": [
+      "FloraLK",
       "IoA"
      ],
      "imppat": null
@@ -1276,13 +1304,24 @@
    "iast": "peruṃkāyam",
    "category": null,
    "n_edges": 42,
-   "status": "unresolved",
-   "tier": null,
-   "taxon": null,
+   "status": "unique",
+   "tier": "confirmed",
+   "taxon": "Gardenia gummifera",
    "override": null,
-   "imppat": null,
-   "family": null,
-   "candidates": []
+   "imppat": "IMPPAT3_PLTID001427",
+   "family": "Rubiaceae",
+   "candidates": [
+    {
+     "taxon": "Gardenia gummifera",
+     "names": [
+      "Gardenia gummifera"
+     ],
+     "sources": [
+      "FloraLK"
+     ],
+     "imppat": "IMPPAT3_PLTID001427"
+    }
+   ]
   },
   {
    "id": "ing:කහ",
@@ -1622,7 +1661,7 @@
    "category": "plant",
    "n_edges": 34,
    "status": "unique",
-   "tier": "candidate",
+   "tier": "confirmed",
    "taxon": "Solanum melongena",
    "override": null,
    "imppat": "IMPPAT3_PLTID002875",
@@ -1634,6 +1673,7 @@
       "Solanum melongena"
      ],
      "sources": [
+      "FloraLK",
       "IoA"
      ],
      "imppat": "IMPPAT3_PLTID002875"
@@ -1820,7 +1860,7 @@
    "iast": "dætta",
    "category": "plant",
    "n_edges": 29,
-   "status": "unique",
+   "status": "majority",
    "tier": "confirmed",
    "taxon": "Boehmeria nivea",
    "override": null,
@@ -1837,6 +1877,16 @@
       "IoA"
      ],
      "imppat": "IMPPAT3_PLTID000472"
+    },
+    {
+     "taxon": "Baliospermum solanifolium",
+     "names": [
+      "Baliospermum solanifolium"
+     ],
+     "sources": [
+      "FloraLK"
+     ],
+     "imppat": "IMPPAT3_PLTID000398"
     }
    ]
   },
@@ -1885,8 +1935,8 @@
    "iast": "hin̆guru piyali",
    "category": "plant",
    "n_edges": 28,
-   "status": "unique",
-   "tier": "candidate",
+   "status": "majority",
+   "tier": "confirmed",
    "taxon": "Kaempferia galanga",
    "override": null,
    "imppat": "IMPPAT3_PLTID001794",
@@ -1898,9 +1948,20 @@
       "Kaempferia galanga"
      ],
      "sources": [
+      "FloraLK",
       "IoA"
      ],
      "imppat": "IMPPAT3_PLTID001794"
+    },
+    {
+     "taxon": "Globba marantina",
+     "names": [
+      "Globba marantina"
+     ],
+     "sources": [
+      "FloraLK"
+     ],
+     "imppat": "IMPPAT3_PLTID003568"
     }
    ]
   },
@@ -2019,13 +2080,24 @@
    "iast": "perumkāyam",
    "category": "plant",
    "n_edges": 25,
-   "status": "unresolved",
-   "tier": null,
-   "taxon": null,
+   "status": "unique",
+   "tier": "confirmed",
+   "taxon": "Gardenia gummifera",
    "override": null,
-   "imppat": null,
-   "family": null,
-   "candidates": []
+   "imppat": "IMPPAT3_PLTID001427",
+   "family": "Rubiaceae",
+   "candidates": [
+    {
+     "taxon": "Gardenia gummifera",
+     "names": [
+      "Gardenia gummifera"
+     ],
+     "sources": [
+      "FloraLK"
+     ],
+     "imppat": "IMPPAT3_PLTID001427"
+    }
+   ]
   },
   {
    "id": "ing:කර්කටකශෘංගි",
@@ -2191,6 +2263,7 @@
       "Prunus cerasoides"
      ],
      "sources": [
+      "FloraLK",
       "IoA",
       "MW+POWO"
      ],
@@ -2549,13 +2622,24 @@
    "iast": "dehi",
    "category": "plant",
    "n_edges": 19,
-   "status": "unresolved",
-   "tier": null,
-   "taxon": null,
+   "status": "unique",
+   "tier": "confirmed",
+   "taxon": "Citrus aurantiifolia",
    "override": null,
-   "imppat": null,
-   "family": null,
-   "candidates": []
+   "imppat": "IMPPAT3_PLTID000721",
+   "family": "Rutaceae",
+   "candidates": [
+    {
+     "taxon": "Citrus aurantiifolia",
+     "names": [
+      "Citrus aurantiifolia"
+     ],
+     "sources": [
+      "FloraLK"
+     ],
+     "imppat": "IMPPAT3_PLTID000721"
+    }
+   ]
   },
   {
    "id": "ing:කුප්පමේනිය",
@@ -2734,7 +2818,7 @@
    "category": "ingredient",
    "n_edges": 18,
    "status": "unique",
-   "tier": "candidate",
+   "tier": "confirmed",
    "taxon": "Cyperus rotundus",
    "override": null,
    "imppat": "IMPPAT3_PLTID000992",
@@ -2746,6 +2830,7 @@
       "Cyperus rotundus"
      ],
      "sources": [
+      "FloraLK",
       "IoA"
      ],
      "imppat": "IMPPAT3_PLTID000992"
@@ -2783,13 +2868,23 @@
    "iast": "midi",
    "category": "plant",
    "n_edges": 18,
-   "status": "unique",
-   "tier": "confirmed",
-   "taxon": "Vitis vinifera",
+   "status": "ambiguous",
+   "tier": null,
+   "taxon": null,
    "override": null,
-   "imppat": "IMPPAT3_PLTID003242",
-   "family": "Vitaceae",
+   "imppat": null,
+   "family": null,
    "candidates": [
+    {
+     "taxon": "Premna serratifolia",
+     "names": [
+      "Premna serratifolia"
+     ],
+     "sources": [
+      "FloraLK"
+     ],
+     "imppat": "IMPPAT3_PLTID002468"
+    },
     {
      "taxon": "Vitis vinifera",
      "names": [
@@ -2861,12 +2956,12 @@
    "iast": "velā",
    "category": null,
    "n_edges": 17,
-   "status": "ambiguous",
-   "tier": null,
-   "taxon": null,
+   "status": "majority",
+   "tier": "confirmed",
+   "taxon": "Cleome gynandra",
    "override": null,
-   "imppat": null,
-   "family": null,
+   "imppat": "IMPPAT3_PLTID000751",
+   "family": "Cleomaceae",
    "candidates": [
     {
      "taxon": "Cleome gynandra",
@@ -2874,6 +2969,7 @@
       "Cleome gynandra"
      ],
      "sources": [
+      "FloraLK",
       "IoA"
      ],
      "imppat": "IMPPAT3_PLTID000751"
@@ -3194,7 +3290,7 @@
    "category": "plant",
    "n_edges": 15,
    "status": "unique",
-   "tier": "candidate",
+   "tier": "confirmed",
    "taxon": "Macrotyloma uniflorum",
    "override": null,
    "imppat": "IMPPAT3_PLTID001962",
@@ -3206,6 +3302,7 @@
       "Macrotyloma uniflorum"
      ],
      "sources": [
+      "FloraLK",
       "IoA"
      ],
      "imppat": "IMPPAT3_PLTID001962"
@@ -3218,13 +3315,24 @@
    "iast": "vālmoḷan̆gu",
    "category": "plant",
    "n_edges": 15,
-   "status": "unresolved",
-   "tier": null,
-   "taxon": null,
+   "status": "unique",
+   "tier": "confirmed",
+   "taxon": "Piper cubeba",
    "override": null,
-   "imppat": null,
-   "family": null,
-   "candidates": []
+   "imppat": "IMPPAT3_PLTID002361",
+   "family": "Piperaceae",
+   "candidates": [
+    {
+     "taxon": "Piper cubeba",
+     "names": [
+      "Piper cubeba"
+     ],
+     "sources": [
+      "FloraLK"
+     ],
+     "imppat": "IMPPAT3_PLTID002361"
+    }
+   ]
   },
   {
    "id": "ing:කංසා",
@@ -3739,6 +3847,7 @@
       "Abelmoschus angulosus"
      ],
      "sources": [
+      "FloraLK",
       "IoA"
      ],
      "imppat": null
@@ -4001,7 +4110,7 @@
    "category": "plant",
    "n_edges": 12,
    "status": "unique",
-   "tier": "candidate",
+   "tier": "confirmed",
    "taxon": "Stereospermum chelonoides",
    "override": null,
    "imppat": "IMPPAT3_PLTID002949",
@@ -4013,6 +4122,7 @@
       "Stereospermum chelonoides"
      ],
      "sources": [
+      "FloraLK",
       "IoA"
      ],
      "imppat": "IMPPAT3_PLTID002949"
@@ -4188,7 +4298,7 @@
    "category": "plant",
    "n_edges": 11,
    "status": "unique",
-   "tier": "candidate",
+   "tier": "confirmed",
    "taxon": "Phoenix dactylifera",
    "override": null,
    "imppat": "IMPPAT3_PLTID002309",
@@ -4200,6 +4310,7 @@
       "Phoenix dactylifera"
      ],
      "sources": [
+      "FloraLK",
       "IoA"
      ],
      "imppat": "IMPPAT3_PLTID002309"
@@ -4254,8 +4365,8 @@
    "iast": "erabadu",
    "category": "plant",
    "n_edges": 11,
-   "status": "unique",
-   "tier": "candidate",
+   "status": "majority",
+   "tier": "confirmed",
    "taxon": "Erythrina variegata",
    "override": null,
    "imppat": "IMPPAT3_PLTID001243",
@@ -4267,9 +4378,20 @@
       "Erythrina variegata"
      ],
      "sources": [
+      "FloraLK",
       "IoA"
      ],
      "imppat": "IMPPAT3_PLTID001243"
+    },
+    {
+     "taxon": "Erythrina subumbrans",
+     "names": [
+      "Erythrina subumbrans"
+     ],
+     "sources": [
+      "FloraLK"
+     ],
+     "imppat": "IMPPAT3_PLTID001242"
     }
    ]
   },
@@ -4606,13 +4728,24 @@
    "iast": "puhul",
    "category": "plant",
    "n_edges": 10,
-   "status": "unresolved",
-   "tier": null,
-   "taxon": null,
+   "status": "unique",
+   "tier": "confirmed",
+   "taxon": "Benincasa hispida",
    "override": null,
-   "imppat": null,
-   "family": null,
-   "candidates": []
+   "imppat": "IMPPAT3_PLTID000426",
+   "family": "Cucurbitaceae",
+   "candidates": [
+    {
+     "taxon": "Benincasa hispida",
+     "names": [
+      "Benincasa hispida"
+     ],
+     "sources": [
+      "FloraLK"
+     ],
+     "imppat": "IMPPAT3_PLTID000426"
+    }
+   ]
   },
   {
    "id": "ing:වියලිඉඟුරු",
@@ -4765,13 +4898,24 @@
    "iast": "doḍam",
    "category": "plant",
    "n_edges": 9,
-   "status": "unresolved",
-   "tier": null,
-   "taxon": null,
+   "status": "unique",
+   "tier": "confirmed",
+   "taxon": "Citrus aurantium",
    "override": null,
-   "imppat": null,
-   "family": null,
-   "candidates": []
+   "imppat": "IMPPAT3_PLTID000722",
+   "family": "Rutaceae",
+   "candidates": [
+    {
+     "taxon": "Citrus aurantium",
+     "names": [
+      "Citrus aurantium"
+     ],
+     "sources": [
+      "FloraLK"
+     ],
+     "imppat": "IMPPAT3_PLTID000722"
+    }
+   ]
   },
   {
    "id": "ing:කුඩුමිරිස",
@@ -4779,7 +4923,7 @@
    "iast": "kuḍumirisa",
    "category": "plant",
    "n_edges": 9,
-   "status": "unique",
+   "status": "majority",
    "tier": "confirmed",
    "taxon": "Zanthoxylum asiaticum",
    "override": null,
@@ -4794,6 +4938,16 @@
      "sources": [
       "FloraLK",
       "IoA"
+     ],
+     "imppat": null
+    },
+    {
+     "taxon": "Desmos zeylanicus",
+     "names": [
+      "Desmos zeylanicus"
+     ],
+     "sources": [
+      "FloraLK"
      ],
      "imppat": null
     }
@@ -5031,6 +5185,7 @@
       "Vigna mungo"
      ],
      "sources": [
+      "FloraLK",
       "Wikidata"
      ],
      "imppat": "IMPPAT3_PLTID003221"
@@ -5325,6 +5480,7 @@
       "Tamarindus indica"
      ],
      "sources": [
+      "FloraLK",
       "IoA",
       "Wikidata"
      ],
@@ -5688,7 +5844,7 @@
    "category": "plant",
    "n_edges": 8,
    "status": "unique",
-   "tier": "candidate",
+   "tier": "confirmed",
    "taxon": "Gardenia crameri",
    "override": null,
    "imppat": null,
@@ -5700,6 +5856,7 @@
       "Gardenia crameri"
      ],
      "sources": [
+      "FloraLK",
       "IoA"
      ],
      "imppat": null
@@ -5978,13 +6135,24 @@
    "iast": "ættora",
    "category": "plant",
    "n_edges": 7,
-   "status": "majority",
-   "tier": "confirmed",
-   "taxon": "Senna alata",
+   "status": "ambiguous",
+   "tier": null,
+   "taxon": null,
    "override": null,
-   "imppat": "IMPPAT3_PLTID002796",
-   "family": "Leguminosae",
+   "imppat": null,
+   "family": null,
    "candidates": [
+    {
+     "taxon": "Panicum repens",
+     "names": [
+      "Panicum repens"
+     ],
+     "sources": [
+      "FloraLK",
+      "IoA"
+     ],
+     "imppat": null
+    },
     {
      "taxon": "Senna alata",
      "names": [
@@ -5997,14 +6165,14 @@
      "imppat": "IMPPAT3_PLTID002796"
     },
     {
-     "taxon": "Panicum repens",
+     "taxon": "Cajanus trinervius",
      "names": [
-      "Panicum repens"
+      "Cajanus trinervius"
      ],
      "sources": [
-      "IoA"
+      "FloraLK"
      ],
-     "imppat": null
+     "imppat": "IMPPAT3_PLTID000539"
     }
    ]
   },
@@ -6584,9 +6752,9 @@
    "iast": "vælkaham̆biliyā",
    "category": "plant",
    "n_edges": 6,
-   "status": "ambiguous",
-   "tier": null,
-   "taxon": null,
+   "status": "majority",
+   "tier": "confirmed",
+   "taxon": "Tragia hispida",
    "override": null,
    "imppat": null,
    "family": null,
@@ -6597,7 +6765,18 @@
       "Tragia hispida"
      ],
      "sources": [
+      "FloraLK",
       "IoA"
+     ],
+     "imppat": null
+    },
+    {
+     "taxon": "Tragia gallabatensis",
+     "names": [
+      "Tragia gallabatensis"
+     ],
+     "sources": [
+      "FloraLK"
      ],
      "imppat": null
     },
@@ -7153,7 +7332,7 @@
    "category": "plant",
    "n_edges": 5,
    "status": "unique",
-   "tier": "candidate",
+   "tier": "confirmed",
    "taxon": "Sapindus trifoliatus",
    "override": null,
    "imppat": "IMPPAT3_PLTID002727",
@@ -7165,6 +7344,7 @@
       "Sapindus trifoliatus"
      ],
      "sources": [
+      "FloraLK",
       "IoA"
      ],
      "imppat": "IMPPAT3_PLTID002727"
@@ -7205,13 +7385,23 @@
    "iast": "dummala",
    "category": "plant",
    "n_edges": 5,
-   "status": "unique",
-   "tier": "candidate",
-   "taxon": "Shorea oblongifolia",
+   "status": "ambiguous",
+   "tier": null,
+   "taxon": null,
    "override": null,
    "imppat": null,
    "family": null,
    "candidates": [
+    {
+     "taxon": "Hopea brevipetiolaris",
+     "names": [
+      "Hopea brevipetiolaris"
+     ],
+     "sources": [
+      "FloraLK"
+     ],
+     "imppat": null
+    },
     {
      "taxon": "Shorea oblongifolia",
      "names": [
@@ -7219,6 +7409,16 @@
      ],
      "sources": [
       "IoA"
+     ],
+     "imppat": null
+    },
+    {
+     "taxon": "Vatica obscura",
+     "names": [
+      "Vatica obscura"
+     ],
+     "sources": [
+      "FloraLK"
      ],
      "imppat": null
     }
@@ -7473,6 +7673,16 @@
       "IoA"
      ],
      "imppat": "IMPPAT3_PLTID002250"
+    },
+    {
+     "taxon": "Vincetoxicum bracteatum",
+     "names": [
+      "Vincetoxicum bracteatum"
+     ],
+     "sources": [
+      "FloraLK"
+     ],
+     "imppat": null
     }
    ]
   },
@@ -7843,27 +8053,28 @@
    "iast": "gæṭatum̆ba",
    "category": "plant",
    "n_edges": 5,
-   "status": "ambiguous",
-   "tier": null,
-   "taxon": null,
+   "status": "majority",
+   "tier": "confirmed",
+   "taxon": "Leucas zeylanica",
    "override": null,
    "imppat": null,
    "family": null,
    "candidates": [
     {
-     "taxon": "Leucas biflora",
+     "taxon": "Leucas zeylanica",
      "names": [
-      "Leucas biflora"
+      "Leucas zeylanica"
      ],
      "sources": [
+      "FloraLK",
       "IoA"
      ],
      "imppat": null
     },
     {
-     "taxon": "Leucas zeylanica",
+     "taxon": "Leucas biflora",
      "names": [
-      "Leucas zeylanica"
+      "Leucas biflora"
      ],
      "sources": [
       "IoA"
@@ -7878,7 +8089,7 @@
    "iast": "kapu",
    "category": null,
    "n_edges": 5,
-   "status": "unique",
+   "status": "majority",
    "tier": "confirmed",
    "taxon": "Gossypium arboreum",
    "override": null,
@@ -7895,6 +8106,16 @@
       "IoA"
      ],
      "imppat": "IMPPAT3_PLTID001494"
+    },
+    {
+     "taxon": "Gossypium hirsutum",
+     "names": [
+      "Gossypium hirsutum"
+     ],
+     "sources": [
+      "FloraLK"
+     ],
+     "imppat": "IMPPAT3_PLTID001497"
     }
    ]
   },
