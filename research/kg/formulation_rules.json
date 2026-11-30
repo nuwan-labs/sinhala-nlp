@@ -1,0 +1,566 @@
+{
+ "ingredient_rules": [
+  {
+   "rule": "contains(F,මහාමේදා) -> contains(F,මේදා)",
+   "iast": "mahāmedā -> medā",
+   "support": 8,
+   "confidence": 1.0,
+   "lift": 63.73
+  },
+  {
+   "rule": "contains(F,මේදා) -> contains(F,මහාමේදා)",
+   "iast": "medā -> mahāmedā",
+   "support": 8,
+   "confidence": 0.727,
+   "lift": 63.73
+  },
+  {
+   "rule": "contains(F,ක්ෂීරකාකෝලී) -> contains(F,කාකෝලී)",
+   "iast": "kṣīrakākolī -> kākolī",
+   "support": 8,
+   "confidence": 0.889,
+   "lift": 56.65
+  },
+  {
+   "rule": "contains(F,කාකෝලී) -> contains(F,ක්ෂීරකාකෝලී)",
+   "iast": "kākolī -> kṣīrakākolī",
+   "support": 8,
+   "confidence": 0.727,
+   "lift": 56.65
+  },
+  {
+   "rule": "contains(F,නෙල්ලි) -> contains(F,බුළු)",
+   "iast": "nelli -> buḷu",
+   "support": 72,
+   "confidence": 0.667,
+   "lift": 5.92
+  },
+  {
+   "rule": "contains(F,බුළු) -> contains(F,නෙල්ලි)",
+   "iast": "buḷu -> nelli",
+   "support": 72,
+   "confidence": 0.911,
+   "lift": 5.92
+  },
+  {
+   "rule": "contains(F,ගන්ධක) -> contains(F,රසදිය)",
+   "iast": "gandhaka -> rasadiya",
+   "support": 50,
+   "confidence": 0.685,
+   "lift": 8.42
+  },
+  {
+   "rule": "contains(F,රසදිය) -> contains(F,ගන්ධක)",
+   "iast": "rasadiya -> gandhaka",
+   "support": 50,
+   "confidence": 0.877,
+   "lift": 8.42
+  },
+  {
+   "rule": "contains(F,තොටිල) -> contains(F,පළොල්)",
+   "iast": "toṭila -> paḷol",
+   "support": 11,
+   "confidence": 0.647,
+   "lift": 37.8
+  },
+  {
+   "rule": "contains(F,පළොල්) -> contains(F,තොටිල)",
+   "iast": "paḷol -> toṭila",
+   "support": 11,
+   "confidence": 0.917,
+   "lift": 37.8
+  },
+  {
+   "rule": "contains(F,මහාමේදා) -> contains(F,ජීවක)",
+   "iast": "mahāmedā -> jīvaka",
+   "support": 8,
+   "confidence": 1.0,
+   "lift": 50.07
+  },
+  {
+   "rule": "contains(F,කාකෝලී) -> contains(F,මේදා)",
+   "iast": "kākolī -> medā",
+   "support": 8,
+   "confidence": 0.727,
+   "lift": 46.35
+  },
+  {
+   "rule": "contains(F,මේදා) -> contains(F,කාකෝලී)",
+   "iast": "medā -> kākolī",
+   "support": 8,
+   "confidence": 0.727,
+   "lift": 46.35
+  },
+  {
+   "rule": "contains(F,කාකෝලී) -> contains(F,ජීවක)",
+   "iast": "kākolī -> jīvaka",
+   "support": 9,
+   "confidence": 0.818,
+   "lift": 40.97
+  },
+  {
+   "rule": "contains(F,ජීවක) -> contains(F,කාකෝලී)",
+   "iast": "jīvaka -> kākolī",
+   "support": 9,
+   "confidence": 0.643,
+   "lift": 40.97
+  },
+  {
+   "rule": "contains(F,ජීවක) -> contains(F,මේදා)",
+   "iast": "jīvaka -> medā",
+   "support": 9,
+   "confidence": 0.643,
+   "lift": 40.97
+  },
+  {
+   "rule": "contains(F,මේදා) -> contains(F,ජීවක)",
+   "iast": "medā -> jīvaka",
+   "support": 9,
+   "confidence": 0.818,
+   "lift": 40.97
+  },
+  {
+   "rule": "contains(F,වසාවාසි) -> contains(F,සාදික්කා)",
+   "iast": "vasāvāsi -> sādikkā",
+   "support": 43,
+   "confidence": 0.86,
+   "lift": 8.37
+  },
+  {
+   "rule": "contains(F,කරාබු) -> contains(F,සාදික්කා)",
+   "iast": "karābu -> sādikkā",
+   "support": 54,
+   "confidence": 0.667,
+   "lift": 6.49
+  },
+  {
+   "rule": "contains(F,සාදික්කා) -> contains(F,කරාබු)",
+   "iast": "sādikkā -> karābu",
+   "support": 54,
+   "confidence": 0.75,
+   "lift": 6.49
+  },
+  {
+   "rule": "contains(F,බුළු) -> contains(F,අරළු)",
+   "iast": "buḷu -> araḷu",
+   "support": 76,
+   "confidence": 0.962,
+   "lift": 4.56
+  },
+  {
+   "rule": "contains(F,නෙල්ලි) -> contains(F,අරළු)",
+   "iast": "nelli -> araḷu",
+   "support": 87,
+   "confidence": 0.806,
+   "lift": 3.82
+  },
+  {
+   "rule": "contains(F,වසාවාසි) -> contains(F,කරාබු)",
+   "iast": "vasāvāsi -> karābu",
+   "support": 42,
+   "confidence": 0.84,
+   "lift": 7.27
+  },
+  {
+   "rule": "contains(F,බළල් ලුණු) -> contains(F,සුවසලුණු)",
+   "iast": "baḷal luṇu -> suvasaluṇu",
+   "support": 11,
+   "confidence": 0.846,
+   "lift": 26.96
+  },
+  {
+   "rule": "contains(F,සුදුදුරු) -> contains(F,කළුදුරු)",
+   "iast": "sududuru -> kaḷuduru",
+   "support": 47,
+   "confidence": 0.635,
+   "lift": 5.36
+  },
+  {
+   "rule": "contains(F,සීනක්කාරම්) -> contains(F,පල්මානික්කම්)",
+   "iast": "sīnakkāram -> palmānikkam",
+   "support": 11,
+   "confidence": 0.733,
+   "lift": 22.35
+  },
+  {
+   "rule": "contains(F,දෙහි) -> contains(F,කුඹුරු)",
+   "iast": "dehi -> kum̆buru",
+   "support": 10,
+   "confidence": 0.833,
+   "lift": 22.47
+  },
+  {
+   "rule": "contains(F,ඔළිඳ) -> contains(F,කුප්පමේනිය)",
+   "iast": "oḷin̆da -> kuppameniya",
+   "support": 8,
+   "confidence": 0.667,
+   "lift": 27.49
+  },
+  {
+   "rule": "contains(F,තේජපත්‍ර) -> contains(F,කුරුඳු)",
+   "iast": "tejapatra -> kurun̆du",
+   "support": 34,
+   "confidence": 0.739,
+   "lift": 6.4
+  },
+  {
+   "rule": "contains(F,අභ්ර) -> contains(F,ලෞහ)",
+   "iast": "abhra -> lauha",
+   "support": 16,
+   "confidence": 0.762,
+   "lift": 9.89
+  },
+  {
+   "rule": "contains(F,එලකිරී) -> contains(F,තලතෙල්)",
+   "iast": "elakirī -> talatel",
+   "support": 25,
+   "confidence": 0.658,
+   "lift": 6.23
+  },
+  {
+   "rule": "contains(F,වසාවාසි) -> contains(F,කළුදුරු)",
+   "iast": "vasāvāsi -> kaḷuduru",
+   "support": 30,
+   "confidence": 0.6,
+   "lift": 5.07
+  },
+  {
+   "rule": "contains(F,තාම්ර) -> contains(F,ලෞහ)",
+   "iast": "tāmra -> lauha",
+   "support": 16,
+   "confidence": 0.727,
+   "lift": 9.44
+  },
+  {
+   "rule": "contains(F,තුවරලා) -> contains(F,ජටාමාංස)",
+   "iast": "tuvaralā -> jaṭāmāṃsa",
+   "support": 10,
+   "confidence": 0.625,
+   "lift": 14.6
+  },
+  {
+   "rule": "contains(F,කුඹුරු) -> contains(F,සුදු ලූනු)",
+   "iast": "kum̆buru -> sudu lūnu",
+   "support": 17,
+   "confidence": 0.654,
+   "lift": 7.51
+  },
+  {
+   "rule": "contains(F,තාම්ර) -> contains(F,ගන්ධක)",
+   "iast": "tāmra -> gandhaka",
+   "support": 17,
+   "confidence": 0.773,
+   "lift": 7.42
+  },
+  {
+   "rule": "contains(F,නාමල්දෙණු) -> contains(F,කුරුඳු)",
+   "iast": "nāmaldeṇu -> kurun̆du",
+   "support": 23,
+   "confidence": 0.605,
+   "lift": 5.24
+  },
+  {
+   "rule": "contains(F,පටෝල) -> contains(F,ආඩතෝඩා)",
+   "iast": "paṭola -> āḍatoḍā",
+   "support": 10,
+   "confidence": 0.667,
+   "lift": 11.98
+  },
+  {
+   "rule": "contains(F,වේලා) -> contains(F,නික)",
+   "iast": "velā -> nika",
+   "support": 11,
+   "confidence": 0.688,
+   "lift": 10.71
+  },
+  {
+   "rule": "contains(F,වංග) -> contains(F,ලෞහ)",
+   "iast": "vaṃga -> lauha",
+   "support": 11,
+   "confidence": 0.786,
+   "lift": 10.2
+  }
+ ],
+ "indication_rules": [
+  {
+   "rule": "treats(F,අක්ෂි) -> contains(F,ඉඟිනි ඇට)",
+   "iast": "akṣi -> in̆gini æṭa",
+   "support": 6,
+   "confidence": 0.462,
+   "lift": 14.07
+  },
+  {
+   "rule": "treats(F,වාත) -> contains(F,දේවදාර)",
+   "iast": "vāta -> devadāra",
+   "support": 30,
+   "confidence": 0.405,
+   "lift": 2.76
+  },
+  {
+   "rule": "treats(F,භ්‍රම) -> contains(F,පද්මකාෂ්ඨ)",
+   "iast": "bhrama -> padmakāṣṭha",
+   "support": 7,
+   "confidence": 0.35,
+   "lift": 10.22
+  },
+  {
+   "rule": "treats(F,කාස) -> contains(F,කටුවැල්බටු)",
+   "iast": "kāsa -> kaṭuvælbaṭu",
+   "support": 24,
+   "confidence": 0.205,
+   "lift": 2.77
+  },
+  {
+   "rule": "treats(F,ගෘඩ්රසි) -> contains(F,අරත්ත)",
+   "iast": "gṛḍrasi -> aratta",
+   "support": 7,
+   "confidence": 0.467,
+   "lift": 9.09
+  },
+  {
+   "rule": "treats(F,වාත) -> contains(F,ශතපුෂ්ප)",
+   "iast": "vāta -> śatapuṣpa",
+   "support": 18,
+   "confidence": 0.243,
+   "lift": 3.48
+  },
+  {
+   "rule": "treats(F,ශ්වාස) -> contains(F,කටුවැල්බටු)",
+   "iast": "śvāsa -> kaṭuvælbaṭu",
+   "support": 21,
+   "confidence": 0.221,
+   "lift": 2.98
+  },
+  {
+   "rule": "treats(F,උන්මාද) -> contains(F,මානෙල් අල)",
+   "iast": "unmāda -> mānel ala",
+   "support": 6,
+   "confidence": 0.222,
+   "lift": 10.39
+  },
+  {
+   "rule": "treats(F,සූතිකා) -> contains(F,සුදු ලූනු)",
+   "iast": "sūtikā -> sudu lūnu",
+   "support": 9,
+   "confidence": 0.6,
+   "lift": 6.9
+  },
+  {
+   "rule": "treats(F,පක්ෂාඝාත) -> contains(F,බැබිල)",
+   "iast": "pakṣāghāta -> bæbila",
+   "support": 7,
+   "confidence": 0.538,
+   "lift": 8.78
+  },
+  {
+   "rule": "treats(F,උන්මාද) -> contains(F,සුදුහඳුන්)",
+   "iast": "unmāda -> suduhan̆dun",
+   "support": 14,
+   "confidence": 0.519,
+   "lift": 4.38
+  },
+  {
+   "rule": "treats(F,සන්නි) -> contains(F,දෙදුරු)",
+   "iast": "sanni -> deduru",
+   "support": 9,
+   "confidence": 0.346,
+   "lift": 6.74
+  },
+  {
+   "rule": "treats(F,ශ්වාස) -> contains(F,කර්කටකශෘංගි)",
+   "iast": "śvāsa -> karkaṭakaśṛṃgi",
+   "support": 14,
+   "confidence": 0.147,
+   "lift": 4.3
+  },
+  {
+   "rule": "treats(F,වාතරක්ත) -> contains(F,රසකිඳ)",
+   "iast": "vātarakta -> rasakin̆da",
+   "support": 17,
+   "confidence": 0.436,
+   "lift": 3.43
+  },
+  {
+   "rule": "treats(F,ප්‍රමේහ) -> contains(F,ප්‍රියංගු)",
+   "iast": "prameha -> priyaṃgu",
+   "support": 9,
+   "confidence": 0.155,
+   "lift": 6.4
+  },
+  {
+   "rule": "treats(F,කාස) -> contains(F,කර්කටකශෘංගි)",
+   "iast": "kāsa -> karkaṭakaśṛṃgi",
+   "support": 15,
+   "confidence": 0.128,
+   "lift": 3.74
+  },
+  {
+   "rule": "treats(F,කාස) -> contains(F,සිරිතේක්කු)",
+   "iast": "kāsa -> siritekku",
+   "support": 15,
+   "confidence": 0.128,
+   "lift": 3.74
+  },
+  {
+   "rule": "treats(F,රක්තපිත්ත) -> contains(F,ඉරිවේරිය)",
+   "iast": "raktapitta -> iriveriya",
+   "support": 14,
+   "confidence": 0.246,
+   "lift": 3.91
+  },
+  {
+   "rule": "treats(F,අර්දිත) -> contains(F,අමුක්කරා)",
+   "iast": "ardita -> amukkarā",
+   "support": 6,
+   "confidence": 0.462,
+   "lift": 8.99
+  },
+  {
+   "rule": "treats(F,අර්දිත) -> contains(F,අරත්ත)",
+   "iast": "ardita -> aratta",
+   "support": 6,
+   "confidence": 0.462,
+   "lift": 8.99
+  },
+  {
+   "rule": "treats(F,කාස) -> contains(F,තේජපත්‍ර)",
+   "iast": "kāsa -> tejapatra",
+   "support": 20,
+   "confidence": 0.171,
+   "lift": 2.6
+  },
+  {
+   "rule": "treats(F,රක්තපිත්ත) -> contains(F,මුද්දරප්පලම්)",
+   "iast": "raktapitta -> muddarappalam",
+   "support": 14,
+   "confidence": 0.246,
+   "lift": 3.66
+  },
+  {
+   "rule": "treats(F,අක්ෂි) -> contains(F,එලකිරී)",
+   "iast": "akṣi -> elakirī",
+   "support": 6,
+   "confidence": 0.462,
+   "lift": 8.51
+  },
+  {
+   "rule": "treats(F,ගෘඩ්රසි) -> contains(F,සවිඳලුණු)",
+   "iast": "gṛḍrasi -> savin̆daluṇu",
+   "support": 7,
+   "confidence": 0.467,
+   "lift": 7.27
+  },
+  {
+   "rule": "treats(F,දාහ) -> contains(F,පත්පාඩගම්)",
+   "iast": "dāha -> patpāḍagam",
+   "support": 8,
+   "confidence": 0.242,
+   "lift": 6.29
+  },
+  {
+   "rule": "treats(F,රක්තපිත්ත) -> contains(F,සැවැන්දරා)",
+   "iast": "raktapitta -> sævændarā",
+   "support": 12,
+   "confidence": 0.211,
+   "lift": 4.1
+  },
+  {
+   "rule": "treats(F,පාණ්ඩු) -> contains(F,තේජපත්‍ර)",
+   "iast": "pāṇḍu -> tejapatra",
+   "support": 14,
+   "confidence": 0.23,
+   "lift": 3.5
+  },
+  {
+   "rule": "treats(F,පිත්ත) -> contains(F,ගජතිප්පිලි)",
+   "iast": "pitta -> gajatippili",
+   "support": 7,
+   "confidence": 0.333,
+   "lift": 6.68
+  },
+  {
+   "rule": "treats(F,වාත) -> contains(F,රත්නෙටුල්)",
+   "iast": "vāta -> ratneṭul",
+   "support": 7,
+   "confidence": 0.095,
+   "lift": 6.63
+  },
+  {
+   "rule": "treats(F,අර්ශස්) -> contains(F,රත්නිටුල්)",
+   "iast": "arśas -> ratniṭul",
+   "support": 15,
+   "confidence": 0.224,
+   "lift": 3.08
+  },
+  {
+   "rule": "treats(F,තෘෂ්ණා) -> contains(F,පද්මකාෂ්ඨ)",
+   "iast": "tṛṣṇā -> padmakāṣṭha",
+   "support": 6,
+   "confidence": 0.261,
+   "lift": 7.62
+  },
+  {
+   "rule": "treats(F,වාත) -> contains(F,ජටාමාංස)",
+   "iast": "vāta -> jaṭāmāṃsa",
+   "support": 12,
+   "confidence": 0.162,
+   "lift": 3.79
+  },
+  {
+   "rule": "treats(F,ගෘඩ්රසි) -> contains(F,දේවදාර)",
+   "iast": "gṛḍrasi -> devadāra",
+   "support": 10,
+   "confidence": 0.667,
+   "lift": 4.54
+  },
+  {
+   "rule": "treats(F,අර්ශස්) -> contains(F,දැත්ත)",
+   "iast": "arśas -> dætta",
+   "support": 11,
+   "confidence": 0.164,
+   "lift": 4.11
+  },
+  {
+   "rule": "treats(F,මූත්‍රකෘ) -> contains(F,කලාඳුරු අල)",
+   "iast": "mūtrakṛ -> kalān̆duru ala",
+   "support": 15,
+   "confidence": 0.6,
+   "lift": 3.0
+  },
+  {
+   "rule": "treats(F,අක්ෂි) -> contains(F,ඉරිවේරිය)",
+   "iast": "akṣi -> iriveriya",
+   "support": 6,
+   "confidence": 0.462,
+   "lift": 7.35
+  },
+  {
+   "rule": "treats(F,ග්‍රහණි) -> contains(F,ගන්ධක)",
+   "iast": "grahaṇi -> gandhaka",
+   "support": 17,
+   "confidence": 0.27,
+   "lift": 2.59
+  },
+  {
+   "rule": "treats(F,පාණ්ඩු) -> contains(F,ප්‍රියංගු)",
+   "iast": "pāṇḍu -> priyaṃgu",
+   "support": 8,
+   "confidence": 0.131,
+   "lift": 5.41
+  },
+  {
+   "rule": "treats(F,වාත) -> contains(F,බැබිල)",
+   "iast": "vāta -> bæbila",
+   "support": 14,
+   "confidence": 0.189,
+   "lift": 3.08
+  },
+  {
+   "rule": "treats(F,අතීසාර) -> contains(F,අතිවිඩයන්)",
+   "iast": "atīsāra -> ativiḍayan",
+   "support": 8,
+   "confidence": 0.123,
+   "lift": 5.39
+  }
+ ]
+}
