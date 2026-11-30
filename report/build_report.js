@@ -47,11 +47,11 @@ const SHORT = {
   timeline: "Project timeline",
   litcompare: "Comparison of the main prior work by research strand",
   rqmap: "Methodological design per research question",
-  corpus: "Corpus statistics of the formula section",
-  rq1lex: "RQ1 lexical measures at word level",
-  rq1cons: "RQ1 constructional and semantic restriction",
-  rq2tab: "RQ2 correlation between Rényi efficiency and development F",
-  distant: "Quality of the distant labels before and after the repair",
+  corpus: "Corpus statistics of the cleaned formula section",
+  rq1lex: "RQ1 lexical measures at word level (95% intervals at N/2)",
+  rq1cons: "RQ1 constructional and semantic restriction (95% intervals)",
+  rq2tab: "RQ2 Spearman correlation of Rényi efficiency with development F",
+  distant: "Distant-label quality against the development gold",
   evalplan: "Evaluation plan",
   progress: "Progress against the proposal's phases and deliverables",
   risks: "Principal risks and mitigations",
@@ -66,7 +66,7 @@ function caption(label, text, key) {
     children: [new TextRun({ text: `${label} ` }), new SequentialIdentifier(label), new TextRun({ text: ". " }), ...runs(short)],
   });
   const norm = (x) => x.replace(/[.\s]+$/, "").toLowerCase();
-  if (norm(text) === norm(short)) return [cap];
+  if (label === "Table" || norm(text) === norm(short)) return [cap]; // table captions: one line only
   // drop a leading repeat of the short title from the note
   if (text.toLowerCase().startsWith(short.toLowerCase())) {
     text = text.slice(short.length).replace(/^[\s:.,;]+/, "").replace(/^\((.*)\)\.?$/, "$1");
