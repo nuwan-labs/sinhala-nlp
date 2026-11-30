@@ -8,9 +8,9 @@ cannot be read off a field label or absolute position.  The contrast is taken
 among OUT-OF-LIST entities (not in the ingredient reference list / not in the
 corpus-defined closed indication set), and separately among those also UNSEEN
 in training, which separates extraction from retention (Taille et al. 2021;
-Augenstein et al. 2017).  Every out-of-list gold entity sits in its home field
-by construction (away-from-home entities are only ever list matches), so the
-out-of-list contrast is already position-matched.
+Augenstein et al. 2017).  NOTE (review): the original claim that every out-of-list gold
+entity sits in its home field is false on the test gold (103/586 ING, 8/152 IND
+away from home); the position-matched contrast is computed in rq3_refined.py.
 
 Statistic: Delta = F(IND) - F(ING) on the cell; paired bootstrap over formulas
 pooling all seeds.  Pre-registered reading:
@@ -51,7 +51,10 @@ def dictionary_run(ner, fold_of, max_len=4):
         while i < len(toks):
             hit = None
             for L in range(min(max_len, len(toks) - i), 0, -1):
-                surf = " ".join(toks[i:i + L])
+                cand = toks[i:i + L]
+                if any(not C.SIN_LETTER.search(t) for t in cand):   # never absorb punctuation (review fix)
+                    continue
+                surf = " ".join(cand)
                 typ = tsurf[k].get(surf) or ("ING" if surf in ing else
                                              "IND" if L <= 2 and norm_term(surf) in closed else None)
                 if typ:

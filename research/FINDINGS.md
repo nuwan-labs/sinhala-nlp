@@ -309,9 +309,7 @@ External links: 38 ingredients link to POWO/IPNI and 35
 indications to ICD-11 TM2. Metric dose ranges were parsed for
 90 formulas. Ingredient mentions are canonicalised onto the materia medica and the reference list in four
 tiers (`research/ingredient_norm.py`): exact; part and processing decomposition; orthographic
-folding; and substitution-only fuzzy matching. This reduces 3,267 fragmented ingredient nodes to
-{s['nodes']['Ingredient']}: {I['listed_canonical']} listed substances and {I['unlisted_clusters']}
-unlisted clusters. **{I['edges_to_listed']/I['edges_to_ingredients']:.0%} of ingredient edges now
+folding; and substitution-only fuzzy matching. This reduces 3,267 fragmented ingredient nodes to 2,212: 574 listed substances and 1,638 unlisted clusters (current KG build). **66% of ingredient edges now
 point to a listed substance.**
 
 Part and processing are kept on the edges, so "dried ginger root powder" stays queryable. A
@@ -333,3 +331,86 @@ runs collected to git every 5 minutes. All run outputs (RQ3, RQ4) are committed 
 2. ~~Spot-check etymology labels~~: done, 94% (`annotation/etymology_spotcheck.md`); human confirmation pending.
 3. ~~Run the RQ3 model over all 701 formulas and rebuild the knowledge graph~~: done (deliverable 6).
 4. ~~Link ingredient variants to materia-medica entries~~: done (68% of ingredient edges are canonical). Next: write the dissertation from this file.
+
+## Revisions after the independent review (30 Nov 2026)
+
+An independent review (`review/SUPERVISOR_REVIEW.md`, with CPU stress tests in `review/`) found that
+the RQ2 and RQ3 answers above were stated more strongly than the evidence allows, and that RQ4's
+bounds hold only for the pooled estimate. The re-analyses below use the existing predictions; no
+model was retrained and no decision was taken on the test set.
+
+**RQ1 (unchanged).** The word-level restriction verdict held under every stress test the review ran:
+- normalisation folds
+- symmetric OCR filters
+- prose-only text
+- a near-topic remedy baseline
+
+The akshara-level productivity exception also survives ZWJ removal. The order-paper control was 55%
+duplicated lines (1,133 lines, 512 unique). It is now deduplicated (`baselines.gov_docs`; 11,432 tokens). It remains more
+restricted than the register at matched size (V = 2,288 vs 2,944; P = 0.063 vs 0.156), so the
+"between general Sinhala and boilerplate" remark stands on the deduplicated control. The RQ1 re-run
+shifted the baseline intervals slightly through resampling; the register's intervals and every
+verdict are unchanged.
+
+**RQ2 (restated).** In the primary 6-point BPE + wiki sweep, the ranks of Rényi efficiency and units
+per word are identical, so the partial correlation given length cannot be computed: the reported
+0.57 was floating-point noise. In the pooled 22 configurations the covariates explain 99.4% of
+Rényi's rank variance; the smallest partial ρ detectable at 80% power is about 0.59. The defensible
+answer is therefore:
+- *not identifiable*: in this sweep Rényi efficiency is almost a function of granularity, so the
+  design cannot separate the two;
+- not "carries no information".
+
+The pre-registered rule still selects the grapheme-aware default (akshara). A redesign that varies
+Rényi at a fixed vocabulary size, by varying the tokenizer's training data (Goldman et al., 2024),
+is planned (6–8 configurations × 3 seeds). The per-run files of the RQ2 sweep were not collected
+from Colab. `proto_rq2.json` keeps every seed's F at epochs 20/30/40, which is sufficient to
+reproduce the analysis.
+
+**RQ3 (revised; `python -m research.rq3_refined`).** The claim that every out-of-list gold entity
+sits in its home field was false: 103/586 out-of-list ING and 8/152 out-of-list IND on the test gold
+do not. With position controlled as the RQ requires, the contrast is:
+
+| cell (test, 5 seeds) | ING F | IND F | Δ = F(IND) − F(ING) [95% CI] |
+|---|---|---|---|
+| out-of-list, unseen (original, positions mixed) | 0.673 | 0.649 | −0.025 [−0.139, +0.081] |
+| **out-of-list, unseen, home field (primary)** | 0.805 | 0.666 | **−0.139 [−0.257, −0.032]** |
+| out-of-list, home field | 0.899 | 0.700 | −0.199 [−0.280, −0.128] |
+| out-of-list, home, 1–2 training formulas | 0.914 | 0.826 | −0.088 [−0.186, +0.012] |
+| out-of-list, home, 3+ training formulas | 0.952 | 0.642 | −0.310 [−0.545, −0.178] |
+| primary cell, overlap (boundary-insensitive) match | 0.896 | 0.860 | −0.035 [−0.126, +0.039] |
+
+The minimum detectable difference of the primary cell is 0.16.
+
+**RQ3 answer (revised):** the hypothesis "the open ingredient class is harder" is rejected, and
+firmly: the effect is **reversed**. The closed class is harder, by 0.14 F in the extraction cell.
+The deficit is mostly a span-boundary effect: with overlap matching the classes tie. This happens
+because indications are closed only in their frequent core. The "tie" and "gap from retention"
+statements above are withdrawn.
+
+The dictionary baseline also absorbed neighbouring punctuation, so in-list IND F was 0.14; it is
+0.88 when fixed (`rq3.dictionary_run`). The model's out-of-list gains over the dictionary are
+essentially unchanged: ING +0.265 [0.222, 0.308], IND +0.315 [0.208, 0.421].
+
+**RQ4 (bounds restated; `python -m research.rq4_refined`).** Against the matched byt5-base control
+the pooled interaction stays +0.003 [−0.011, +0.015]. The pooled interval does not cover every
+subset, though:
+- unseen terms: +0.014 [−0.022, +0.046]
+- indications only: +0.030 [−0.006, +0.067]
+
+"Rules out more than 1.5 F points" holds only for the pooled estimate. Etymology is confounded
+with entity type: 63% of indications against 19% of ingredients are Sanskrit-derived. Random flips
+of up to 30% of the etymology labels leave the interaction near zero. The SinBERT interaction comes
+from ingredients, not indications. Under the proposal's own rule it would *not* have been read as
+transfer, because the gain on non-Sanskrit terms (+0.063 [+0.042, +0.083]) is not zero. The earlier
+"would have reported a false positive" claim is withdrawn. byt5-base is the parent checkpoint of
+ByT5-Sanskrit, so the control is genuinely matched.
+
+**Annotation.** Both gold sets were annotated by an LLM (Claude) in a single pass. They share their
+span conventions with the distant-label rules. Distant-label IND quality is 0.896 on dev but 0.841
+on test: the dev-informed repairs fitted dev by about 5 points. In simulation, human revision of
+10–20% of indication boundaries moves the RQ3 Δ by −0.04 to −0.15, the order of its CI. Before the
+final dissertation:
+- human verification of all test indication spans and 20% of ingredients;
+- an independent second annotation of 15–20 dev formulas from a blank export, with Gwet's AC1;
+- re-scoring of all results.

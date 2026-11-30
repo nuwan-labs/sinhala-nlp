@@ -44,7 +44,9 @@ def news_docs():
 @lru_cache(maxsize=None)
 def gov_docs():
     t = (C.DATA / "baselines" / "gov_sinhala.txt").read_text(encoding="utf-8", errors="replace")
-    return _blocks(t.split())
+    # order papers repeat boilerplate lines verbatim (1,133 lines, 512 unique): keep each line once (review fix)
+    lines = list(dict.fromkeys(l.strip() for l in t.splitlines() if l.strip()))
+    return _blocks(" ".join(lines).split())
 
 
 COMMONS = C.DATA / "baselines" / "commons"

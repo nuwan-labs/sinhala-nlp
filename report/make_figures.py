@@ -92,14 +92,20 @@ axs[0].plot([], [], "s", color=ACC2, label="fixed unit"); axs[0].plot([], [], "o
 axs[0].legend(fontsize=7, frameon=False, loc="lower center")
 plt.tight_layout(); plt.savefig(FIG + "fig_rq2.png", dpi=220); plt.close()
 
-# ---------- Figure: RQ3 cells
-cells = ["all", "in-list", "out-of-list", "out-of-list\nseen (retention)", "out-of-list\nunseen (extraction)"]
-ing = [0.887, 0.961, 0.820, 0.902, 0.673]; ind = [0.792, 0.921, 0.678, 0.742, 0.649]
-fig, ax = plt.subplots(figsize=(8.6, 3.0)); x = np.arange(len(cells))
+# ---------- Figure: RQ3 cells (revised: position-controlled primary cell)
+r3 = json.load(open(OUT + "rq3_refined.json"))
+cells = [("all", r3["exact"]["all"]), ("out-of-list", r3["exact"]["out"]),
+         ("out-of-list unseen\n(positions mixed)", r3["exact"]["out|unseen"]),
+         ("out-of-list unseen\nhome field (primary)", r3["exact"]["out|unseen|home"]),
+         ("primary,\n1-2 train formulas", r3["exact"]["out|f1-2|home"]),
+         ("primary,\noverlap match", r3["overlap"]["out|unseen|home"])]
+ing = [c["F_ING"] for _, c in cells]; ind = [c["F_IND"] for _, c in cells]
+fig, ax = plt.subplots(figsize=(8.8, 3.1)); x = np.arange(len(cells))
 ax.bar(x - 0.18, ing, 0.36, color=ACC, label="ingredient (open class)"); ax.bar(x + 0.18, ind, 0.36, color=ACC2, label="indication (closed core)")
 for i, (a, b) in enumerate(zip(ing, ind)):
     ax.text(i - 0.18, a + 0.01, f"{a:.2f}", ha="center", fontsize=7); ax.text(i + 0.18, b + 0.01, f"{b:.2f}", ha="center", fontsize=7)
-ax.set_xticks(x); ax.set_xticklabels(cells, fontsize=8); ax.set_ylim(0.5, 1.02); ax.set_ylabel("test F (5 seeds)")
+ax.axvspan(2.55, 3.45, color="#f3e7da", zorder=0)
+ax.set_xticks(x); ax.set_xticklabels([c for c, _ in cells], fontsize=7.5); ax.set_ylim(0.5, 1.02); ax.set_ylabel("test F (5 seeds)")
 ax.legend(frameon=False, fontsize=8, loc="upper right"); ax.grid(axis="y", color="#eeeeee")
 plt.tight_layout(); plt.savefig(FIG + "fig_rq3.png", dpi=220); plt.close()
 
