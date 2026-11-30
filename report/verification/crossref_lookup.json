@@ -1,0 +1,784 @@
+[
+ {
+  "ref": "Bavaresco, A. et al. (2025) 'LLMs instead of human judges? A large scale empirical study across 20 NLP evaluation tasks', in *Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (Volume 2: Short Papers)*. Vienna: Association for Computational Linguistics, pp. 238–255.",
+  "title": "LLMs instead of human judges? A large scale empirical study across 20 NLP evaluation tasks",
+  "year": "2025",
+  "score": 1.0,
+  "cr_title": "LLMs instead of Human Judges? A Large Scale Empirical Study across 20 NLP Evaluation Tasks",
+  "cr_year": 2025,
+  "cr_venue": "Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (Volume 2: Short Papers)",
+  "cr_pages": "238-255",
+  "doi": "10.18653/v1/2025.acl-short.20",
+  "cr_authors": [
+   "Bavaresco",
+   "Bernardi",
+   "Bertolazzi",
+   "Elliott",
+   "Fernández",
+   "Gatt",
+   "Ghaleb",
+   "Giulianelli"
+  ]
+ },
+ {
+  "ref": "Fu, J., Liu, P., Zhang, Q. and Huang, X. (2020) 'Rethinking generalization of neural models: a named entity recognition case study', in *Proceedings of the AAAI Conference on Artificial Intelligence*, 34(05). New York: AAAI Press.",
+  "title": "Rethinking generalization of neural models: a named entity recognition case study",
+  "year": "2020",
+  "score": 1.0,
+  "cr_title": "Rethinking Generalization of Neural Models: A Named Entity Recognition Case Study",
+  "cr_year": 2020,
+  "cr_venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+  "cr_pages": "7732-7739",
+  "doi": "10.1609/aaai.v34i05.6276",
+  "cr_authors": [
+   "Fu",
+   "Liu",
+   "Zhang"
+  ]
+ },
+ {
+  "ref": "Gilardi, F., Alizadeh, M. and Kubli, M. (2023) 'ChatGPT outperforms crowd workers for text-annotation tasks', *Proceedings of the National Academy of Sciences*, 120(30), e2305016120.",
+  "title": "ChatGPT outperforms crowd workers for text-annotation tasks",
+  "year": "2023",
+  "score": 1.0,
+  "cr_title": "ChatGPT outperforms crowd workers for text-annotation tasks",
+  "cr_year": 2023,
+  "cr_venue": "Proceedings of the National Academy of Sciences",
+  "cr_pages": null,
+  "doi": "10.1073/pnas.2305016120",
+  "cr_authors": [
+   "Gilardi",
+   "Alizadeh",
+   "Kubli"
+  ]
+ },
+ {
+  "ref": "Goldman, O., Caciularu, A., Eyal, M., Cao, K., Szpektor, I. and Tsarfaty, R. (2024) 'Unpacking tokenization: evaluating text compression and its correlation with model performance', in *Findings of the Association for Computational Linguistics: ACL 2024*. Bangkok: Association for Computational Linguistics, pp. 2274–2286.",
+  "title": "Unpacking tokenization: evaluating text compression and its correlation with model performance",
+  "year": "2024",
+  "score": 1.0,
+  "cr_title": "Unpacking Tokenization: Evaluating Text Compression and its Correlation with Model Performance",
+  "cr_year": 2024,
+  "cr_venue": "Findings of the Association for Computational Linguistics ACL 2024",
+  "cr_pages": "2274-2286",
+  "doi": "10.18653/v1/2024.findings-acl.134",
+  "cr_authors": [
+   "Goldman",
+   "Caciularu",
+   "Eyal",
+   "Cao",
+   "Szpektor",
+   "Tsarfaty"
+  ]
+ },
+ {
+  "ref": "Moosa, I.M., Akhter, M.E. and Habib, A.B. (2023) 'Does transliteration help multilingual language modeling?', in *Findings of the Association for Computational Linguistics: EACL 2023*. Dubrovnik: Association for Computational Linguistics, pp. 670–685.",
+  "title": "Does transliteration help multilingual language modeling?",
+  "year": "2023",
+  "score": 1.0,
+  "cr_title": "Does Transliteration Help Multilingual Language Modeling?",
+  "cr_year": 2023,
+  "cr_venue": "Findings of the Association for Computational Linguistics: EACL 2023",
+  "cr_pages": "670-685",
+  "doi": "10.18653/v1/2023.findings-eacl.50",
+  "cr_authors": [
+   "Moosa",
+   "Akhter",
+   "Habib"
+  ]
+ },
+ {
+  "ref": "Schmidt, C.W., Reddy, V., Zhang, H., Alameddine, A., Uzan, O., Pinter, Y. and Tanner, C. (2024) 'Tokenization is more than compression', in *Proceedings of the 2024 Conference on Empirical Methods in Natural Language Processing*. Miami: Association for Computational Linguistics, pp. 678–702.",
+  "title": "Tokenization is more than compression",
+  "year": "2024",
+  "score": 1.0,
+  "cr_title": "Tokenization Is More Than Compression",
+  "cr_year": 2024,
+  "cr_venue": "Proceedings of the 2024 Conference on Empirical Methods in Natural Language Processing",
+  "cr_pages": "678-702",
+  "doi": "10.18653/v1/2024.emnlp-main.40",
+  "cr_authors": [
+   "Schmidt",
+   "Reddy",
+   "Zhang",
+   "Alameddine",
+   "Uzan",
+   "Pinter",
+   "Tanner"
+  ]
+ },
+ {
+  "ref": "Tan, Z. et al. (2024) 'Large language models for data annotation and synthesis: a survey', in *Proceedings of the 2024 Conference on Empirical Methods in Natural Language Processing*. Miami: Association for Computational Linguistics, pp. 930–957.",
+  "title": "Large language models for data annotation and synthesis: a survey",
+  "year": "2024",
+  "score": 1.0,
+  "cr_title": "Large Language Models for Data Annotation and Synthesis: A Survey",
+  "cr_year": 2024,
+  "cr_venue": "Proceedings of the 2024 Conference on Empirical Methods in Natural Language Processing",
+  "cr_pages": "930-957",
+  "doi": "10.18653/v1/2024.emnlp-main.54",
+  "cr_authors": [
+   "Tan",
+   "Li",
+   "Wang",
+   "Beigi",
+   "Jiang",
+   "Bhattacharjee",
+   "Karami",
+   "Li"
+  ]
+ },
+ {
+  "ref": "Terdalkar, H., Bhattacharya, A., Dubey, M., Ramamurthy, S. and Singh, B.N. (2023) 'Semantic annotation and querying framework based on semi-structured Ayurvedic text', in *Proceedings of the Computational Sanskrit & Digital Humanities track, 18th World Sanskrit Conference*. Canberra: Association for Computational Linguistics, pp. 155–173.",
+  "title": "Semantic annotation and querying framework based on semi-structured Ayurvedic text",
+  "year": "2023",
+  "score": 0.49,
+  "cr_title": "Querying Semi-Structured Data",
+  "cr_year": null,
+  "cr_venue": "SpringerReference",
+  "cr_pages": null,
+  "doi": "10.1007/springerreference_65596",
+  "cr_authors": []
+ },
+ {
+  "ref": "Xhelili, O., Liu, Y. and Schütze, H. (2024) 'Breaking the script barrier in multilingual pre-trained language models with transliteration-based post-training alignment', in *Findings of the Association for Computational Linguistics: EMNLP 2024*. Miami: Association for Computational Linguistics, pp. 11283–11296.",
+  "title": "Breaking the script barrier in multilingual pre-trained language models with transliteration-based post-training alignment",
+  "year": "2024",
+  "score": 1.0,
+  "cr_title": "Breaking the Script Barrier in Multilingual Pre-Trained Language Models with Transliteration-Based Post-Training Alignment",
+  "cr_year": 2024,
+  "cr_venue": "Findings of the Association for Computational Linguistics: EMNLP 2024",
+  "cr_pages": "11283-11296",
+  "doi": "10.18653/v1/2024.findings-emnlp.659",
+  "cr_authors": [
+   "Xhelili",
+   "Liu",
+   "Schuetze"
+  ]
+ },
+ {
+  "ref": "Ahia, O., Kumar, S., Gonen, H., Kasai, J., Mortensen, D., Smith, N. and Tsvetkov, Y. (2023) 'Do all languages cost the same? Tokenization in the era of commercial language models', in *Proceedings of the 2023 Conference on Empirical Methods in Natural Language Processing*. Singapore: Association for Computational Linguistics, pp. 9904–9923.",
+  "title": "Do all languages cost the same? Tokenization in the era of commercial language models",
+  "year": "2023",
+  "score": 1.0,
+  "cr_title": "Do All Languages Cost the Same? Tokenization in the Era of Commercial Language Models",
+  "cr_year": 2023,
+  "cr_venue": "Proceedings of the 2023 Conference on Empirical Methods in Natural Language Processing",
+  "cr_pages": "9904-9923",
+  "doi": "10.18653/v1/2023.emnlp-main.614",
+  "cr_authors": [
+   "Ahia",
+   "Kumar",
+   "Gonen",
+   "Kasai",
+   "Mortensen",
+   "Smith",
+   "Tsvetkov"
+  ]
+ },
+ {
+  "ref": "Augenstein, I., Derczynski, L. and Bontcheva, K. (2017) 'Generalisation in named entity recognition: a quantitative analysis', *Computer Speech & Language*, 44, pp. 61–83.",
+  "title": "Generalisation in named entity recognition: a quantitative analysis",
+  "year": "2017",
+  "score": 1.0,
+  "cr_title": "Generalisation in named entity recognition: A quantitative analysis",
+  "cr_year": 2017,
+  "cr_venue": "Computer Speech &amp; Language",
+  "cr_pages": "61-83",
+  "doi": "10.1016/j.csl.2017.01.012",
+  "cr_authors": [
+   "Augenstein",
+   "Derczynski",
+   "Bontcheva"
+  ]
+ },
+ {
+  "ref": "Azeez, R. and Ranathunga, S. (2020) 'Fine-grained named entity recognition for Sinhala', in *2020 Moratuwa Engineering Research Conference (MERCon)*. Moratuwa: IEEE.",
+  "title": "Fine-grained named entity recognition for Sinhala",
+  "year": "2020",
+  "score": 1.0,
+  "cr_title": "Fine-Grained Named Entity Recognition for Sinhala",
+  "cr_year": 2020,
+  "cr_venue": "2020 Moratuwa Engineering Research Conference (MERCon)",
+  "cr_pages": "295-300",
+  "doi": "10.1109/mercon50084.2020.9185296",
+  "cr_authors": [
+   "Azeez",
+   "Ranathunga"
+  ]
+ },
+ {
+  "ref": "Baayen, R.H. (1996) 'The effect of lexical specialization on the growth curve of the vocabulary', *Computational Linguistics*, 22(4), pp. 455–480.",
+  "title": "The effect of lexical specialization on the growth curve of the vocabulary",
+  "year": "1996",
+  "score": 0.28,
+  "cr_title": "Learning Vocabulary in Lexical Sets",
+  "cr_year": 2026,
+  "cr_venue": "Vocabulary",
+  "cr_pages": "225-235",
+  "doi": "10.4324/9781003763697-15",
+  "cr_authors": [
+   "Webb"
+  ]
+ },
+ {
+  "ref": "Baayen, R.H. (2001) *Word frequency distributions*. Dordrecht: Kluwer Academic Publishers.",
+  "title": "Word frequency distributions",
+  "year": "2001",
+  "score": 0.68,
+  "cr_title": "Word Frequencies",
+  "cr_year": 2001,
+  "cr_venue": "Text, Speech and Language Technology",
+  "cr_pages": "1-38",
+  "doi": "10.1007/978-94-010-0844-0_1",
+  "cr_authors": [
+   "Baayen"
+  ]
+ },
+ {
+  "ref": "Berg-Kirkpatrick, T., Burkett, D. and Klein, D. (2012) 'An empirical investigation of statistical significance in NLP', in *Proceedings of the 2012 Joint Conference on Empirical Methods in Natural Language Processing and Computational Natural Language Learning*. Jeju Island: Association for Computational Linguistics, pp. 995–1005.",
+  "title": "An empirical investigation of statistical significance in NLP",
+  "year": "2012",
+  "score": 0.67,
+  "cr_title": "Statistical Significance in NLP",
+  "cr_year": 2020,
+  "cr_venue": "Synthesis Lectures on Human Language Technologies",
+  "cr_pages": "23-33",
+  "doi": "10.1007/978-3-031-02174-9_4",
+  "cr_authors": [
+   "Dror",
+   "Peled-Cohen",
+   "Shlomov",
+   "Reichart"
+  ]
+ },
+ {
+  "ref": "Chandralal, D. (2010) *Sinhala*. Amsterdam: John Benjamins.",
+  "title": "Sinhala",
+  "year": "2010",
+  "score": 0.67,
+  "cr_title": "Sinhala cattle",
+  "cr_year": 2017,
+  "cr_venue": "CABI Compendium",
+  "cr_pages": null,
+  "doi": "10.1079/cabicompendium.63479",
+  "cr_authors": [
+   ""
+  ]
+ },
+ {
+  "ref": "Clark, J.H., Garrette, D., Turc, I. and Wieting, J. (2022) 'Canine: pre-training an efficient tokenization-free encoder for language representation', *Transactions of the Association for Computational Linguistics*, 10, pp. 73–91.",
+  "title": "Canine: pre-training an efficient tokenization-free encoder for language representation",
+  "year": "2022",
+  "score": 0.84,
+  "cr_title": "<scp>Canine</scp>\n                    : Pre-training an Efficient Tokenization-Free Encoder for Language Representation",
+  "cr_year": 2022,
+  "cr_venue": "Transactions of the Association for Computational Linguistics",
+  "cr_pages": "73-91",
+  "doi": "10.1162/tacl_a_00448",
+  "cr_authors": [
+   "Clark",
+   "Garrette",
+   "Turc",
+   "Wieting"
+  ]
+ },
+ {
+  "ref": "Cognetta, M., Zouhar, V., Moon, S. and Okazaki, N. (2024) 'Two counterexamples to tokenization and the noiseless channel', in *Proceedings of the 2024 Joint International Conference on Computational Linguistics, Language Resources and Evaluation (LREC-COLING 2024)*. Torino: ELRA and ICCL, pp. 16897–16906.",
+  "title": "Two counterexamples to tokenization and the noiseless channel",
+  "year": "2024",
+  "score": 1.0,
+  "cr_title": "Two Counterexamples to Tokenization and the Noiseless Channel",
+  "cr_year": 2024,
+  "cr_venue": "Proceedings of the Language Resources and Evaluation Conference",
+  "cr_pages": "16897-16906",
+  "doi": "10.63317/44odcnu7ofdt",
+  "cr_authors": [
+   "Cognetta",
+   "Zouhar",
+   "Moon",
+   "Okazaki"
+  ]
+ },
+ {
+  "ref": "de Silva, N. (2019) *Survey on publicly available Sinhala natural language processing tools and research*. arXiv:1906.02358.",
+  "title": "Survey on publicly available Sinhala natural language processing tools and research",
+  "year": "2019",
+  "score": 0.38,
+  "cr_title": "Review: Natural language processing for aviation safety: extracting knowledge from publicly-available loss of separation reports (Round2/Review1)",
+  "cr_year": 2022,
+  "cr_venue": "",
+  "cr_pages": null,
+  "doi": "10.21956/openreseurope.15560.r28604",
+  "cr_authors": []
+ },
+ {
+  "ref": "Dhananjaya, V., Demotte, P., Ranathunga, S. and Jayasena, S. (2022) 'BERTifying Sinhala: a comprehensive analysis of pre-trained language models for Sinhala text classification', in *Proceedings of the Thirteenth Language Resources and Evaluation Conference*. Marseille: European Language Resources Association, pp. 7377–7385.",
+  "title": "BERTifying Sinhala: a comprehensive analysis of pre-trained language models for Sinhala text classification",
+  "year": "2022",
+  "score": 0.99,
+  "cr_title": "BERTifying Sinhala - A Comprehensive Analysis of Pre-trained Language Models for Sinhala Text Classification",
+  "cr_year": 2022,
+  "cr_venue": "Proceedings of the Language Resources and Evaluation Conference",
+  "cr_pages": "7377-7385",
+  "doi": "10.63317/47ond5nmw5oj",
+  "cr_authors": [
+   "Dhananjaya",
+   "Demotte",
+   "Ranathunga",
+   "Jayasena"
+  ]
+ },
+ {
+  "ref": "Dror, R., Baumer, G., Shlomov, S. and Reichart, R. (2018) 'The hitchhiker's guide to testing statistical significance in natural language processing', in *Proceedings of the 56th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)*. Melbourne: Association for Computational Linguistics, pp. 1383–1392.",
+  "title": "The hitchhiker",
+  "year": "2018",
+  "score": 0.83,
+  "cr_title": "Hitchhiker",
+  "cr_year": null,
+  "cr_venue": "Hitchhiker",
+  "cr_pages": "57-63",
+  "doi": "10.2307/j.ctt1vjqqtb.11",
+  "cr_authors": []
+ },
+ {
+  "ref": "Efron, B. and Tibshirani, R.J. (1993) *An introduction to the bootstrap*. New York: Chapman & Hall.",
+  "title": "An introduction to the bootstrap",
+  "year": "1993",
+  "score": 0.88,
+  "cr_title": "Introduction to Bootstrap",
+  "cr_year": 2020,
+  "cr_venue": "Introducing Bootstrap 4",
+  "cr_pages": "1-17",
+  "doi": "10.1007/978-1-4842-6203-0_1",
+  "cr_authors": [
+   "Krause"
+  ]
+ },
+ {
+  "ref": "Evert, S. and Baroni, M. (2007) 'zipfR: word frequency distributions in R', in *Proceedings of the 45th Annual Meeting of the Association for Computational Linguistics, Companion Volume*. Prague: Association for Computational Linguistics, pp. 29–32.",
+  "title": "zipfR: word frequency distributions in R",
+  "year": "2007",
+  "score": 0.71,
+  "cr_title": "zipfR: Statistical Models for Word Frequency Distributions",
+  "cr_year": 2006,
+  "cr_venue": "CRAN: Contributed Packages",
+  "cr_pages": null,
+  "doi": "10.32614/cran.package.zipfr",
+  "cr_authors": [
+   ""
+  ]
+ },
+ {
+  "ref": "Gair, J.W. (1998) *Studies in South Asian linguistics: Sinhala and other South Asian languages*. New York: Oxford University Press.",
+  "title": "Studies in South Asian linguistics: Sinhala and other South Asian languages",
+  "year": "1998",
+  "score": 0.62,
+  "cr_title": "Studies in South Asian Linguistics",
+  "cr_year": 1998,
+  "cr_venue": "",
+  "cr_pages": null,
+  "doi": "10.1093/oso/9780195095210.001.0001",
+  "cr_authors": []
+ },
+ {
+  "ref": "Gala, J., Chitale, P.A., Raghavan, A.K., Doddapaneni, S., Gumma, V., Kumar, A., Nawale, J., Sujatha, A., Puduppully, R., Raghavan, V., Kumar, P., Khapra, M.M., Dabre, R. and Kunchukuttan, A. (2023) 'IndicTrans2: towards high-quality and accessible machine translation models for all 22 scheduled Indian languages', *Transactions on Machine Learning Research*. arXiv:2305.16307.",
+  "title": "IndicTrans2: towards high-quality and accessible machine translation models for all 22 scheduled Indian languages",
+  "year": "2023",
+  "score": 0.54,
+  "cr_title": "Findings of WMT 2024’s MultiIndic22MT Shared Task for Machine Translation of 22 Indian Languages",
+  "cr_year": 2024,
+  "cr_venue": "Proceedings of the Ninth Conference on Machine Translation",
+  "cr_pages": "669-676",
+  "doi": "10.18653/v1/2024.wmt-1.55",
+  "cr_authors": [
+   "Dabre",
+   "Kunchukuttan"
+  ]
+ },
+ {
+  "ref": "Grishman, R. and Kittredge, R. (eds.) (1986) *Analyzing language in restricted domains: sublanguage description and processing*. Hillsdale, NJ: Lawrence Erlbaum Associates.",
+  "title": "Analyzing language in restricted domains: sublanguage description and processing",
+  "year": "1986",
+  "score": 0.32,
+  "cr_title": "Chapter 11. Discourse and Sublanguage",
+  "cr_year": null,
+  "cr_venue": "Sublanguage",
+  "cr_pages": null,
+  "doi": "10.1515/9783110844818-012",
+  "cr_authors": [
+   "Harris"
+  ]
+ },
+ {
+  "ref": "Gwet, K.L. (2008) 'Computing inter-rater reliability and its variance in the presence of high agreement', *British Journal of Mathematical and Statistical Psychology*, 61(1), pp. 29–48.",
+  "title": "Computing inter-rater reliability and its variance in the presence of high agreement",
+  "year": "2008",
+  "score": 0.99,
+  "cr_title": "Computing inter‐rater reliability and its variance in the presence of high agreement",
+  "cr_year": 2008,
+  "cr_venue": "British Journal of Mathematical and Statistical Psychology",
+  "cr_pages": "29-48",
+  "doi": "10.1348/000711006x126600",
+  "cr_authors": [
+   "Gwet"
+  ]
+ },
+ {
+  "ref": "International Organization for Standardization (2001) *ISO 15919:2001. Information and documentation — transliteration of Devanagari and related Indic scripts into Latin characters*. Geneva: ISO.",
+  "title": "ISO 15919:2001. Information and documentation — transliteration of Devanagari and related Indic scripts into Latin characters",
+  "year": "2001",
+  "score": 0.76,
+  "cr_title": "Information and documentation � Transliteration of Arabic characters into Latin characters",
+  "cr_year": null,
+  "cr_venue": "",
+  "cr_pages": null,
+  "doi": "10.3403/bsiso233",
+  "cr_authors": []
+ },
+ {
+  "ref": "Jia, Q., Zhang, D., Xu, H. and Xie, Y. (2021) 'Extraction of traditional Chinese medicine entity: design of a novel span-level named entity recognition method with distant supervision', *JMIR Medical Informatics*, 9(6), e28219.",
+  "title": "Extraction of traditional Chinese medicine entity: design of a novel span-level named entity recognition method with distant supervision",
+  "year": "2021",
+  "score": 1.0,
+  "cr_title": "Extraction of Traditional Chinese Medicine Entity: Design of a Novel Span-Level Named Entity Recognition Method With Distant Supervision",
+  "cr_year": 2021,
+  "cr_venue": "JMIR Medical Informatics",
+  "cr_pages": "e28219",
+  "doi": "10.2196/28219",
+  "cr_authors": [
+   "Jia",
+   "Zhang",
+   "Xu",
+   "Xie"
+  ]
+ },
+ {
+  "ref": "Joshi, P., Santy, S., Budhiraja, A., Bali, K. and Choudhury, M. (2020) 'The state and fate of linguistic diversity and inclusion in the NLP world', in *Proceedings of the 58th Annual Meeting of the Association for Computational Linguistics*. Association for Computational Linguistics, pp. 6282–6293.",
+  "title": "The state and fate of linguistic diversity and inclusion in the NLP world",
+  "year": "2020",
+  "score": 0
+ },
+ {
+  "ref": "Liyanage, C., Sarveswaran, K., Nadungodage, T. and Pushpananda, R. (2023) 'Sinhala dependency treebank (STB)', in *Proceedings of the Sixth Workshop on Universal Dependencies (UDW, GURT/SyntaxFest 2023)*. Washington, D.C.: Association for Computational Linguistics, pp. 17–26.",
+  "title": "Sinhala dependency treebank (STB)",
+  "year": "2023",
+  "score": 0.73,
+  "cr_title": "ARL Arabic Dependency Treebank",
+  "cr_year": 2016,
+  "cr_venue": "",
+  "cr_pages": null,
+  "doi": "10.21236/ad1003943",
+  "cr_authors": [
+   "Tratz"
+  ]
+ },
+ {
+  "ref": "Manamini, S.A.P.M., Ahamed, A.F., Rajapakshe, R.A.E.C., Reemal, G.H.A., Jayasena, S., Dias, G.V. and Ranathunga, S. (2016) 'Ananya – a named-entity-recognition (NER) system for Sinhala language', in *2016 Moratuwa Engineering Research Conference (MERCon)*. Moratuwa: IEEE.",
+  "title": "Ananya – a named-entity-recognition (NER) system for Sinhala language",
+  "year": "2016",
+  "score": 0
+ },
+ {
+  "ref": "Meng, Y., Zhang, Y., Huang, J., Wang, X., Zhang, Y., Ji, H. and Han, J. (2021) 'Distantly-supervised named entity recognition with noise-robust learning and language model augmented self-training', in *Proceedings of the 2021 Conference on Empirical Methods in Natural Language Processing*. Online and Punta Cana: Association for Computational Linguistics, pp. 10367–10378.",
+  "title": "Distantly-supervised named entity recognition with noise-robust learning and language model augmented self-training",
+  "year": "2021",
+  "score": 0
+ },
+ {
+  "ref": "Micallef, K., Habash, N., Borg, C., Eryani, F. and Bouamor, H. (2024) 'Cross-lingual transfer from related languages: treating low-resource Maltese as multilingual code-switching', in *Proceedings of the 18th Conference of the European Chapter of the Association for Computational Linguistics (Volume 1: Long Papers)*. St Julian's: Association for Computational Linguistics, pp. 1014–1025.",
+  "title": "Cross-lingual transfer from related languages: treating low-resource Maltese as multilingual code-switching",
+  "year": "2024",
+  "score": 1.0,
+  "cr_title": "Cross-Lingual Transfer from Related Languages: Treating Low-Resource Maltese as Multilingual Code-Switching",
+  "cr_year": 2024,
+  "cr_venue": "Proceedings of the 18th Conference of the European Chapter of the Association for Computational Linguistics (Volume 1: Long Papers)",
+  "cr_pages": "1014-1025",
+  "doi": "10.18653/v1/2024.eacl-long.61",
+  "cr_authors": [
+   "Micallef",
+   "Habash",
+   "Borg",
+   "Eryani",
+   "Bouamor"
+  ]
+ },
+ {
+  "ref": "Mintz, M., Bills, S., Snow, R. and Jurafsky, D. (2009) 'Distant supervision for relation extraction without labeled data', in *Proceedings of the Joint Conference of the 47th Annual Meeting of the ACL and the 4th International Joint Conference on Natural Language Processing of the AFNLP*. Suntec: Association for Computational Linguistics, pp. 1003–1011.",
+  "title": "Distant supervision for relation extraction without labeled data",
+  "year": "2009",
+  "score": 1.0,
+  "cr_title": "Distant supervision for relation extraction without labeled data",
+  "cr_year": 2009,
+  "cr_venue": "Proceedings of the Joint Conference of the 47th Annual Meeting of the ACL and the 4th International Joint Conference on Natural Language Processing of the AFNLP: Volume 2 - ACL-IJCNLP '09",
+  "cr_pages": "1003",
+  "doi": "10.3115/1690219.1690287",
+  "cr_authors": [
+   "Mintz",
+   "Bills",
+   "Snow",
+   "Jurafsky"
+  ]
+ },
+ {
+  "ref": "Nehrdich, S., Hellwig, O. and Keutzer, K. (2024) 'One model is all you need: ByT5-Sanskrit, a unified model for Sanskrit NLP tasks', in *Findings of the Association for Computational Linguistics: EMNLP 2024*. Miami: Association for Computational Linguistics, pp. 13742–13751.",
+  "title": "One model is all you need: ByT5-Sanskrit, a unified model for Sanskrit NLP tasks",
+  "year": "2024",
+  "score": 1.0,
+  "cr_title": "One Model is All You Need: ByT5-Sanskrit, a Unified Model for Sanskrit NLP Tasks",
+  "cr_year": 2024,
+  "cr_venue": "Findings of the Association for Computational Linguistics: EMNLP 2024",
+  "cr_pages": "13742-13751",
+  "doi": "10.18653/v1/2024.findings-emnlp.805",
+  "cr_authors": [
+   "Nehrdich",
+   "Hellwig",
+   "Keutzer"
+  ]
+ },
+ {
+  "ref": "Peng, M., Xing, X., Zhang, Q., Fu, J. and Huang, X. (2019) 'Distantly supervised named entity recognition using positive-unlabeled learning', in *Proceedings of the 57th Annual Meeting of the Association for Computational Linguistics*. Florence: Association for Computational Linguistics, pp. 2409–2419.",
+  "title": "Distantly supervised named entity recognition using positive-unlabeled learning",
+  "year": "2019",
+  "score": 1.0,
+  "cr_title": "Distantly Supervised Named Entity Recognition using Positive-Unlabeled Learning",
+  "cr_year": 2019,
+  "cr_venue": "Proceedings of the 57th Annual Meeting of the Association for Computational Linguistics",
+  "cr_pages": "2409-2419",
+  "doi": "10.18653/v1/p19-1231",
+  "cr_authors": [
+   "Peng",
+   "Xing",
+   "Zhang",
+   "Fu",
+   "Huang"
+  ]
+ },
+ {
+  "ref": "Petrov, A., La Malfa, E., Torr, P.H.S. and Bibi, A. (2023) 'Language model tokenizers introduce unfairness between languages', in *Advances in Neural Information Processing Systems 36 (NeurIPS 2023)*. New Orleans.",
+  "title": "Language model tokenizers introduce unfairness between languages",
+  "year": "2023",
+  "score": 1.0,
+  "cr_title": "Language Model Tokenizers Introduce Unfairness Between Languages",
+  "cr_year": 2023,
+  "cr_venue": "Advances in Neural Information Processing Systems 36",
+  "cr_pages": "36963-36990",
+  "doi": "10.52202/075280-1608",
+  "cr_authors": [
+   "Petrov",
+   "Malfa",
+   "Torr",
+   "Bibi"
+  ]
+ },
+ {
+  "ref": "Pires, T., Schlinger, E. and Garrette, D. (2019) 'How multilingual is multilingual BERT?', in *Proceedings of the 57th Annual Meeting of the Association for Computational Linguistics*. Florence: Association for Computational Linguistics, pp. 4996–5001.",
+  "title": "How multilingual is multilingual BERT?",
+  "year": "2019",
+  "score": 1.0,
+  "cr_title": "How Multilingual is Multilingual BERT?",
+  "cr_year": 2019,
+  "cr_venue": "Proceedings of the 57th Annual Meeting of the Association for Computational Linguistics",
+  "cr_pages": "4996-5001",
+  "doi": "10.18653/v1/p19-1493",
+  "cr_authors": [
+   "Pires",
+   "Schlinger",
+   "Garrette"
+  ]
+ },
+ {
+  "ref": "Ranathunga, S., Dhananjaya, V., Jayasena, S. and Nadungodage, T. (2025) 'A multi-way parallel named entity annotated corpus for English, Tamil and Sinhala', *Natural Language Processing Journal*. arXiv:2412.02056.",
+  "title": "A multi-way parallel named entity annotated corpus for English, Tamil and Sinhala",
+  "year": "2025",
+  "score": 1.0,
+  "cr_title": "A multi-way parallel named entity annotated corpus for English, Tamil and Sinhala",
+  "cr_year": 2025,
+  "cr_venue": "Natural Language Processing Journal",
+  "cr_pages": "100160",
+  "doi": "10.1016/j.nlp.2025.100160",
+  "cr_authors": [
+   "Ranathunga",
+   "Ranasinghe",
+   "Shamal",
+   "Dandeniya",
+   "Galappaththi",
+   "Samaraweera"
+  ]
+ },
+ {
+  "ref": "Ratner, A., Bach, S.H., Ehrenberg, H., Fries, J., Wu, S. and Ré, C. (2017) 'Snorkel: rapid training data creation with weak supervision', *Proceedings of the VLDB Endowment*, 11(3), pp. 269–282.",
+  "title": "Snorkel: rapid training data creation with weak supervision",
+  "year": "2017",
+  "score": 1.0,
+  "cr_title": "Snorkel: rapid training data creation with weak supervision",
+  "cr_year": 2019,
+  "cr_venue": "The VLDB Journal",
+  "cr_pages": "709-730",
+  "doi": "10.1007/s00778-019-00552-1",
+  "cr_authors": [
+   "Ratner",
+   "Bach",
+   "Ehrenberg",
+   "Fries",
+   "Wu",
+   "Ré"
+  ]
+ },
+ {
+  "ref": "Shang, J., Liu, L., Gu, X., Ren, X., Ren, T. and Han, J. (2018) 'Learning named entity tagger using domain-specific dictionary', in *Proceedings of the 2018 Conference on Empirical Methods in Natural Language Processing*. Brussels: Association for Computational Linguistics, pp. 2054–2064.",
+  "title": "Learning named entity tagger using domain-specific dictionary",
+  "year": "2018",
+  "score": 1.0,
+  "cr_title": "Learning Named Entity Tagger using Domain-Specific Dictionary",
+  "cr_year": 2018,
+  "cr_venue": "Proceedings of the 2018 Conference on Empirical Methods in Natural Language Processing",
+  "cr_pages": "2054-2064",
+  "doi": "10.18653/v1/d18-1230",
+  "cr_authors": [
+   "Shang",
+   "Liu",
+   "Gu",
+   "Ren",
+   "Ren",
+   "Han"
+  ]
+ },
+ {
+  "ref": "Taillé, B., Guigue, V., Scoutheeten, G. and Gallinari, P. (2021) 'Separating retention from extraction in the evaluation of end-to-end relation extraction', in *Proceedings of the 2021 Conference on Empirical Methods in Natural Language Processing*. Online and Punta Cana: Association for Computational Linguistics, pp. 10438–10449.",
+  "title": "Separating retention from extraction in the evaluation of end-to-end relation extraction",
+  "year": "2021",
+  "score": 1.0,
+  "cr_title": "Separating Retention from Extraction in the Evaluation of End-to-end Relation Extraction",
+  "cr_year": 2021,
+  "cr_venue": "Proceedings of the 2021 Conference on Empirical Methods in Natural Language Processing",
+  "cr_pages": "10438-10449",
+  "doi": "10.18653/v1/2021.emnlp-main.816",
+  "cr_authors": [
+   "Taillé",
+   "Guigue",
+   "Scoutheeten",
+   "Gallinari"
+  ]
+ },
+ {
+  "ref": "Temnikova, I., Baumgartner Jr., W.A., Hailu, N.D., Nikolova, I., McEnery, T., Kilgarriff, A., Angelova, G. and Cohen, K.B. (2014) 'Sublanguage corpus analysis toolkit: a tool for assessing the representativeness and sublanguage characteristics of corpora', in *Proceedings of the Ninth International Conference on Language Resources and Evaluation (LREC'14)*. Reykjavik: European Language Resources Association, pp. 1714–1718.",
+  "title": "Sublanguage corpus analysis toolkit: a tool for assessing the representativeness and sublanguage characteristics of corpora",
+  "year": "2014",
+  "score": 1.0,
+  "cr_title": "Sublanguage Corpus Analysis Toolkit: A tool for assessing the representativeness and sublanguage characteristics of corpora",
+  "cr_year": 2014,
+  "cr_venue": "Proceedings of the Language Resources and Evaluation Conference",
+  "cr_pages": "1714-1718",
+  "doi": "10.63317/5b99urno4q42",
+  "cr_authors": [
+   "Temnikova",
+   "Baumgartner Jr.",
+   "Hailu",
+   "Nikolova",
+   "McEnery",
+   "Kilgarriff",
+   "Angelova",
+   "Cohen"
+  ]
+ },
+ {
+  "ref": "Velayuthan, M. and Sarveswaran, K. (2025) 'Egalitarian language representation in language models: it all begins with tokenizers', in *Proceedings of the 31st International Conference on Computational Linguistics (COLING 2025)*. Abu Dhabi: Association for Computational Linguistics, pp. 5987–5996.",
+  "title": "Egalitarian language representation in language models: it all begins with tokenizers",
+  "year": "2025",
+  "score": 0.43,
+  "cr_title": "Evaluating Tokenizers Impact on OOVs Representation with Transformers Models",
+  "cr_year": 2022,
+  "cr_venue": "Proceedings of the Language Resources and Evaluation Conference",
+  "cr_pages": "4193-4204",
+  "doi": "10.63317/4dccemuwovuj",
+  "cr_authors": [
+   "Benamar",
+   "Grouin",
+   "Bothua",
+   "Vilnat"
+  ]
+ },
+ {
+  "ref": "Wegmann, A., Nguyen, D. and Jurgens, D. (2025) 'Tokenization is sensitive to language variation', in *Findings of the Association for Computational Linguistics: ACL 2025*. Vienna: Association for Computational Linguistics, pp. 10958–10983.",
+  "title": "Tokenization is sensitive to language variation",
+  "year": "2025",
+  "score": 1.0,
+  "cr_title": "Tokenization is Sensitive to Language Variation",
+  "cr_year": 2025,
+  "cr_venue": "Findings of the Association for Computational Linguistics: ACL 2025",
+  "cr_pages": "10958-10983",
+  "doi": "10.18653/v1/2025.findings-acl.572",
+  "cr_authors": [
+   "Wegmann",
+   "Nguyen",
+   "Jurgens"
+  ]
+ },
+ {
+  "ref": "Wongpakaran, N., Wongpakaran, T., Wedding, D. and Gwet, K.L. (2013) 'A comparison of Cohen's kappa and Gwet's AC1 when calculating inter-rater reliability coefficients: a study conducted with personality disorder samples', *BMC Medical Research Methodology*, 13(61).",
+  "title": "A comparison of Cohen",
+  "year": "2013",
+  "score": 0.56,
+  "cr_title": "Comparison and History",
+  "cr_year": 2004,
+  "cr_venue": "",
+  "cr_pages": null,
+  "doi": "10.4324/9780203312346",
+  "cr_authors": []
+ },
+ {
+  "ref": "World Health Organization (2025) *ICD-11 for mortality and morbidity statistics: traditional medicine conditions — module 2*. Geneva: World Health Organization.",
+  "title": "ICD-11 for mortality and morbidity statistics: traditional medicine conditions — module 2",
+  "year": "2025",
+  "score": 0.53,
+  "cr_title": "WELCOME! ICD-11 FOR MORTALITY STATISTICS AND MORBIDITY (ICD-11 GCC)",
+  "cr_year": 2019,
+  "cr_venue": "",
+  "cr_pages": null,
+  "doi": "10.18411/978-5-907192-54-6-2019-xxxvi-169-173",
+  "cr_authors": [
+   "Khanov"
+  ]
+ },
+ {
+  "ref": "Xue, L., Barua, A., Constant, N., Al-Rfou, R., Narang, S., Kale, M., Roberts, A. and Raffel, C. (2022) 'ByT5: towards a token-free future with pre-trained byte-to-byte models', *Transactions of the Association for Computational Linguistics*, 10, pp. 291–306.",
+  "title": "ByT5: towards a token-free future with pre-trained byte-to-byte models",
+  "year": "2022",
+  "score": 1.0,
+  "cr_title": "ByT5: Towards a Token-Free Future with Pre-trained Byte-to-Byte Models",
+  "cr_year": 2022,
+  "cr_venue": "Transactions of the Association for Computational Linguistics",
+  "cr_pages": "291-306",
+  "doi": "10.1162/tacl_a_00461",
+  "cr_authors": [
+   "Xue",
+   "Barua",
+   "Constant",
+   "Al-Rfou",
+   "Narang",
+   "Kale",
+   "Roberts",
+   "Raffel"
+  ]
+ },
+ {
+  "ref": "Zouhar, V., Meister, C., Gastaldi, J.L., Du, L., Sachan, M. and Cotterell, R. (2023) 'Tokenization and the noiseless channel', in *Proceedings of the 61st Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)*. Toronto: Association for Computational Linguistics, pp. 5184–5207.",
+  "title": "Tokenization and the noiseless channel",
+  "year": "2023",
+  "score": 1.0,
+  "cr_title": "Tokenization and the Noiseless Channel",
+  "cr_year": 2023,
+  "cr_venue": "Proceedings of the 61st Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)",
+  "cr_pages": "5184-5207",
+  "doi": "10.18653/v1/2023.acl-long.284",
+  "cr_authors": [
+   "Zouhar",
+   "Meister",
+   "Gastaldi",
+   "Du",
+   "Sachan",
+   "Cotterell"
+  ]
+ }
+]

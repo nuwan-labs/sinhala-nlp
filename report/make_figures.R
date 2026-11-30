@@ -39,7 +39,7 @@ p_design <- ggplot() + coord_cartesian(xlim = c(0, 10), ylim = c(0, 6.2), expand
   arr(4.9, 3.6, 5.1, 3.6) + annotate("text", x = 5.0, y = 2.72, label = "adopted unit", size = 2.1, family = FONT, colour = RUST) +
   box(0.1, 1.2, 4.6, 1.2, "Baselines: Sinhala Wikipedia, NLPC news,\norder papers (control), sinhala-commons web\nand Health (robustness); interpolated to size", EVAL, size = 2.25) +
   arr(1.25, 2.4, 1.25, 2.9) +
-  box(5.1, 1.2, 4.8, 1.2, "Gold evaluation sets (guidelines, Gwet's AC1):\ndev 80 formulas (decisions); test 60 (scored once);\nMonier-Williams etymology labels (RQ4)", EVAL, size = 2.25) +
+  box(5.1, 1.2, 4.8, 1.2, "Gold evaluation sets (guidelines, Gwet's AC1):\ndev 80 (decisions); exploratory test 60; fresh test 60;\nMonier-Williams etymology labels (RQ4)", EVAL, size = 2.25) +
   arr(6.25, 2.4, 6.25, 2.9) + arr(8.75, 2.4, 8.75, 2.9) +
   box(1.9, 0.05, 6.2, 0.8, "Deliverables: register description, segmentation study, extraction results,\nevaluation set and guidelines, cleaned corpus, knowledge graph", DELIV, size = 2.25)
 save(p_design, "fig_design.png", 6.3, 4.4)
@@ -49,9 +49,9 @@ splits <- tibble::tribble(
   ~row, ~start, ~end, ~label, ~fill,
   "RQ2", 0, 561, "train: 561 formulas, distant labels only", "#d7e3ee",
   "RQ2", 561, 641, "dev 80", "#f3d9c9",
-  "RQ2", 641, 701, "test 60", "#c9e7cf",
-  "RQ3 / RQ4", 0, 641, "train: 641 formulas (dev gold labels never used for training)", "#d7e3ee",
-  "RQ3 / RQ4", 641, 701, "test 60", "#c9e7cf")
+  "RQ2", 641, 701, "exploratory\ntest 60", "#e6efd9",
+  "RQ3 / RQ4", 0, 641, "train: 641 formulas, distant labels only (incl. dev and exploratory test)", "#d7e3ee",
+  "RQ3 / RQ4", 641, 701, "fresh\ntest 60", "#c9e7cf")
 splits$row <- factor(splits$row, levels = c("RQ3 / RQ4", "RQ2"))
 p_protocol <- ggplot(splits) +
   geom_rect(aes(xmin = start, xmax = end, ymin = as.numeric(row) - 0.3, ymax = as.numeric(row) + 0.3, fill = fill), colour = INK, linewidth = 0.4) +
@@ -61,7 +61,7 @@ p_protocol <- ggplot(splits) +
   scale_y_continuous(breaks = 1:2, labels = levels(splits$row)) +
   scale_x_continuous(breaks = c(0, 561, 641, 701), expand = c(0.01, 0)) +
   labs(x = "formulas", y = NULL,
-       caption = "RQ2: development gold, 3 seeds, epoch 30.  RQ3/RQ4: blind test gold, scored once.") +
+       caption = "RQ2: development gold, 3 seeds, epoch 30.  RQ3/RQ4: a fresh test set, drawn from unannotated formulas and scored once.") +
   theme_report() + theme(panel.grid = element_blank(), plot.caption = element_text(hjust = 0, size = 7))
 save(p_protocol, "fig_protocol.png", 6.3, 2.1)
 
