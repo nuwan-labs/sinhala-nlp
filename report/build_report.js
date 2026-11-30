@@ -39,11 +39,41 @@ const H3 = (text) => new Paragraph({ heading: HeadingLevel.HEADING_3, children: 
 const B = (text, lvl = 0) => new Paragraph({ children: runs(text), numbering: { reference: "bullets", level: lvl }, alignment: AlignmentType.JUSTIFIED, spacing: { after: 60 } });
 const N = (text, ref = "nums") => new Paragraph({ children: runs(text), numbering: { reference: ref, level: 0 }, alignment: AlignmentType.JUSTIFIED, spacing: { after: 60 } });
 
-function caption(label, text) {
-  return new Paragraph({
-    style: "Caption", alignment: AlignmentType.CENTER, keepLines: true,
-    children: [new TextRun({ text: `${label} ` }), new SequentialIdentifier(label), new TextRun({ text: ". " }), ...runs(text)],
+// Short caption titles: these alone appear in the List of Figures / List of Tables.
+// The longer descriptive text is set as a separate note paragraph under the caption.
+const SHORT = {
+  formula: "A sample formula entry and its structured fields",
+  design: "High-level research design",
+  protocol: "Data splits and evaluation protocol",
+  rq1: "RQ1 lexical intervals at word level",
+  rq2: "RQ2 development F against granularity and Rényi efficiency",
+  pilot: "Pilot learning curves before the distant-label repair",
+  timeline: "Project timeline",
+  litcompare: "Comparison of the main prior work by research strand",
+  rqmap: "Methodological design per research question",
+  corpus: "Corpus statistics of the formula section",
+  rq1lex: "RQ1 lexical measures at word level",
+  rq1cons: "RQ1 constructional and semantic restriction",
+  rq2tab: "RQ2 correlation between Rényi efficiency and development F",
+  distant: "Quality of the distant labels before and after the repair",
+  evalplan: "Evaluation plan",
+  progress: "Progress against the proposal's phases and deliverables",
+  risks: "Principal risks and mitigations",
+};
+function caption(label, text, key) {
+  const k = label === "Table" && key === "rq2" ? "rq2tab" : key;
+  const short = SHORT[k];
+  if (!short) throw new Error("no short caption for " + k);
+  const cap = new Paragraph({
+    style: "Caption", alignment: AlignmentType.CENTER, keepLines: true, keepNext: label === "Table",
+    spacing: { before: 80, after: label === "Figure" ? 40 : 60 },
+    children: [new TextRun({ text: `${label} ` }), new SequentialIdentifier(label), new TextRun({ text: ". " }), ...runs(short)],
   });
+  const norm = (x) => x.replace(/[.\s]+$/, "").toLowerCase();
+  if (norm(text) === norm(short)) return [cap];
+  const note = new Paragraph({ alignment: AlignmentType.CENTER, keepNext: label === "Table", keepLines: true,
+    spacing: { after: label === "Figure" ? 200 : 80, line: 276 }, children: runs(text) });
+  return [cap, note];
 }
 function figure(key, file, widthIn, text) {
   const buf = fs.readFileSync(file);
@@ -51,7 +81,7 @@ function figure(key, file, widthIn, text) {
   const wpx = widthIn * 96, hpx = Math.round(wpx * h / w);
   if (FIG.indexOf(key) < 0) throw new Error("unknown figure " + key);
   return [new Paragraph({ alignment: AlignmentType.CENTER, keepNext: true, spacing: { before: 120, line: 240, lineRule: D.LineRuleType ? D.LineRuleType.AUTO : "auto" }, children: [new ImageRun({ type: "png", data: buf, transformation: { width: wpx, height: hpx } })] }),
-          caption("Figure", text)];
+          ...caption("Figure", text, key)];
 }
 const border = { style: BorderStyle.SINGLE, size: 4, color: "808080" };
 const borders = { top: border, bottom: border, left: border, right: border };
@@ -65,7 +95,7 @@ function table(key, text, header, rows, widths, opt = {}) {
     margins: { top: 60, bottom: 60, left: 90, right: 90 },
     children: String(txt).split("\n").map((line) => new Paragraph({ spacing: { after: 0, line: 240 }, children: runs(line, { size: sz, bold: head || undefined }) })),
   });
-  return [caption("Table", text),
+  return [...caption("Table", text, key),
     new Table({
       width: { size: total, type: WidthType.DXA }, columnWidths: widths,
       rows: [new TableRow({ tableHeader: true, children: header.map((h, i) => cell(h, i, true)) }),
@@ -81,7 +111,7 @@ function textFigure(key, rows, text) {
     children: [new Paragraph({ spacing: { after: 0, line: 260 }, children: si ? runs("{si:" + txt + "}", { size: 24 }) : runs(txt, { size: 24, bold }) })] });
   return [new Table({ width: { size: W, type: WidthType.DXA }, columnWidths: [wl, wr],
     rows: rows.map(([a, b]) => new TableRow({ cantSplit: true, children: [c(a, wl, false, true), c(b, wr, true)] })) }),
-    caption("Figure", text)];
+    ...caption("Figure", text, key)];
 }
 const footer = new Footer({ children: [new Paragraph({ alignment: AlignmentType.CENTER, children: [new TextRun({ children: [PageNumber.CURRENT], size: 24 })] })] });
 
@@ -125,7 +155,7 @@ const toc = [
   new Paragraph({ pageBreakBefore: true, spacing: { after: 240 }, children: [new TextRun({ text: "List of Abbreviations", bold: true, size: 24 })] }),
 ];
 const abbrev = [["AC1", "Gwet's first-order agreement coefficient"], ["BiLSTM", "bidirectional long short-term memory network"], ["BPE", "byte-pair encoding"], ["CI", "confidence interval (95% throughout)"], ["F", "F-measure (harmonic mean of precision and recall)"], ["IAST", "International Alphabet of Sanskrit Transliteration"], ["ICD-11 TM2", "International Classification of Diseases, 11th revision, Traditional Medicine Module 2"], ["IND / ING", "indication / ingredient entity types"], ["JSD", "Jensen–Shannon divergence"], ["LNRE", "large number of rare events (word-frequency models)"], ["MW", "Monier-Williams Sanskrit–English Dictionary"], ["NER", "named entity recognition"], ["OCR", "optical character recognition"], ["PU", "positive–unlabelled (learning)"], ["RQ", "research question"]];
-const abbrevParas = abbrev.map(([a, b]) => new Paragraph({ tabStops: [{ type: TabStopType.LEFT, position: 2200 }], spacing: { after: 40 }, children: [new TextRun({ text: a, bold: true }), new TextRun({ text: `\t${b}` })] }));
+const abbrevParas = abbrev.map(([a, b]) => new Paragraph({ tabStops: [{ type: TabStopType.LEFT, position: 2200 }], indent: { left: 2200, hanging: 2200 }, spacing: { after: 40 }, children: [new TextRun({ text: a, bold: true }), new TextRun({ text: `\t${b}` })] }));
 
 // ------------------------------------------------------------------ Chapter 1
 const ch1 = [
@@ -493,7 +523,13 @@ const doc = new Document({
       heading2: { ...heading(24), paragraph: { ...heading(24).paragraph, outlineLevel: 1 } },
       heading3: { ...heading(24), paragraph: { ...heading(24).paragraph, outlineLevel: 2 } },
     },
-    paragraphStyles: [{ id: "Caption", name: "Caption", basedOn: "Normal", next: "Normal", quickFormat: true,
+    paragraphStyles: [
+      { id: "TableofFigures", name: "table of figures", basedOn: "Normal", next: "Normal", run: { font: FONT, size: 24 },
+        paragraph: { spacing: { before: 0, after: 120, line: 276 }, indent: { left: 1134, hanging: 1134 } } },
+      { id: "TOC1", name: "toc 1", basedOn: "Normal", next: "Normal", run: { font: FONT, size: 24, bold: true }, paragraph: { spacing: { before: 120, after: 60, line: 276 } } },
+      { id: "TOC2", name: "toc 2", basedOn: "Normal", next: "Normal", run: { font: FONT, size: 24 }, paragraph: { spacing: { after: 40, line: 276 }, indent: { left: 400 } } },
+      { id: "TOC3", name: "toc 3", basedOn: "Normal", next: "Normal", run: { font: FONT, size: 24 }, paragraph: { spacing: { after: 40, line: 276 }, indent: { left: 800 } } },
+      { id: "Caption", name: "Caption", basedOn: "Normal", next: "Normal", quickFormat: true,
       run: { font: FONT, size: 24, italics: false, bold: false }, paragraph: { spacing: { before: 80, after: 200, line: 276 } } }],
   },
   numbering: { config: [
