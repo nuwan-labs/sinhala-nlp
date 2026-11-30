@@ -139,8 +139,8 @@ const titlePage = [
 ];
 const abstract = [
   new Paragraph({ heading: HeadingLevel.HEADING_1, children: [new TextRun("Abstract")], pageBreakBefore: true }),
-  P("The Ayurvedic Pharmacopoeia of Sri Lanka records about seven hundred herbal formulas in Sinhala. Their language draws its concepts from Sanskrit but its grammar from Sinhala, and no previous study has described or processed it. This project examines how the structure of this register affects the segmentation and extraction of its content. RQ1 asks whether the register is restricted in the manner of a sublanguage, and RQ2 whether an intrinsic measure of segmentation quality predicts extraction performance. RQ3 asks whether ingredients, an open class, are harder to extract than indications, a closed class, under distant supervision. RQ4 asks whether a Sanskrit-pretrained encoder recovers Sanskrit-derived terms better than other terms."),
-  P("The study is quantitative, and each decision rule is fixed before the final run it governs. The formula section was digitised into a corpus of 701 structured formulas. For RQ1, vocabulary growth, construction concentration and the separation of semantic classes are compared with size-matched general Sinhala at the word, stem and syllable level. For RQ2, a fixed tagger is trained on 27 segmentations with three seeds, and the intrinsic measure is correlated with performance while granularity is held constant. RQ3 trains taggers on labels derived from the page layout and reference lists, and RQ4 tests the interaction between pretraining language and term etymology against an architecture-matched control. Results are scored against gold sets verified by the author, with bootstrap confidence intervals."),
+  P("The Ayurvedic Pharmacopoeia of Sri Lanka records about seven hundred herbal formulas in Sinhala. Their language draws its concepts from Sanskrit but its grammar from Sinhala, and no previous study has described or processed it. This project examines how the structure of this register affects the segmentation and extraction of its content. The first research question (RQ1) asks whether the register is restricted in the manner of a sublanguage, and the second (RQ2) whether an intrinsic measure of segmentation quality predicts extraction performance. The third (RQ3) asks whether ingredients, an open class, are harder to extract than indications, a closed class, under distant supervision. The fourth (RQ4) asks whether a Sanskrit-pretrained encoder recovers Sanskrit-derived terms better than other terms."),
+  P("The study is quantitative, and each decision rule is fixed before the final run it governs. The formula section was digitised into a corpus of 701 structured formulas. For RQ1, vocabulary growth, construction concentration and the separation of semantic classes are compared with size-matched general Sinhala at the word, stem and syllable level. For RQ2, a fixed tagger is trained on 27 segmentations with three seeds, and the intrinsic measure is correlated with performance while granularity is held constant. For RQ3, taggers are trained on labels derived from the page layout and reference lists, and for RQ4, the interaction between pretraining language and term etymology is tested against an architecture-matched control. Results are scored against gold sets verified by the author, with bootstrap confidence intervals."),
   new Paragraph({ children: runs("**Keywords:** Sinhala, sublanguage, tokenization, distant supervision, named entity recognition, cross-lingual transfer, Ayurveda") }),
 ];
 const toc = [
@@ -161,11 +161,11 @@ const ch1 = [
   P("Sri Lankan traditional medicine has been written in Sinhala for centuries, and its texts record each remedy's ingredients, preparation, indications, dose and vehicle in a regular form. The Ayurvedic Pharmacopoeia of Sri Lanka sets out its formula section (Volume I, pages 172–443) as structured entries. The same volume lists plants, diseases, minerals and units, the classical ingredient groups (*mahākaṣāya*) and permitted substitutes (*pratinidhi*)."),
   P("Sinhala is one of the lowest-resource languages in NLP (Joshi et al., 2020). It has a treebank of one hundred sentences (Liyanage et al., 2023) and pre-trained models built on news and web text (Dhananjaya et al., 2022), and no published work processes Ayurvedic Sinhala."),
   H2("1.2 Problem Statement"),
-  P("The formula texts present four difficulties, each tied to one research question, and errors from optical character recognition (OCR) affect all of them."),
+  P("The formula texts present four difficulties, each tied to one of the four research questions (RQ1–RQ4, Section 1.4), and errors from optical character recognition (OCR) affect all of them."),
   B("Sanskrit-derived disease terms and vernacular ingredient names are written and inflected as Sinhala (" + f("formula") + "), and whether this makes a sublanguage (Grishman and Kittredge, 1986) has not been measured."),
   B("Sinhala script is hard to segment: a word takes 15.3 UTF-8 bytes on average in this corpus (cf. Petrov et al., 2023). Whether intrinsic segmentation measures predict performance is disputed (Zouhar et al., 2023; Cognetta et al., 2024)."),
   B("No labelled data exists, and distant labels from layout and reference lists are incomplete (Mintz et al., 2009; Shang et al., 2018)."),
-  B("The Sanskrit stratum raises the possibility of cross-lingual transfer from Sanskrit models (Nehrdich et al., 2024), which has not been tested for Sinhala."),
+  B("Transfer from Sanskrit models to the Sanskrit stratum (Nehrdich et al., 2024) has not been tested for Sinhala."),
   H2("1.3 Research Objectives"),
   P("The aim is to describe a specialised Sinhala register quantitatively and to examine how its structure affects segmentation and extraction. The objectives are:"),
   N("To test whether the register is a sublanguage by comparing it with size-matched general Sinhala under an LNRE model (RQ1).", "obj"),
@@ -181,7 +181,7 @@ const ch1 = [
   H2("1.5 Scope and Limitations"),
   P("The study covers the formula section of Volume I and its reference lists, and extracts ingredients and indications but not preparation steps."),
   P("The study rests on a single OCR-processed source, its gold sets are small (80 development and 60 test formulas), and the source's rights restrict release."),
-  P("The scope suits a 15-credit project of about 1,500 notional hours, because the four questions share one corpus, one annotation effort and one extraction system (" + t("progress") + ")."),
+  P("The scope suits a 15-credit project of about 1,500 notional hours, because the four questions share one corpus, annotation effort and extraction system (" + t("progress") + ")."),
   H2("1.6 Research Contribution and Novelty"),
   B("A measured description of the formula register, which is restricted against four general-domain baselines at the word and stem level but not in syllable-level productivity."),
   B("Evidence that a vocabulary-size sweep cannot test Rényi efficiency, because granularity explains 99.4% of its rank variance, together with a fixed-vocabulary design that separates the two."),
@@ -207,7 +207,7 @@ const ch2 = [
   H3("2.2.5 Cross-Lingual Transfer from Related Languages"),
   P("Multilingual encoders transfer across scripts without shared vocabulary (Pires et al., 2019), so an overall score gain says little about transfer from a related language. Micallef et al. (2024) therefore labelled Maltese words by etymology and transliterated only the Arabic-derived stratum, and this project tests the Sanskrit stratum in the same way. It uses ByT5-Sanskrit (Nehrdich et al., 2024) with ISO 15919 transliteration (International Organization for Standardization, 2001), since a shared script helps transfer (Moosa et al., 2023; Xhelili et al., 2024)."),
   H2("2.3 Comparative Analysis"),
-  P(t("litcompare") + " summarises the main prior work in each strand and the limitation that this project addresses."),
+  P(t("litcompare") + " summarises the main prior work and the limitation this project addresses."),
 ];
 const litRows = [
   ["Terdalkar et al. (2023)", "Manual Ayurvedic knowledge graph", "Sanskrit (Bhāvaprakāśa)", "No Sinhala; no extraction model", "KG / RQ3"],
@@ -267,28 +267,28 @@ ch3.push(
     ["Vehicle (anupāna)", "උණු දිය වේ ."],
     ["Dosage", "කලං 2 -1 දක්වා වේ . ( ග්‍රෑම් 2.5 - ග්‍රෑම් 5 )"],
   ], "Formula 37, {si:භූනිම්බාදි චූර්ණ} (bhūnimbādi cūrṇa, p. 236): eight Sanskrit-derived disease terms closed by one Sinhala verb, and five vernacular plant names."),
-  P("Sinhala Wikipedia and NLPC-UOM news are the primary baselines and parliamentary order papers a restricted control. Web and Health samples from *sinhala-commons* test robustness; the Health sample shares the subject matter but not the register."),
+  P("Sinhala Wikipedia and NLPC-UOM news are the primary baselines and parliamentary order papers a restricted control. Web and Health samples from *sinhala-commons* test robustness; the Health sample shares the subject but not the register."),
   P("The development set of 80 formulas was pre-annotated by a large language model following the guidelines and then verified and corrected by the author. A page-stratified test set of 60 formulas was annotated in the same way. It has been used in exploratory RQ3 and RQ4 runs, which also shaped the RQ3 comparison, so it is no longer blind. A fresh test set of 60 formulas will be drawn, verified and scored once for the final answers. Agreement will be reported as Gwet's AC1 (Gwet, 2008; Wongpakaran et al., 2013)."),
   H2("3.3 Experimental Setup"),
   P("Models are trained on Colab GPUs with PyTorch, Hugging Face Transformers and SentencePiece. Seeds, tagger and the 30-epoch budget are fixed, so only the segmentation varies in RQ2 and only the encoder in RQ4."),
   H2("3.4 Algorithm and System Design"),
-  H3("3.4.1 RQ1: Register Characterisation"),
+  H3("3.4.1 Research Question 1: Register Characterisation"),
   P("Vocabulary size V, productivity P = V₁/N, the Heaps exponent β, the Zipf–Mandelbrot exponent α and forms per stem are computed at the word, stem and *akṣara* level. Baselines are interpolated to the register's size (Baayen, 2001; Evert and Baroni, 2007), and each estimate has a parametric bootstrap interval and a document-subsampling interval."),
   P("Constructional restriction is measured by the coverage of the commonest clause-final predicates and the share of long non-finite verb chains. Semantic separation is the Jensen–Shannon divergence between field vocabularies, compared with a layout-preserving null."),
-  H3("3.4.2 RQ2: Segmentation and the Intrinsic Measure"),
+  H3("3.4.2 Research Question 2: Segmentation and the Intrinsic Measure"),
   P("Twenty-seven segmentations were compared: five fixed units from byte to word, and BPE and Unigram tokenizers with target vocabularies of 500 to 16,000 (205 to 6,419 realised). For each, the Rényi efficiency (α = 2.5) is computed (Zouhar et al., 2023) and a fixed BiLSTM is trained with three seeds and scored on the development gold. The test is the partial rank correlation between efficiency and F given units per word and vocabulary size."),
-  H3("3.4.3 RQ3: Distantly Supervised Extraction"),
+  H3("3.4.3 Research Question 3: Distantly Supervised Extraction"),
   P("A reference-list match in its home field is labelled positive, and unmatched tokens are left unlabelled rather than negative (Peng et al., 2019). After the pilot (Section 5.3), the labels were repaired with corpus-wide negatives, span rules from the guidelines and the removal of function-word homographs, none of which was tuned on model performance."),
-  P("The tagger is a BiLSTM over the representation selected in RQ2. Field markers are removed and the fields are shuffled, so that the entity type cannot be inferred from the layout."),
-  H3("3.4.4 RQ4: Cross-Lingual Transfer"),
+  P("The tagger is a BiLSTM over the RQ2 representation, with field markers removed and fields shuffled so that entity type cannot be read from the layout."),
+  H3("3.4.4 Research Question 4: Cross-Lingual Transfer"),
   P("The input is transliterated into IAST (International Organization for Standardization, 2001). ByT5-Sanskrit (Nehrdich et al., 2024) is compared with byt5-base (Xue et al., 2022), the checkpoint from which it was trained, and with SinBERT (Dhananjaya et al., 2022), each with three seeds."),
-  P("The etymology of each term is taken from Monier-Williams headwords. Evidence of transfer is an interaction between model and etymology rather than a difference in overall score (Pires et al., 2019; Micallef et al., 2024)."),
+  P("Term etymology comes from Monier-Williams headwords, and transfer is shown by a model × etymology interaction rather than an overall score difference (Pires et al., 2019; Micallef et al., 2024)."),
   H2("3.5 Implementation Details"),
   P("The system is a set of Python modules, each of which regenerates its outputs with one command. *Akṣara* segmentation follows the Unicode grapheme rules and keeps the zero-width joiner inside conjuncts."),
   H2("3.6 Evaluation Metrics"),
-  P("RQ1 uses the measures of Section 3.4.1, and RQ2 uses Rényi efficiency and development micro-F. RQ3 and RQ4 use entity-level F for seen and unseen entities (Augenstein et al., 2017), and agreement uses Gwet's AC1, which is stable under skewed labels (Gwet, 2008)."),
+  P("Metrics for RQ1 follow Section 3.4.1; those for RQ2 are Rényi efficiency and development micro-F. For RQ3 and RQ4, entity-level F is reported for seen and unseen entities (Augenstein et al., 2017), and agreement is measured with Gwet's AC1, which is stable under skewed labels (Gwet, 2008)."),
   H2("3.7 Evaluation Procedure"),
-  P("RQ1 applies the decision rule in " + t("rqmap") + " at equal size. RQ2 bootstraps the partial correlation and checks it with a permutation test. RQ3 compares the classes on out-of-list, unseen entities in their home field by paired bootstrap over formulas (Berg-Kirkpatrick et al., 2012; Taillé et al., 2021), and RQ4 computes the interaction for each seed. Intervals come from resampling (Efron and Tibshirani, 1993) and replace p-values."),
+  P("For RQ1, the decision rule in " + t("rqmap") + " is applied at equal size. For RQ2, the partial correlation is bootstrapped and checked with a permutation test. For RQ3, the classes are compared on out-of-list, unseen entities in their home field by paired bootstrap over formulas (Berg-Kirkpatrick et al., 2012; Taillé et al., 2021), and for RQ4 the interaction is computed for each seed. Intervals come from resampling (Efron and Tibshirani, 1993) and replace p-values."),
 );
 // ------------------------------------------------------------------ Chapter 4
 const ch4 = [
@@ -297,16 +297,16 @@ const ch4 = [
   ...figure("design", "report/fig/fig_design.png", 6.3, "High-level research design"),
   H2("4.1 Data Splits and Evaluation Protocol"),
   P(f("protocol") + " shows how the formulas are divided. The protocol was fixed after the pilot and before any reported run."),
-  B("RQ2 trains on 561 formulas and is evaluated on the development gold."),
-  B("RQ3 and RQ4 will train on 641 formulas, with distant labels only, and will be scored once on the fresh test set."),
-  B("Models are trained for 30 epochs, the plateau observed in the pilot, and epochs 20 and 40 are recorded as a sensitivity check."),
+  B("For RQ2, models are trained on 561 formulas and evaluated on the development gold."),
+  B("For RQ3 and RQ4, models will be trained on 641 formulas, with distant labels only, and scored once on the fresh test set."),
+  B("Training runs for 30 epochs, the pilot plateau, with epochs 20 and 40 as a sensitivity check."),
   ...figure("protocol", "report/fig/fig_protocol.png", 6.3, "Data splits and evaluation protocol"),
 ];
 // ------------------------------------------------------------------ Chapter 5
 const ch5 = [
   H1("5 Preliminary Results and Discussion"),
   P("Phases 1 and 2 cover RQ1, RQ2 and the extraction pilot; RQ3 and RQ4 are planned (Chapter 6)."),
-  H2("5.1 RQ1: The Register Is a Sublanguage, by Measure"),
+  H2("5.1 Research Question 1: The Register Is a Sublanguage, by Measure"),
   P(t("rq1lex") + " and " + f("rq1") + " give the word-level results. At half size the register has about 4,450 word types, against 7,143–9,217 in Wikipedia and 7,362–7,895 in news, and half their productivity. The Health register is far less restricted, so medical subject matter alone does not explain the restriction."),
 ];
 ch5.push(...table("rq1lex", "RQ1 lexical measures at word level (95% document-subsampling intervals at N/2 = 23,328 tokens).", ["Measure", "Register", "Wikipedia", "News", "Commons Health", "Verdict"], [
@@ -327,7 +327,7 @@ ch5.push(...table("rq1cons", "RQ1 constructional and semantic restriction (95% i
 ], [3800, 1800, 1700, 1726]));
 ch5.push(
   P("Both constructions are restricted (" + t("rq1cons") + "). The predicate {si:නස යි} (“destroys”) alone closes 259 of 1,366 indication clauses, and the results hold on the 151 formulas without suspected OCR errors. In answer to RQ1, the register is restricted lexically, constructionally and semantically, but not in syllable-level productivity."),
-  H2("5.2 RQ2: The Intrinsic Measure Cannot Be Separated from Granularity"),
+  H2("5.2 Research Question 2: The Intrinsic Measure Cannot Be Separated from Granularity"),
   P("Segmentation has a small effect: the standard deviation between segmentations (0.0074) is close to that between seeds (0.0066), and F peaks at 1.5–3 units per word (" + f("rq2") + ")."),
   ...figure("rq2", "report/fig/fig_rq2.png", 6.3, "RQ2 development F against granularity and Rényi efficiency"),
 );
@@ -341,7 +341,7 @@ ch5.push(
   P("The answer to RQ2 is that this design cannot separate the measure from granularity, consistent with the weak predictive power of Rényi efficiency reported by Wegmann et al. (2025). The follow-up fixes vocabulary size and varies the training data instead (Goldman et al., 2024)."),
   H2("5.3 Pilot Extraction and the Distant-Label Repair"),
   P("In the pilot, F against the distant labels kept rising (0.91–0.93 at epoch 40). Gold F fell after epoch 5 for three of four segmentations (about 0.70 to 0.65), so the model was learning label noise. Outside their home fields the labels had no negatives, and ingredient precision in preparation text fell to 0.16 (Peng et al., 2019)."),
-  P("The repair improved the quality of the labels (" + t("distant") + "; " + f("pilot") + " shows the pilot before the repair). Development F now levels off at epochs 20–30."),
+  P("The repair improved the labels (" + t("distant") + "; " + f("pilot") + " shows the pilot before it). Development F now levels off at epochs 20–30."),
   ...table("distant", "Quality of the distant labels against the development gold before and after the repair (labelled regions).", ["Measure", "Before repair", "After repair"], [
     ["Ingredient F (all / home field / away)", "0.874 / 0.903 / 0.691", "0.907 / 0.927 / 0.791"],
     ["Indication F (home field)", "0.805", "0.896"],
