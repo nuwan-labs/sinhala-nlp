@@ -1,0 +1,335 @@
+<title>Formula Review Desk</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Noto+Sans+Sinhala:wght@400;500;600&display=swap">
+<style>
+/* Layout: task rail + work surface; span editor shows the formula field by field, tokens as tappable chips. */
+:root {
+  --bg: #f3f4f1; --surface: #ffffff; --ink: #1b2320; --muted: #5d6963; --line: #d6dcd8; --hover: #e8ece9;
+  --ing: #1f7a4a; --ing-bg: #d9efe1; --ind: #a5382f; --ind-bg: #f6dcd8; --sel: #3a56b0; --sel-bg: #dfe5f7;
+  --ok: #1f7a4a; --warn: #9a6b00; --bad: #a5382f;
+  --sans: "IBM Plex Sans", "Noto Sans Sinhala", system-ui, sans-serif;
+  --si: "Noto Sans Sinhala", "Iskoola Pota", "IBM Plex Sans", sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #121614; --surface: #1a201d; --ink: #e2e9e5; --muted: #93a19a; --line: #2c3631; --hover: #232b27;
+  --ing: #6fcb96; --ing-bg: #1f3a2a; --ind: #ee8d84; --ind-bg: #43221f; --sel: #9fb2f2; --sel-bg: #24304f;
+  --ok: #6fcb96; --warn: #e0b453; --bad: #ee8d84; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #121614; --surface: #1a201d; --ink: #e2e9e5; --muted: #93a19a; --line: #2c3631; --hover: #232b27;
+  --ing: #6fcb96; --ing-bg: #1f3a2a; --ind: #ee8d84; --ind-bg: #43221f; --sel: #9fb2f2; --sel-bg: #24304f;
+  --ok: #6fcb96; --warn: #e0b453; --bad: #ee8d84; color-scheme: dark }
+* { box-sizing: border-box }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 14px/1.5 var(--sans) }
+button, input, select, textarea { font: inherit; color: inherit }
+:focus-visible { outline: 2px solid var(--sel); outline-offset: 2px }
+header.top { display: flex; flex-wrap: wrap; gap: 6px 16px; align-items: baseline; padding-block: 12px 10px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); border-bottom: 1px solid var(--line); background: var(--surface) }
+header.top h1 { margin: 0; font-size: 16px; font-weight: 600 }
+header.top .who { margin-left: auto; color: var(--muted); font-size: 12.5px }
+.wrap { display: grid; grid-template-columns: 250px minmax(0, 1fr); min-height: calc(100vh - 52px) }
+nav.rail { border-right: 1px solid var(--line); padding-block: 12px; padding-left: max(12px, env(safe-area-inset-left, 0px)); padding-right: 12px; display: grid; gap: 4px; align-content: start }
+nav.rail a { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 8px; padding: 8px 10px; border-radius: 6px; text-decoration: none; color: var(--ink) }
+nav.rail a:hover { background: var(--hover) }
+nav.rail a.on { background: var(--ink); color: var(--surface) }
+nav.rail a .n { font: 12px var(--mono); opacity: .8 }
+nav.rail .sub { font-size: 12px; color: var(--muted); display: block }
+nav.rail a.on .sub { color: inherit; opacity: .75 }
+main { min-width: 0; padding-block: 18px 60px; padding-left: 22px; padding-right: max(16px, env(safe-area-inset-right, 0px)) }
+h2 { margin: 0 0 4px; font-size: 20px; font-weight: 600; text-wrap: balance }
+.lede { color: var(--muted); max-width: 72ch; margin: 0 0 14px }
+.bar { height: 6px; border-radius: 3px; background: var(--line); overflow: hidden }
+.bar i { display: block; height: 100%; background: var(--ok) }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; margin: 14px 0 }
+.card { border: 1px solid var(--line); background: var(--surface); border-radius: 8px; padding: 12px 14px; display: grid; gap: 8px; text-decoration: none; color: var(--ink) }
+.card:hover { border-color: var(--muted) }
+.card b { font-weight: 600 }
+.card .meta { font: 12px var(--mono); color: var(--muted) }
+.pill { display: inline-block; font-size: 11.5px; padding: 2px 8px; border-radius: 999px; border: 1px solid var(--line); color: var(--muted) }
+.pill.done { border-color: var(--ok); color: var(--ok) } .pill.todo { border-color: var(--warn); color: var(--warn) }
+/* formula editor */
+.fhead { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; margin-bottom: 10px }
+.fhead .fid { font: 600 15px var(--mono) }
+.pager { display: flex; gap: 6px; flex-wrap: wrap }
+.btn { border: 1px solid var(--line); background: var(--surface); padding: 5px 12px; border-radius: 6px; cursor: pointer }
+.btn:hover { border-color: var(--muted) }
+.btn.primary { background: var(--ink); color: var(--surface); border-color: var(--ink) }
+.btn.ing { border-color: var(--ing); color: var(--ing) } .btn.ind { border-color: var(--ind); color: var(--ind) }
+.btn:disabled { opacity: .45; cursor: default }
+.toolbar { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; display: flex; flex-wrap: wrap; gap: 6px; align-items: center; padding: 8px 10px; margin: 0 0 12px; background: var(--surface); border: 1px solid var(--line); border-radius: 8px }
+.toolbar .hint { color: var(--muted); font-size: 12px; margin-left: auto }
+.field { display: grid; grid-template-columns: 110px minmax(0, 1fr); gap: 8px; padding: 8px 0; border-top: 1px solid var(--line) }
+.field .fl { font: 11.5px var(--mono); color: var(--muted); text-transform: uppercase; letter-spacing: .05em; padding-top: 6px }
+.toks { display: flex; flex-wrap: wrap; gap: 3px; min-width: 0 }
+.tok { font: 16px/1.3 var(--si); padding: 3px 5px; border-radius: 4px; border: 1px solid transparent; background: transparent; cursor: pointer; user-select: none }
+.tok:hover { background: var(--hover) }
+.tok.ING { background: var(--ing-bg); color: var(--ing) } .tok.IND { background: var(--ind-bg); color: var(--ind) }
+.tok.B { box-shadow: inset 3px 0 0 currentColor }
+.tok.sel { outline: 2px solid var(--sel); background: var(--sel-bg); color: var(--ink) }
+.tok.chg { text-decoration: underline wavy var(--warn) }
+.spans { display: grid; gap: 4px; margin-top: 12px }
+.span { display: flex; gap: 8px; align-items: center; font-family: var(--si) }
+.span .t { font: 11px var(--mono); padding: 1px 6px; border-radius: 4px }
+.span .t.ING { background: var(--ing-bg); color: var(--ing) } .span .t.IND { background: var(--ind-bg); color: var(--ind) }
+.span button { margin-left: auto; font-size: 12px }
+textarea { width: 100%; min-height: 54px; border: 1px solid var(--line); border-radius: 6px; padding: 6px 8px; background: var(--surface) }
+.done-row { display: flex; gap: 10px; align-items: center; margin-top: 10px; flex-wrap: wrap }
+/* list tasks */
+.filters { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px }
+.filters button[aria-pressed="true"] { background: var(--ink); color: var(--surface); border-color: var(--ink) }
+.tbl { overflow-x: auto; border: 1px solid var(--line); border-radius: 8px; background: var(--surface) }
+table { border-collapse: collapse; width: 100%; font-size: 13.5px }
+th { text-align: left; font-weight: 500; color: var(--muted); font-size: 12px; padding: 8px 10px; border-bottom: 1px solid var(--line); position: sticky; top: 0; background: var(--surface) }
+td { padding: 8px 10px; border-bottom: 1px solid var(--line); vertical-align: top }
+td.si { font: 15px var(--si) }
+td .iast { display: block; font: italic 12.5px var(--sans); color: var(--muted) }
+.choice { display: inline-flex; border: 1px solid var(--line); border-radius: 6px; overflow: hidden }
+.choice button { border: 0; border-right: 1px solid var(--line); background: var(--surface); padding: 4px 10px; cursor: pointer; font-size: 12.5px }
+.choice button:last-child { border-right: 0 }
+.choice button[aria-pressed="true"].y { background: var(--ok); color: var(--surface) }
+.choice button[aria-pressed="true"].b { background: var(--warn); color: var(--surface) }
+.choice button[aria-pressed="true"].n { background: var(--bad); color: var(--surface) }
+td input.note { width: 100%; min-width: 140px; border: 1px solid var(--line); border-radius: 5px; padding: 3px 6px; background: var(--surface) }
+.prefill { font: 11.5px var(--mono); color: var(--muted) }
+.guide { max-width: 80ch; font-size: 13.5px; color: var(--ink) }
+.guide h3 { font-size: 13px; margin: 14px 0 4px }
+.guide li { margin: 2px 0 }
+details.gd { margin: 8px 0 14px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); padding: 8px 12px }
+details.gd summary { cursor: pointer; font-weight: 500 }
+.status { font-size: 12px; color: var(--muted) }
+.status.err { color: var(--bad) }
+.banner { border: 1px solid var(--warn); color: var(--ink); background: var(--surface); border-radius: 8px; padding: 10px 12px; margin-bottom: 14px }
+@media (max-width: 760px) {
+  .wrap { grid-template-columns: minmax(0, 1fr) }
+  nav.rail { border-right: 0; border-bottom: 1px solid var(--line); grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); padding-right: max(12px, env(safe-area-inset-right, 0px)) }
+  main { padding-left: max(16px, env(safe-area-inset-left, 0px)) }
+  .field { grid-template-columns: minmax(0, 1fr) }
+  .field .fl { padding-top: 0 }
+}
+</style>
+
+<header class="top">
+  <h1>Formula Review Desk</h1>
+  <span class="status" id="status">Connecting to the review store…</span>
+  <span class="who" id="who"></span>
+</header>
+<div class="wrap">
+  <nav class="rail" id="rail" aria-label="Review tasks"></nav>
+  <main id="main"><p class="lede">Loading the review items…</p></main>
+</div>
+
+<script>
+const TASKS = [
+  { key: "verify", title: "Verify test gold", sub: "60 formulas · check every span", kind: "spans" },
+  { key: "second", title: "Independent annotation", sub: "20 dev formulas · start blank", kind: "spans" },
+  { key: "curator", title: "Indication curator queue", sub: "229 terms · same / broader / no", kind: "list" },
+  { key: "etymology", title: "Etymology spot-check", sub: "50 terms · Sanskrit-derived?", kind: "list" },
+  { key: "identity", title: "Ingredient identities", sub: "166 · taxon or substance", kind: "list" },
+  { key: "links", title: "ICD-11 & MONDO links", sub: "85 + 76 links", kind: "list" },
+];
+let T = null, db = null, user = null, uid = null, mine = {}, statusEl = document.getElementById("status");
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const setStatus = (t, err) => { statusEl.textContent = t; statusEl.className = "status" + (err ? " err" : ""); };
+
+/* ---------- store: work/<uid>/items/<task>-<item> ---------- */
+const pending = new Map(); let writing = false;
+function save(task, item, patch) {
+  const key = `${task}-${item}`;
+  mine[key] = { ...(mine[key] || {}), ...patch, task, item, at: Date.now() };
+  pending.set(key, mine[key]); flush();
+  renderRail();
+}
+async function flush() {
+  if (writing || !db || !uid || !pending.size) return;
+  writing = true;
+  const [key, val] = pending.entries().next().value; pending.delete(key);
+  try { await db.collection(`work/${uid}/items`).doc(key).set(val); setStatus("Saved"); }
+  catch (e) { setStatus("Not saved: " + (e?.code || e?.message || "error") + ". Your edits stay on this screen; reload to retry.", true); pending.set(key, val); writing = false; return; }
+  writing = false; if (pending.size) flush();
+}
+
+async function boot() {
+  try { const r = await fetch("tasks.json"); T = await r.json(); } catch (e) { document.getElementById("main").innerHTML = "<p>The review items did not load. Reload the page.</p>"; return; }
+  route();
+  const timer = setTimeout(() => setStatus("The review store did not answer. You can look around, but nothing will be saved.", true), 10000);
+  try {
+    [db, user] = await Promise.all([claude.use("db"), claude.use("user")]);
+    if (!db || !user) { clearTimeout(timer); setStatus("Sign in to claude.ai to save your review. Nothing you do here is saved yet.", true); return; }
+    uid = await user.id();
+    const me = await user.me();
+    document.getElementById("who").textContent = "Signed in" + (me?.name ? " as " + me.name : "");
+    db.collection("people").doc(uid).set({ seen: Date.now() }).catch(() => {});
+    db.collection(`work/${uid}/items`).onSnapshot((snap) => {
+      clearTimeout(timer);
+      const next = {};
+      for (const d of snap.docs) next[d.id] = d.data();
+      for (const [k, v] of pending) next[k] = v;
+      const first = !Object.keys(mine).length; mine = next;
+      setStatus("Connected · your work saves automatically");
+      if (first) route(); else renderRail();
+    }, (err) => { clearTimeout(timer); setStatus("Could not read your saved work: " + (err?.code || "error"), true); });
+  } catch (e) { clearTimeout(timer); setStatus("The review store is unavailable here: " + (e?.message || e), true); }
+}
+
+/* ---------- progress ---------- */
+function counts(task) {
+  const items = task === "links" ? [...T.tm2, ...T.mondo] : T[task];
+  const pre = task === "links" ? null : task;
+  let done = 0;
+  for (const it of items) {
+    const tk = task === "links" ? (it.id.startsWith("t") ? "tm2" : "mondo") : task;
+    const key = `${tk}-${it.fid || it.id}`;
+    if (mine[key]?.done) done++;
+  }
+  return [done, items.length];
+}
+function renderRail() {
+  const cur = (location.hash.slice(1) || "home").split("-")[0];
+  document.getElementById("rail").innerHTML = `<a href="#home" class="${cur === "home" ? "on" : ""}"><span>Overview<span class="sub">what to do and why</span></span></a>` +
+    TASKS.map((t) => { const [d, n] = T ? counts(t.key) : [0, 0]; return `<a href="#${t.key}" class="${cur === t.key ? "on" : ""}"><span>${esc(t.title)}<span class="sub">${esc(t.sub)}</span></span><span class="n">${d}/${n}</span></a>`; }).join("");
+}
+
+/* ---------- views ---------- */
+function home() {
+  const owner = user ? null : null;
+  return `<h2>What needs a human</h2>
+  <p class="lede">These checks are the human contribution the project still needs. The gold annotation, the curated mappings and the links were all produced by an AI model and must be confirmed or corrected by a person before the final results. Your decisions are saved under your own name as you go; nobody else's answers are shown to you.</p>
+  <div class="banner"><b>Who does what.</b> The <b>independent annotation</b> must be done by a second person who has not seen the gold labels or the model output; it is the basis for the agreement statistic (Gwet's AC1). Everything else can be done by the researcher or a domain expert (an Ayurveda practitioner is ideal for the identities and links).</div>
+  <div class="cards">${TASKS.map((t) => { const [d, n] = counts(t.key); return `<a class="card" href="#${t.key}"><b>${esc(t.title)}</b><span class="lede" style="margin:0">${esc(DESC[t.key])}</span><div class="bar"><i style="width:${n ? (100 * d / n).toFixed(1) : 0}%"></i></div><span class="meta">${d} of ${n} done</span></a>`; }).join("")}</div>
+  <details class="gd"><summary>Annotation guidelines (ingredient and indication spans)</summary><div class="guide">${mdLite(T.guidelines)}</div></details>`;
+}
+const DESC = {
+  verify: "Read each test formula with the AI's spans shown. Fix any span that is wrong, add missing ones, then mark the formula checked. Indication spans matter most.",
+  second: "Label 20 formulas from scratch, without seeing anyone else's labels. Mark every ingredient and indication span by the guidelines.",
+  curator: "For each unmatched indication term, say whether it is the same concept as the suggestion, a narrower kind of it, or something else.",
+  etymology: "Say whether each term is Sanskrit-derived (tatsama or tadbhava) or not. This checks the automatic labels used in RQ4.",
+  identity: "Confirm the botanical identity, substance or mixture for each ingredient, or give the correct one.",
+  links: "Confirm each link from an indication to its ICD-11 TM2 code, and from each TM2 code to a MONDO/HPO concept.",
+};
+function mdLite(md) {
+  return md.split("\n").map((l) => {
+    if (l.startsWith("## ")) return `<h3>${esc(l.slice(3))}</h3>`;
+    if (l.startsWith("* ")) return `<li>${fmt(l.slice(2))}</li>`;
+    if (l.startsWith("  ") && l.trim()) return `<span>${fmt(l.trim())} </span>`;
+    return l.trim() ? `<p>${fmt(l)}</p>` : "";
+  }).join("");
+}
+function fmt(s) { return esc(s).replace(/\*\*([^*]+)\*\*/g, "<b>$1</b>").replace(/`([^`]+)`/g, '<span style="font-family:var(--si)">$1</span>'); }
+
+/* ---------- span editor ---------- */
+let sel = null; // {a, b}
+function labelsFor(task, f) {
+  const s = mine[`${task}-${f.fid}`];
+  if (s?.labels && s.labels.length === f.tokens.length) return s.labels.slice();
+  return task === "verify" ? f.labels.slice() : f.tokens.map(() => "O");
+}
+function spansOf(labels) {
+  const out = []; let cur = null;
+  labels.forEach((l, i) => {
+    if (l.startsWith("B-") || (l.startsWith("I-") && (!cur || cur.t !== l.slice(2)))) { if (cur) out.push(cur); cur = { t: l.slice(2), s: i, e: i + 1 }; }
+    else if (l.startsWith("I-") && cur) cur.e = i + 1;
+    else { if (cur) out.push(cur); cur = null; }
+  });
+  if (cur) out.push(cur); return out;
+}
+function applyLabel(labels, a, b, type) {
+  const [s, e] = a <= b ? [a, b] : [b, a];
+  for (let i = s; i <= e; i++) labels[i] = type === "O" ? "O" : (i === s ? "B-" : "I-") + type;
+  if (e + 1 < labels.length && labels[e + 1].startsWith("I-")) labels[e + 1] = "B-" + labels[e + 1].slice(2);
+  return labels;
+}
+function spanView(task) {
+  const list = T[task], h = location.hash.slice(1).split("-"), idx = Math.max(0, Math.min(list.length - 1, parseInt(h[1] || "0", 10) || 0));
+  const f = list[idx], labels = labelsFor(task, f), saved = mine[`${task}-${f.fid}`] || {};
+  const blind = task === "second";
+  const gold = task === "verify" ? f.labels : null;
+  const changed = gold ? labels.reduce((n, l, i) => n + (l !== gold[i]), 0) : 0;
+  const fields = []; f.fields.forEach((fl, i) => { if (!fields.length || fields[fields.length - 1].fl !== fl) fields.push({ fl, idx: [] }); fields[fields.length - 1].idx.push(i); });
+  const nDone = list.filter((x) => mine[`${task}-${x.fid}`]?.done).length;
+  return `<h2>${task === "verify" ? "Verify test gold" : "Independent annotation"}</h2>
+  <p class="lede">${task === "verify" ? "The AI's spans are shown. Correct them where they break the guidelines: wrong boundaries, missing spans, spans that should not be there. Changed tokens get a wavy underline." : "No labels are shown. Mark every ingredient (ING) and indication (IND) span yourself, following the guidelines. Please do not look at the AI's annotation or other people's work."}</p>
+  <div class="fhead"><span class="fid">${esc(f.fid)}</span><span class="pill">p. ${f.page}</span><span class="pill ${saved.done ? "done" : "todo"}">${saved.done ? "checked" : "not checked"}</span>${gold ? `<span class="pill">${changed} token${changed === 1 ? "" : "s"} changed</span>` : ""}<span class="pill">${nDone}/${list.length} done</span>
+    <span class="pager"><button class="btn" id="prev" ${idx === 0 ? "disabled" : ""}>Previous</button><button class="btn" id="next" ${idx === list.length - 1 ? "disabled" : ""}>Next</button><button class="btn" id="nextTodo">Next unchecked</button></span></div>
+  <div class="toolbar" role="toolbar" aria-label="Label selected tokens"><button class="btn ing" data-lab="ING" id="bING">Ingredient (i)</button><button class="btn ind" data-lab="IND" id="bIND">Indication (d)</button><button class="btn" data-lab="O" id="bO">Not an entity (o)</button><button class="btn" id="bClr">Clear selection (Esc)</button><span class="hint">Click a token to start, click another to extend, then choose a label.</span></div>
+  ${fields.map((g) => `<div class="field"><div class="fl">${esc(g.fl)}</div><div class="toks">${g.idx.map((i) => {
+    const l = labels[i], t = l === "O" ? "" : l.slice(2), b = l.startsWith("B-") ? " B" : "";
+    const s = sel && i >= Math.min(sel.a, sel.b) && i <= Math.max(sel.a, sel.b) ? " sel" : "";
+    const c = gold && l !== gold[i] ? " chg" : "";
+    return `<button class="tok ${t}${b}${s}${c}" data-i="${i}" aria-label="${esc(f.tokens[i])} ${t || "O"}">${esc(f.tokens[i])}</button>`; }).join("")}</div></div>`).join("")}
+  <div class="spans" aria-label="Spans in this formula">${spansOf(labels).map((sp) => `<div class="span"><span class="t ${sp.t}">${sp.t}</span><span>${esc(f.tokens.slice(sp.s, sp.e).join(" "))}</span><button class="btn" data-rm="${sp.s},${sp.e}">Remove</button></div>`).join("") || '<p class="lede">No spans yet.</p>'}</div>
+  <label for="note" class="status" style="display:block;margin-top:12px">Notes (optional: OCR damage, doubts, guideline questions)</label>
+  <textarea id="note">${esc(saved.note || "")}</textarea>
+  <div class="done-row"><button class="btn primary" id="markDone">${saved.done ? "Checked ✓ — mark unchecked" : "Mark this formula checked"}</button>${blind ? "" : `<button class="btn" id="reset">Reset to the AI's labels</button>`}</div>
+  <details class="gd"><summary>Annotation guidelines</summary><div class="guide">${mdLite(T.guidelines)}</div></details>`;
+}
+function bindSpans(task) {
+  const list = T[task], h = location.hash.slice(1).split("-"), idx = Math.max(0, Math.min(list.length - 1, parseInt(h[1] || "0", 10) || 0)), f = list[idx];
+  const go = (i) => { sel = null; location.hash = `${task}-${i}`; };
+  document.getElementById("prev").onclick = () => go(idx - 1);
+  document.getElementById("next").onclick = () => go(idx + 1);
+  document.getElementById("nextTodo").onclick = () => { const j = list.findIndex((x, k) => k > idx && !mine[`${task}-${x.fid}`]?.done); const k = j >= 0 ? j : list.findIndex((x) => !mine[`${task}-${x.fid}`]?.done); if (k >= 0) go(k); };
+  document.querySelectorAll(".tok").forEach((b) => b.onclick = (ev) => { const i = +b.dataset.i; sel = !sel || (sel.a !== sel.b) ? { a: i, b: i } : { a: sel.a, b: i }; route(true); });
+  const label = (type) => { if (!sel) return; const lab = applyLabel(labelsFor(task, f), sel.a, sel.b, type); sel = null; save(task, f.fid, { labels: lab, orig: f.orig }); route(true); };
+  document.querySelectorAll("[data-lab]").forEach((b) => b.onclick = () => label(b.dataset.lab));
+  document.getElementById("bClr").onclick = () => { sel = null; route(true); };
+  document.querySelectorAll("[data-rm]").forEach((b) => b.onclick = () => { const [s, e] = b.dataset.rm.split(",").map(Number); save(task, f.fid, { labels: applyLabel(labelsFor(task, f), s, e - 1, "O"), orig: f.orig }); route(true); });
+  let nt; document.getElementById("note").oninput = (e) => { clearTimeout(nt); const v = e.target.value; nt = setTimeout(() => save(task, f.fid, { note: v, labels: labelsFor(task, f), orig: f.orig }), 600); };
+  document.getElementById("markDone").onclick = () => { const d = !(mine[`${task}-${f.fid}`]?.done); save(task, f.fid, { done: d, labels: labelsFor(task, f), orig: f.orig }); if (d) { const j = list.findIndex((x, k) => k > idx && !mine[`${task}-${x.fid}`]?.done); if (j >= 0) go(j); else route(true); } else route(true); };
+  const r = document.getElementById("reset"); if (r) r.onclick = () => { save(task, f.fid, { labels: f.labels.slice(), orig: f.orig }); route(true); };
+  document.onkeydown = (e) => { if (e.target.tagName === "TEXTAREA" || e.target.tagName === "INPUT") return;
+    if (e.key === "i") label("ING"); else if (e.key === "d") label("IND"); else if (e.key === "o") label("O"); else if (e.key === "Escape") { sel = null; route(true); }
+    else if (e.key === "ArrowRight" && idx < list.length - 1) go(idx + 1); else if (e.key === "ArrowLeft" && idx > 0) go(idx - 1); };
+}
+
+/* ---------- list tasks ---------- */
+let filt = {};
+function listView(task) {
+  const f = filt[task] || "todo";
+  const cfg = LISTS[task];
+  const all = cfg.items();
+  const rows = all.filter((it) => { const d = mine[`${cfg.tk(it)}-${it.id}`]; return f === "all" || (f === "todo" ? !d?.done : !!d?.done); });
+  return `<h2>${esc(TASKS.find((x) => x.key === task).title)}</h2><p class="lede">${esc(DESC[task])} ${esc(cfg.help)}</p>
+  <div class="filters" role="group" aria-label="Show">${[["todo", "To do"], ["done", "Done"], ["all", "All"]].map(([k, l]) => `<button class="btn" data-f="${k}" aria-pressed="${f === k}">${l}</button>`).join("")}<span class="status" style="align-self:center">${all.length - rows.length} hidden by this filter</span></div>
+  <div class="tbl"><table><thead><tr>${cfg.head.map((h) => `<th>${esc(h)}</th>`).join("")}<th>Your decision</th><th>Note or correction</th></tr></thead><tbody>
+  ${rows.slice(0, 300).map((it) => { const key = `${cfg.tk(it)}-${it.id}`, d = mine[key] || {};
+    return `<tr>${cfg.cells(it).join("")}<td><span class="choice" role="group" aria-label="Decision">${cfg.opts.map(([v, l, c]) => `<button class="${c}" data-k="${esc(key)}" data-tk="${cfg.tk(it)}" data-id="${esc(it.id)}" data-v="${v}" aria-pressed="${d.value === v}">${l}</button>`).join("")}</span></td>
+    <td><input class="note" id="n-${esc(key)}" data-k="${esc(key)}" data-tk="${cfg.tk(it)}" data-id="${esc(it.id)}" value="${esc(d.note || "")}" placeholder="optional"></td></tr>`; }).join("")}
+  </tbody></table></div>${rows.length > 300 ? `<p class="status">Showing the first 300.</p>` : ""}`;
+}
+function bindList(task) {
+  document.querySelectorAll("[data-f]").forEach((b) => b.onclick = () => { filt[task] = b.dataset.f; route(true); });
+  document.querySelectorAll(".choice button").forEach((b) => b.onclick = () => { save(b.dataset.tk, b.dataset.id, { value: b.dataset.v, done: true }); b.parentElement.querySelectorAll("button").forEach((x) => x.setAttribute("aria-pressed", x === b)); });
+  document.querySelectorAll("input.note").forEach((inp) => { let t; inp.oninput = () => { clearTimeout(t); t = setTimeout(() => save(inp.dataset.tk, inp.dataset.id, { note: inp.value }), 600); }; });
+}
+const si = (s, iast) => `<td class="si">${esc(s)}<span class="iast">${esc(iast || "")}</span></td>`;
+const LISTS = {
+  curator: { items: () => T.curator, tk: () => "curator", head: ["Term", "Formulas", "Suggested concept", "AI pre-fill"], help: "‘Broader’ means the term is a specific kind of the suggested concept (snake poison → poison).",
+    opts: [["y", "Same", "y"], ["broader", "Broader", "b"], ["n", "No", "n"]],
+    cells: (it) => [si(it.term, it.iast), `<td class="prefill">${it.n}</td>`, si(it.concept, it.concept_iast), `<td class="prefill">${esc(it.prefill)}</td>`] },
+  etymology: { items: () => T.etymology, tk: () => "etymology", head: ["Term", "Automatic label"], help: "Judge the word itself, not the plant or disease it names.",
+    opts: [["skt", "Sanskrit-derived", "y"], ["non", "Not Sanskrit", "n"], ["unsure", "Unsure", "b"]],
+    cells: (it) => [si(it.surface, it.iast), `<td class="prefill">${it.auto.sanskrit ? "Sanskrit-derived" : "not Sanskrit"}${it.auto.sanskrit_strict ? " (strict)" : ""}</td>`] },
+  identity: { items: () => T.identity, tk: () => "identity", head: ["Ingredient", "Proposed identity", "Basis"], help: "For a wrong identity, type the correct species, substance or ‘unknown’ in the note.",
+    opts: [["y", "Correct", "y"], ["n", "Wrong", "n"], ["unsure", "Unsure", "b"]],
+    cells: (it) => [si(it.surface, it.iast), `<td>${it.taxon ? `<i>${esc(it.taxon)}</i>${it.family ? ` <span class="prefill">${esc(it.family)}</span>` : ""}` : it.substance ? esc(it.substance) : it.constituents ? "mixture: " + `<span style="font-family:var(--si)">${esc(it.constituents.join(" + "))}</span>` : "—"}${it.note ? `<span class="iast">${esc(it.note)}</span>` : ""}</td>`, `<td class="prefill">${esc(it.tier)}${it.sources?.length ? " · " + esc(it.sources.join(", ")) : ""} · ${it.n_edges} uses</td>`] },
+  links: { items: () => [...T.tm2, ...T.mondo], tk: (it) => it.id.startsWith("t") ? "tm2" : "mondo", head: ["From", "Linked to", "How"], help: "TM2 links connect an indication to the WHO traditional-medicine code; MONDO/HPO links connect that code to a biomedical concept.",
+    opts: [["y", "Correct", "y"], ["n", "Wrong", "n"], ["unsure", "Unsure", "b"]],
+    cells: (it) => it.id.startsWith("t")
+      ? [si(it.concept, it.iast), `<td><span class="prefill">${esc(it.code)}</span> ${esc(it.title)}<span class="iast">${esc(it.label || "")}</span></td>`, `<td class="prefill">${esc(it.via)}</td>`]
+      : [`<td><span class="prefill">${esc(it.code)}</span> ${esc(it.tm2_title)}</td>`, `<td><span class="prefill">${esc(it.target)}</span> ${esc(it.label)}</td>`, `<td class="prefill">${esc(it.relation)} match</td>`] },
+};
+
+function route(keepScroll) {
+  if (!T) return;
+  const h = (location.hash.slice(1) || "home").split("-")[0], main = document.getElementById("main");
+  const y = window.scrollY;
+  document.onkeydown = null;
+  if (h === "verify" || h === "second") { main.innerHTML = spanView(h); bindSpans(h); }
+  else if (LISTS[h]) { main.innerHTML = listView(h); bindList(h); }
+  else main.innerHTML = home();
+  renderRail();
+  if (keepScroll) window.scrollTo(0, y); else window.scrollTo(0, 0);
+}
+addEventListener("hashchange", () => { sel = null; route(false); });
+boot();
+</script>
