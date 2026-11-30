@@ -16,6 +16,8 @@ Tiers (first success wins; recorded per mapping):
   N4 compound   sandhi-aware segmentation into doṣa terms + >= 1 canonical concept
                 (ජ්වරාතීසාර = jvara + atīsāra; පිත්තශ්ලේෂ්මජ්වර = pitta + śleṣma + jvara);
                 the term links to every disease component, doṣas become attributes
+  N6 curator    the curator queue (research/kg/curator_queue.tsv): 'y' = same concept,
+                'broader' = the term is a narrower kind of the concept (linked, flagged)
   N5 TM2        the base term is itself an Ayurvedic disorder name in the ICD-11
                 TM2 index ('(a)' labels of the 648 cached TM2 leaves)
   unmatched / junk (routes of administration, bare 'disease', OCR fragments)
@@ -113,6 +115,16 @@ class IndCanon:
             self.by_key.setdefault(okey(c), c)
         self.icd_by_iast = {k: v for k, v in self.icd.items()}
         self.tm2 = tm2_index()
+        # curator queue: the human 'accept' column wins; otherwise annotator A's pre-fill
+        self.curated = {}
+        qp = C.ROOT / "research" / "kg" / "curator_queue.tsv"
+        if qp.exists():
+            import csv
+            for r in csv.DictReader(open(qp, encoding="utf-8"), delimiter="\t"):
+                d = (r.get("accept(y/n/broader)") or "").strip() or r.get("prefill_annotatorA", "").strip()
+                if d in ("y", "broader"):
+                    self.curated[C.nfc(r["term"])] = (C.nfc(r["suggested_concept"]), d,
+                                                       "human" if (r.get("accept(y/n/broader)") or "").strip() else "prefill")
         self.seg_vocab = sorted(set(concepts) | set(DOSHA_SEG) | set(SYNONYMS) | QUALIFIERS, key=len, reverse=True)
 
     # ---- single-term lookup ---------------------------------------------
@@ -167,6 +179,10 @@ class IndCanon:
         hit, how = self._lookup(t)
         if hit:
             return {"concepts": [hit], "method": how, "qualifiers": [], "doshas": []}
+        if t in self.curated:
+            c, d, who = self.curated[t]
+            return {"concepts": [c], "method": "N6" if d == "y" else "N6-broader", "qualifiers": [], "doshas": [],
+                    "curation": who}
         if " " in t and self._tm2_lookup(t):        # multi-word TM2 names (රක්ත ප්‍රදර) before stripping
             return {"concepts": [t], "method": "N5", "qualifiers": [], "doshas": []}
         toks = t.split()

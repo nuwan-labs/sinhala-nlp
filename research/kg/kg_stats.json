@@ -6,25 +6,25 @@
  "model_extractor": "byt5-base cross-fit (calibrated)",
  "edges_by_confidence": {
   "<0.5": 642,
-  "0.5-0.8": 1633,
-  "0.8-0.95": 2644,
-  ">=0.95": 10497
+  "0.5-0.8": 1626,
+  "0.8-0.95": 2634,
+  ">=0.95": 10487
  },
  "nodes": {
   "Formula": 701,
   "Ingredient": 2212,
-  "Indication": 1233
+  "Indication": 1110
  },
  "edges": {
   "CONTAINS": 9932,
   "TAKEN_WITH": 698,
-  "TREATS": 3629,
+  "TREATS": 3602,
   "MENTIONS": 191,
   "USES_IN_PREPARATION": 966
  },
  "edges_by_method": {
-  "model": 12293,
-  "gold": 3123
+  "model": 12272,
+  "gold": 3117
  },
  "ingredients": {
   "listed_canonical": 574,
@@ -47,18 +47,20 @@
   "sanskrit_derived": 472
  },
  "indications": {
-  "canonical_concepts": 155,
-  "unlisted_clusters": 1078,
+  "canonical_concepts": 157,
+  "unlisted_clusters": 953,
   "closed_core": 66,
-  "with_icd11_tm2": 124,
-  "treats_edges": 3629,
-  "treats_to_canonical": 2198,
-  "treats_reaching_icd11": 1481,
+  "with_icd11_tm2": 126,
+  "treats_edges": 3602,
+  "treats_to_canonical": 2347,
+  "treats_reaching_icd11": 1541,
   "by_match": {
-   "unmatched": 1431,
-   "N0": 1761,
-   "N4": 130,
+   "unmatched": 1255,
+   "N0": 1753,
+   "N4": 128,
    "N2": 43,
+   "N6": 102,
+   "N6-broader": 57,
    "N1": 102,
    "N5": 152,
    "N1+N2": 4,
@@ -147,59 +149,59 @@
   ],
   [
    "කාස",
-   116
+   118
   ],
   [
    "ශ්වාස",
-   94
+   95
+  ],
+  [
+   "වාත",
+   75
   ],
   [
    "ගුල්ම",
-   65
+   68
   ],
   [
    "අර්ශස්",
-   64
+   67
   ],
   [
    "අතීසාර",
-   63
+   65
   ],
   [
    "ග්‍රහණි",
-   59
+   63
   ],
   [
    "පාණ්ඩු",
-   59
+   61
   ],
   [
    "ප්‍රමේහ",
-   57
+   58
   ],
   [
    "රක්තපිත්ත",
-   55
+   57
+  ],
+  [
+   "ශෝථ",
+   54
   ],
   [
    "අරුචි",
    52
   ],
   [
-   "වාත",
-   51
-  ],
-  [
    "කුෂ්ඨ",
    51
   ],
   [
-   "ශෝථ",
-   50
-  ],
-  [
-   "උදර",
-   45
+   "ක්ෂය",
+   46
   ]
  ],
  "expected_precision": {
