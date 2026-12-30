@@ -2,7 +2,27 @@
   "@version": 1.1,
   "@vocab":   "https://nuwan-labs.github.io/sinhala-traditional-medicine-nlp/ns/",
 
-  "schema_version": "1.1",
+  "schema_version": null,
+  "built_at": null,
+
+  "xsd": "http://www.w3.org/2001/XMLSchema#",
+  "plant": "https://nuwan-labs.github.io/sinhala-traditional-medicine-nlp/id/plant/",
+  "part": "https://nuwan-labs.github.io/sinhala-traditional-medicine-nlp/id/part/",
+  "chem": "https://nuwan-labs.github.io/sinhala-traditional-medicine-nlp/id/chem/",
+  "min": "https://nuwan-labs.github.io/sinhala-traditional-medicine-nlp/id/min/",
+  "animal": "https://nuwan-labs.github.io/sinhala-traditional-medicine-nlp/id/animal/",
+  "vehicle": "https://nuwan-labs.github.io/sinhala-traditional-medicine-nlp/id/vehicle/",
+  "formula": "https://nuwan-labs.github.io/sinhala-traditional-medicine-nlp/id/formula/",
+  "prep": "https://nuwan-labs.github.io/sinhala-traditional-medicine-nlp/id/prep/",
+  "route": "https://nuwan-labs.github.io/sinhala-traditional-medicine-nlp/id/route/",
+  "disease": "https://nuwan-labs.github.io/sinhala-traditional-medicine-nlp/id/disease/",
+  "symptom": "https://nuwan-labs.github.io/sinhala-traditional-medicine-nlp/id/symptom/",
+  "prop": "https://nuwan-labs.github.io/sinhala-traditional-medicine-nlp/id/prop/",
+
+  "confidence":       { "@type": "xsd:double" },
+  "match_confidence": { "@type": "xsd:double" },
+  "quantity_grams":   { "@type": "xsd:double" },
+  "quantity_ml":      { "@type": "xsd:double" },
 
   "from": { "@type": "@id" },
   "to":   { "@type": "@id" },
@@ -32,16 +52,6 @@
   "HAS_PROPERTY":     "https://nuwan-labs.github.io/sinhala-traditional-medicine-nlp/ns/HAS_PROPERTY",
   "SUBSTITUTES_FOR":  "https://nuwan-labs.github.io/sinhala-traditional-medicine-nlp/ns/SUBSTITUTES_FOR",
   "VARIANT_OF":       "https://nuwan-labs.github.io/sinhala-traditional-medicine-nlp/ns/VARIANT_OF",
-
-  "powo_lsid":      "https://www.ipni.org/n/",
-  "ncbi_taxonomy":  "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=",
-  "pubchem_cid":    "https://pubchem.ncbi.nlm.nih.gov/compound/",
-  "chebi_id":       "http://purl.obolibrary.org/obo/CHEBI_",
-  "icd11_tm2":      "http://id.who.int/icd/release/11/2025-01/mms/",
-  "mondo":          "http://purl.obolibrary.org/obo/MONDO_",
-  "doid":           "http://purl.obolibrary.org/obo/DOID_",
-  "snomed":         "http://snomed.info/id/",
-  "umls":           "https://uts.nlm.nih.gov/uts/umls/concept/",
 
   "provenance": { "@container": "@set" }
 }

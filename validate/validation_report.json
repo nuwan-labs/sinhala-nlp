@@ -1,16 +1,30 @@
 {
-  "generated_at": "2026-12-30T02:14:08+00:00",
+  "generated_at": "2026-12-30T02:29:45+00:00",
   "schema_version": "v1.1",
   "kg_size": {
     "nodes": 4143,
     "edges": 12018
   },
   "layer1": {
+    "exports": {
+      "turtle": {
+        "ok": true,
+        "nodes": 4143,
+        "edges": 12018,
+        "triples": 193504
+      },
+      "jsonld": {
+        "ok": true,
+        "nodes": 4143,
+        "edges": 12018,
+        "triples": 181844
+      }
+    },
     "shacl": {
       "conforms": true,
       "violation_count": 0,
       "report_text_summary": "Validation Report\nConforms: True\n",
-      "data_triples": 38384
+      "data_triples": 193504
     },
     "anchors": {
       "per_check": {

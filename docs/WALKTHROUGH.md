@@ -583,8 +583,8 @@ STEP I  CO_OCCURS edges:
 ```
 TOOL      knowledge_graph/build.py :: export_jsonld / export_cypher / export_turtle
 PROCESS   For JSON-LD: every node/edge becomes one item in @graph,
-          with @id/@type, plus @context pointing to docs/context.jsonld.
-          For Cypher: MERGE (n:Type {id}) for nodes; MATCH+MERGE for edges.
+          with @id/@type; docs/context.jsonld is copied in as @context.
+          For Cypher: batches of 500 (UNWIND … MERGE), nested values flattened.
           For Turtle: prefixed IRIs nl:Type, ent:internal_id.
 OUTPUT    knowledge_graph/{kg.jsonld, kg.cypher, kg.ttl, build_report.json}
 ```

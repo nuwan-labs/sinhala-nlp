@@ -65,6 +65,8 @@ def now_iso():
     return datetime.now(timezone.utc).isoformat(timespec="seconds")
 
 
+NL_NS = "https://nuwan-labs.github.io/sinhala-traditional-medicine-nlp/ns/"
+
 # ID format: type-slug (lowercase ASCII + underscore) followed by ':' and
 # any non-whitespace key (allows Unicode Sinhala/Sanskrit characters).
 ID_RE = re.compile(r"^[a-z][a-z_]*:\S+$")
@@ -83,69 +85,40 @@ def load_kg_jsonld(path):
 
 
 # ── LAYER 1 ──────────────────────────────────────────────────────────────────
-def _jsonld_to_rdf_graph(jsonld_path):
-    """Hand-roll JSON-LD → rdflib.Graph so we don't depend on the
-    `@context` URL being network-resolvable. Skips the @context tag and
-    maps each @graph entry to triples in our nl: namespace."""
-    from rdflib import Graph, URIRef, Literal, Namespace, RDF
-    NL  = Namespace("https://nuwan-labs.github.io/sinhala-traditional-medicine-nlp/ns/")
-    ENT = Namespace("https://nuwan-labs.github.io/sinhala-traditional-medicine-nlp/id/")
-
-    def iri_for(internal_id):
-        safe = internal_id.replace(":", "__").replace("/", "_").replace(" ", "_")
-        return URIRef(ENT[safe])
-
-    d = json.load(open(jsonld_path, encoding="utf-8"))
-    g = Graph()
-    g.bind("nl", NL)
-    g.bind("ent", ENT)
-    for item in d.get("@graph", []):
-        if "@id" in item:
-            # node
-            subj = iri_for(item["@id"])
-            ntype = item.get("@type")
-            if ntype:
-                g.add((subj, RDF.type, URIRef(NL[ntype])))
-            for k, v in item.items():
-                if k in ("@id", "@type"):
-                    continue
-                if v in (None, "", [], {}):
-                    continue
-                if isinstance(v, dict):
-                    # flatten nested dicts (external{}, provenance{}) as
-                    # multiple `ns:<key>_<subkey>` literals — keeps SHACL
-                    # shape-targeting simple.
-                    for sk, sv in v.items():
-                        if sv in (None, "", [], {}):
-                            continue
-                        g.add((subj, URIRef(NL[f"{k}__{sk}"]), Literal(str(sv))))
-                elif isinstance(v, list):
-                    for x in v:
-                        if x not in (None, ""):
-                            g.add((subj, URIRef(NL[k]), Literal(str(x))))
-                else:
-                    g.add((subj, URIRef(NL[k]), Literal(str(v))))
-        elif "from" in item and "to" in item:
-            # edge — represent as a typed link AND a reified node so we
-            # can hang edge properties off it if needed.
-            etype = item.get("@type")
-            if not etype:
-                continue
-            src = iri_for(item["from"])
-            dst = iri_for(item["to"])
-            g.add((src, URIRef(NL[etype]), dst))
-    return g
+def layer1_exports(kg_jsonld_path, kg_ttl_path, n_nodes, n_edges):
+    """Parse the published files with a standard RDF reader and compare them
+    with the graph. Returns (report, Turtle graph)."""
+    try:
+        from rdflib import Graph, URIRef
+    except ImportError:
+        return {"skipped": "rdflib not installed"}, None
+    report, turtle = {}, None
+    for name, path, fmt in (("turtle", kg_ttl_path, "turtle"),
+                            ("jsonld", kg_jsonld_path, "json-ld")):
+        g = Graph()
+        try:
+            g.parse(str(path), format=fmt)
+        except Exception as e:
+            report[name] = {"ok": False, "error": str(e)[:300]}
+            continue
+        edges = len(set(g.subjects(URIRef(NL_NS + "from"))))
+        nodes = len(set(g.subjects(URIRef(NL_NS + "created_at"))))
+        report[name] = {"ok": nodes == n_nodes and edges == n_edges,
+                        "nodes": nodes, "edges": edges, "triples": len(g)}
+        if fmt == "turtle":
+            turtle = g
+    return report, turtle
 
 
-def layer1_shacl(kg_jsonld_path, shapes_ttl_path, out_violations):
-    """SHACL validate the in-memory RDF graph derived from kg.jsonld."""
+def layer1_shacl(data_graph, shapes_ttl_path, out_violations):
+    """SHACL validate kg.ttl (already parsed; None if it does not parse)."""
+    if data_graph is None:
+        return {"skipped": "kg.ttl could not be read"}
     try:
         from pyshacl import validate
         from rdflib import Namespace
     except ImportError:
         return {"skipped": "pyshacl / rdflib not installed"}
-
-    data_graph = _jsonld_to_rdf_graph(kg_jsonld_path)
 
     conforms, results_graph, results_text = validate(
         data_graph=data_graph,
@@ -492,6 +465,8 @@ Total nodes: {L['kg_size']['nodes']} · edges: {L['kg_size']['edges']}
 | 1 — provenance present (nodes)            | {L['layer1']['prov']['nodes_total'] - L['layer1']['prov']['nodes_with_missing_provenance']} | {L['layer1']['prov']['nodes_total']} | {round(100*(1-L['layer1']['prov']['nodes_with_missing_provenance']/max(L['layer1']['prov']['nodes_total'],1)),1)} % |
 | 1 — provenance present (edges)            | {L['layer1']['prov']['edges_total'] - L['layer1']['prov']['edges_with_missing_provenance']} | {L['layer1']['prov']['edges_total']} | {round(100*(1-L['layer1']['prov']['edges_with_missing_provenance']/max(L['layer1']['prov']['edges_total'],1)),1)} % |
 | 1 — ID format                             | {L['layer1']['prov']['nodes_total'] - L['layer1']['prov']['ids_failing_format']} | {L['layer1']['prov']['nodes_total']} | {round(100*(1-L['layer1']['prov']['ids_failing_format']/max(L['layer1']['prov']['nodes_total'],1)),1)} % |
+| 1 — Turtle file readable and complete     | {'YES' if L['layer1'].get('exports',{}).get('turtle',{}).get('ok') else 'NO'} | — | — |
+| 1 — JSON-LD file readable and complete    | {'YES' if L['layer1'].get('exports',{}).get('jsonld',{}).get('ok') else 'NO'} | — | — |
 | 1 — SHACL conformance                     | {'YES' if L['layer1']['shacl'].get('conforms') else 'NO'} | — | violations: {L['layer1']['shacl'].get('violation_count', '—')} |
 
 ## Layer 1 — Programmatic
@@ -582,8 +557,11 @@ def main():
 
     # ── LAYER 1 ──
     print("Layer 1 — programmatic …")
+    print("  export files …")
+    exports, turtle = layer1_exports(args.kg_jsonld, args.kg_ttl,
+                                     len(nodes), len(edges))
     print("  SHACL …")
-    shacl = layer1_shacl(args.kg_jsonld, args.shapes, out_dir / "shacl_violations.ttl")
+    shacl = layer1_shacl(turtle, args.shapes, out_dir / "shacl_violations.ttl")
     print("  anchors …")
     anchor_res = layer1_anchors(nodes, anchors)
     print("  provenance + ID format …")
@@ -615,6 +593,7 @@ def main():
         "schema_version": "v1.1",
         "kg_size": {"nodes": len(nodes), "edges": len(edges)},
         "layer1": {
+            "exports":     exports,
             "shacl":       shacl,
             "anchors":     anchor_res,
             "prov":        prov,
@@ -638,6 +617,9 @@ def main():
     print(f"  Provenance — nodes missing fields: {prov['nodes_with_missing_provenance']}/{prov['nodes_total']}")
     print(f"  Provenance — edges missing fields: {prov['edges_with_missing_provenance']}/{prov['edges_total']}")
     print(f"  ID format — failing: {prov['ids_failing_format']}/{prov['nodes_total']}")
+    for name in ("turtle", "jsonld"):
+        if name in exports:
+            print(f"  {name} file readable and complete: {exports[name]['ok']}")
     print(f"  SHACL conforms: {shacl.get('conforms', '—')} (violations: {shacl.get('violation_count', '—')})")
     if layer2.get("powo"):
         print(f"  POWO re-verify: {layer2['powo'].get('agree','-')}/{layer2['powo'].get('sample_size','-')} agree ({layer2['powo'].get('agreement_pct','-')} %)")

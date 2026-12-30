@@ -48,7 +48,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from itertools import combinations
 
-EXTRACTOR_VERSION = "kg_build_v1.4"
+EXTRACTOR_VERSION = "kg_build_v1.5"
 SCHEMA_VERSION    = "1.1"
 
 # Dosage normaliser (optional). Loaded once if the unit registry is present.
@@ -92,8 +92,9 @@ def now_iso():
 
 
 def slug(s):
-    """Make a string safe for use inside an internal ID."""
-    return nfc(s).replace(" ", "_").replace("/", "_").replace("‍", "")
+    """Make a string safe for use inside an internal ID (and so in an IRI)."""
+    s = nfc(s).replace(" ", "_").replace("/", "_").replace("‍", "")
+    return re.sub(r'[%<>"{}|\\^`]', "", s) or "unnamed"
 
 
 def _has_amount(text):
@@ -749,26 +750,34 @@ def build_kg(inputs, max_cooccurrence=200, min_cooccurrence=3):
 
 
 # ── exporters ────────────────────────────────────────────────────────────────
-def export_jsonld(nodes, edges, out_path):
+# The three files hold the same graph. An edge is a resource of its own, typed
+# by the relation, with `from`, `to`, its properties and its provenance.
+NS_BASE = "https://nuwan-labs.github.io/sinhala-traditional-medicine-nlp"
+CYPHER_BATCH = 500
+
+
+def _present(v):
+    return v not in (None, "", [], {})
+
+
+def export_jsonld(nodes, edges, out_path, context):
     graph = []
     for n in nodes.values():
         item = {"@id": n["id"], "@type": n["type"]}
-        for k, v in n.items():
-            if k in ("id", "type") or v is None or v == "":
-                continue
-            item[k] = v
+        item.update((k, v) for k, v in n.items()
+                    if k not in ("id", "type") and _present(v))
         graph.append(item)
     for e in edges:
         item = {"@type": e["type"], "from": e["from"], "to": e["to"]}
-        for k, v in e.items():
-            if k in ("type", "from", "to") or v is None:
-                continue
-            item[k] = v
+        item.update((k, v) for k, v in e.items()
+                    if k not in ("type", "from", "to") and _present(v))
         graph.append(item)
     doc = {
-        "@context": "https://nuwan-labs.github.io/sinhala-traditional-medicine-nlp/docs/context.jsonld",
+        # Inlined, so the file can be read without network access. The context
+        # maps schema_version and built_at to null: any other key next to
+        # @graph would turn the graph into a named one.
+        "@context": context,
         "schema_version": SCHEMA_VERSION,
-        "extractor_version": EXTRACTOR_VERSION,
         "built_at": now_iso(),
         "@graph": graph,
     }
@@ -776,45 +785,69 @@ def export_jsonld(nodes, edges, out_path):
                         encoding="utf-8")
 
 
+def _cypher_map(props):
+    """Cypher map literal. Neo4j cannot store a map as a property, so nested
+    ones are flattened: provenance.source_doc → provenance_source_doc."""
+    flat = {}
+    for k, v in props.items():
+        if isinstance(v, dict):
+            flat.update((f"{k}_{sub}", x) for sub, x in v.items() if _present(x))
+        elif _present(v):
+            flat[k] = v
+    return "{" + ", ".join(f"{k}: {json.dumps(v, ensure_ascii=False)}"
+                           for k, v in flat.items()) + "}"
+
+
+def _cypher_batches(rows, statement):
+    for i in range(0, len(rows), CYPHER_BATCH):
+        yield ("UNWIND [\n" + ",\n".join(rows[i:i + CYPHER_BATCH])
+               + f"\n] AS row\n{statement};")
+
+
 def export_cypher(nodes, edges, out_path):
+    """Import with: cypher-shell -f kg.cypher. Safe to run twice."""
     lines = ["// Sinhala Traditional Medicine KG — Neo4j Cypher export",
              f"// schema v{SCHEMA_VERSION}  extractor {EXTRACTOR_VERSION}  built {now_iso()}",
              ""]
-    # Index for fast MERGE
-    for ntype in sorted({n["type"] for n in nodes.values()}):
+    by_type = {}
+    for n in nodes.values():
+        by_type.setdefault(n["type"], []).append(n)
+    for ntype in sorted(by_type):
         lines.append(f"CREATE CONSTRAINT IF NOT EXISTS FOR (n:{ntype}) REQUIRE n.id IS UNIQUE;")
     lines.append("")
-    for n in nodes.values():
-        props = {k: v for k, v in n.items() if k not in ("type",)
-                 and v not in (None, "", [], {})}
-        prop_str = ", ".join(
-            f"{k}: {json.dumps(v, ensure_ascii=False)}"
-            for k, v in props.items()
-        )
-        lines.append(f"MERGE (n:{n['type']} {{id: {json.dumps(n['id'])}}}) "
-                     f"SET n += {{{prop_str}}};")
-    lines.append("")
+    for ntype, group in by_type.items():
+        rows = [_cypher_map({k: v for k, v in n.items() if k != "type"})
+                for n in group]
+        lines += _cypher_batches(
+            rows, f"MERGE (n:{ntype} {{id: row.id}}) SET n += row")
+
+    # A formula may list one ingredient twice. The running number in the edge
+    # id keeps both links while MERGE stays repeatable.
+    seen, groups = Counter(), {}
     for e in edges:
-        props = {k: v for k, v in e.items() if k not in ("type", "from", "to")
-                 and v not in (None, "", [], {})}
-        prop_str = ", ".join(
-            f"{k}: {json.dumps(v, ensure_ascii=False)}"
-            for k, v in props.items()
-        )
-        lines.append(
-            f"MATCH (a {{id: {json.dumps(e['from'])}}}), "
-            f"(b {{id: {json.dumps(e['to'])}}}) "
-            f"MERGE (a)-[r:{e['type']} {{{prop_str}}}]->(b);"
-        )
-    out_path.write_text("\n".join(lines), encoding="utf-8")
+        key = (e["type"], e["from"], e["to"])
+        seen[key] += 1
+        props = {"id": f"{e['type']}|{e['from']}|{e['to']}|{seen[key]}",
+                 **{k: v for k, v in e.items() if k not in ("type", "from", "to")}}
+        kinds = (e["type"], nodes[e["from"]]["type"], nodes[e["to"]]["type"])
+        groups.setdefault(kinds, []).append(
+            f"{{from: {json.dumps(e['from'], ensure_ascii=False)}, "
+            f"to: {json.dumps(e['to'], ensure_ascii=False)}, "
+            f"props: {_cypher_map(props)}}}")
+    for (etype, src, dst), rows in groups.items():
+        lines += _cypher_batches(
+            rows, f"MATCH (a:{src} {{id: row.from}}), (b:{dst} {{id: row.to}}) "
+                  f"MERGE (a)-[r:{etype} {{id: row.props.id}}]->(b) "
+                  f"SET r += row.props")
+    out_path.write_text("\n".join(lines) + "\n", encoding="utf-8")
 
 
 def export_turtle(nodes, edges, out_path):
-    prefix = "https://nuwan-labs.github.io/sinhala-traditional-medicine-nlp"
+    """Same resources as the JSON-LD, plus one direct triple per edge
+    (formula nl:CONTAINS plant) for simple queries."""
     lines = [
-        f"@prefix nl: <{prefix}/ns/> .",
-        f"@prefix ent: <{prefix}/id/> .",
-        f"@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .",
+        f"@prefix nl: <{NS_BASE}/ns/> .",
+        "@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .",
         "",
         f"# Sinhala Traditional Medicine KG — schema v{SCHEMA_VERSION}",
         f"# extractor: {EXTRACTOR_VERSION}   built: {now_iso()}",
@@ -822,32 +855,41 @@ def export_turtle(nodes, edges, out_path):
     ]
 
     def iri(internal_id):
-        return f"ent:{slug(internal_id).replace(':', '__')}"
+        # Written in full: the ids hold brackets, commas and slashes, which a
+        # prefixed name does not allow.
+        kind, _, key = internal_id.partition(":")
+        return f"<{NS_BASE}/id/{kind}/{key}>"
 
     def lit(v):
         if isinstance(v, bool):
             return "true" if v else "false"
-        if isinstance(v, (int, float)):
-            return json.dumps(v)
-        return json.dumps(str(v), ensure_ascii=False)
+        if isinstance(v, int):
+            return str(v)
+        if isinstance(v, float):
+            return f'"{v!r}"^^xsd:double'
+        return json.dumps(v, ensure_ascii=False)
+
+    def value(v):
+        if isinstance(v, dict):
+            return "[ " + " ; ".join(f"nl:{k} {value(x)}" for k, x in v.items()
+                                     if _present(x)) + " ]"
+        if isinstance(v, list):
+            return ", ".join(lit(x) for x in v if _present(x))
+        return lit(v)
+
+    def properties(record, skip):
+        return [f"    nl:{k} {value(v)}" for k, v in record.items()
+                if k not in skip and _present(v)]
 
     for n in nodes.values():
-        lines.append(f"{iri(n['id'])} a nl:{n['type']} ;")
-        prop_lines = []
-        for k, v in n.items():
-            if k in ("id", "type") or v in (None, "", [], {}):
-                continue
-            if isinstance(v, dict):
-                continue   # nested provenance/external — left out of turtle for brevity
-            if isinstance(v, list):
-                vals = ", ".join(lit(x) for x in v if x)
-                if vals:
-                    prop_lines.append(f"    nl:{k} {vals}")
-            else:
-                prop_lines.append(f"    nl:{k} {lit(v)}")
-        lines.append(" ;\n".join(prop_lines) + " .\n" if prop_lines else " .\n")
+        lines.append(" ;\n".join([f"{iri(n['id'])} a nl:{n['type']}",
+                                  *properties(n, ("id", "type"))]) + " .\n")
     for e in edges:
-        lines.append(f"{iri(e['from'])} nl:{e['type']} {iri(e['to'])} .")
+        src, dst = iri(e["from"]), iri(e["to"])
+        lines.append(f"{src} nl:{e['type']} {dst} .")
+        lines.append(" ;\n".join([f"[] a nl:{e['type']}",
+                                  f"    nl:from {src}", f"    nl:to {dst}",
+                                  *properties(e, ("type", "from", "to"))]) + " .\n")
     out_path.write_text("\n".join(lines), encoding="utf-8")
 
 
@@ -990,7 +1032,9 @@ def main():
     print(f"  edges: {len(edges)}")
 
     print("Exporting…")
-    export_jsonld(nodes, edges, out_dir / "kg.jsonld")
+    context = json.loads((here / "docs" / "context.jsonld")
+                         .read_text(encoding="utf-8"))
+    export_jsonld(nodes, edges, out_dir / "kg.jsonld", context)
     export_cypher(nodes, edges, out_dir / "kg.cypher")
     export_turtle(nodes, edges, out_dir / "kg.ttl")
 

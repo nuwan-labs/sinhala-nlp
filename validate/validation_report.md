@@ -1,6 +1,6 @@
 # KG Validation Report
 
-Generated: 2026-12-30T02:14:08+00:00
+Generated: 2026-12-30T02:29:45+00:00
 Schema version: v1.1
 Total nodes: 4143 · edges: 12018
 
@@ -12,6 +12,8 @@ Total nodes: 4143 · edges: 12018
 | 1 — provenance present (nodes)            | 4143 | 4143 | 100.0 % |
 | 1 — provenance present (edges)            | 12018 | 12018 | 100.0 % |
 | 1 — ID format                             | 4143 | 4143 | 100.0 % |
+| 1 — Turtle file readable and complete     | YES | — | — |
+| 1 — JSON-LD file readable and complete    | YES | — | — |
 | 1 — SHACL conformance                     | YES | — | violations: 0 |
 
 ## Layer 1 — Programmatic

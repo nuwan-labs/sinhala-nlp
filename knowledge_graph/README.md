@@ -14,11 +14,16 @@ serialisation views, schema-constrained-extraction principle), see
 
 | File | What |
 |---|---|
-| `kg.jsonld` | JSON-LD `@graph` of all nodes + edges, referencing [`../docs/context.jsonld`](../docs/context.jsonld). |
-| `kg.cypher` | Neo4j Cypher script — `CREATE CONSTRAINT`s + `MERGE` statements for nodes + relations. |
-| `kg.ttl` | RDF Turtle — same data in semantic-web form. |
+| `kg.jsonld` | JSON-LD `@graph` of all nodes + edges. [`../docs/context.jsonld`](../docs/context.jsonld) is copied into the file, so it reads offline. |
+| `kg.cypher` | Neo4j Cypher script. Import with `cypher-shell -f kg.cypher`; safe to run twice. Nested values are flattened: `provenance_source_doc`, `external_icd11_tm2`. |
+| `kg.ttl` | RDF Turtle — the same graph as the JSON-LD, plus one direct triple per edge (`formula nl:CONTAINS plant`). |
 | `build_report.json` | Per-type node and edge counts; external-ID coverage. |
 | `build.py` | The builder — see below. |
+
+In both RDF files an edge is a resource of its own with `nl:from`, `nl:to`,
+its quantities and its provenance. `validate/validate_kg.py` parses both and
+checks that no node or edge is missing. The Cypher script was imported into
+Neo4j 5.26 and every node, edge and property matched the JSON-LD.
 
 ---
 
