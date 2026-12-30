@@ -1494,19 +1494,6 @@
       }
     ]
   },
-  "ලඝු": {
-    "freq": 1,
-    "resolved": true,
-    "words": [
-      {
-        "word": "ලඝු",
-        "iast": "laghu",
-        "lemma": "laghu",
-        "gloss": "laghu/ mf(vī, or u)n. (a later form of raghu, q.v.) light, quick, swift, active, prompt, nimble, Mn.; MBh. &c. (also said of a partic. mode of flying peculiar to birds, Pañcat.; applied to the Nakṣatr",
-        "method": "direct"
-      }
-    ]
-  },
   "වෘහත්‍යාදිගණ": {
     "freq": 1,
     "resolved": false,
@@ -4107,19 +4094,6 @@
       }
     ]
   },
-  "ජටාමාංශ": {
-    "freq": 1,
-    "resolved": false,
-    "words": [
-      {
-        "word": "ජටාමාංශ",
-        "iast": "jaṭāmāṃśa",
-        "lemma": null,
-        "gloss": null,
-        "method": null
-      }
-    ]
-  },
   "දෙෂඝන": {
     "freq": 1,
     "resolved": false,
@@ -4225,7 +4199,7 @@
     ]
   },
   "වැල්මී": {
-    "freq": 4,
+    "freq": 3,
     "resolved": true,
     "words": [
       {

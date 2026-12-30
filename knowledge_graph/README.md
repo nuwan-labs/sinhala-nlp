@@ -41,10 +41,10 @@ report.
 ## Current v1 build
 
 ```
-Nodes  4 303 total
-  ── Plant            3 273
-        311 resolved to Sanskrit (with the resolver's lemma + gloss)
-      2 962 unresolved (Sinhala surface forms only — awaiting R3/R4
+Nodes  4 143 total
+  ── Plant            3 113
+        310 resolved to Sanskrit (with the resolver's lemma + gloss)
+      2 803 unresolved (Sinhala surface forms only — awaiting R3/R4
             lexicons for tadbhava + vernacular normalisation)
   ── Formulation        846   (Vol I structured + Yogamālāva)
   ── Disease             49   (47 with ICD-11 TM2 codes from the enricher)
@@ -55,16 +55,16 @@ Nodes  4 303 total
                                 gulika, ariṣṭa, avaleha, bhasma)
   ── Route                5   (oral, anuvāsana, nasya, basti, abhyaṅga)
 
-Edges 12 754 total
-  ── CONTAINS         11 007   one per ingredient cell (Vol I)
+Edges 12 018 total
+  ── CONTAINS         10 268   one per ingredient cell (Vol I)
   ── TREATS              562   formula → disease, mapped via prose-lexicon
                                 resolution + ICD-11 TM2 lookup
   ── HAS_PROPERTY        436   substance → mahā-kaṣāya group
-  ── DOSED_WITH          215   formula → vehicle (madhu, ghṛta, sesame oil,
+  ── DOSED_WITH          217   formula → vehicle (madhu, ghṛta, sesame oil,
                                 castor oil, milk, warm water, …)
   ── CO_OCCURS           200   plant-pair co-occurrence within formulas
                                 (capped at top 200 by count, min count 3)
-  ── IS_TYPE             179   formula → preparation type by name suffix
+  ── IS_TYPE             180   formula → preparation type by name suffix
   ── SUBSTITUTES_FOR     155   from the pratinidhi glossary
 ```
 
@@ -112,7 +112,7 @@ valid instance under [`../docs/context.jsonld`](../docs/context.jsonld):
   whose `canonical_si` is an entire comma-separated phrase or a
   preparation-instruction fragment. This is the known upstream
   OCR/Stage-3 artefact catalogued in
-  [`../docs/pipeline_notes.txt`](../docs/pipeline_notes.txt) (~17 % of
+  [`../docs/pipeline_notes.txt`](../docs/pipeline_notes.txt) (~10 % of
   ingredient tokens are structural OCR junk). The KG builder
   faithfully represents what's in the structured JSON; cleaning
   it requires fixing the extractor, not the builder.

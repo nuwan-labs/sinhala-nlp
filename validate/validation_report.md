@@ -1,17 +1,17 @@
 # KG Validation Report
 
-Generated: 2026-12-30T01:45:16+00:00
+Generated: 2026-12-30T02:14:08+00:00
 Schema version: v1.1
-Total nodes: 4303 · edges: 12754
+Total nodes: 4143 · edges: 12018
 
 ## Summary
 
 | Layer | Pass | Total | % |
 |---|---:|---:|---:|
 | 1 — anchor probe                          | 13 | 16 | 81.2 % |
-| 1 — provenance present (nodes)            | 4303 | 4303 | 100.0 % |
-| 1 — provenance present (edges)            | 12754 | 12754 | 100.0 % |
-| 1 — ID format                             | 4303 | 4303 | 100.0 % |
+| 1 — provenance present (nodes)            | 4143 | 4143 | 100.0 % |
+| 1 — provenance present (edges)            | 12018 | 12018 | 100.0 % |
+| 1 — ID format                             | 4143 | 4143 | 100.0 % |
 | 1 — SHACL conformance                     | YES | — | violations: 0 |
 
 ## Layer 1 — Programmatic
@@ -44,10 +44,10 @@ Total nodes: 4303 · edges: 12754
 ### Edge domain/range integrity
 {
   "edge_counts": {
-    "CONTAINS": 11007,
-    "DOSED_WITH": 215,
+    "CONTAINS": 10268,
+    "DOSED_WITH": 217,
     "TREATS": 562,
-    "IS_TYPE": 179,
+    "IS_TYPE": 180,
     "HAS_PROPERTY": 436,
     "SUBSTITUTES_FOR": 155,
     "CO_OCCURS": 200
@@ -57,7 +57,7 @@ Total nodes: 4303 · edges: 12754
 }
 
 ### Cardinality sanity
-- Formulations with no CONTAINS edges: 150 / 846  (82.3 % do have ingredients)
+- Formulations with no CONTAINS edges: 148 / 846  (82.5 % do have ingredients)
 - Note: Yogamālāva formulas have no separately-extracted ingredient list, so 'no CONTAINS' is expected for verse-form formulations.
 
 ### SHACL validation

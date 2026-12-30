@@ -48,7 +48,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from itertools import combinations
 
-EXTRACTOR_VERSION = "kg_build_v1.3"
+EXTRACTOR_VERSION = "kg_build_v1.4"
 SCHEMA_VERSION    = "1.1"
 
 # Dosage normaliser (optional). Loaded once if the unit registry is present.
@@ -94,6 +94,17 @@ def now_iso():
 def slug(s):
     """Make a string safe for use inside an internal ID."""
     return nfc(s).replace(" ", "_").replace("/", "_").replace("‍", "")
+
+
+def _has_amount(text):
+    """False without a single amount: a bare unit ("පලම් යි") or a range."""
+    return any(ch.isdigit() for ch in text) and "-" not in text
+
+
+def printed_number(s):
+    """Number in a printed metric such as "ග්‍රෑ : 60 යි" (None if empty)."""
+    m = re.search(r"\d+(?:\.\d+)?", s or "")
+    return float(m.group()) if m else None
 
 
 # ── small closed vocabularies ────────────────────────────────────────────────
@@ -480,7 +491,10 @@ def build_kg(inputs, max_cooccurrence=200, min_cooccurrence=3):
                 if not surf:
                     continue
                 qty_text = (ing.get("ප්‍රමාණය") or "").strip()
-                grams = ing.get("ග්‍රෑ") or 0.0
+                # The book prints a metric equivalent next to most quantities.
+                grams = printed_number(ing.get("ග්‍රෑ"))
+                litres = printed_number(ing.get("ලී"))
+                printed_ml = round(litres * 1000, 3) if litres else None
                 kind, internal, lemma, gloss, method = resolve_ingredient(surf, ing_lex)
                 unresolved = False
                 if not internal:
@@ -518,7 +532,7 @@ def build_kg(inputs, max_cooccurrence=200, min_cooccurrence=3):
                 derived_grams = None
                 derived_unit  = None
                 derived_ml    = None
-                if not grams and qty_text:
+                if not grams and not printed_ml and qty_text and _has_amount(qty_text):
                     derived_grams, derived_unit, _system, derived_ml = \
                         _to_grams(qty_text)
                 final_grams = grams or derived_grams
@@ -526,6 +540,8 @@ def build_kg(inputs, max_cooccurrence=200, min_cooccurrence=3):
                 # parts (relative), gram (numeric), or the source unit-iast.
                 if final_grams:
                     qty_unit_label = "gram"
+                elif printed_ml:
+                    qty_unit_label = "millilitre"
                 elif qty_text and derived_unit:
                     qty_unit_label = derived_unit
                 elif qty_text:
@@ -537,8 +553,8 @@ def build_kg(inputs, max_cooccurrence=200, min_cooccurrence=3):
                          quantity_text=qty_text or None,
                          quantity_unit=qty_unit_label,
                          quantity_grams=final_grams or None,
-                         quantity_ml=derived_ml or None,
-                         quantity_source=("structured_metric" if grams
+                         quantity_ml=printed_ml or derived_ml or None,
+                         quantity_source=("structured_metric" if grams or printed_ml
                                           else "dosage_normaliser"
                                           if derived_grams else None),
                          resolver_method=method,

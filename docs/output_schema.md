@@ -47,8 +47,8 @@ Each item in the `යෝගය` array:
 |---|---|---|
 | `ද්‍රව්‍යය` | string | Ingredient name (raw OCR text) |
 | `ප්‍රමාණය` | string | Quantity as written (may be empty) |
-| `ග්‍රෑ` | float | Grams (parsed, 0.0 if absent) |
-| `ලී` | float | Litres (parsed, 0.0 if absent) |
+| `ග්‍රෑ` | string | Grams as printed, e.g. `"ග්‍රෑ : 60 යි"`; milligrams converted; key absent if not printed |
+| `ලී` | string | Litres as printed, e.g. `"ලීටර් : 0.96 යි"`; millilitres converted; key absent if not printed |
 
 ---
 
@@ -70,7 +70,7 @@ Each `data/structured/*.json` file has the structure:
 
 ## Known Data Quality Issues
 
-- **Artefact tokens**: ~17.3% of ingredient `ද්‍රව්‍යය` tokens are structural OCR artefacts (punctuation, parentheses, measurement markers)
+- **Artefact tokens**: ~9.6% of ingredient `ද්‍රව්‍යය` tokens are structural OCR artefacts (punctuation, parentheses, measurement markers)
 - **Unicode**: 25.1% of formula names fail NFD normalization; 165 names contain ZWJ characters; all field keys contain ZWJ as part of correct Sinhala Unicode encoding
 - **Prose bleed**: ~173 ingredient cells contain preparation instruction text rather than a pure ingredient name (cells > 8 tokens)
 - **Cross-references**: `සංස්කරණය` frequently reads "see formula N" rather than inline text, depressing fill rates

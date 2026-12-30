@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-30T01:45:16+00:00",
+  "generated_at": "2026-12-30T02:14:08+00:00",
   "schema_version": "v1.1",
   "kg_size": {
-    "nodes": 4303,
-    "edges": 12754
+    "nodes": 4143,
+    "edges": 12018
   },
   "layer1": {
     "shacl": {
       "conforms": true,
       "violation_count": 0,
       "report_text_summary": "Validation Report\nConforms: True\n",
-      "data_triples": 39582
+      "data_triples": 38384
     },
     "anchors": {
       "per_check": {
@@ -128,9 +128,9 @@
       "pct": 81.2
     },
     "prov": {
-      "nodes_total": 4303,
+      "nodes_total": 4143,
       "nodes_with_missing_provenance": 0,
-      "edges_total": 12754,
+      "edges_total": 12018,
       "edges_with_missing_provenance": 0,
       "ids_failing_format": 0,
       "sample_bad_node_ids": [],
@@ -139,10 +139,10 @@
     },
     "edges": {
       "edge_counts": {
-        "CONTAINS": 11007,
-        "DOSED_WITH": 215,
+        "CONTAINS": 10268,
+        "DOSED_WITH": 217,
         "TREATS": 562,
-        "IS_TYPE": 179,
+        "IS_TYPE": 180,
         "HAS_PROPERTY": 436,
         "SUBSTITUTES_FOR": 155,
         "CO_OCCURS": 200
@@ -152,17 +152,17 @@
     },
     "cardinality": {
       "formulation_total": 846,
-      "formulation_with_no_CONTAINS": 150,
-      "formulation_pct_with_contains": 82.3,
+      "formulation_with_no_CONTAINS": 148,
+      "formulation_pct_with_contains": 82.5,
       "sample_no_CONTAINS": [
         "formula:201-to-250/p205/109",
-        "formula:201-to-250/p217/167",
         "formula:251-to-300/p260/13",
         "formula:301-to-350/p332/11",
-        "formula:401-to-450/p439/4",
         "formula:yogamalawa/p2/2",
         "formula:yogamalawa/p2/3",
-        "formula:yogamalawa/p2/30"
+        "formula:yogamalawa/p2/30",
+        "formula:yogamalawa/p2/32",
+        "formula:yogamalawa/p2/4"
       ],
       "note": "Yogamālāva formulas have no separately-extracted ingredient list, so 'no CONTAINS' is expected for verse-form formulations."
     }

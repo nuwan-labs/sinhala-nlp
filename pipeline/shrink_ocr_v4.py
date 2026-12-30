@@ -52,8 +52,14 @@ def _nv_topleft(nv):
 def _is_page_number(x, y, text):
     return bool(re.fullmatch(r"\d{1,4}", text.strip())) and y > 0.88 and 0.35 < x < 0.65
 
-def _cluster(word_list):
-    """Cluster words → rows (list-of-lists), sorted by y then x within each row."""
+def _cluster(word_list, chain=False):
+    """Cluster words → rows (list-of-lists), sorted by y then x within each row.
+
+    A row spans at most Y_TOL below its first word. With chain=True the limit
+    follows the last word instead, so slightly slanted lines can chain into one
+    row. That merged 54 pairs of printed lines in Vol I and mixed up their
+    quantities; it is kept only to reproduce the Yogamālāva rows.
+    """
     if not word_list: return []
     ordered = sorted(word_list, key=lambda w: (w[1], w[0]))  # sort by (y, x)
     rows, cur, cy = [], [ordered[0]], ordered[0][1]
@@ -61,11 +67,12 @@ def _cluster(word_list):
         if w[1] > cy + Y_TOL:
             rows.append(cur); cur, cy = [w], w[1]
         else:
-            cur.append(w); cy = max(cy, w[1])
+            cur.append(w)
+            if chain: cy = max(cy, w[1])
     if cur: rows.append(cur)
     return rows
 
-def shrink_one(path):
+def shrink_one(path, chain=False):
     with open(path, encoding="utf-8") as f:
         data = json.load(f)
     resp = data["responses"][0]
@@ -89,7 +96,7 @@ def shrink_one(path):
                     continue
                 raw_words.append([round(x, 3), round(y, 3), b_idx, p_idx, text])
 
-    clustered = _cluster(raw_words)
+    clustered = _cluster(raw_words, chain)
 
     rows = []
     for cluster in clustered:

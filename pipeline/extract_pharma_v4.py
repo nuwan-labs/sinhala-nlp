@@ -38,7 +38,12 @@ USAGE
 """
 
 import json, re, sys
+from decimal import Decimal
 from pathlib import Path
+
+# Numbers the OCR misread, found by pdf_numbers.py from the PDF's text layer.
+CORRECTIONS_PATH = (Path(__file__).resolve().parent.parent
+                    / 'data' / 'rows' / 'number_corrections.json')
 
 # ── Zone thresholds ────────────────────────────────────────────────────────
 ENTRY_NUM_X    = 0.15
@@ -133,7 +138,17 @@ def wt(w): t = w[3]; return _OCR_CORRECTIONS.get(t, t)
 # ── Zone helpers ───────────────────────────────────────────────────────────
 _ENUM_RE = re.compile(r'^\d+\.?$')
 _AMT_RE  = re.compile(r'^[\d][0-9./]*$|^1/2$')
-_GRM_RE  = re.compile(r'^\d+$')
+_FRAC_RE = re.compile(r'^\d+/\d+$')
+
+# The printed metric equivalent, e.g. "( ග්‍රෑ : 60 )", "( මි : ලී : 960 යි . )",
+# "( ලී : 3.84 )".  It is folded into one token before a row is parsed, because
+# "ලී" is also a unit word: unfolded, it was taken for a second ingredient.
+METRIC      = '\ue010'      # private-use text of a folded [x, block, para, …] token
+_MILLI_RE   = re.compile(r'^(මි|මී)\.?$')
+_GRAM_RE    = re.compile(r'^ග්‍රෑ(ම්|ම්ස්)?$')
+_LITRE_RE   = re.compile(r'^(ලී|ලි|ලීටර්)$')
+_DECIMAL_RE = re.compile(r'^\d+(\.\d+)?\.?$')
+_PUNCT      = frozenset(':.,-–—()=&')
 
 def _merge_multi_word_units(cw):
     """
@@ -190,7 +205,53 @@ def _content_words(rw):
         result.append(w)
     return sorted(result, key=wx)
 
-def to_text(ws): return ' '.join(wt(w) for w in ws).strip()
+def to_text(ws): return ' '.join(wt(w) for w in ws if wt(w) != METRIC).strip()
+
+def _fold_metrics(cw):
+    """
+    Replace each printed metric equivalent by one token
+    [x, block_id, para_id, METRIC, grams, litres].
+
+    Milligrams and millilitres are converted, so the values are always grams
+    and litres.  A range ("250 - 500") or an unreadable number is folded with
+    no value.  Litres without a bracket count only after another unit
+    ("ජලය ලීටර් 2" keeps ලීටර් as its unit).
+    """
+    texts = [wt(w) for w in cw]
+    out, i, n = [], 0, len(cw)
+    seen_unit = False
+    while i < n:
+        j = i
+        bracket = texts[j] in ('(', '=')
+        if bracket: j += 1
+        milli = j < n and bool(_MILLI_RE.match(texts[j]))
+        if milli:
+            j += 1
+            while j < n and texts[j] in (':', '.'): j += 1
+        gram  = j < n and bool(_GRAM_RE.match(texts[j]))
+        litre = j < n and bool(_LITRE_RE.match(texts[j]))
+        if not (gram or (litre and (bracket or milli or seen_unit))):
+            seen_unit = seen_unit or texts[i] in UNIT_WORDS
+            out.append(cw[i]); i += 1
+            continue
+        j += 1
+        while j < n and texts[j] in (':', '.'): j += 1
+        value = None
+        if j < n and texts[j][0].isdigit():
+            if _DECIMAL_RE.match(texts[j]): value = Decimal(texts[j].rstrip('.'))
+            j += 1
+            if j < n and texts[j][0] in '-–—':      # a range has no single value
+                value = None
+                while j < n and texts[j] != ')': j += 1
+        while j < n and texts[j] in ('යි', '.', 'යි.'): j += 1
+        if j < n and texts[j] == ')': j += 1
+        if value is not None:
+            if milli: value /= 1000
+            value = f'{value.normalize():f}'
+        out.append([wx(cw[i]), wb(cw[i]), cw[i][2], METRIC,
+                    value if gram else None, value if litre else None])
+        i = j
+    return out
 
 # ── Row classifier ─────────────────────────────────────────────────────────
 def classify_row(rw):
@@ -229,38 +290,72 @@ def split_name_columns(cw):
     groups.append(to_text(grp))
     return [g for g in groups if g]
 
+_NUMBER_WORDS = {
+    'භාගය': '1/2', 'එක': '1', 'දෙක': '2', 'තුන': '3', 'හතර': '4', 'පහ': '5',
+    'හය': '6', 'හත': '7', 'අට': '8', 'නවය': '9', 'දහය': '10',
+}
+
+def _amount(texts):
+    """
+    First number in texts, joined with a fraction after it ("1 1/2").  The
+    amount may also be spelled out right after the unit ("පලම් දහය").
+    """
+    if texts and texts[0] in _NUMBER_WORDS: return _NUMBER_WORDS[texts[0]]
+    for i, t in enumerate(texts):
+        if re.match(r'^\d+-\d+$', t): return t      # "64-16": boil 64 down to 16
+        if _AMT_RE.match(t):
+            t = t.rstrip('.')
+            if t.isdigit() and i + 1 < len(texts) and _FRAC_RE.match(texts[i + 1]):
+                return f'{t} {texts[i + 1]}'
+            return t
+    return None
+
 def parse_ingredient(cw):
     """
-    Parse content words → (name, unit, amount, grams, litres).
+    Parse content words (metrics folded) → (name, unit, amount, grams, litres).
     Returns None if cw is empty.
-    Returns (text, None, None, None, None) if no unit found.
+    Returns (text, None, None, None, None) if there is no unit and no metric.
 
-    grams:  the number following a ග්‍රෑ / ග්‍රෑම් keyword
-    litres: the number following a ලී / ලීටර් keyword
-    Both are treated identically — the field name reflects the physical quantity.
+    The unit may be missing when only the metric is printed ("තලතෙල් 1 යි
+    ( ග්‍රෑ : 60 )").
     """
     if not cw: return None
     texts    = [wt(w) for w in cw]
     unit_idx = next((i for i, t in enumerate(texts) if t in UNIT_WORDS), None)
-    if unit_idx is None:
+    met_idx  = texts.index(METRIC) if METRIC in texts else None
+    if unit_idx is None and met_idx is None:
         return to_text(cw), None, None, None, None
 
-    name   = to_text(cw[:unit_idx])
-    unit   = texts[unit_idx]
-    tail   = texts[unit_idx + 1:]
-    amount = next((t for t in tail if _AMT_RE.match(t)), None)
-    grams  = None
-    litres = None
-    for i, t in enumerate(tail):
-        if 'ග්‍රෑ' in t or t.startswith('ග්‍'):
-            for g in tail[i + 1:]:
-                if _GRM_RE.match(g): grams = g; break
-            break
-        if t in ('ලී', 'ලීටර්') or t.startswith('ලී'):
-            for g in tail[i + 1:]:
-                if _GRM_RE.match(g): litres = g; break
-            break
-    return name.strip(), unit, amount, grams, litres
+    if unit_idx is None or (met_idx is not None and met_idx < unit_idx):
+        end = met_idx                       # drop "1 යි ." between name and metric
+        while end and (texts[end - 1] in _PUNCT or texts[end - 1] == 'යි'
+                       or texts[end - 1].startswith('බැග')      # "each"
+                       or _AMT_RE.match(texts[end - 1])):
+            end -= 1
+        metric = cw[met_idx]
+        return (to_text(cw[:end]), None, _amount(texts[end:met_idx]),
+                metric[4], metric[5])
+
+    tail_end = next((i for i in range(unit_idx + 1, len(texts))
+                     if texts[i] in UNIT_WORDS), len(texts))
+    tail     = cw[unit_idx + 1:tail_end]
+    metric   = next((w for w in tail if wt(w) == METRIC), None)
+    before   = [wt(w) for w in tail[:tail.index(metric)]] if metric else [wt(w) for w in tail]
+    return (to_text(cw[:unit_idx]), texts[unit_idx], _amount(before),
+            metric[4] if metric else None, metric[5] if metric else None)
+
+def _second_pair(cw):
+    """Words of a second "name unit amount" on a row, or [] if there is none."""
+    texts = [wt(w) for w in cw]
+    first = next((i for i, t in enumerate(texts) if t in UNIT_WORDS), None)
+    if first is None: return []
+    second = next((i for i in range(first + 1, len(texts))
+                   if texts[i] in UNIT_WORDS), None)
+    if second is None: return []
+    metric = [i for i in range(first + 1, second) if texts[i] == METRIC]
+    start  = metric[-1] + 1 if metric else second - 1
+    while start < second and texts[start] in _PUNCT: start += 1
+    return cw[start:] if start > first else cw[second:]
 
 def _is_ingr_name(text):
     """True if text looks like a short ingredient name (not a quantity)."""
@@ -322,7 +417,7 @@ def _new_entry(num):
     return e
 
 def _make_ing(name, unit=None, amount=None, grams=None, litres=None):
-    name = name.strip().rstrip(' –—-').strip()
+    name = name.strip().rstrip(' –—-(').strip()
     ing  = {'ද්‍රව්‍යය': name}
     if unit or amount:
         ing['ප්‍රමාණය'] = ' '.join(p for p in [unit, amount, 'යි'] if p)
@@ -331,6 +426,39 @@ def _make_ing(name, unit=None, amount=None, grams=None, litres=None):
     if litres:
         ing['ලී'] = f'ලීටර් : {litres} යි'
     return ing
+
+_SINHALA_LETTER = re.compile('[\u0d85-\u0dc6]')
+_QTY_KEYS       = ('ප්‍රමාණය', 'ග්‍රෑ', 'ලී')
+
+def _add_ing(entry, ing):
+    """
+    Append an ingredient.  One without a name (a list number, a bracket, a
+    quantity printed on its own line) is not an ingredient: what it says about
+    quantity goes to the ingredient above if that has none, else it is dropped.
+    """
+    words = [w for w in ing['ද්‍රව්‍යය'].split() if w not in ('ය', 'යි')]
+    if _SINHALA_LETTER.search(' '.join(words)):
+        entry['යෝගය'].append(ing)
+        return
+    if not entry['යෝගය']: return
+    above  = entry['යෝගය'][-1]
+    metric = {k: ing[k] for k in _QTY_KEYS[1:] if k in ing}
+    if not any(k in above for k in _QTY_KEYS):
+        above.update({k: ing[k] for k in _QTY_KEYS if k in ing})
+    elif metric and _QTY_KEYS[0] not in ing and not any(k in above for k in _QTY_KEYS[1:]):
+        above.update(metric)
+
+_DITTO = frozenset(('"', '”', '“', ',,', '„', "''"))
+
+def _expand_ditto(cw, last_unit):
+    """Replace a ditto mark in the unit column by the unit used above it."""
+    out = []
+    for i, w in enumerate(cw):
+        if (last_unit and wt(w) in _DITTO and wx(w) > SHARED_QTY_X
+                and i + 1 < len(cw) and wt(cw[i + 1])[:1].isdigit()):
+            w = [*w[:3], last_unit]
+        out.append(w)
+    return out
 
 def _append_text(entry, fkey, text):
     if not text: return
@@ -347,6 +475,7 @@ def extract_rows(rows, initial_state='PARTIAL', initial_fkey=None):
     current     = None
     state       = 'PARTIAL'
     active_fkey = None
+    last_unit   = None # unit a ditto mark stands for
     pending     = []   # name-only ingredient stubs waiting for a quantity
 
     def push():
@@ -359,7 +488,7 @@ def extract_rows(rows, initial_state='PARTIAL', initial_fkey=None):
 
     def flush_pending(unit=None, amount=None, grams=None, litres=None):
         for stub in pending:
-            current['යෝගය'].append(_make_ing(stub, unit, amount, grams, litres))
+            _add_ing(current, _make_ing(stub, unit, amount, grams, litres))
         pending.clear()
 
     for row in rows:
@@ -373,6 +502,7 @@ def extract_rows(rows, initial_state='PARTIAL', initial_fkey=None):
             current = _new_entry(num)
             current['යෝග නාමය'] = to_text(cw)
             state, active_fkey  = 'ENTRY_HEADER', None
+            last_unit           = None
             pending.clear()
             continue
 
@@ -420,7 +550,7 @@ def extract_rows(rows, initial_state='PARTIAL', initial_fkey=None):
             if row_type == 'SANSKARANAYA':
                 stranded = extract_stranded(rw)
                 if stranded:
-                    current['යෝගය'].append(_make_ing(stranded))
+                    _add_ing(current, _make_ing(stranded))
                     cw = [w for w in cw if wt(w) != stranded]
 
             state       = row_type
@@ -441,10 +571,13 @@ def extract_rows(rows, initial_state='PARTIAL', initial_fkey=None):
             if not cw:
                 continue
 
-            first_cw = cw[0]
+            cw        = _fold_metrics(_expand_ditto(cw, last_unit))
+            first_cw  = cw[0]
+            last_unit = next((wt(w) for w in cw if wt(w) in UNIT_WORDS), last_unit)
 
             # Shared-quantity row: unit is the FIRST content word, far right
-            if wt(first_cw) in UNIT_WORDS and wx(first_cw) > SHARED_QTY_X:
+            if ((wt(first_cw) in UNIT_WORDS or wt(first_cw) == METRIC)
+                    and wx(first_cw) > SHARED_QTY_X):
                 parsed = parse_ingredient(cw)
                 if parsed:
                     flush_pending(parsed[1], parsed[2], parsed[3], parsed[4])
@@ -455,7 +588,7 @@ def extract_rows(rows, initial_state='PARTIAL', initial_fkey=None):
                     continue
                 name, unit, amount, grams, litres = parsed
 
-                if unit is None:
+                if unit is None and not any(wt(w) == METRIC for w in cw):
                     # Name-only: split into columns, filter inline instructions
                     for n in split_name_columns(cw):
                         if not _is_inline_instruction(n, rw):
@@ -465,24 +598,15 @@ def extract_rows(rows, initial_state='PARTIAL', initial_fkey=None):
                     # Pending names get this row's quantity
                     flush_pending(unit, amount, grams, litres)
                     if name:
-                        current['යෝගය'].append(_make_ing(name, unit, amount, grams, litres))
+                        _add_ing(current, _make_ing(name, unit, amount, grams, litres))
 
                 else:
-                    current['යෝගය'].append(_make_ing(name, unit, amount, grams, litres))
+                    _add_ing(current, _make_ing(name, unit, amount, grams, litres))
                     # Two-column layout: check for a second name+qty pair on
                     # the same row (e.g. "රසසින්දුර භාග 2 කස්තුරි භාග 1")
-                    texts = [wt(w) for w in cw]
-                    try:
-                        fu   = texts.index(unit)
-                        rem  = cw[fu + 1:]
-                        rtxt = [wt(w) for w in rem]
-                        su   = next((i for i, t in enumerate(rtxt) if t in UNIT_WORDS), None)
-                        if su is not None:
-                            r2 = parse_ingredient(rem[su - 1:] if su > 0 else rem)
-                            if r2 and r2[0] and r2[1]:
-                                current['යෝගය'].append(_make_ing(*r2))
-                    except Exception:
-                        pass
+                    r2 = parse_ingredient(_second_pair(cw))
+                    if r2 and r2[1] and any(ch.isalpha() for ch in r2[0]):
+                        _add_ing(current, _make_ing(*r2))
 
         elif active_fkey:
             if cw:
@@ -564,6 +688,32 @@ def _process_batch(data):
         'partial_tail': last_partial,
     }
 
+# ── Number corrections ──────────────────────────────────────────────────────
+def _load_corrections():
+    if not CORRECTIONS_PATH.exists(): return {}
+    by_page = {}
+    for c in json.loads(CORRECTIONS_PATH.read_text(encoding='utf-8'))['corrections']:
+        by_page.setdefault(c['page'], []).append(c)
+    return by_page
+
+def _correct_rows(rows, fixes):
+    """Apply number corrections to the rows of one page (see pdf_numbers.py)."""
+    for c in fixes:
+        row = next((r for r in rows if r['y'] == c['y']), None)
+        words = row['w'] if row else []
+        if c['ocr']:
+            hit = next((i for i, w in enumerate(words)
+                        if w[0] == c['x'] and w[3] == c['ocr']), None)
+            if hit is None:
+                raise ValueError(f'number correction does not match the rows: {c}')
+            if c['pdf']: words[hit] = [*words[hit][:3], c['pdf']]
+            else:        del words[hit]
+        else:
+            if not words:
+                raise ValueError(f'number correction does not match the rows: {c}')
+            at = sum(w[0] <= c['x'] for w in words)
+            words.insert(at, [c['x'], *words[max(at - 1, 0)][1:3], c['pdf']])
+
 # ── Auto-detect format and dispatch ────────────────────────────────────────
 def process_file(path):
     """Load a rows JSON file, auto-detect its format, and return structured output."""
@@ -575,6 +725,9 @@ def process_file(path):
             and isinstance(data['pages'], list)
             and data['pages']
             and 'rows' in data['pages'][0]):
+        corrections = _load_corrections()
+        for pg in data['pages']:
+            _correct_rows(pg['rows'], corrections.get(pg['page'], []))
         return _process_batch(data)
 
     # Pair: {"page_a": [...], "page_b": [...]}

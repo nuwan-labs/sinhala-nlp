@@ -592,10 +592,10 @@ OUTPUT    knowledge_graph/{kg.jsonld, kg.cypher, kg.ttl, build_report.json}
 ### §10.4 Latest measured KG
 
 ```
-4 303 nodes  ·  12 754 edges
+4 143 nodes  ·  12 018 edges
 
 Nodes by type:
-  Plant                       3 273
+  Plant                       3 113
   Formulation                   846
   PharmacologicalProperty        50
   Disease                        49
@@ -605,12 +605,12 @@ Nodes by type:
   Route                           5
 
 Edges by type:
-  CONTAINS                   11 007    (48.8% with quantity_grams populated)
+  CONTAINS                   10 268    (46.9% with quantity_grams, 6.5% with quantity_ml)
   TREATS                        562
   HAS_PROPERTY                  436
-  DOSED_WITH                    215
+  DOSED_WITH                    217
   CO_OCCURS                     200
-  IS_TYPE                       179
+  IS_TYPE                       180
   SUBSTITUTES_FOR               155
 
 External-ID coverage:
@@ -1008,9 +1008,9 @@ sinhala-traditional-medicine-nlp/
 | Sinhala-Sanskrit bridge resolution rate | 81 % / 77 % / 67 % |
 | POWO LSIDs assigned | 69 / 85 (81 %) |
 | ICD-11 TM2 codes assigned | 49 / 56 (88 %) |
-| KG nodes | 4 089 |
-| KG edges | 12 754 |
-| CONTAINS edges with parsed grams | 48.8 % |
+| KG nodes | 4 143 |
+| KG edges | 12 018 |
+| CONTAINS edges with grams or ml | 53.4 % |
 | SHACL conformance | 100 % (0 violations) |
 | Provenance complete | 100 % (0 missing) |
 | POWO + ICD-11 re-verify | 100 % each |
@@ -1021,7 +1021,7 @@ sinhala-traditional-medicine-nlp/
 ## §18. The one-paragraph version
 
 A 525-page Sinhala medical reference becomes a queryable graph of
-**4 089 nodes and 12 754 edges**, bound to **WHO ICD-11 TM2** disease
+**4 143 nodes and 12 018 edges**, bound to **WHO ICD-11 TM2** disease
 codes and **POWO** plant identifiers. The pipeline is fully
 deterministic, fully audited, fully provenance-tracked. Everything in
 the graph traces back to a source page and a source span. The

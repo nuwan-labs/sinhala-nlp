@@ -194,6 +194,11 @@ class UnitRegistry:
         for tok in raw_tokens:
             num = _parse_number(tok)
             if num is not None:
+                # "1 1/2": a whole number followed by a fraction is one number
+                if (0 < num < 1 and atoms and atoms[-1][0] == "num"
+                        and atoms[-1][1] == int(atoms[-1][1])):
+                    atoms[-1] = ("num", atoms[-1][1] + num)
+                    continue
                 atoms.append(("num", num))
                 continue
             sym = self.resolve_symbol(tok)

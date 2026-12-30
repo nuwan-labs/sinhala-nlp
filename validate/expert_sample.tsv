@@ -16,12 +16,12 @@ node	AnimalOrigin	animal:_si_බඹර_ඉටි	බඹර ඉටි
 node	AnimalOrigin	vehicle:kṣīra	kṣīra			
 node	AnimalOrigin	animal:_si_දීපෙරලි_දිය	දීපෙරලි දිය			
 node	AnimalOrigin	vehicle:ghṛta	ghṛta			
-node	Plant	plant:_si_වදකහ_කොට්ට	වදකහ කොට්ට			
-node	Plant	plant:_si_මහදුරු	මහදුරු			
-node	Plant	plant:_si_ලොත්සුඹුලු	ලොත්සුඹුලු			
-node	Plant	plant:_si_ජීවන්නී	ජීවන්නී			
-node	Plant	plant:_si_16	16			
-node	Plant	plant:_si_වෙනිවැල්	වෙනිවැල්			
+node	Plant	plant:_si_හාතාවාරිය_(_යුෂ_)	හාතාවාරිය ( යුෂ )			
+node	Plant	plant:_si_මීමුරුවට_මදටිය	මීමුරුවට මදටිය			
+node	Plant	plant:_si_සවුක්කාරං	සවුක්කාරං			
+node	Plant	plant:_si_පෘෂ්ණිපර්ණී	පෘෂ්ණිපර්ණී			
+node	Plant	plant:arkakṣīra	arkakṣīra	arka—kṣīra n. the milky juice of the Arka plant, Suśr.		
+node	Plant	plant:_si_දෙබටු	දෙබටු			
 node	Disease	disease:madhumeha	madhumeha	Diabetes mellitus disorder (TM2)		
 node	Disease	disease:vraṇa	vraṇa	Ulcer disorder (TM2)		
 node	Disease	disease:gulma	gulma	Abdominal lumps disorder (TM2)		
@@ -46,52 +46,52 @@ node	PharmacologicalProperty	prop:karma:භේදනීය	භේදනීය
 node	PharmacologicalProperty	prop:karma:කාසහර	කාසහර			
 node	PharmacologicalProperty	prop:karma:ජීවණීය	ජීවණීය			
 node	PharmacologicalProperty	prop:karma:අග්නිදීපක	අග්නිදීපක			
-edge	CONTAINS		formula:351-to-400/p351/4	plant:_si_480_යි_._)		
-edge	CONTAINS		formula:401-to-450/p440/13	plant:_si_අනෝද_කොළ		
-edge	CONTAINS		formula:401-to-450/p425/1	plant:_si_රසකිඳ		
+edge	CONTAINS		formula:351-to-400/p362/20	plant:_si_අරළු		
+edge	CONTAINS		formula:401-to-450/p442/1	plant:madhuyaṣṭī		
 edge	CONTAINS		formula:151-to-200/p172/5	plant:_si_අමු_ඉඟුරු		
-edge	CONTAINS		formula:401-to-450/p420/93	plant:_si_මඟුල්කරද_කොළ_,_පොතු		
-edge	CONTAINS		formula:351-to-400/p388/38	plant:_si_කීකිරිඳිය		
-edge	CONTAINS		formula:301-to-350/p322/84	plant:_si_බුළු		
-edge	DOSED_WITH		formula:201-to-250/p213/147	vehicle:tila_taila		
-edge	DOSED_WITH		formula:301-to-350/p315/66	vehicle:kṣīra		
-edge	DOSED_WITH		formula:201-to-250/p227/12	vehicle:ghṛta		
-edge	DOSED_WITH		formula:301-to-350/p311/58	vehicle:madhu		
+edge	CONTAINS		formula:401-to-450/p434/22	plant:_si_බිංකොහොඹ		
+edge	CONTAINS		formula:351-to-400/p398/57	plant:_si_ට		
+edge	CONTAINS		formula:301-to-350/p324/89	plant:śodhita		
+edge	CONTAINS		formula:251-to-300/p274/17	min:_si_බළල්_ලුණු		
+edge	DOSED_WITH		formula:301-to-350/p313/62	vehicle:ghṛta		
+edge	DOSED_WITH		formula:201-to-250/p226/9	vehicle:madhu		
+edge	DOSED_WITH		formula:301-to-350/p308/52	vehicle:kṣīra		
 edge	DOSED_WITH		formula:151-to-200/p181/11	vehicle:madhu		
-edge	DOSED_WITH		formula:201-to-250/p206/116	vehicle:madhu		
-edge	DOSED_WITH		formula:251-to-300/p267/30	vehicle:eraṇḍa_taila		
-edge	TREATS		formula:251-to-300/p270/6	disease:rājayakṣma		
+edge	DOSED_WITH		formula:151-to-200/p200/81	vehicle:madhu		
+edge	DOSED_WITH		formula:251-to-300/p266/27	vehicle:tila_taila		
+edge	DOSED_WITH		formula:201-to-250/p208/124	vehicle:madhu		
 edge	TREATS		formula:251-to-300/p274/17	disease:kuṣṭha		
 edge	TREATS		formula:201-to-250/p237/42	disease:tridoṣa		
 edge	TREATS		formula:401-to-450/p438/3	disease:śotha		
 edge	TREATS		formula:351-to-400/p364/25	disease:prameha		
 edge	TREATS		formula:201-to-250/p216/163	disease:arśas		
 edge	TREATS		formula:201-to-250/p209/128	disease:śvāsa		
-edge	IS_TYPE		formula:201-to-250/p216/160	prep:kvātha		
-edge	IS_TYPE		formula:351-to-400/p379/17	prep:taila		
-edge	IS_TYPE		formula:351-to-400/p375/9	prep:taila		
+edge	TREATS		formula:301-to-350/p305/45	disease:śvāsa		
+edge	IS_TYPE		formula:351-to-400/p378/16	prep:taila		
+edge	IS_TYPE		formula:351-to-400/p373/5	prep:taila		
 edge	IS_TYPE		formula:151-to-200/p193/50	prep:kvātha		
 edge	IS_TYPE		formula:201-to-250/p214/155	prep:kvātha		
-edge	IS_TYPE		formula:351-to-400/p384/29	prep:taila		
+edge	IS_TYPE		formula:351-to-400/p383/27	prep:taila		
 edge	IS_TYPE		formula:201-to-250/p213/150	prep:kvātha		
-edge	HAS_PROPERTY		plant:_si_වදකහ	prop:karma:ශීත_ප්රශමන		
-edge	HAS_PROPERTY		plant:_si__රත්හඳුන්	prop:karma:වර්ණකාරක		
+edge	IS_TYPE		formula:151-to-200/p194/56	prep:kaṣāya		
 edge	HAS_PROPERTY		plant:_si_බෝ	prop:karma:මූත්ර_සංග්රහණ		
 edge	HAS_PROPERTY		plant:_si_ඉකිරි_කතුරුමුරුංගා_සැවැන්දරා	prop:karma:ශුක්ර_ශෝධන		
 edge	HAS_PROPERTY		plant:_si_කඵල	prop:karma:සංඥාස්ථාපන		
 edge	HAS_PROPERTY		plant:_si_පුලිළ	prop:karma:මූත්ර_සංග්රහණ		
 edge	HAS_PROPERTY		plant:_si_අතිවිඩයම්	prop:karma:අර්ගෝස්න		
-edge	SUBSTITUTES_FOR		plant:_si_වෛක්රාන්ත_භස්ම	plant:_si_දියමන්ති		
+edge	HAS_PROPERTY		plant:_si_පද්මකාෂ්ඨ	prop:karma:වේදනාස්ථාපන		
+edge	HAS_PROPERTY		plant:_si__ශඨි	prop:karma:ශ්වාසහර		
 edge	SUBSTITUTES_FOR		plant:_si_පකපර්පටී	plant:_si_සෞරාෂ්ට්ර_මෘත්තිකා		
 edge	SUBSTITUTES_FOR		plant:_si_සුදු_ඉරමුසු	plant:_si_කලු_ඉරමුසු		
 edge	SUBSTITUTES_FOR		plant:_si_කලාඳුරු_සැවැන්දරා_ලංකාවේ_ඉරිවේරිය	plant:_si_සුගන්ධබාලා		
 edge	SUBSTITUTES_FOR		plant:_si_සීනි_පුරාණ_ගුඩ	plant:_si_සූකිරි		
 edge	SUBSTITUTES_FOR		plant:_si_නාමල්දෙණු	plant:_si_නෙළුම්ගේණු		
 edge	SUBSTITUTES_FOR		animal:_si_කුකුළු_බිත්තර	plant:_si_හංස_ඩිම්බ_බිත්තර		
-edge	CO_OCCURS		plant:_si_අරළු	plant:_si_අසමෝදගම්		
-edge	CO_OCCURS		plant:_si_තලතෙල්	plant:madhuyaṣṭī		
-edge	CO_OCCURS		plant:_si_බුළු	plant:_si_රසකිඳ		
-edge	CO_OCCURS		plant:_si_ඉඟුරු	plant:_si_බුළු		
-edge	CO_OCCURS		plant:_si_කටුකරෝසන	plant:_si_කලාඳුරු_අල		
-edge	CO_OCCURS		plant:_si_කළුදුරු	plant:_si_සාදික්කා		
-edge	CO_OCCURS		plant:_si_තිප්පිලි	plant:dhānya		
+edge	SUBSTITUTES_FOR		plant:_si_අපක්ව_ඵල	plant:_si_මල්		
+edge	CO_OCCURS		plant:_si_කලාඳුරු_අල	plant:dhānya		
+edge	CO_OCCURS		plant:_si_ගම්මිරිස්	plant:_si_සුදුලූනු		
+edge	CO_OCCURS		plant:_si_කුරුඳු_පොතු	plant:_si_ගම්මිරිස්		
+edge	CO_OCCURS		plant:_si_ඉඟුරු	plant:_si_කළුදුරු		
+edge	CO_OCCURS		plant:_si_අරළු	plant:_si_වදකහ		
+edge	CO_OCCURS		plant:_si_ඉඟුරු	plant:_si_කටුකරෝසන		
+edge	CO_OCCURS		plant:_si_කරාබු	plant:_si_සාදික්කා		

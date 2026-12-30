@@ -13,7 +13,7 @@
     ]
   },
   "ග්‍රෑ": {
-    "freq": 143,
+    "freq": 141,
     "resolved": false,
     "words": [
       {
@@ -39,7 +39,7 @@
     ]
   },
   "ග්‍රෑම්": {
-    "freq": 132,
+    "freq": 131,
     "resolved": false,
     "words": [
       {
@@ -207,6 +207,19 @@
       }
     ]
   },
+  "ක්ෂය": {
+    "freq": 55,
+    "resolved": true,
+    "words": [
+      {
+        "word": "ක්ෂය",
+        "iast": "kṣaya",
+        "lemma": "kṣaya",
+        "gloss": "kṣa/ya See √ 1. 2. and 4. kṣi.",
+        "method": "direct"
+      }
+    ]
+  },
   "භාවනා": {
     "freq": 54,
     "resolved": true,
@@ -216,19 +229,6 @@
         "iast": "bhāvanā",
         "lemma": "bhāvanā",
         "gloss": "bhāvanā (ā), f. demonstration, argument, ascertainment, Yājñ.",
-        "method": "direct"
-      }
-    ]
-  },
-  "ක්ෂය": {
-    "freq": 54,
-    "resolved": true,
-    "words": [
-      {
-        "word": "ක්ෂය",
-        "iast": "kṣaya",
-        "lemma": "kṣaya",
-        "gloss": "kṣa/ya See √ 1. 2. and 4. kṣi.",
         "method": "direct"
       }
     ]
@@ -350,19 +350,6 @@
       }
     ]
   },
-  "කර්ෂ": {
-    "freq": 28,
-    "resolved": true,
-    "words": [
-      {
-        "word": "කර්ෂ",
-        "iast": "karṣa",
-        "lemma": "karṣa",
-        "gloss": "karṣa m. (√ kṛṣ), the act of drawing, dragging, Pāṇ.",
-        "method": "direct"
-      }
-    ]
-  },
   "ස්වරස": {
     "freq": 28,
     "resolved": true,
@@ -398,6 +385,19 @@
         "iast": "paribhāṣā",
         "lemma": "paribhāṣā",
         "gloss": "pari-bhāṣā f. speech, discourse, words, MBh.; BhP.",
+        "method": "direct"
+      }
+    ]
+  },
+  "කර්ෂ": {
+    "freq": 27,
+    "resolved": true,
+    "words": [
+      {
+        "word": "කර්ෂ",
+        "iast": "karṣa",
+        "lemma": "karṣa",
+        "gloss": "karṣa m. (√ kṛṣ), the act of drawing, dragging, Pāṇ.",
         "method": "direct"
       }
     ]
@@ -503,19 +503,6 @@
         "lemma": "miśra+kara",
         "gloss": "miśra=miśra/ mf(ā/)n. (prob. fr. a lost √ miś cf. under mikṣ) mixe | kara=1. kara/ mf(ī, rarely ā)n. (for 2. See p. 254, col. 3) (√ 1.",
         "method": "sandhi"
-      }
-    ]
-  },
-  "භස්ම": {
-    "freq": 23,
-    "resolved": true,
-    "words": [
-      {
-        "word": "භස්ම",
-        "iast": "bhasma",
-        "lemma": "bhasma",
-        "gloss": "bhasma in comp. for bhasman.",
-        "method": "direct"
       }
     ]
   },
@@ -724,6 +711,19 @@
         "lemma": null,
         "gloss": null,
         "method": null
+      }
+    ]
+  },
+  "භස්ම": {
+    "freq": 18,
+    "resolved": true,
+    "words": [
+      {
+        "word": "භස්ම",
+        "iast": "bhasma",
+        "lemma": "bhasma",
+        "gloss": "bhasma in comp. for bhasman.",
+        "method": "direct"
       }
     ]
   },
@@ -2287,19 +2287,6 @@
       }
     ]
   },
-  "ස්වර්ණ": {
-    "freq": 5,
-    "resolved": true,
-    "words": [
-      {
-        "word": "ස්වර්ණ",
-        "iast": "svarṇa",
-        "lemma": "svarṇa",
-        "gloss": "svarṇa m. (contracted from su-varṇa) a partic. Agni, Hariv.",
-        "method": "direct"
-      }
-    ]
-  },
   "අස්ථි": {
     "freq": 5,
     "resolved": true,
@@ -2739,6 +2726,19 @@
         "lemma": "kaṭī+śūla",
         "gloss": "kaṭī=ka/ṭī f. long pepper, L. | śūla=śū/la m. n. (ifc. f. ā.) a sharp iron pin or stake, spike, s",
         "method": "sandhi"
+      }
+    ]
+  },
+  "ස්වර්ණ": {
+    "freq": 4,
+    "resolved": true,
+    "words": [
+      {
+        "word": "ස්වර්ණ",
+        "iast": "svarṇa",
+        "lemma": "svarṇa",
+        "gloss": "svarṇa m. (contracted from su-varṇa) a partic. Agni, Hariv.",
+        "method": "direct"
       }
     ]
   },
@@ -5963,6 +5963,19 @@
         "lemma": "mūtra+kṛt+śara",
         "gloss": "mūtra=mū/tra n. (prob. fr. √ mū = mīv; but cf. Uṇ. iv, 162) the fl | kṛt=1. kṛt mfn. only ifc. (Pāṇ. vi, 1, 182) making, doing, perfo | śara=śara/ m. (fr. √ śṝ ‘to rend’ or ‘destroy’) a sort of reed or",
         "method": "sandhi-parser"
+      }
+    ]
+  },
+  "සෘතය": {
+    "freq": 2,
+    "resolved": true,
+    "words": [
+      {
+        "word": "සෘතය",
+        "iast": "sṛtaya",
+        "lemma": "sṛta",
+        "gloss": "sṛta/ mfn. (cf. sūrta) going, running &c. (see bhujaga-śiśu-sṛta), Hariv.",
+        "method": "direct"
       }
     ]
   },
@@ -11283,32 +11296,6 @@
       }
     ]
   },
-  "භාරත": {
-    "freq": 1,
-    "resolved": true,
-    "words": [
-      {
-        "word": "භාරත",
-        "iast": "bhārata",
-        "lemma": "bhārata",
-        "gloss": "bhā/rata mf(ī)n. descended from Bharata or the Bharatas (applied to Agni either ‘sprung from the priests called Bh˚s’ or ‘bearer of the oblation’), RV. &c. &c.",
-        "method": "direct"
-      }
-    ]
-  },
-  "භෛෂජ්‍ය": {
-    "freq": 1,
-    "resolved": true,
-    "words": [
-      {
-        "word": "භෛෂජ්‍ය",
-        "iast": "bhaiṣajya",
-        "lemma": "bhaiṣajya",
-        "gloss": "bhai/ṣajya m. patr. fr. bhiṣaj or bhiṣaja, g. gargādi (Kāś.)",
-        "method": "direct"
-      }
-    ]
-  },
   "ස්වර්ණභස්ම": {
     "freq": 1,
     "resolved": true,
@@ -12317,32 +12304,6 @@
       {
         "word": "වේ.පඤ්චවිධ",
         "iast": "ve.pañcavidha",
-        "lemma": null,
-        "gloss": null,
-        "method": null
-      }
-    ]
-  },
-  "ශුඞඛ": {
-    "freq": 1,
-    "resolved": false,
-    "words": [
-      {
-        "word": "ශුඞඛ",
-        "iast": "śuṅakha",
-        "lemma": null,
-        "gloss": null,
-        "method": null
-      }
-    ]
-  },
-  "තීක්ෂණලෞහ": {
-    "freq": 1,
-    "resolved": false,
-    "words": [
-      {
-        "word": "තීක්ෂණලෞහ",
-        "iast": "tīkṣaṇalauha",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -15352,6 +15313,32 @@
       }
     ]
   },
+  "ඡාගලාද්‍ය": {
+    "freq": 1,
+    "resolved": true,
+    "words": [
+      {
+        "word": "ඡාගලාද්‍ය",
+        "iast": "chāgalādya",
+        "lemma": "chā+galā+dya",
+        "gloss": "chā=chā f. covering, concealing (cf. √ chad), L. | galā=galā f. (for medo-g˚) a plant akin to the Mimosa pudica, L. | dya=dya dyas. See a-dya/, sa-dya/s.",
+        "method": "sandhi"
+      }
+    ]
+  },
+  "ශ්‍රේෂ්ඨයෝගය": {
+    "freq": 1,
+    "resolved": false,
+    "words": [
+      {
+        "word": "ශ්‍රේෂ්ඨයෝගය",
+        "iast": "śreṣṭhayogaya",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      }
+    ]
+  },
   "මර්මාශ්‍රිත": {
     "freq": 1,
     "resolved": true,
@@ -15440,19 +15427,6 @@
         "lemma": null,
         "gloss": null,
         "method": null
-      }
-    ]
-  },
-  "සෘතය": {
-    "freq": 1,
-    "resolved": true,
-    "words": [
-      {
-        "word": "සෘතය",
-        "iast": "sṛtaya",
-        "lemma": "sṛta",
-        "gloss": "sṛta/ mfn. (cf. sūrta) going, running &c. (see bhujaga-śiśu-sṛta), Hariv.",
-        "method": "direct"
       }
     ]
   },
@@ -15973,19 +15947,6 @@
         "lemma": "kuṣṭhava+laṭa",
         "gloss": "kuṣṭhava=ku/ṣṭha as, am, m. n. (fr. 1. ku + stha, Pāṇ. viii, 3, 97) t | laṭa=laṭa m. (only L.) a thief",
         "method": "sandhi"
-      }
-    ]
-  },
-  "භාගව": {
-    "freq": 1,
-    "resolved": true,
-    "words": [
-      {
-        "word": "භාගව",
-        "iast": "bhāgava",
-        "lemma": "bhāga",
-        "gloss": "1. bhāga/ m. (√ bhaj) a part, portion, share, allotment, inheritance (in Ved. also = lot, esp. fortunate lot, good fortune, luck, destiny), RV. &c. &c.",
-        "method": "direct"
       }
     ]
   },
