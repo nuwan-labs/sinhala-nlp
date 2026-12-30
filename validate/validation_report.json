@@ -1,30 +1,30 @@
 {
-  "generated_at": "2026-12-30T03:08:19+00:00",
+  "generated_at": "2026-12-30T17:19:18+00:00",
   "schema_version": "v1.1",
   "kg_size": {
-    "nodes": 4276,
-    "edges": 13735
+    "nodes": 4190,
+    "edges": 13731
   },
   "layer1": {
     "exports": {
       "turtle": {
         "ok": true,
-        "nodes": 4276,
-        "edges": 13735,
-        "triples": 217290
+        "nodes": 4190,
+        "edges": 13731,
+        "triples": 216860
       },
       "jsonld": {
         "ok": true,
-        "nodes": 4276,
-        "edges": 13735,
-        "triples": 203913
+        "nodes": 4190,
+        "edges": 13731,
+        "triples": 203498
       }
     },
     "shacl": {
       "conforms": true,
       "violation_count": 0,
       "report_text_summary": "Validation Report\nConforms: True\n",
-      "data_triples": 217290
+      "data_triples": 216860
     },
     "anchors": {
       "per_check": {
@@ -150,9 +150,9 @@
       "pct": 81.2
     },
     "prov": {
-      "nodes_total": 4276,
+      "nodes_total": 4190,
       "nodes_with_missing_provenance": 0,
-      "edges_total": 13735,
+      "edges_total": 13731,
       "edges_with_missing_provenance": 0,
       "ids_failing_format": 0,
       "sample_bad_node_ids": [],
@@ -161,11 +161,11 @@
     },
     "edges": {
       "edge_counts": {
-        "CONTAINS": 10268,
-        "TREATS": 2279,
-        "DOSED_WITH": 217,
-        "IS_TYPE": 180,
-        "HAS_PROPERTY": 436,
+        "CONTAINS": 10211,
+        "TREATS": 2327,
+        "DOSED_WITH": 219,
+        "IS_TYPE": 182,
+        "HAS_PROPERTY": 437,
         "SUBSTITUTES_FOR": 155,
         "CO_OCCURS": 200
       },

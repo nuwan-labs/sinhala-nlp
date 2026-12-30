@@ -50,7 +50,7 @@ from itertools import combinations
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "enrichers"))
 from indication_terms import find_terms, load_lookup                # noqa: E402
 
-EXTRACTOR_VERSION = "kg_build_v1.6"
+EXTRACTOR_VERSION = "kg_build_v1.7"
 SCHEMA_VERSION    = "1.1"
 
 # Dosage normaliser (optional). Loaded once if the unit registry is present.

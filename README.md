@@ -34,12 +34,12 @@ graph of traditional Sri Lankan medicine.
 |---|---|
 | What is the source material? | *Sri Lankan Ayurvedic Pharmacopoeia*, Volume I — 707 herbal-formula entries on pages 172–443 of the printed reference, written entirely in Sinhala. Plus a second source, *Yogamālāva* (1908), a 22-page Sinhala verse-form formulary digitised end-to-end. |
 | What has been built? | Stage 0 OCR runner (Google Cloud Vision, language-pinned `si`, DPI-tuned for old prints); 3-stage OCR-to-JSON extraction pipeline; verse-aware Stage 3 for Yogamālāva; 3-tier Sinhala→Sanskrit lexical resolver with memory-isolated parser workers; external-ID enrichers binding to POWO (botany) and ICD-11 TM2 (WHO traditional medicine codes); a designed-but-not-yet-built knowledge graph documented in [`docs/kg_schema.md`](docs/kg_schema.md). |
-| What's the corpus size? | Vol I: 707 structured entries · 10 268 ingredient cells · 60 085 tokens · 7 063 vocab types. Yogamālāva: 145 entries · 22 pages · 5 855 captured tokens (98.5 % of source OCR). |
+| What's the corpus size? | Vol I: 707 structured entries · 10 211 ingredient cells · 61 047 tokens · 6 964 vocab types. Yogamālāva: 145 entries · 22 pages · 5 855 captured tokens (98.5 % of source OCR). |
 | Sanskrit-bridge resolver result | **81 % / 76 % / 66 %** of tatsama-signal terms resolved against Monier-Williams in ingredients / formula names / prose, zero manual labelling. |
 | POWO botanical enrichment | **69 / 85 (81 %)** binomials resolved to IPNI LSID; 19th-century MW names mapped to modern accepted forms (e.g. *Grislea Tomentosa* → *Woodfordia fruticosa*; *Physalis Flexuosa* → *Withania somnifera*). |
-| ICD-11 TM2 disease mapping | **182 disease terms** (130 WHO ICD-11 Traditional Medicine Module 2 codes) found in the indication texts; 158 by exact match with the Sanskrit names the WHO lists, 24 through a reviewed list; 10 / 10 anchor terms validated against expected TM2 codes. |
+| ICD-11 TM2 disease mapping | **188 disease terms** (133 WHO ICD-11 Traditional Medicine Module 2 codes) found in the indication texts; 165 by exact match with the Sanskrit names the WHO lists, 23 through a reviewed list; 10 / 10 anchor terms validated against expected TM2 codes. |
 | Pharmacopoeia-internal reference lexicons | Built from the same Vol I OCR: **materia-medica catalogue** (`materia_medica.json` — 771 substances on pp. 444–453: 647 plants, 82 minerals, 42 animal-origin); **pratinidhi-paribhāṣā** (`pratinidhi_lookup.json` — 143 Sanskrit↔Sinhala substitute pairs from pp. 77–81); **mahā-kaṣāya groups** (`mahakashaya_groups.json` — Caraka's 50 therapeutic-action groups, 436 substance-property edges, from pp. 82–90). |
-| Knowledge graph (built) | **4,276 nodes / 13,735 edges** across 8 node types. Plant 3,113 · Formulation 846 · PharmacologicalProperty 50 · Disease 182 · Mineral 52 · AnimalOrigin 18. Edges: CONTAINS 10,268 · TREATS 2,279 · HAS_PROPERTY 436 · DOSED_WITH 217 · CO_OCCURS 200 · IS_TYPE 180 · SUBSTITUTES_FOR 155. SHACL conforms; POWO / ICD-11 re-verification 100 %. |
+| Knowledge graph (built) | **4,190 nodes / 13,731 edges** across 8 node types. Plant 3,022 · Formulation 846 · PharmacologicalProperty 50 · Disease 188 · Mineral 51 · AnimalOrigin 18. Edges: CONTAINS 10,211 · TREATS 2,327 · HAS_PROPERTY 436 · DOSED_WITH 219 · CO_OCCURS 200 · IS_TYPE 182 · SUBSTITUTES_FOR 155. SHACL conforms; POWO / ICD-11 re-verification 100 %. |
 | What's still planned? | Volumes II and III (physical copies in hand); a labelled NER corpus; the empirical KG-grounded extraction study; an expert audit of the classical unit-conversion tables (pp. 471–475 — see [`docs/unit_audit_pp471-475.md`](docs/unit_audit_pp471-475.md)). |
 | What is the formal deliverable? | A UCSC MSc-CS individual project proposal (MCS 3306) — current draft at [`Proposal/MCS3306_proposal_draft.md`](Proposal/MCS3306_proposal_draft.md); KG schema design at [`docs/kg_schema.md`](docs/kg_schema.md); bibliography at [`docs/references.md`](docs/references.md) / [`docs/references.bib`](docs/references.bib). |
 
@@ -212,6 +212,24 @@ data/structured/<batch>_structured.json — one record per formula entry,
 end-to-end. Stage 0 (`ocr_gcv.py`) is invoked separately when a new
 source PDF needs OCR (e.g. `yogamalawa.pdf` → `data/ocr/yogamalawa/`).
 
+**Vol I no longer uses the OCR.** Its PDF is a Word export that stores the
+glyphs that were typed; only their Unicode labels are wrong.
+`pipeline/pdf_text.py` (needs `pymupdf`) replaces those labels with its own
+table of the 257 Sinhala glyphs in the book, each identified by its shape, and
+writes the row files and the full text, `data/text/Pharmacopoeia_Vol_I.txt`.
+Stages 0–2 below remain for real scans such as the Yogamālāva.
+
+How it was checked: Sonnet compared the decoded text with the printed line on
+all 291 pages the project uses (82–90 and 172–453). To measure its attention,
+99 single-letter errors had been planted; it found 94. Its 14 other doubts led
+to one real error (one word, now fixed). About 9 % of the words differ from
+the OCR text used before. Misprints of the book stay as printed.
+
+```bash
+python pipeline/pdf_text.py              # rows + full text
+python pipeline/pdf_text.py --page 195   # one page
+```
+
 ### 4.2 Stage 1 — per-page OCR extraction (`pipeline/extract_page.py`)
 
 GCV outputs one JSON per batch (50-page chunk), each ~7–10 MB. Stage 1
@@ -256,13 +274,6 @@ paragraph segmentation, which is unreliable on multi-column layouts.
 ```
 
 Each `w` entry is `[x, block_id, paragraph_id, text]`.
-
-**Number corrections.** The Vol I PDF is a born-digital Word export, so its
-text layer holds the exact digits (its Sinhala letters are garbled by the
-font). `pipeline/pdf_numbers.py` compares every OCR number with the one
-printed at the same place and writes the differences to
-`data/rows/number_corrections.json` (367, mostly "2 යි" read as "28" and "½"
-read as "2"). Stage 3 applies them; the row files stay as the OCR read them.
 
 The thresholds (`0.012` y-spread, `0.88` page-number band) were tuned
 empirically on Vol I and are documented in
@@ -402,19 +413,19 @@ formulas where titration is implied. The fill rate reflects what is
 
 ### 5.4 Known data-quality issues
 
-The pipeline produces clean structure on top of imperfect OCR.
+The text of Vol I is exact (§4.1); the Yogamālāva still comes from OCR.
 Catalogued in [`docs/pipeline_notes.txt`](docs/pipeline_notes.txt); the
 main issues:
 
 * **Artefact tokens.** ~10 % of ingredient `ද්‍රව්‍යය` tokens are
   punctuation or numbers inside real ingredient names. (Before the
   quantity fix it was ~17 %, and `(` was the most frequent "ingredient".)
-* **Quantities.** In a blind check of 24 random formulas (291
-  ingredients read from the page images), 96 % of the metric values and
-  96 % of the traditional amounts were right. The main remaining error is
-  a two-column list whose shared quantity is printed below it. Where the
-  book itself prints a wrong conversion (e.g. "2 palam = 12000 g", p. 368)
-  the printed value is kept.
+* **Quantities.** In a blind check of 24 random formulas (291 ingredients
+  read from the page images), 99.0 % of the metric values and 98.3 % of the
+  traditional amounts were right. The remaining errors come from unusual page
+  layouts, not from misread characters; the parser was tuned after seeing this
+  sample. Where the book itself prints a wrong conversion (e.g. "2 palam =
+  12000 g", p. 368) the printed value is kept.
 * **Unicode normalisation.** ~24 % of formula names fail NFC/NFD
   equivalence. The ZWJ (U+200D) character appears inside several field
   *keys* themselves (`ප්‍රයෝග`, `මාත්‍රාව`) — a string comparison that
@@ -671,7 +682,7 @@ with established botanical, pharmacological and clinical authorities.
 | Enricher | Authority | Coverage |
 |---|---|---:|
 | [`botanical_powo.py`](enrichers/botanical_powo.py) | Plants of the World Online (Royal Botanic Gardens, Kew) — provides the IPNI LSID for each plant; resolves Monier-Williams 19th-century names to modern accepted forms (e.g. *Grislea Tomentosa* → *Woodfordia fruticosa*; *Physalis Flexuosa* → *Withania somnifera*). | **69 / 85 (81 %)** |
-| [`icd11_tm2_mapper.py`](enrichers/icd11_tm2_mapper.py) | WHO ICD-11 Traditional Medicine Module 2 (released February 2025; 529 codes specifically for Ayurveda/Siddha/Unani). Matches via the `indexTerm` field where TM2 stores the Sanskrit equivalents in the `(a) <Ayurveda> (b) <Siddha> (c) <Unani>` convention. | **182 terms**, 10/10 anchor terms correct |
+| [`icd11_tm2_mapper.py`](enrichers/icd11_tm2_mapper.py) | WHO ICD-11 Traditional Medicine Module 2 (released February 2025; 529 codes specifically for Ayurveda/Siddha/Unani). Matches via the `indexTerm` field where TM2 stores the Sanskrit equivalents in the `(a) <Ayurveda> (b) <Siddha> (c) <Unani>` convention. | **188 terms**, 10/10 anchor terms correct |
 
 The schema design that motivates both is in
 [`docs/kg_schema.md`](docs/kg_schema.md) — POWO LSIDs are a required
@@ -720,11 +731,11 @@ What's ready vs. pending:
 
 | Edge type | Source | Status |
 |---|---|---|
-| FORMULA `CONTAINS` Ingredient | `යෝගය` | Yes — 10 268 instances ready |
+| FORMULA `CONTAINS` Ingredient | `යෝගය` | Yes — 10 211 instances ready |
 | FORMULA `IS_TYPE` FormulaType | name suffix | Yes — regex |
 | FORMULA `DOSED_WITH` Adjuvant | `අනුපාන` | Yes |
 | Ingredient `CO_OCCURS` Ingredient | co-occurrence | Yes |
-| FORMULA `TREATS` Disease (with ICD-11 TM2 code) | `ප්‍රයෝග` + the ICD-11 mapper | Built: 2,279 edges |
+| FORMULA `TREATS` Disease (with ICD-11 TM2 code) | `ප්‍රයෝග` + the ICD-11 mapper | Built: 2,327 edges |
 | Plant **external.powo_lsid** | POWO enricher | Built (81 % coverage) |
 | FORMULA `REFERENCES` Formula | `සංස්කරණය` | Needs regex |
 | Plant `VARIANT_OF` canonical | normalisation | Needs labelling |

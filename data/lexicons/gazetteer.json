@@ -1,12 +1,12 @@
 {
   "metadata": {
     "extractor_version": "gazetteer_v1",
-    "built_at": "2026-12-30T03:07:46+00:00",
-    "n_surface_forms": 1444,
+    "built_at": "2026-12-30T17:18:17+00:00",
+    "n_surface_forms": 1451,
     "n_by_type": {
       "FieldLabel": 5,
-      "Indication": 388,
-      "Ingredient": 925,
+      "Indication": 400,
+      "Ingredient": 920,
       "PharmacologicalProperty": 50,
       "Unit": 72,
       "Vehicle": 11
@@ -15,23 +15,23 @@
     "n_field_labels": 5,
     "n_latin_binomials": 69,
     "counts_by_source": {
-      "materia_medica": 771,
+      "materia_medica": 773,
       "pratinidhi": 53,
-      "mahakashaya_substances": 436,
+      "mahakashaya_substances": 437,
       "mahakashaya_ganas": 50,
       "units": 72,
       "vehicles": 11,
-      "indications": 388
+      "indications": 400
     },
     "note": "Closed-vocabulary gazetteer for Sinhala-surface entity identification (distant-supervision stage 1). Each surface carries all candidate schema types; the span labeller picks by field context. Latin binomials are a separate index."
   },
   "by_surface": {
-    "අක්මොට": {
+    "අක්ෂොට": {
       "types": [
         "Ingredient"
       ],
       "ids": {
-        "Ingredient": "plant:_si_අක්මොට"
+        "Ingredient": "plant:_si_අක්ෂොට"
       },
       "sources": [
         "materia_medica"
@@ -519,12 +519,12 @@
       "subtype": "plant",
       "primary": "Ingredient"
     },
-    "ඇප්සොඬ": {
+    "ඇත්සොඬ": {
       "types": [
         "Ingredient"
       ],
       "ids": {
-        "Ingredient": "plant:_si_ඇප්සොඬ"
+        "Ingredient": "plant:_si_ඇත්සොඬ"
       },
       "sources": [
         "materia_medica"
@@ -1381,12 +1381,12 @@
       "subtype": "plant",
       "primary": "Ingredient"
     },
-    "කරල්රුබෝ": {
+    "කරල්සැබෝ": {
       "types": [
         "Ingredient"
       ],
       "ids": {
-        "Ingredient": "plant:_si_කරල්රුබෝ"
+        "Ingredient": "plant:_si_කරල්සැබෝ"
       },
       "sources": [
         "materia_medica"
@@ -2205,12 +2205,12 @@
       "subtype": "plant",
       "primary": "Ingredient"
     },
-    "කච්චුක්කායි": {
+    "කච්වුක්කායි": {
       "types": [
         "Ingredient"
       ],
       "ids": {
-        "Ingredient": "plant:_si_කච්චුක්කායි"
+        "Ingredient": "plant:_si_කච්වුක්කායි"
       },
       "sources": [
         "materia_medica"
@@ -2231,12 +2231,12 @@
       "subtype": "plant",
       "primary": "Ingredient"
     },
-    "කඵල": {
+    "කට්ඵල": {
       "types": [
         "Ingredient"
       ],
       "ids": {
-        "Ingredient": "plant:_si_කඵල"
+        "Ingredient": "plant:_si_කට්ඵල"
       },
       "sources": [
         "materia_medica",
@@ -2389,12 +2389,12 @@
       "subtype": "plant",
       "primary": "Ingredient"
     },
-    "ගල්කිර": {
+    "ගල්කූර": {
       "types": [
         "Ingredient"
       ],
       "ids": {
-        "Ingredient": "plant:_si_ගල්කිර"
+        "Ingredient": "plant:_si_ගල්කූර"
       },
       "sources": [
         "materia_medica"
@@ -2490,9 +2490,11 @@
       },
       "sources": [
         "materia_medica",
+        "pratinidhi",
         "mahakashaya"
       ],
       "subtype": "plant",
+      "pratinidhi_sanskrit_si": "විදාරි",
       "primary": "Ingredient"
     },
     "ගස්පෙනෙල": {
@@ -2550,12 +2552,12 @@
       "subtype": "plant",
       "primary": "Ingredient"
     },
-    "ගැටනෙටුල්": {
+    "ගැට නෙටුල්": {
       "types": [
         "Ingredient"
       ],
       "ids": {
-        "Ingredient": "plant:_si_ගැටනෙටුල්"
+        "Ingredient": "plant:_si_ගැට_නෙටුල්"
       },
       "sources": [
         "materia_medica"
@@ -2628,12 +2630,12 @@
       "subtype": "plant",
       "primary": "Ingredient"
     },
-    "ගූගුල්": {
+    "ගුගුල්": {
       "types": [
         "Ingredient"
       ],
       "ids": {
-        "Ingredient": "plant:_si_ගූගුල්"
+        "Ingredient": "plant:_si_ගුගුල්"
       },
       "sources": [
         "materia_medica"
@@ -2762,15 +2764,16 @@
       "subtype": "plant",
       "primary": "Ingredient"
     },
-    "ගොන්කීකිරි": {
+    "ගොන්කැකිරි": {
       "types": [
         "Ingredient"
       ],
       "ids": {
-        "Ingredient": "plant:_si_ගොන්කීකිරි"
+        "Ingredient": "plant:_si_ගොන්කැකිරි"
       },
       "sources": [
-        "materia_medica"
+        "materia_medica",
+        "mahakashaya"
       ],
       "subtype": "plant",
       "primary": "Ingredient"
@@ -3023,12 +3026,12 @@
       "subtype": "plant",
       "primary": "Ingredient"
     },
-    "කෘමි ශත්‍රැ": {
+    "කෘමිශත්‍රැ": {
       "types": [
         "Ingredient"
       ],
       "ids": {
-        "Ingredient": "plant:_si_කෘමි_ශත්රැ"
+        "Ingredient": "plant:_si_කෘමිශත්රැ"
       },
       "sources": [
         "materia_medica"
@@ -3563,8 +3566,7 @@
         "Ingredient": "plant:_si_කොවක්කා"
       },
       "sources": [
-        "materia_medica",
-        "mahakashaya"
+        "materia_medica"
       ],
       "subtype": "plant",
       "primary": "Ingredient"
@@ -3686,12 +3688,12 @@
       "subtype": "plant",
       "primary": "Ingredient"
     },
-    "නබී": {
+    "නඛී": {
       "types": [
         "Ingredient"
       ],
       "ids": {
-        "Ingredient": "plant:_si_නබී"
+        "Ingredient": "plant:_si_නඛී"
       },
       "sources": [
         "materia_medica"
@@ -3820,12 +3822,12 @@
       "subtype": "plant",
       "primary": "Ingredient"
     },
-    "නාමල්දෙණු": {
+    "නාමල්රේණු": {
       "types": [
         "Ingredient"
       ],
       "ids": {
-        "Ingredient": "plant:_si_නාමල්දෙණු"
+        "Ingredient": "plant:_si_නාමල්රේණු"
       },
       "sources": [
         "materia_medica"
@@ -4074,12 +4076,12 @@
       "subtype": "plant",
       "primary": "Ingredient"
     },
-    "තෙල්ඵඬරු මුල්": {
+    "තෙල්එඬරු මුල්": {
       "types": [
         "Ingredient"
       ],
       "ids": {
-        "Ingredient": "plant:_si_තෙල්ඵඬරු_මුල්"
+        "Ingredient": "plant:_si_තෙල්එඬරු_මුල්"
       },
       "sources": [
         "materia_medica"
@@ -4222,12 +4224,12 @@
       "subtype": "plant",
       "primary": "Ingredient"
     },
-    "නෙරංචි": {
+    "නෙරෙංචි": {
       "types": [
         "Ingredient"
       ],
       "ids": {
-        "Ingredient": "plant:_si_නෙරංචි"
+        "Ingredient": "plant:_si_නෙරෙංචි"
       },
       "sources": [
         "materia_medica"
@@ -5068,12 +5070,12 @@
       "subtype": "plant",
       "primary": "Ingredient"
     },
-    "පෘෂ්ණි පර්‍ණ": {
+    "පෘෂ්ණි පර්ණී": {
       "types": [
         "Ingredient"
       ],
       "ids": {
-        "Ingredient": "plant:_si_පෘෂ්ණි_පර්ණ"
+        "Ingredient": "plant:_si_පෘෂ්ණි_පර්ණී"
       },
       "sources": [
         "materia_medica"
@@ -5357,12 +5359,12 @@
       "subtype": "plant",
       "primary": "Ingredient"
     },
-    "බක්": {
+    "බක්මී": {
       "types": [
         "Ingredient"
       ],
       "ids": {
-        "Ingredient": "plant:_si_බක්"
+        "Ingredient": "plant:_si_බක්මී"
       },
       "sources": [
         "materia_medica"
@@ -5410,12 +5412,25 @@
       "subtype": "plant",
       "primary": "Ingredient"
     },
-    "මහරාෂ්ටී මල්": {
+    "බටු": {
       "types": [
         "Ingredient"
       ],
       "ids": {
-        "Ingredient": "plant:_si_මහරාෂ්ටී_මල්"
+        "Ingredient": "plant:_si_බටු"
+      },
+      "sources": [
+        "materia_medica"
+      ],
+      "subtype": "plant",
+      "primary": "Ingredient"
+    },
+    "මහරාෂ්ට්‍රී මල්": {
+      "types": [
+        "Ingredient"
+      ],
+      "ids": {
+        "Ingredient": "plant:_si_මහරාෂ්ට්රී_මල්"
       },
       "sources": [
         "materia_medica"
@@ -5449,12 +5464,12 @@
       "subtype": "plant",
       "primary": "Ingredient"
     },
-    "බබ්බුල": {
+    "බබ්බූල": {
       "types": [
         "Ingredient"
       ],
       "ids": {
-        "Ingredient": "plant:_si_බබ්බුල"
+        "Ingredient": "plant:_si_බබ්බූල"
       },
       "sources": [
         "materia_medica"
@@ -5568,12 +5583,12 @@
       "subtype": "plant",
       "primary": "Ingredient"
     },
-    "මාරා හුරී මාර- මහරී": {
+    "මාරා හුරී මාර මහරී": {
       "types": [
         "Ingredient"
       ],
       "ids": {
-        "Ingredient": "plant:_si_මාරා_හුරී_මාර-_මහරී"
+        "Ingredient": "plant:_si_මාරා_හුරී_මාර_මහරී"
       },
       "sources": [
         "materia_medica"
@@ -6150,12 +6165,12 @@
       "subtype": "plant",
       "primary": "Ingredient"
     },
-    "යක්ටේරිය": {
+    "යක්බේරිය": {
       "types": [
         "Ingredient"
       ],
       "ids": {
-        "Ingredient": "plant:_si_යක්ටේරිය"
+        "Ingredient": "plant:_si_යක්බේරිය"
       },
       "sources": [
         "materia_medica"
@@ -6415,12 +6430,12 @@
       "subtype": "plant",
       "primary": "Ingredient"
     },
-    "මදු බැබිල": {
+    "මල්සුදු බැබිල": {
       "types": [
         "Ingredient"
       ],
       "ids": {
-        "Ingredient": "plant:_si_මදු_බැබිල"
+        "Ingredient": "plant:_si_මල්සුදු_බැබිල"
       },
       "sources": [
         "materia_medica"
@@ -6469,12 +6484,12 @@
       "subtype": "plant",
       "primary": "Ingredient"
     },
-    "මල බුලත්": {
+    "මලබුලත්": {
       "types": [
         "Ingredient"
       ],
       "ids": {
-        "Ingredient": "plant:_si_මල_බුලත්"
+        "Ingredient": "plant:_si_මලබුලත්"
       },
       "sources": [
         "materia_medica"
@@ -6889,12 +6904,12 @@
       "subtype": "plant",
       "primary": "Ingredient"
     },
-    "වෙනිවැල්ගිට": {
+    "වෙනිවැල්ගැට": {
       "types": [
         "Ingredient"
       ],
       "ids": {
-        "Ingredient": "plant:_si_වෙනිවැල්ගිට"
+        "Ingredient": "plant:_si_වෙනිවැල්ගැට"
       },
       "sources": [
         "materia_medica"
@@ -6980,6 +6995,19 @@
       "subtype": "plant",
       "primary": "Ingredient"
     },
+    "වේලා": {
+      "types": [
+        "Ingredient"
+      ],
+      "ids": {
+        "Ingredient": "plant:_si_වේලා"
+      },
+      "sources": [
+        "materia_medica"
+      ],
+      "subtype": "plant",
+      "primary": "Ingredient"
+    },
     "රෝස": {
       "types": [
         "Ingredient"
@@ -7019,12 +7047,12 @@
       "subtype": "plant",
       "primary": "Ingredient"
     },
-    "ශ්වෙත දුර්වා": {
+    "ශ්වෙතදුර්වා": {
       "types": [
         "Ingredient"
       ],
       "ids": {
-        "Ingredient": "plant:_si_ශ්වෙත_දුර්වා"
+        "Ingredient": "plant:_si_ශ්වෙතදුර්වා"
       },
       "sources": [
         "materia_medica"
@@ -7045,15 +7073,16 @@
       "subtype": "plant",
       "primary": "Ingredient"
     },
-    "ශයී": {
+    "ශඨි": {
       "types": [
         "Ingredient"
       ],
       "ids": {
-        "Ingredient": "plant:_si_ශයී"
+        "Ingredient": "plant:_si_ශඨි"
       },
       "sources": [
-        "materia_medica"
+        "materia_medica",
+        "mahakashaya"
       ],
       "subtype": "plant",
       "primary": "Ingredient"
@@ -7072,15 +7101,16 @@
       "subtype": "plant",
       "primary": "Ingredient"
     },
-    "ශත පුෂ්ප": {
+    "ශතපුෂ්ප": {
       "types": [
         "Ingredient"
       ],
       "ids": {
-        "Ingredient": "plant:_si_ශත_පුෂ්ප"
+        "Ingredient": "plant:_si_ශතපුෂ්ප"
       },
       "sources": [
-        "materia_medica"
+        "materia_medica",
+        "mahakashaya"
       ],
       "subtype": "plant",
       "primary": "Ingredient"
@@ -8320,12 +8350,12 @@
       "subtype": "plant",
       "primary": "Ingredient"
     },
-    "සුවඳ කොට්ට": {
+    "සුවඳ කොට්ටං": {
       "types": [
         "Ingredient"
       ],
       "ids": {
-        "Ingredient": "plant:_si_සුවඳ_කොට්ට"
+        "Ingredient": "plant:_si_සුවඳ_කොට්ටං"
       },
       "sources": [
         "materia_medica",
@@ -8427,12 +8457,12 @@
       "subtype": "plant",
       "primary": "Ingredient"
     },
-    "සෙංකොට්ට": {
+    "සෙංකොට්ටං": {
       "types": [
         "Ingredient"
       ],
       "ids": {
-        "Ingredient": "plant:_si_සෙංකොට්ට"
+        "Ingredient": "plant:_si_සෙංකොට්ටං"
       },
       "sources": [
         "materia_medica"
@@ -8869,12 +8899,12 @@
       "subtype": "mineral",
       "primary": "Ingredient"
     },
-    "බර්පර": {
+    "ඛර්පර": {
       "types": [
         "Ingredient"
       ],
       "ids": {
-        "Ingredient": "min:_si_බර්පර"
+        "Ingredient": "min:_si_ඛර්පර"
       },
       "sources": [
         "materia_medica"
@@ -8882,12 +8912,12 @@
       "subtype": "mineral",
       "primary": "Ingredient"
     },
-    "මණ්ඩුල": {
+    "මණ්ඩූල": {
       "types": [
         "Ingredient"
       ],
       "ids": {
-        "Ingredient": "min:_si_මණ්ඩුල"
+        "Ingredient": "min:_si_මණ්ඩූල"
       },
       "sources": [
         "materia_medica"
@@ -8999,12 +9029,12 @@
       "subtype": "mineral",
       "primary": "Ingredient"
     },
-    "තීක්ෂ්යලෞහ": {
+    "තීක්ෂ්ණලෞහ": {
       "types": [
         "Ingredient"
       ],
       "ids": {
-        "Ingredient": "min:_si_තීක්ෂ්යලෞහ"
+        "Ingredient": "min:_si_තීක්ෂ්ණලෞහ"
       },
       "sources": [
         "materia_medica"
@@ -10319,15 +10349,16 @@
       "pratinidhi_sanskrit_si": "කණ්ටකාරී",
       "primary": "Ingredient"
     },
-    "නෙළුම්ගේණු": {
+    "නෙළුම්රේණු": {
       "types": [
         "Ingredient"
       ],
       "ids": {
-        "Ingredient": "plant:_si_නෙළුම්ගේණු"
+        "Ingredient": "plant:_si_නෙළුම්රේණු"
       },
       "sources": [
-        "pratinidhi"
+        "pratinidhi",
+        "mahakashaya"
       ],
       "subtype": null,
       "pratinidhi_sanskrit_si": "කමලකේශර",
@@ -10460,12 +10491,12 @@
       "pratinidhi_sanskrit_si": "ජාතීකෝෂ",
       "primary": "Ingredient"
     },
-    "කාලාදානා ඛේ": {
+    "කාලාදානා ඛෙං": {
       "types": [
         "Ingredient"
       ],
       "ids": {
-        "Ingredient": "plant:_si_කාලාදානා_ඛේ"
+        "Ingredient": "plant:_si_කාලාදානා_ඛෙං"
       },
       "sources": [
         "pratinidhi"
@@ -10502,12 +10533,12 @@
       "pratinidhi_sanskrit_si": "පුෂ්ප",
       "primary": "Ingredient"
     },
-    "සෙම්කොල්ලං": {
+    "සෙම්කොට්ටං": {
       "types": [
         "Ingredient"
       ],
       "ids": {
-        "Ingredient": "plant:_si_සෙම්කොල්ලං"
+        "Ingredient": "plant:_si_සෙම්කොට්ටං"
       },
       "sources": [
         "pratinidhi"
@@ -10571,20 +10602,6 @@
       ],
       "subtype": null,
       "pratinidhi_sanskrit_si": "වජ්ර",
-      "primary": "Ingredient"
-    },
-    "= කිරිබදු": {
-      "types": [
-        "Ingredient"
-      ],
-      "ids": {
-        "Ingredient": "plant:_si_=_කිරිබදු"
-      },
-      "sources": [
-        "pratinidhi"
-      ],
-      "subtype": null,
-      "pratinidhi_sanskrit_si": "විදාරි",
       "primary": "Ingredient"
     },
     "තන කිරි": {
@@ -10654,7 +10671,7 @@
         "pratinidhi"
       ],
       "subtype": null,
-      "pratinidhi_sanskrit_si": "ශුක්ල සර්ප",
+      "pratinidhi_sanskrit_si": "ශූක්ල සර්ෂ්ප",
       "primary": "Ingredient"
     },
     "ජීවණීය": {
@@ -10709,12 +10726,12 @@
       "subtype": null,
       "primary": "Ingredient"
     },
-    "වෘහණීය": {
+    "වෘංහණීය": {
       "types": [
         "PharmacologicalProperty"
       ],
       "ids": {
-        "PharmacologicalProperty": "prop:karma:වෘහණීය"
+        "PharmacologicalProperty": "prop:karma:වෘංහණීය"
       },
       "sources": [
         "mahakashaya"
@@ -10969,12 +10986,12 @@
       "subtype": null,
       "primary": "PharmacologicalProperty"
     },
-    "පෘශ්ණපර්ණි": {
+    "පෘශ්ණිපර්ණි": {
       "types": [
         "Ingredient"
       ],
       "ids": {
-        "Ingredient": "plant:_si_පෘශ්ණපර්ණි"
+        "Ingredient": "plant:_si_පෘශ්ණිපර්ණි"
       },
       "sources": [
         "mahakashaya"
@@ -11151,25 +11168,12 @@
       "subtype": null,
       "primary": "Ingredient"
     },
-    "කට්වල": {
+    "කටුවැල්බටු යන දශක ය කණ්ඨ්‍ය": {
       "types": [
         "Ingredient"
       ],
       "ids": {
-        "Ingredient": "plant:_si_කට්වල"
-      },
-      "sources": [
-        "mahakashaya"
-      ],
-      "subtype": null,
-      "primary": "Ingredient"
-    },
-    "කටුවැල්බටු යන දශක ය කණ්ඩ්‍ය": {
-      "types": [
-        "Ingredient"
-      ],
-      "ids": {
-        "Ingredient": "plant:_si__කටුවැල්බටු_යන_දශක_ය_කණ්ඩ්ය"
+        "Ingredient": "plant:_si__කටුවැල්බටු_යන_දශක_ය_කණ්ඨ්ය"
       },
       "sources": [
         "mahakashaya"
@@ -11229,12 +11233,12 @@
       "subtype": null,
       "primary": "Ingredient"
     },
-    "තෘප්තිස්න": {
+    "තෘප්තිඝ්න": {
       "types": [
         "PharmacologicalProperty"
       ],
       "ids": {
-        "PharmacologicalProperty": "prop:karma:තෘප්තිස්න"
+        "PharmacologicalProperty": "prop:karma:තෘප්තිඝ්න"
       },
       "sources": [
         "mahakashaya"
@@ -11281,12 +11285,12 @@
       "subtype": null,
       "primary": "Ingredient"
     },
-    "අර්ගෝස්න": {
+    "අර්ශෝඝ්න": {
       "types": [
         "PharmacologicalProperty"
       ],
       "ids": {
-        "PharmacologicalProperty": "prop:karma:අර්ගෝස්න"
+        "PharmacologicalProperty": "prop:karma:අර්ශෝඝ්න"
       },
       "sources": [
         "mahakashaya"
@@ -11294,12 +11298,12 @@
       "subtype": null,
       "primary": "PharmacologicalProperty"
     },
-    "කුෂ්ඨස්න": {
+    "කුෂ්ඨඝ්න": {
       "types": [
         "PharmacologicalProperty"
       ],
       "ids": {
-        "PharmacologicalProperty": "prop:karma:කුෂ්ඨස්න"
+        "PharmacologicalProperty": "prop:karma:කුෂ්ඨඝ්න"
       },
       "sources": [
         "mahakashaya"
@@ -11346,12 +11350,12 @@
       "subtype": null,
       "primary": "Ingredient"
     },
-    "කණ්ඩුස්න": {
+    "කණ්ඩුඝ්න": {
       "types": [
         "PharmacologicalProperty"
       ],
       "ids": {
-        "PharmacologicalProperty": "prop:karma:කණ්ඩුස්න"
+        "PharmacologicalProperty": "prop:karma:කණ්ඩුඝ්න"
       },
       "sources": [
         "mahakashaya"
@@ -11372,12 +11376,12 @@
       "subtype": null,
       "primary": "Ingredient"
     },
-    "ක්‍රිමිස්න": {
+    "ක්‍රිමිඝ්න": {
       "types": [
         "PharmacologicalProperty"
       ],
       "ids": {
-        "PharmacologicalProperty": "prop:karma:ක්රිමිස්න"
+        "PharmacologicalProperty": "prop:karma:ක්රිමිඝ්න"
       },
       "sources": [
         "mahakashaya"
@@ -11398,12 +11402,12 @@
       "subtype": null,
       "primary": "Ingredient"
     },
-    "විෂස්න": {
+    "විෂඝ්න": {
       "types": [
         "PharmacologicalProperty"
       ],
       "ids": {
-        "PharmacologicalProperty": "prop:karma:විෂස්න"
+        "PharmacologicalProperty": "prop:karma:විෂඝ්න"
       },
       "sources": [
         "mahakashaya"
@@ -11450,12 +11454,12 @@
       "subtype": null,
       "primary": "PharmacologicalProperty"
     },
-    "යන ගණ සතරකින් යුක්තය.": {
+    "ශාලි ධාන්‍ය": {
       "types": [
         "Ingredient"
       ],
       "ids": {
-        "Ingredient": "plant:_si__යන_ගණ_සතරකින්_යුක්තය._"
+        "Ingredient": "plant:_si_ශාලි_ධාන්ය"
       },
       "sources": [
         "mahakashaya"
@@ -11554,12 +11558,12 @@
       "subtype": null,
       "primary": "PharmacologicalProperty"
     },
-    "කොට්ට": {
+    "කොට්ටං": {
       "types": [
         "Ingredient"
       ],
       "ids": {
-        "Ingredient": "plant:_si__කොට්ට"
+        "Ingredient": "plant:_si__කොට්ටං"
       },
       "sources": [
         "mahakashaya"
@@ -11632,19 +11636,6 @@
       "subtype": null,
       "primary": "PharmacologicalProperty"
     },
-    "ශාලපර්ණී දශකය ස්නේහ": {
-      "types": [
-        "Ingredient"
-      ],
-      "ids": {
-        "Ingredient": "plant:_si_ශාලපර්ණී_දශකය_ස්නේහ"
-      },
-      "sources": [
-        "mahakashaya"
-      ],
-      "subtype": null,
-      "primary": "Ingredient"
-    },
     "ස්වේදෝපග": {
       "types": [
         "PharmacologicalProperty"
@@ -11710,12 +11701,12 @@
       "subtype": null,
       "primary": "PharmacologicalProperty"
     },
-    "වන මීපැණි": {
+    "ජලවේතස කොවක්කා": {
       "types": [
         "Ingredient"
       ],
       "ids": {
-        "Ingredient": "plant:_si_වන_මීපැණි"
+        "Ingredient": "plant:_si_ජලවේතස_කොවක්කා"
       },
       "sources": [
         "mahakashaya"
@@ -11723,12 +11714,12 @@
       "subtype": null,
       "primary": "Ingredient"
     },
-    "ජලවේතස හණ": {
+    "වන හණ": {
       "types": [
         "Ingredient"
       ],
       "ids": {
-        "Ingredient": "plant:_si_ජලවේතස_හණ"
+        "Ingredient": "plant:_si_වන_හණ"
       },
       "sources": [
         "mahakashaya"
@@ -11814,25 +11805,12 @@
       "subtype": null,
       "primary": "PharmacologicalProperty"
     },
-    "තිප්පිලි කොට්ටු": {
+    "තිප්පිලි කොට්ටං": {
       "types": [
         "Ingredient"
       ],
       "ids": {
-        "Ingredient": "plant:_si_තිප්පිලි_කොට්ටු"
-      },
-      "sources": [
-        "mahakashaya"
-      ],
-      "subtype": null,
-      "primary": "Ingredient"
-    },
-    "ශතපුෂ්ප": {
-      "types": [
-        "Ingredient"
-      ],
-      "ids": {
-        "Ingredient": "plant:_si_ශතපුෂ්ප"
+        "Ingredient": "plant:_si_තිප්පිලි_කොට්ටං"
       },
       "sources": [
         "mahakashaya"
@@ -12048,12 +12026,12 @@
       "subtype": null,
       "primary": "PharmacologicalProperty"
     },
-    "ශථී": {
+    "ශටී": {
       "types": [
         "Ingredient"
       ],
       "ids": {
-        "Ingredient": "plant:_si__ශථී"
+        "Ingredient": "plant:_si__ශටී"
       },
       "sources": [
         "mahakashaya"
@@ -12152,19 +12130,6 @@
       "subtype": null,
       "primary": "Ingredient"
     },
-    "නෙළුණු": {
-      "types": [
-        "Ingredient"
-      ],
-      "ids": {
-        "Ingredient": "plant:_si__නෙළුණු"
-      },
-      "sources": [
-        "mahakashaya"
-      ],
-      "subtype": null,
-      "primary": "Ingredient"
-    },
     "පුරීෂ විරජනීය": {
       "types": [
         "PharmacologicalProperty"
@@ -12178,12 +12143,12 @@
       "subtype": null,
       "primary": "PharmacologicalProperty"
     },
-    "දශකය මල පිරිසිඳු කොට ස්වාභාවික මාදම් පොතු": {
+    "මාදම් පොතු": {
       "types": [
         "Ingredient"
       ],
       "ids": {
-        "Ingredient": "plant:_si__දශකය_මල_පිරිසිඳු_කොට_ස්වාභාවික_මාදම්_පොතු"
+        "Ingredient": "plant:_si__මාදම්_පොතු"
       },
       "sources": [
         "mahakashaya"
@@ -12252,19 +12217,6 @@
       ],
       "ids": {
         "Ingredient": "plant:_si_අශ්මන්තක"
-      },
-      "sources": [
-        "mahakashaya"
-      ],
-      "subtype": null,
-      "primary": "Ingredient"
-    },
-    "කිහිරි යන දේ දශකය මූත්‍ර සංග්‍රහණීය වෙයි. 4.මූත්‍ර විරජනීය ද්‍රව්‍ය": {
-      "types": [
-        "Ingredient"
-      ],
-      "ids": {
-        "Ingredient": "plant:_si_කිහිරි_යන_දේ_දශකය_මූත්ර_සංග්රහණීය_වෙයි._4.මූත්ර_විරජනීය_ද්රව්ය"
       },
       "sources": [
         "mahakashaya"
@@ -12381,7 +12333,7 @@
         "Ingredient"
       ],
       "ids": {
-        "Ingredient": "plant:_si_වශිර_"
+        "Ingredient": "plant:_si_වශිර"
       },
       "sources": [
         "mahakashaya"
@@ -12441,25 +12393,12 @@
       "subtype": null,
       "primary": "PharmacologicalProperty"
     },
-    "ශඨි": {
+    "සුවඳකොට්ටං": {
       "types": [
         "Ingredient"
       ],
       "ids": {
-        "Ingredient": "plant:_si__ශඨි"
-      },
-      "sources": [
-        "mahakashaya"
-      ],
-      "subtype": null,
-      "primary": "Ingredient"
-    },
-    "සුවඳකොට්ට": {
-      "types": [
-        "Ingredient"
-      ],
-      "ids": {
-        "Ingredient": "plant:_si_සුවඳකොට්ට"
+        "Ingredient": "plant:_si_සුවඳකොට්ටං"
       },
       "sources": [
         "mahakashaya"
@@ -12701,6 +12640,19 @@
       "subtype": null,
       "primary": "Ingredient"
     },
+    "එරඞු": {
+      "types": [
+        "Ingredient"
+      ],
+      "ids": {
+        "Ingredient": "plant:_si_එරඞු"
+      },
+      "sources": [
+        "mahakashaya"
+      ],
+      "subtype": null,
+      "primary": "Ingredient"
+    },
     "සඳුන්": {
       "types": [
         "Ingredient"
@@ -12869,19 +12821,6 @@
       ],
       "subtype": null,
       "primary": "PharmacologicalProperty"
-    },
-    "ගොන්හැකිරි": {
-      "types": [
-        "Ingredient"
-      ],
-      "ids": {
-        "Ingredient": "plant:_si__ගොන්හැකිරි"
-      },
-      "sources": [
-        "mahakashaya"
-      ],
-      "subtype": null,
-      "primary": "Ingredient"
     },
     "ලුණුවිල": {
       "types": [
@@ -14016,6 +13955,20 @@
       "primary": "Indication"
     },
     "ජ්වරය": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:jvara"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SP51",
+      "primary": "Indication"
+    },
+    "උණට": {
       "types": [
         "Indication"
       ],
@@ -15625,6 +15578,62 @@
       "icd11_tm2": "SP63",
       "primary": "Indication"
     },
+    "අග්නිමාන්ද්‍ය": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:agnimāndya"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM3B",
+      "primary": "Indication"
+    },
+    "අග්නිමාද්‍ය": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:agnimāndya"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM3B",
+      "primary": "Indication"
+    },
+    "අග්නිමාන්ද්‍යය": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:agnimāndya"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM3B",
+      "primary": "Indication"
+    },
+    "අග්නි මාන්ද්‍ය": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:agnimāndya"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM3B",
+      "primary": "Indication"
+    },
     "භගන්දර": {
       "types": [
         "Indication"
@@ -15821,6 +15830,76 @@
       "icd11_tm2": "SP5Y",
       "primary": "Indication"
     },
+    "මූත්‍රකෘච්ඡ්ර": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:mūtrakṛcchra"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM87",
+      "primary": "Indication"
+    },
+    "මූත්‍ර කෘච්ඡ්ර": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:mūtrakṛcchra"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM87",
+      "primary": "Indication"
+    },
+    "මූත්‍ර කෘච්ඡ්රය": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:mūtrakṛcchra"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM87",
+      "primary": "Indication"
+    },
+    "මූත්‍රකෘච්ජ්ර": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:mūtrakṛcchra"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM87",
+      "primary": "Indication"
+    },
+    "මූත්‍ර කෘච්ජ්ර": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:mūtrakṛcchra"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM87",
+      "primary": "Indication"
+    },
     "මන්දාග්නි": {
       "types": [
         "Indication"
@@ -15917,104 +15996,6 @@
       ],
       "subtype": null,
       "icd11_tm2": "SP57",
-      "primary": "Indication"
-    },
-    "අග්නිමාද්‍ය": {
-      "types": [
-        "Indication"
-      ],
-      "ids": {
-        "Indication": "disease:agnimāndya"
-      },
-      "sources": [
-        "icd11_tm2"
-      ],
-      "subtype": null,
-      "icd11_tm2": "SM3B",
-      "primary": "Indication"
-    },
-    "අග්නිමාන්ඩ්‍ය": {
-      "types": [
-        "Indication"
-      ],
-      "ids": {
-        "Indication": "disease:agnimāndya"
-      },
-      "sources": [
-        "icd11_tm2"
-      ],
-      "subtype": null,
-      "icd11_tm2": "SM3B",
-      "primary": "Indication"
-    },
-    "අග්නිමාන්ඩ්‍යය": {
-      "types": [
-        "Indication"
-      ],
-      "ids": {
-        "Indication": "disease:agnimāndya"
-      },
-      "sources": [
-        "icd11_tm2"
-      ],
-      "subtype": null,
-      "icd11_tm2": "SM3B",
-      "primary": "Indication"
-    },
-    "අග්නිමාද්‍යය": {
-      "types": [
-        "Indication"
-      ],
-      "ids": {
-        "Indication": "disease:agnimāndya"
-      },
-      "sources": [
-        "icd11_tm2"
-      ],
-      "subtype": null,
-      "icd11_tm2": "SM3B",
-      "primary": "Indication"
-    },
-    "මූත්‍රකෘ": {
-      "types": [
-        "Indication"
-      ],
-      "ids": {
-        "Indication": "disease:mūtrakṛcchra"
-      },
-      "sources": [
-        "icd11_tm2"
-      ],
-      "subtype": null,
-      "icd11_tm2": "SM87",
-      "primary": "Indication"
-    },
-    "මූත්‍ර කෘ": {
-      "types": [
-        "Indication"
-      ],
-      "ids": {
-        "Indication": "disease:mūtrakṛcchra"
-      },
-      "sources": [
-        "icd11_tm2"
-      ],
-      "subtype": null,
-      "icd11_tm2": "SM87",
-      "primary": "Indication"
-    },
-    "මූත්‍ර කෘය": {
-      "types": [
-        "Indication"
-      ],
-      "ids": {
-        "Indication": "disease:mūtrakṛcchra"
-      },
-      "sources": [
-        "icd11_tm2"
-      ],
-      "subtype": null,
-      "icd11_tm2": "SM87",
       "primary": "Indication"
     },
     "අපස්මාර": {
@@ -16353,18 +16334,46 @@
       "icd11_tm2": "SN1Y",
       "primary": "Indication"
     },
-    "අර්දිත": {
+    "ගෘධ්රසි": {
       "types": [
         "Indication"
       ],
       "ids": {
-        "Indication": "disease:ardita"
+        "Indication": "disease:gṛdhrasī"
       },
       "sources": [
         "icd11_tm2"
       ],
       "subtype": null,
-      "icd11_tm2": "SK20",
+      "icd11_tm2": "SP41",
+      "primary": "Indication"
+    },
+    "ශෘධ්රසි": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:gṛdhrasī"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SP41",
+      "primary": "Indication"
+    },
+    "ගෘධ්‍රසි": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:gṛdhrasī"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SP41",
       "primary": "Indication"
     },
     "මේහ": {
@@ -16393,6 +16402,20 @@
       ],
       "subtype": null,
       "icd11_tm2": "SM8D",
+      "primary": "Indication"
+    },
+    "අර්දිත": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:ardita"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SK20",
       "primary": "Indication"
     },
     "ඇදුම": {
@@ -16435,6 +16458,34 @@
       ],
       "subtype": null,
       "icd11_tm2": "SL40",
+      "primary": "Indication"
+    },
+    "මූර්ච්ඡා": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:mūrcchā"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SP98",
+      "primary": "Indication"
+    },
+    "මුර්ච්ඡා": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:mūrcchā"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SP98",
       "primary": "Indication"
     },
     "ආනාහ": {
@@ -16549,34 +16600,6 @@
       "icd11_tm2": "SM70",
       "primary": "Indication"
     },
-    "ප්‍රදර": {
-      "types": [
-        "Indication"
-      ],
-      "ids": {
-        "Indication": "disease:pradara"
-      },
-      "sources": [
-        "icd11_tm2"
-      ],
-      "subtype": null,
-      "icd11_tm2": "SM98",
-      "primary": "Indication"
-    },
-    "ප්‍රදරයට": {
-      "types": [
-        "Indication"
-      ],
-      "ids": {
-        "Indication": "disease:pradara"
-      },
-      "sources": [
-        "icd11_tm2"
-      ],
-      "subtype": null,
-      "icd11_tm2": "SM98",
-      "primary": "Indication"
-    },
     "පිත්ත ජ්වර": {
       "types": [
         "Indication"
@@ -16633,32 +16656,60 @@
       "icd11_tm2": "SP53",
       "primary": "Indication"
     },
-    "මූච්ඡා": {
+    "පිත්ත ජ්වරය": {
       "types": [
         "Indication"
       ],
       "ids": {
-        "Indication": "disease:mūrcchā"
+        "Indication": "disease:paittikajvara"
       },
       "sources": [
         "icd11_tm2"
       ],
       "subtype": null,
-      "icd11_tm2": "SP98",
+      "icd11_tm2": "SP53",
       "primary": "Indication"
     },
-    "මුච්ඡා": {
+    "ප්‍රදර": {
       "types": [
         "Indication"
       ],
       "ids": {
-        "Indication": "disease:mūrcchā"
+        "Indication": "disease:pradara"
       },
       "sources": [
         "icd11_tm2"
       ],
       "subtype": null,
-      "icd11_tm2": "SP98",
+      "icd11_tm2": "SM98",
+      "primary": "Indication"
+    },
+    "ප්‍රදරයට": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:pradara"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM98",
+      "primary": "Indication"
+    },
+    "රාජයක්ෂ්මා": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:rājayakṣmā"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SP5B",
       "primary": "Indication"
     },
     "විසර්ප": {
@@ -16687,34 +16738,6 @@
       ],
       "subtype": null,
       "icd11_tm2": "SP99",
-      "primary": "Indication"
-    },
-    "ගෘඩ්රසි": {
-      "types": [
-        "Indication"
-      ],
-      "ids": {
-        "Indication": "disease:gṛdhrasī"
-      },
-      "sources": [
-        "icd11_tm2"
-      ],
-      "subtype": null,
-      "icd11_tm2": "SP41",
-      "primary": "Indication"
-    },
-    "ගෘධ්‍රසි": {
-      "types": [
-        "Indication"
-      ],
-      "ids": {
-        "Indication": "disease:gṛdhrasī"
-      },
-      "sources": [
-        "icd11_tm2"
-      ],
-      "subtype": null,
-      "icd11_tm2": "SP41",
       "primary": "Indication"
     },
     "උදාවර්ත": {
@@ -16927,6 +16950,20 @@
       "icd11_tm2": "SM3L",
       "primary": "Indication"
     },
+    "ශ්විත්‍ර": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:śvitra"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SN4D",
+      "primary": "Indication"
+    },
     "උදර රෝග": {
       "types": [
         "Indication"
@@ -17095,63 +17132,21 @@
       "icd11_tm2": "SM98",
       "primary": "Indication"
     },
-    "ශ්විත්‍ර": {
-      "types": [
-        "Indication"
-      ],
-      "ids": {
-        "Indication": "disease:śvitra"
-      },
-      "sources": [
-        "icd11_tm2"
-      ],
-      "subtype": null,
-      "icd11_tm2": "SN4D",
-      "primary": "Indication"
-    },
-    "උපදංශ": {
-      "types": [
-        "Indication"
-      ],
-      "ids": {
-        "Indication": "disease:upadaṃśa"
-      },
-      "sources": [
-        "icd11_tm2"
-      ],
-      "subtype": null,
-      "icd11_tm2": "SN30",
-      "primary": "Indication"
-    },
-    "විසූචිකා": {
-      "types": [
-        "Indication"
-      ],
-      "ids": {
-        "Indication": "disease:visūcikā"
-      },
-      "sources": [
-        "icd11_tm2"
-      ],
-      "subtype": null,
-      "icd11_tm2": "SM76",
-      "primary": "Indication"
-    },
-    "අර්බුද": {
-      "types": [
-        "Indication"
-      ],
-      "ids": {
-        "Indication": "disease:arbuda"
-      },
-      "sources": [
-        "icd11_tm2"
-      ],
-      "subtype": null,
-      "icd11_tm2": "SP72",
-      "primary": "Indication"
-    },
     "මධුමේහ": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:madhumeha"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SP60",
+      "primary": "Indication"
+    },
+    "මධුමේහයෙහි": {
       "types": [
         "Indication"
       ],
@@ -17193,20 +17188,6 @@
       "icd11_tm2": "SP60",
       "primary": "Indication"
     },
-    "මධුමේහයෙහි": {
-      "types": [
-        "Indication"
-      ],
-      "ids": {
-        "Indication": "disease:madhumeha"
-      },
-      "sources": [
-        "icd11_tm2"
-      ],
-      "subtype": null,
-      "icd11_tm2": "SP60",
-      "primary": "Indication"
-    },
     "මධුමේහයට": {
       "types": [
         "Indication"
@@ -17221,18 +17202,32 @@
       "icd11_tm2": "SP60",
       "primary": "Indication"
     },
-    "අවබාහුක": {
+    "උපදංශ": {
       "types": [
         "Indication"
       ],
       "ids": {
-        "Indication": "disease:avabāhuka"
+        "Indication": "disease:upadaṃśa"
       },
       "sources": [
         "icd11_tm2"
       ],
       "subtype": null,
-      "icd11_tm2": "SP15",
+      "icd11_tm2": "SN30",
+      "primary": "Indication"
+    },
+    "විසූචිකා": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:visūcikā"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM76",
       "primary": "Indication"
     },
     "වෘද්ධිය": {
@@ -17249,6 +17244,34 @@
       "icd11_tm2": "SN01",
       "primary": "Indication"
     },
+    "අර්බුද": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:arbuda"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SP72",
+      "primary": "Indication"
+    },
+    "අවබාහුක": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:avabāhuka"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SP15",
+      "primary": "Indication"
+    },
     "ප්‍රවාහිකා": {
       "types": [
         "Indication"
@@ -17261,20 +17284,6 @@
       ],
       "subtype": null,
       "icd11_tm2": "SM38",
-      "primary": "Indication"
-    },
-    "රාජයක්ෂ්ම": {
-      "types": [
-        "Indication"
-      ],
-      "ids": {
-        "Indication": "disease:rājayakṣmā"
-      },
-      "sources": [
-        "icd11_tm2"
-      ],
-      "subtype": null,
-      "icd11_tm2": "SP5B",
       "primary": "Indication"
     },
     "හිසරුජා": {
@@ -17415,6 +17424,34 @@
       ],
       "subtype": null,
       "icd11_tm2": "SK30",
+      "primary": "Indication"
+    },
+    "ශ්ලීපද": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:ślīpada"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM01",
+      "primary": "Indication"
+    },
+    "ශ්ලිපද": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:ślīpada"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM01",
       "primary": "Indication"
     },
     "ප්‍රතිශ්‍යාය": {
@@ -17613,18 +17650,18 @@
       "icd11_tm2": "SK51",
       "primary": "Indication"
     },
-    "ශ්ලීපද": {
+    "ආධ්මාන": {
       "types": [
         "Indication"
       ],
       "ids": {
-        "Indication": "disease:ślīpada"
+        "Indication": "disease:ādhmāna"
       },
       "sources": [
         "icd11_tm2"
       ],
       "subtype": null,
-      "icd11_tm2": "SM01",
+      "icd11_tm2": "SM31",
       "primary": "Indication"
     },
     "මන්‍යාස්තම්භ": {
@@ -17837,6 +17874,48 @@
       "icd11_tm2": "SN92",
       "primary": "Indication"
     },
+    "ක්‍රොෂ්ටුක ශීර්ෂ": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:kroṣṭukaśīrṣa"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SP10",
+      "primary": "Indication"
+    },
+    "ක්‍රොෂ්ටුක ශිර්ෂ": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:kroṣṭukaśīrṣa"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SP10",
+      "primary": "Indication"
+    },
+    "ක්‍රෝෂ්ටුක ශීර්ෂ": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:kroṣṭukaśīrṣa"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SP10",
+      "primary": "Indication"
+    },
     "ගලග්‍රහ": {
       "types": [
         "Indication"
@@ -18019,34 +18098,6 @@
       "icd11_tm2": "SL0Y",
       "primary": "Indication"
     },
-    "ස්වරභේද": {
-      "types": [
-        "Indication"
-      ],
-      "ids": {
-        "Indication": "disease:svarabheda"
-      },
-      "sources": [
-        "icd11_tm2"
-      ],
-      "subtype": null,
-      "icd11_tm2": "SL03",
-      "primary": "Indication"
-    },
-    "ස්වර භේදයන්හි": {
-      "types": [
-        "Indication"
-      ],
-      "ids": {
-        "Indication": "disease:svarabheda"
-      },
-      "sources": [
-        "icd11_tm2"
-      ],
-      "subtype": null,
-      "icd11_tm2": "SL03",
-      "primary": "Indication"
-    },
     "ශිරෝරෝග": {
       "types": [
         "Indication"
@@ -18101,76 +18152,6 @@
       ],
       "subtype": null,
       "icd11_tm2": "SK87",
-      "primary": "Indication"
-    },
-    "සූර්යාවර්ත": {
-      "types": [
-        "Indication"
-      ],
-      "ids": {
-        "Indication": "disease:sūryāvarta"
-      },
-      "sources": [
-        "icd11_tm2"
-      ],
-      "subtype": null,
-      "icd11_tm2": "SK00",
-      "primary": "Indication"
-    },
-    "සූර්යාවර්තයට": {
-      "types": [
-        "Indication"
-      ],
-      "ids": {
-        "Indication": "disease:sūryāvarta"
-      },
-      "sources": [
-        "icd11_tm2"
-      ],
-      "subtype": null,
-      "icd11_tm2": "SK00",
-      "primary": "Indication"
-    },
-    "සුර්යාවර්තයෙහි": {
-      "types": [
-        "Indication"
-      ],
-      "ids": {
-        "Indication": "disease:sūryāvarta"
-      },
-      "sources": [
-        "icd11_tm2"
-      ],
-      "subtype": null,
-      "icd11_tm2": "SK00",
-      "primary": "Indication"
-    },
-    "ක්‍රොෂ්ටුක ශීර්ෂ": {
-      "types": [
-        "Indication"
-      ],
-      "ids": {
-        "Indication": "disease:kroṣṭukaśīrṣa"
-      },
-      "sources": [
-        "icd11_tm2"
-      ],
-      "subtype": null,
-      "icd11_tm2": "SP10",
-      "primary": "Indication"
-    },
-    "ක්‍රොෂ්ටුක ශිර්ෂ": {
-      "types": [
-        "Indication"
-      ],
-      "ids": {
-        "Indication": "disease:kroṣṭukaśīrṣa"
-      },
-      "sources": [
-        "icd11_tm2"
-      ],
-      "subtype": null,
-      "icd11_tm2": "SP10",
       "primary": "Indication"
     },
     "අපතානක": {
@@ -18311,6 +18292,34 @@
       ],
       "subtype": null,
       "icd11_tm2": "SN4K",
+      "primary": "Indication"
+    },
+    "ස්වරභේද": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:svarabheda"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SL03",
+      "primary": "Indication"
+    },
+    "ස්වර භේදයන්හි": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:svarabheda"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SL03",
       "primary": "Indication"
     },
     "ශ්වේත ප්‍රදර": {
@@ -18481,7 +18490,7 @@
       "icd11_tm2": "SK5Y",
       "primary": "Indication"
     },
-    "චාතුර්ථක": {
+    "චාතුර්ත්ථක": {
       "types": [
         "Indication"
       ],
@@ -18593,6 +18602,20 @@
       "icd11_tm2": "SN49",
       "primary": "Indication"
     },
+    "සිධ්ම": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:sidhma"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SN4A",
+      "primary": "Indication"
+    },
     "විචර්චිකා": {
       "types": [
         "Indication"
@@ -18619,6 +18642,20 @@
       ],
       "subtype": null,
       "icd11_tm2": "SN43",
+      "primary": "Indication"
+    },
+    "ගුදභ්රංශ": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:gudabhraṃśa"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM55",
       "primary": "Indication"
     },
     "ශිරෝ ග්‍රහ": {
@@ -18663,7 +18700,7 @@
       "icd11_tm2": "SQ20",
       "primary": "Indication"
     },
-    "අසෘද්දර": {
+    "අසෘග්දර": {
       "types": [
         "Indication"
       ],
@@ -18703,6 +18740,34 @@
       ],
       "subtype": null,
       "icd11_tm2": "SN41",
+      "primary": "Indication"
+    },
+    "පංගු": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:paṅgu"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SK21",
+      "primary": "Indication"
+    },
+    "පඞ්ගු": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:paṅgu"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SK21",
       "primary": "Indication"
     },
     "දණ්ඩාපතානක": {
@@ -18927,6 +18992,20 @@
       ],
       "subtype": null,
       "icd11_tm2": "SN4A",
+      "primary": "Indication"
+    },
+    "ඌර්ධ්ව වාත": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:ūrdhvavāta"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM75",
       "primary": "Indication"
     },
     "රක්තක්ෂය": {
@@ -19251,6 +19330,20 @@
       "icd11_tm2": "SN73",
       "primary": "Indication"
     },
+    "සුර්යාවර්තයෙහි": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:sūryāvarta"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SK00",
+      "primary": "Indication"
+    },
     "සර්වාංග වාත": {
       "types": [
         "Indication"
@@ -19279,6 +19372,20 @@
       "icd11_tm2": "SR46",
       "primary": "Indication"
     },
+    "කාර්ශ්‍ය": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:kārśya"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SP61",
+      "primary": "Indication"
+    },
     "ග්‍රීවා ස්තම්භ": {
       "types": [
         "Indication"
@@ -19305,20 +19412,6 @@
       ],
       "subtype": null,
       "icd11_tm2": "SR12",
-      "primary": "Indication"
-    },
-    "පංගු": {
-      "types": [
-        "Indication"
-      ],
-      "ids": {
-        "Indication": "disease:paṅgu"
-      },
-      "sources": [
-        "icd11_tm2"
-      ],
-      "subtype": null,
-      "icd11_tm2": "SK21",
       "primary": "Indication"
     },
     "පාංගුල්‍ය": {
@@ -19377,6 +19470,20 @@
       "icd11_tm2": "SR4K",
       "primary": "Indication"
     },
+    "බාහ්‍යායාම": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:bāhyāyāma"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SK30",
+      "primary": "Indication"
+    },
     "වාතකණ්ටක": {
       "types": [
         "Indication"
@@ -19410,14 +19517,13 @@
     "Ingredient": [
       "19 කිහිරි",
       "23 තුවරලා",
-      "= කිරිබදු",
       "Indian Walnut",
       "අංකෙන්ද",
       "අංගුර",
       "අක්කපාන",
       "අක්කරපට්ටා",
       "අක්මැල්ල",
-      "අක්මොට",
+      "අක්ෂොට",
       "අගිල්",
       "අඤ්ජන කැට",
       "අට්ටික්කා",
@@ -19474,9 +19580,9 @@
       "ඇත්අඟුන",
       "ඇත්කිරි",
       "ඇත්තෝර",
+      "ඇත්සොඬ",
       "ඇද්දෙමට",
       "ඇද්දෙමට ගෙඩි",
-      "ඇප්සොඬ",
       "ඇඹරැල්ල",
       "ඇඹරැල්ලා",
       "ඇඹුල් ඇඹිලිය",
@@ -19524,6 +19630,7 @@
       "ඌසිකාන්දම්",
       "එන්සාල්",
       "එන්සාල් අම්ලවේතස",
+      "එරඞු",
       "එරඩු",
       "එරඬු",
       "එරඬුතෙල්",
@@ -19554,16 +19661,16 @@
       "කක්කෝල",
       "කකුලුසුඟු",
       "කකුළුසුඟු",
-      "කච්චුක්කායි",
+      "කච්වුක්කායි",
       "කටරොළු",
       "කට්ටකුමංජල්",
-      "කට්වල",
+      "කට්ඵල",
       "කටුඉඹුල් මැලියම්",
       "කටුකරඩු දෙවගය",
       "කටුකරෝසන",
       "කටුපෙඳ",
       "කටුවැල්බටු",
-      "කටුවැල්බටු යන දශක ය කණ්ඩ්‍ය",
+      "කටුවැල්බටු යන දශක ය කණ්ඨ්‍ය",
       "කණවෙයි පැණි",
       "කත්තිරික්කා බටු",
       "කතුරුමුරුංගා",
@@ -19572,7 +19679,6 @@
       "කපු ඇට",
       "කපුකිනිස්ස",
       "කපුරු",
-      "කඵල",
       "කබරස මුල්",
       "කම්පිල්ල",
       "කයිප්පු",
@@ -19581,7 +19687,7 @@
       "කරපිංචා",
       "කරඹ",
       "කරල් හැබ ඇට",
-      "කරල්රුබෝ",
+      "කරල්සැබෝ",
       "කර්කටකශෘංගි",
       "කර්දමුංගු",
       "කරාබු",
@@ -19629,7 +19735,7 @@
       "කාන්දම්",
       "කාමරංගා",
       "කාලාදනා නිලකගම්",
-      "කාලාදානා ඛේ",
+      "කාලාදානා ඛෙං",
       "කැකිරි",
       "කැකුණ",
       "කැකුණ ඉටි",
@@ -19652,7 +19758,6 @@
       "කිරිගරුඬ ගල්",
       "කිරිබදු",
       "කිහිරි",
-      "කිහිරි යන දේ දශකය මූත්‍ර සංග්‍රහණීය වෙයි. 4.මූත්‍ර විරජනීය ද්‍රව්‍ය",
       "කිහිරිපොතු",
       "කීකිරිඳිය",
       "කීන අරටු",
@@ -19679,7 +19784,7 @@
       "කුළුබඩු පස",
       "කුළුරෑණ",
       "කූර තම්පලා",
-      "කෘමි ශත්‍රැ",
+      "කෘමිශත්‍රැ",
       "කෙකටිය අල",
       "කෙම්වැල්",
       "කෙසෙල්",
@@ -19690,7 +19795,7 @@
       "කොකුම් පොතු",
       "කොටදිඹුලා",
       "කොටළු මූත්‍ර",
-      "කොට්ට",
+      "කොට්ටං",
       "කොට්ටම්",
       "කොට්ටම්බා",
       "කොතල හිඹුටු",
@@ -19708,6 +19813,7 @@
       "කොළොම් මැලියම්",
       "කෝමාරිකා",
       "ඛණ්ඩශර්කරා",
+      "ඛර්පර",
       "ගංසූරිය",
       "ගජතිප්පිලි",
       "ගඩොලු",
@@ -19716,19 +19822,19 @@
       "ගන්ධප්‍රසාරණී",
       "ගම්මාලු",
       "ගම්මිරිස්",
-      "ගල්කිර",
+      "ගල්කූර",
       "ගල්ලුණු",
       "ගලිස්",
       "ගස්කැප්පෙටියා",
       "ගස්කෑලිය",
       "ගස්පෙනෙල",
+      "ගැට නෙටුල්",
       "ගැටතුඹ",
-      "ගැටනෙටුල්",
       "ගිතෙල්",
       "ගිරිතිල්ල",
+      "ගුගුල්",
       "ගුඩූවී සත්ව",
       "ගුරුල්ල",
-      "ගූගුල්",
       "ගූරැන්ද",
       "ගෘද්ධරනඛ",
       "ගොකටු",
@@ -19737,8 +19843,7 @@
       "ගොඩපර",
       "ගොඩමානිල්",
       "ගොන් කැකිරි",
-      "ගොන්කීකිරි",
-      "ගොන්හැකිරි",
+      "ගොන්කැකිරි",
       "ගොපඝෝණ්ටා",
       "ගොපීචන්දන",
       "ගොලෑපුවක්",
@@ -19758,7 +19863,7 @@
       "ජයන්තී",
       "ජයපාල",
       "ජලවේතස",
-      "ජලවේතස හණ",
+      "ජලවේතස කොවක්කා",
       "ජීවක",
       "ජීවන්ති",
       "ජීවන්නී",
@@ -19783,14 +19888,14 @@
       "තිත්තවැටකොළු",
       "තිත්තවැල්",
       "තිප්පිලි",
-      "තිප්පිලි කොට්ටු",
+      "තිප්පිලි කොට්ටං",
       "තිප්පිලි මුල්",
       "තිඹිරි",
       "තිරස්සවාලු",
       "තිරැස්සවාලු",
       "තිරිඟු",
       "තිලෝගුරු",
-      "තීක්ෂ්යලෞහ",
+      "තීක්ෂ්ණලෞහ",
       "තුත්තනාගම්",
       "තුන්දුරුක",
       "තුන්පත් කුරුඳු",
@@ -19800,7 +19905,7 @@
       "තෙබු",
       "තෙලකීරිය",
       "තෙල්ඇහැටු",
-      "තෙල්ඵඬරු මුල්",
+      "තෙල්එඬරු මුල්",
       "තේක්ක",
       "තේජපත්‍ර",
       "තොටිල",
@@ -19810,7 +19915,6 @@
       "දඬුවැල් බෑ පැණි",
       "දම්",
       "දඹ",
-      "දශකය මල පිරිසිඳු කොට ස්වාභාවික මාදම් පොතු",
       "දළුක් පලු",
       "දාරුහරිද්‍රා",
       "දාරුහරිද්‍රා සහ සෞවීරාඤ්ජන",
@@ -19849,7 +19953,7 @@
       "දෝර වැලි",
       "ධන්වයාස",
       "ධාන්‍ය",
-      "නබී",
+      "නඛී",
       "නවනීත",
       "නවසාරං",
       "නවසි පොල්",
@@ -19857,7 +19961,7 @@
       "නස්නාරං",
       "නාගබලා",
       "නාපිරිත්ත",
-      "නාමල්දෙණු",
+      "නාමල්රේණු",
       "නාරම්",
       "නික",
       "නිකුච",
@@ -19872,13 +19976,12 @@
       "නිල්මානෙල්",
       "නුග",
       "නුග අරළු",
-      "නෙරංචි",
       "නෙරිවිෂ",
+      "නෙරෙංචි",
       "නෙල්ලි",
       "නෙල්ලික්කා ගෙන්දගම්",
-      "නෙළුණු",
       "නෙළුම්",
-      "නෙළුම්ගේණු",
+      "නෙළුම්රේණු",
       "පංක පර්පටී",
       "පංචලවණ",
       "පටෝල",
@@ -19923,9 +20026,9 @@
       "පුස්වැල්",
       "පුහුල්",
       "පූඩලු දෙහි",
-      "පෘශ්ණපර්ණි",
+      "පෘශ්ණිපර්ණි",
       "පෘෂ්ණපර්ණී",
-      "පෘෂ්ණි පර්‍ණ",
+      "පෘෂ්ණි පර්ණී",
       "පෘෂ්ණිපර්ණී",
       "පෙතිතෝර",
       "පෙනෙල",
@@ -19937,13 +20040,13 @@
       "පොල් හා එම තෙල්",
       "පොල්පලා",
       "පෝරන් ලුණු",
-      "බක්",
+      "බක්මී",
       "බට",
+      "බටු",
       "බදුල්ල",
-      "බබ්බුල",
+      "බබ්බූල",
       "බඹර ඉටි",
       "බඹර පැණි",
-      "බර්පර",
       "බලුදම්",
       "බළල් ලුණු",
       "බ්‍රාහ්මී",
@@ -19983,22 +20086,22 @@
       "මඟුල්කරඳ",
       "මඩපුෂ්කර",
       "මණ්ඩුකපර්ණී",
-      "මණ්ඩුල",
+      "මණ්ඩූල",
       "මත්ස්‍යණ්ඩිකා",
       "මදටිය",
       "මද්‍යසාර",
       "මදාර",
-      "මදු බැබිල",
       "මදුරුතලා",
       "මධුරිකා",
       "මනෝසීල",
       "මයිල මල්",
       "මයිසූර් පරිප්පු",
       "මරකත",
-      "මල බුලත්",
       "මලබටු",
+      "මලබුලත්",
       "මල්",
       "මල්කහ බැබිල",
+      "මල්සුදු බැබිල",
       "මලිත මල්",
       "මලිතමල්",
       "මසන්",
@@ -20014,7 +20117,7 @@
       "මහදද",
       "මහදුරු",
       "මහමෙවන්",
-      "මහරාෂ්ටී මල්",
+      "මහරාෂ්ට්‍රී මල්",
       "මහරි",
       "මහාබලා",
       "මහාමේදා",
@@ -20023,9 +20126,10 @@
       "මාණික්‍ය",
       "මාදම්",
       "මාදම් කොළ",
+      "මාදම් පොතු",
       "මාදුරු",
       "මානෙල් අල",
-      "මාරා හුරී මාර- මහරී",
+      "මාරා හුරී මාර මහරී",
       "මාෂපර්ණි",
       "මාසක්කා",
       "මැඩහඟු",
@@ -20070,10 +20174,9 @@
       "මොණරා",
       "මොර",
       "මෝරු",
-      "යක්ටේරිය",
+      "යක්බේරිය",
       "යකිනාරං",
       "යකුවනසු",
-      "යන ගණ සතරකින් යුක්තය.",
       "යව",
       "යව සැටදා හැල්",
       "යවකාර",
@@ -20151,7 +20254,7 @@
       "වටරැහැණි",
       "වදකහ",
       "වන කපු",
-      "වන මීපැණි",
+      "වන හණ",
       "වනකපු",
       "වඳුරු මෑ",
       "වඳුරුමෑ ඇට",
@@ -20196,30 +20299,29 @@
       "වෘධදාරක",
       "වෙඩි ලුණු",
       "වෙඬරු",
-      "වෙනිවැල්ගිට",
+      "වෙනිවැල්ගැට",
       "වෙල්ලන්ගිරිය",
       "වෙල්ලි පරිත්ති",
       "වේ",
+      "වේලා",
       "වෛක්‍රාන්ත",
       "වෛදූර්‍ය්‍ය",
       "ශංඛිණී",
       "ශඞඛිණී",
+      "ශටී",
       "ශඨි",
-      "ශත පුෂ්ප",
       "ශතපත්‍ර නම් නෙළුම්",
       "ශතපුෂ්ප",
-      "ශථී",
-      "ශයී",
       "ශර්කරා",
       "ශර්කරා) දුර්වා",
       "ශල්ලකි",
       "ශල්ලකීත්වක්",
-      "ශ්වෙත දුර්වා",
+      "ශ්වෙතදුර්වා",
       "ශාරංගෂ්ඨා",
       "ශාලපර්ණි",
       "ශාලපර්ණී",
-      "ශාලපර්ණී දශකය ස්නේහ",
       "ශාලාමිශ්‍රී",
+      "ශාලි ධාන්‍ය",
       "ශිලාජතු",
       "ශීතලචීනි",
       "ශෛලෙය",
@@ -20288,17 +20390,17 @@
       "සුරා",
       "සුරා බීජ",
       "සුරාබීජ මුහුං",
-      "සුවඳ කොට්ට",
+      "සුවඳ කොට්ටං",
       "සුවඳ තණ",
       "සුවඳ තලා",
-      "සුවඳකොට්ට",
+      "සුවඳකොට්ටං",
       "සුවසලුණු",
       "සූකිරි",
       "සූකිරි බවට",
       "සෘෂභක",
-      "සෙංකොට්ට",
+      "සෙංකොට්ටං",
       "සෙප්පාඩිය",
-      "සෙම්කොල්ලං",
+      "සෙම්කොට්ටං",
       "සේපාලිකා",
       "හංසපාදී",
       "හණ ඇට",
@@ -20336,10 +20438,10 @@
     ],
     "Indication": [
       "අකාල පලිතයට",
+      "අග්නි මාන්ද්‍ය",
       "අග්නිමාද්‍ය",
-      "අග්නිමාද්‍යය",
-      "අග්නිමාන්ඩ්‍ය",
-      "අග්නිමාන්ඩ්‍යය",
+      "අග්නිමාන්ද්‍ය",
+      "අග්නිමාන්ද්‍යය",
       "අජිර්ණ",
       "අජීර්ණ",
       "අජීර්ණය",
@@ -20376,8 +20478,9 @@
       "අරෝචක",
       "අවබාහුක",
       "අශ්මරී",
-      "අසෘද්දර",
+      "අසෘග්දර",
       "ආක්ෂේපක",
+      "ආධ්මාන",
       "ආනාහ",
       "ආම වාත",
       "ආම ශූල",
@@ -20394,6 +20497,7 @@
       "ඇදුමට",
       "ඉන්ද්‍ර ලුප්ත",
       "උණ",
+      "උණට",
       "උදර",
       "උදර ක්‍රිමි",
       "උදර රුජා",
@@ -20414,6 +20518,7 @@
       "උන්මාදයන්හි",
       "උන්මාදයෙහි",
       "උපදංශ",
+      "ඌර්ධ්ව වාත",
       "ඌරුස්තම්භ",
       "ඌරුස්තම්භය",
       "කටී ශූලය",
@@ -20437,8 +20542,10 @@
       "ක්‍රිමිරෝගයට",
       "ක්‍රොෂ්ටුක ශිර්ෂ",
       "ක්‍රොෂ්ටුක ශීර්ෂ",
+      "ක්‍රෝෂ්ටුක ශීර්ෂ",
       "කාච",
       "කාමලා",
+      "කාර්ශ්‍ය",
       "කාස",
       "කාසය",
       "කාසයට",
@@ -20474,11 +20581,12 @@
       "ග්‍රහණී",
       "ග්‍රීවා ස්තම්භ",
       "ගිරෝරෝග",
+      "ගුදභ්රංශ",
       "ගුල්ම",
       "ගුල්මය",
-      "ගෘඩ්රසි",
+      "ගෘධ්රසි",
       "ගෘධ්‍රසි",
-      "චාතුර්ථක",
+      "චාතුර්ත්ථක",
       "ඡර්දි",
       "ඡර්දිය",
       "ජලෝදර",
@@ -20518,6 +20626,7 @@
       "පක්ෂාඝාත",
       "පක්ෂාඝාතය",
       "පක්ෂාඝාතයෙහි",
+      "පඞ්ගු",
       "පරිණම ශූලය",
       "පරිණාම ශූලය",
       "පරිණාමශූල",
@@ -20552,6 +20661,7 @@
       "පාරිගර්භික",
       "පිඩකා",
       "පිත්ත ජ්වර",
+      "පිත්ත ජ්වරය",
       "පිත්තජ්වර",
       "පිත්තජ්වරය",
       "පිත්තජ්වරයට",
@@ -20565,6 +20675,7 @@
       "බහිරායාම",
       "බාධිර්යය",
       "බාධීර්යය",
+      "බාහ්‍යායාම",
       "බාහිරායාම",
       "බාහුශෝෂ",
       "බිහිරි",
@@ -20588,17 +20699,19 @@
       "මාංසක්ෂය",
       "මින්මින",
       "මුඛශෝෂ",
-      "මුච්ඡා",
       "මුත්‍රා ඝාත",
       "මුත්‍රා ඝාතය",
       "මුත්‍රාඝාත",
       "මුත්‍රාඝාතය",
-      "මූච්ඡා",
-      "මූත්‍ර කෘ",
-      "මූත්‍ර කෘය",
-      "මූත්‍රකෘ",
+      "මුර්ච්ඡා",
+      "මූත්‍ර කෘච්ඡ්ර",
+      "මූත්‍ර කෘච්ඡ්රය",
+      "මූත්‍ර කෘච්ජ්ර",
+      "මූත්‍රකෘච්ඡ්ර",
+      "මූත්‍රකෘච්ජ්ර",
       "මූත්‍රාඝතය",
       "මූත්‍රාඝාත",
+      "මූර්ච්ඡා",
       "මේහ",
       "මේහයට",
       "යක්ෂ්ම",
@@ -20618,7 +20731,7 @@
       "රත්පිත",
       "රත්පිතට",
       "රත්පිත්",
-      "රාජයක්ෂ්ම",
+      "රාජයක්ෂ්මා",
       "ලාලා මේහය",
       "වණ",
       "වලිප්පු",
@@ -20651,6 +20764,7 @@
       "විසූචිකා",
       "වෘද්ධි",
       "වෘද්ධිය",
+      "ශ්ලිපද",
       "ශ්ලීපද",
       "ශ්වාස",
       "ශ්වාසය",
@@ -20679,6 +20793,7 @@
       "ශූල",
       "ශූලය",
       "ශූලයට",
+      "ශෘධ්රසි",
       "ශෛත්‍යය",
       "ශෝථ",
       "ශෝථය",
@@ -20701,13 +20816,12 @@
       "ස්වර භේදයන්හි",
       "ස්වරභේද",
       "සිකතාමේහ",
+      "සිධ්ම",
       "සුර්යාවර්තයෙහි",
       "සූතිකා රෝග",
       "සූතිකා රෝගයන්ට",
       "සූතිකා රෝගවලට",
       "සූතීකා රෝග",
-      "සූර්යාවර්ත",
-      "සූර්යාවර්තයට",
       "හතිය",
       "හනුග්‍රහ",
       "හනුස්තම්භ",
@@ -20741,17 +20855,17 @@
       "අංගමර්දප්‍රශමන",
       "අග්නිදීපක",
       "අනුවාසනෝපග",
-      "අර්ගෝස්න",
+      "අර්ශෝඝ්න",
       "ආස්ථාපනෝපග",
       "උදර්ද ප්‍රශමන",
-      "කණ්ඩුස්න",
-      "ක්‍රිමිස්න",
+      "කණ්ඩුඝ්න",
+      "ක්‍රිමිඝ්න",
       "කාසහර",
-      "කුෂ්ඨස්න",
+      "කුෂ්ඨඝ්න",
       "ඡර්දිනිග්‍රහණ",
       "ජ්වරහර",
       "ජීවණීය",
-      "තෘප්තිස්න",
+      "තෘප්තිඝ්න",
       "තෘෂ්ණානිග්‍රහණ",
       "දාහ ප්‍රශමන",
       "ප්‍රජාස්ථාපන",
@@ -20767,8 +20881,8 @@
       "වයඃස්ථාපන",
       "වර්ණකාරක",
       "විරේචනෝපග",
-      "විෂස්න",
-      "වෘහණීය",
+      "විෂඝ්න",
+      "වෘංහණීය",
       "වේදනාස්ථාපන",
       "ශ්වාසහර",
       "ශ්‍රමහර",
@@ -20872,24 +20986,20 @@
     ]
   },
   "ordered_keys": [
-    "කිහිරි යන දේ දශකය මූත්‍ර සංග්‍රහණීය වෙයි. 4.මූත්‍ර විරජනීය ද්‍රව්‍ය",
-    "දශකය මල පිරිසිඳු කොට ස්වාභාවික මාදම් පොතු",
     "පිලිල) කිරිබදු හෝ ජටාමාංශ කකුළු සුඟු",
     "භල්ලාතක ඇට (ශුද්ධ). පෙරුම්කායම්",
     "සැවැන්දරා සෞරාෂ්ට්‍ර මෘත්තිකා",
     "අතිශයින් සුවඳවත් නිල් මානෙල්",
     "ඉකිරි කතුරුමුරුංගා සැවැන්දරා",
-    "කටුවැල්බටු යන දශක ය කණ්ඩ්‍ය",
+    "කටුවැල්බටු යන දශක ය කණ්ඨ්‍ය",
     "දාරුහරිද්‍රා සහ සෞවීරාඤ්ජන",
     "එළ කටරොළු නිල් කටරොළු",
-    "යන ගණ සතරකින් යුක්තය.",
     "මුතු බෙලි කටු ශුක්ති",
     "කුඩා මසන් කැළෑ මසන්",
     "නෙල්ලික්කා ගෙන්දගම්",
     "පස් කුළු බඩු පංචකෝල",
-    "මාරා හුරී මාර- මහරී",
-    "ශාලපර්ණී දශකය ස්නේහ",
     "ඇටි කෙහෙල් මැලියම්",
+    "මාරා හුරී මාර මහරී",
     "වියලි පුපුරණ ලද මඩ",
     "ශතපත්‍ර නම් නෙළුම්",
     "සන්නිපාත ජ්වරයෙහි",
@@ -20898,6 +21008,7 @@
     "කටුඉඹුල් මැලියම්",
     "ක්‍රොෂ්ටුක ශිර්ෂ",
     "ක්‍රොෂ්ටුක ශීර්ෂ",
+    "ක්‍රෝෂ්ටුක ශීර්ෂ",
     "පුරීෂ සංග්‍රහණීය",
     "රසකිඳ පිටි ඝනසාර",
     "විෂ්ණු ක්‍රාන්ති",
@@ -20909,12 +21020,14 @@
     "කලු තිරැස්සවාලු",
     "කාලාදනා නිලකගම්",
     "ජ්වරාතීසාරයන්හි",
-    "තිප්පිලි කොට්ටු",
+    "තිප්පිලි කොට්ටං",
     "දඬුවැල් බෑ පැණි",
     "පුෂ්ප ප්‍රියංගු",
     "පොල් හා එම තෙල්",
     "බොරළුදමුනු ගෙඩි",
     "මයිසූර් පරිප්පු",
+    "මහරාෂ්ට්‍රී මල්",
+    "මූත්‍ර කෘච්ඡ්රය",
     "මූත්‍ර විරේචනීය",
     "මූත්‍ර සංග්‍රහණ",
     "රක්ත ප්‍රදරයෙහි",
@@ -20924,7 +21037,8 @@
     "සන්නිපාත ජ්වරයට",
     "හීන් කටුවැල්බටු",
     "අංගමර්දප්‍රශමන",
-    "අග්නිමාන්ඩ්‍යය",
+    "අග්නි මාන්ද්‍ය",
+    "අග්නිමාන්ද්‍යය",
     "අන්ත්‍ර වෘද්ධි",
     "අන්නද්‍රව ශූලය",
     "අමු දෑසමන් කොළ",
@@ -20932,12 +21046,15 @@
     "ඉරමුසු කිරිබදු",
     "කොළොම් මැලියම්",
     "ග්‍රීවා ස්තම්භ",
+    "ජලවේතස කොවක්කා",
     "ජ්වරාතීසාරයෙහි",
     "තුන්පත් කුරුඳු",
     "තෘෂ්ණානිග්‍රහණ",
     "ධාතුගත ජ්වරයනට",
     "පාණ්ඩු රෝගයෙහි",
     "පාරසීක යමානිකා",
+    "මූත්‍ර කෘච්ඡ්ර",
+    "මූත්‍ර කෘච්ජ්ර",
     "මූත්‍ර විරජනීය",
     "රක්තාතීසාරයෙහි",
     "වැල්කැප්පෙටියා",
@@ -20952,7 +21069,7 @@
     "හික්කානිග්‍රහණ",
     "හීන් නිදිකුම්බ",
     "Indian Walnut",
-    "අග්නිමාන්ඩ්‍ය",
+    "අග්නිමාන්ද්‍ය",
     "අන්ත්‍රවෘද්ධි",
     "ඉන්ද්‍ර ලුප්ත",
     "ඉඹුල් මැලියම්",
@@ -20966,12 +21083,15 @@
     "ගස්කැප්පෙටියා",
     "ඡර්දිනිග්‍රහණ",
     "තිප්පිලි මුල්",
-    "තෙල්ඵඬරු මුල්",
+    "තෙල්එඬරු මුල්",
     "ප්‍රමේහ පිඩකා",
     "පුරීෂ විරජනීය",
     "මත්ස්‍යණ්ඩිකා",
     "මන්‍යාස්තම්භය",
+    "මල්සුදු බැබිල",
     "මහ කටුවැල්බටු",
+    "මූත්‍රකෘච්ඡ්ර",
+    "මූත්‍රකෘච්ජ්ර",
     "මොණරකුඩුම්බිය",
     "යව සැටදා හැල්",
     "රන්කිරි ගොකටු",
@@ -20984,7 +21104,6 @@
     "සුරාබීජ මුහුං",
     "සූතිකා රෝගවලට",
     "හිඟුරුපට වැල්",
-    "අග්නිමාද්‍යය",
     "ඇත් තුත්තිරි",
     "ඇද්දෙමට ගෙඩි",
     "ඇඹුල් ඇඹිලිය",
@@ -20998,6 +21117,7 @@
     "කහ කීකිරිඳිය",
     "කහ දෙමට ගෙඩි",
     "ක්‍රිමිරෝගයට",
+    "කාලාදානා ඛෙං",
     "කිතුල් හකුරු",
     "කිරිගරුඬ ගල්",
     "කෛවර්තමුස්තක",
@@ -21015,10 +21135,9 @@
     "ප්‍රතිශ්‍යාය",
     "ප්‍රමේහපිඩකා",
     "පාද දාහයන්හි",
-    "පෘෂ්ණි පර්‍ණ",
+    "පෘෂ්ණි පර්ණී",
     "බිම්කරල් හැබ",
     "මන්‍යාස්තම්භ",
-    "මහරාෂ්ටී මල්",
     "මුත්‍රා ඝාතය",
     "මුද්දරප්පලම්",
     "රක්තාතිසාරයට",
@@ -21030,7 +21149,6 @@
     "වැල්කහඹිලියා",
     "වියන් දුඹුලු",
     "වෙල්ලන්ගිරිය",
-    "ශ්වෙත දුර්වා",
     "ශ්වේත ප්‍රදර",
     "ශුක්‍රාශ්මරි",
     "සන්නිපාත උණට",
@@ -21041,7 +21159,6 @@
     "සුදු කිරිබදු",
     "සුදු කොබෝලීල",
     "සුදු පාෂාණම්",
-    "සූර්යාවර්තයට",
     "හාල්පානු දිය",
     "හිඟුරු පියලි",
     "හීන් එන්සාල්",
@@ -21057,7 +21174,7 @@
     "උදාවර්තයෙහි",
     "උන්මාදයන්හි",
     "එල පිටවක්කා",
-    "කච්චුක්කායි",
+    "කච්වුක්කායි",
     "කට්ටකුමංජල්",
     "කණවෙයි පැණි",
     "කප්පරවල්ලිය",
@@ -21067,13 +21184,11 @@
     "කසිස් දෙවගය",
     "කළුවදුරු මෑ",
     "ක්ෂීරකාකෝලී",
-    "කාලාදානා ඛේ",
     "කැකුළු හාල්",
     "කැහිපිත්තන්",
     "කිතුල් පැණි",
     "කුකුරුමුවන්",
     "කුම්භ කාමලා",
-    "කෘමි ශත්‍රැ",
     "කෘමිරෝගයෙහි",
     "කොකුම් පොතු",
     "කොතල හිඹුටු",
@@ -21096,7 +21211,9 @@
     "ප්‍රතිශ්‍යා",
     "පාර්ශ්ව ශූල",
     "පාර්ශ්වරුජා",
+    "පිත්ත ජ්වරය",
     "පිත්තජ්වරයට",
+    "පෘශ්ණිපර්ණි",
     "පෘෂ්ණිපර්ණී",
     "පෙරුම්කායම්",
     "පොකුරු මුල්",
@@ -21121,12 +21238,14 @@
     "වැල්මුරුංගා",
     "විෂමජ්වරයනට",
     "වුරුනු තෙල්",
-    "වෙනිවැල්ගිට",
+    "වෙනිවැල්ගැට",
     "වේදනාස්ථාපන",
     "වෛදූර්‍ය්‍ය",
     "ශල්ලකීත්වක්",
+    "ශ්වෙතදුර්වා",
     "ශ්වේතප්‍රදර",
     "ශාලාමිශ්‍රී",
+    "ශාලි ධාන්‍ය",
     "ශීත ප්‍රශමන",
     "ශුක්‍ර ක්ෂය",
     "ශුක්‍ර මේහය",
@@ -21144,6 +21263,7 @@
     "සුදු නෙළුම්",
     "සුදු බිංතල්",
     "සුදු මානෙල්",
+    "සුවඳ කොට්ටං",
     "හීරැස්ස පලු",
     "හෘද්‍රෝගවලට",
     "අක්කරපට්ටා",
@@ -21162,6 +21282,7 @@
     "ඇඹුල් මසන්",
     "ඉඟුරුපියලි",
     "උන්මාදයෙහි",
+    "ඌර්ධ්ව වාත",
     "ඌරුස්තම්භය",
     "ඌසිකාන්දම්",
     "එළපිටවක්කා",
@@ -21174,8 +21295,8 @@
     "කහ කටුකරඩු",
     "කළු ඉරමුසු",
     "කළු බිංතල්",
+    "ක්‍රිමිඝ්න",
     "ක්‍රිමිරෝග",
-    "ක්‍රිමිස්න",
     "කිඩාරම් අල",
     "කිරි කවෙලු",
     "කිහිරිපොතු",
@@ -21185,19 +21306,21 @@
     "කුප්පමේනිය",
     "කුළුබඩු පස",
     "කූර තම්පලා",
+    "කෘමිශත්‍රැ",
     "කේසර බැබිල",
     "කොත්තමල්ලි",
     "ඛණ්ඩශර්කරා",
     "ගජතිප්පිලි",
     "ගලවිද්‍රධි",
-    "ගොන්කීකිරි",
-    "ගොන්හැකිරි",
+    "ගැට නෙටුල්",
+    "ගොන්කැකිරි",
+    "චාතුර්ත්ථක",
     "ජ්වරාතීසාර",
     "තලිස්පතුරු",
     "ත්‍රායමාණා",
     "තිත්ත අබිං",
     "තිරස්සවාලු",
-    "තීක්ෂ්යලෞහ",
+    "තීක්ෂ්ණලෞහ",
     "තුත්තනාගම්",
     "දණ්ඩාපතානක",
     "දියමිදෙල්ල",
@@ -21206,7 +21329,7 @@
     "නිල් අවරිය",
     "නිල්කටරොළු",
     "නිල්මානෙල්",
-    "නෙළුම්ගේණු",
+    "නෙළුම්රේණු",
     "පංක පර්පටී",
     "පන්නා භස්ම",
     "පරිණම ශූලය",
@@ -21219,10 +21342,10 @@
     "පිත්ත ජ්වර",
     "පිත්තජ්වරය",
     "පූඩලු දෙහි",
-    "පෘශ්ණපර්ණි",
     "පෘෂ්ණපර්ණී",
     "පොකුරුමුල්",
     "පෝරන් ලුණු",
+    "බාහ්‍යායාම",
     "බැටළු කිරි",
     "බිං දුම්මල",
     "බේත් අනෝදා",
@@ -21235,13 +21358,13 @@
     "මධුමේහයෙහි",
     "මන්දාග්නිය",
     "මාඑරමිණියා",
+    "මාදම් පොතු",
     "මුත්‍රාඝාත",
     "මුද්ගපර්ණී",
     "මුද්‍රාශංඛ",
     "මුරුංගා ඇට",
     "මුහුදු පෙණ",
     "මුහුදු පෙන",
-    "මූත්‍ර කෘය",
     "මූත්‍රාඝතය",
     "මූත්‍රාඝාත",
     "රක්ත පිත්ත",
@@ -21251,6 +21374,7 @@
     "රත්කිහිරිය",
     "රතු නෙළුම්",
     "රසකිඳ පිටි",
+    "රාජයක්ෂ්මා",
     "රිදී තුත්ත",
     "රුක් අත්තන",
     "ලුණු අඹ ඇට",
@@ -21275,12 +21399,11 @@
     "සුගන්ධබාලා",
     "සුදු බැබිල",
     "සුදුකිහිරි",
-    "සුවඳ කොට්ට",
+    "සුවඳකොට්ටං",
     "සූකිරි බවට",
     "සූතිකා රෝග",
     "සූතීකා රෝග",
-    "සූර්යාවර්ත",
-    "සෙම්කොල්ලං",
+    "සෙම්කොට්ටං",
     "හනුස්තම්භය",
     "හස්ති මේහය",
     "හීනටි හාල්",
@@ -21288,7 +21411,6 @@
     "හීන් ගොකටු",
     "19 කිහිරි",
     "23 තුවරලා",
-    "= කිරිබදු",
     "අග්නිදීපක",
     "අඤ්ජන කැට",
     "අට්ටික්කා",
@@ -21334,7 +21456,6 @@
     "ග්‍රහණියට",
     "ග්‍රෑන්ස්",
     "ග්‍රෑම්ස්",
-    "ගැටනෙටුල්",
     "ගිරිතිල්ල",
     "ගොඩමානිල්",
     "ගොපඝෝණ්ටා",
@@ -21344,11 +21465,10 @@
     "චොරපුෂ්පී",
     "චෝරපුෂ්පි",
     "චෝරපුෂ්පී",
-    "ජලවේතස හණ",
     "ජ්වරයන්හි",
     "තිත්තවැල්",
     "තුන්දුරුක",
-    "තෘප්තිස්න",
+    "තෘප්තිඝ්න",
     "තෙල්ඇහැටු",
     "දළුක් පලු",
     "දිමි බිජු",
@@ -21358,7 +21478,7 @@
     "නවසි පොල්",
     "නාඩිව්‍රණ",
     "නාපිරිත්ත",
-    "නාමල්දෙණු",
+    "නාමල්රේණු",
     "පක්ෂාඝාතය",
     "පත්පාඩගම්",
     "පද්මකාෂ්ඨ",
@@ -21378,7 +21498,6 @@
     "බැමිතිරිය",
     "බිම්තඹුරු",
     "බොරඑදමුනු",
-    "මදු බැබිල",
     "මධු මේහයට",
     "මන්දාග්නි",
     "මහඑන්සාල්",
@@ -21388,7 +21507,6 @@
     "මිලිලීටර්",
     "මුං වැන්න",
     "මුරාමාංසි",
-    "මූත්‍ර කෘ",
     "රක්තපිත්ත",
     "රත්නිටුල්",
     "රත්නෙටුල්",
@@ -21396,12 +21514,10 @@
     "රත්මහනෙල්",
     "රන්මැසිදෑ",
     "රම්මනිස්ස",
-    "රාජයක්ෂ්ම",
     "රුක්අත්තන",
     "රුචක ලුණු",
     "ලාලා මේහය",
     "ලේවා ලුණු",
-    "වන මීපැණි",
     "වයඃස්ථාපන",
     "වල් ඉඟුරු",
     "වාත රක්තය",
@@ -21433,7 +21549,7 @@
     "සුදු සාරණ",
     "සුදුහඳුන්",
     "සුරත්මැටි",
-    "සුවඳකොට්ට",
+    "සෙංකොට්ටං",
     "සෙප්පාඩිය",
     "හනුස්තම්භ",
     "හාතාවාරිය",
@@ -21450,7 +21566,7 @@
     "අමුඉඟුරු",
     "අමුකපුරු",
     "අමුක්කරා",
-    "අර්ගෝස්න",
+    "අර්ශෝඝ්න",
     "අශ්මන්තක",
     "අසමෝදගම්",
     "අස්වැන්න",
@@ -21473,9 +21589,9 @@
     "කටී ශූලය",
     "කටීග්‍රහ",
     "කටුකරෝසන",
-    "කණ්ඩුස්න",
+    "කණ්ඩුඝ්න",
     "කම්පිල්ල",
-    "කරල්රුබෝ",
+    "කරල්සැබෝ",
     "කර්ණ ශූල",
     "කර්ණනාදය",
     "කලායඛඤ්ජ",
@@ -21487,6 +21603,7 @@
     "කළු ඊයම්",
     "කළු ලුණු",
     "ක්ෂීරිණී",
+    "කාර්ශ්‍ය",
     "කැබිලිති",
     "කැලෑමසන්",
     "කි.ග්‍රෑ",
@@ -21495,8 +21612,8 @@
     "කීන අරටු",
     "කුඩාමසන්",
     "කුරිඤ්ඤං",
+    "කුෂ්ඨඝ්න",
     "කුෂ්ඨවලට",
-    "කුෂ්ඨස්න",
     "කෘමිරෝගය",
     "කෙම්වැල්",
     "කොරාසානි",
@@ -21507,11 +21624,11 @@
     "ගස්පෙනෙල",
     "ග්‍රන්ථි",
     "ග්‍රහණිය",
+    "ගුදභ්රංශ",
     "ගෘද්ධරනඛ",
     "ගෘධ්‍රසි",
     "ගොඩකදුරු",
     "ගෝමූත්‍ර",
-    "චාතුර්ථක",
     "ජ්වරයෙහි",
     "තන්ද්‍රා",
     "තමකශ්වාස",
@@ -21556,7 +21673,6 @@
     "මදුරුතලා",
     "මධුමේහයට",
     "මයිල මල්",
-    "මල බුලත්",
     "මලිත මල්",
     "මස්වැන්ත",
     "මස්වැන්න",
@@ -21572,10 +21688,11 @@
     "මීකන්පලා",
     "මීමුරුවට",
     "මුංවැන්න",
+    "මුර්ච්ඡා",
     "මුවකීරිය",
-    "මූත්‍රකෘ",
     "මූදුලුණු",
-    "යක්ටේරිය",
+    "මූර්ච්ඡා",
+    "යක්බේරිය",
     "රක්තක්ෂය",
     "රත්හඳුන්",
     "රතු සාරණ",
@@ -21599,7 +21716,6 @@
     "විශ්වාචී",
     "විෂමජ්වර",
     "විසූචිකා",
-    "ශත පුෂ්ප",
     "ශ්විත්‍ර",
     "ශාලපර්ණි",
     "ශාලපර්ණී",
@@ -21625,7 +21741,6 @@
     "සුරා බීජ",
     "සුවඳ තලා",
     "සුවසලුණු",
-    "සෙංකොට්ට",
     "සේපාලිකා",
     "හනුග්‍රහ",
     "හික්කාවට",
@@ -21644,7 +21759,7 @@
     "අරිමේදා",
     "අවබාහුක",
     "අෂ්ටපදී",
-    "අසෘද්දර",
+    "අසෘග්දර",
     "ආක්ෂේපක",
     "ආම ශූලය",
     "ආමජ ශූල",
@@ -21702,7 +21817,7 @@
     "ගිරෝරෝග",
     "ගුරුල්ල",
     "ගූරැන්ද",
-    "ගෘඩ්රසි",
+    "ගෘධ්රසි",
     "ගොටුකොළ",
     "ජටාමාංස",
     "ජ්වරයනට",
@@ -21717,6 +21832,7 @@
     "නවහන්දි",
     "නස්නාරං",
     "නෙරිවිෂ",
+    "නෙරෙංචි",
     "පරිප්පු",
     "ප්‍රමේහ",
     "ප්‍රයෝග",
@@ -21740,6 +21856,7 @@
     "මංචාඩිය",
     "මක්කල්ල",
     "මධුරිකා",
+    "මලබුලත්",
     "මලිතමල්",
     "මසන් ඇට",
     "මහ මසන්",
@@ -21779,6 +21896,7 @@
     "වළඟසාල්",
     "වාතරක්ත",
     "වැල්මදට",
+    "වෘංහණීය",
     "වෘද්ධිය",
     "වෘධදාරක",
     "ශතපුෂ්ප",
@@ -21787,6 +21905,7 @@
     "ශ්‍රමහර",
     "ශිරෝරෝග",
     "ශිලාජතු",
+    "ශෘධ්රසි",
     "ශෛත්‍යය",
     "ශෝථයෙහි",
     "සක් හක්",
@@ -21805,7 +21924,7 @@
     "හිසරුජා",
     "හීන්දම්",
     "හෘද්රෝග",
-    "අක්මොට",
+    "අක්ෂොට",
     "අජිර්ණ",
     "අජීර්ණ",
     "අතිබලා",
@@ -21822,10 +21941,11 @@
     "අරුචිය",
     "අශ්මරී",
     "ආඩතෝඩා",
+    "ආධ්මාන",
     "ආම වාත",
     "ආම ශූල",
     "ඇත්තෝර",
-    "ඇප්සොඬ",
+    "ඇත්සොඬ",
     "ඇල් වී",
     "ඉංගුදි",
     "ඉකිරිය",
@@ -21859,16 +21979,17 @@
     "කුරුඳු",
     "කුෂ්ඨය",
     "කෙසෙල්",
+    "කොට්ටං",
     "කොල්ලු",
     "කොළොම්",
     "ගණ්ඩීර",
     "ගලගණ්ඩ",
-    "ගල්කිර",
+    "ගල්කූර",
     "ගැටතුඹ",
     "ගිතෙල්",
+    "ගුගුල්",
     "ගුඤ්ජා",
     "ගුල්මය",
-    "ගූගුල්",
     "ගෝරොචන",
     "ගෝලෝමී",
     "චීන අල",
@@ -21904,9 +22025,7 @@
     "නාගබලා",
     "නියඟලා",
     "නීලිකා",
-    "නෙරංචි",
     "නෙල්ලි",
-    "නෙළුණු",
     "නෙළුම්",
     "පංචලවණ",
     "ප්‍රදර",
@@ -21916,7 +22035,7 @@
     "පිපාසා",
     "පුහුල්",
     "බදුල්ල",
-    "බබ්බුල",
+    "බබ්බූල",
     "බලකාරක",
     "බලුදම්",
     "බාකුචි",
@@ -21932,7 +22051,7 @@
     "භාර්හී",
     "භේදනීය",
     "මංචාඩි",
-    "මණ්ඩුල",
+    "මණ්ඩූල",
     "මධුමේහ",
     "මනෝසීල",
     "මහදුරු",
@@ -21944,12 +22063,10 @@
     "මීකිරි",
     "මීපැණි",
     "මුඛශෝෂ",
-    "මුච්ඡා",
     "මුඩමහණ",
     "මුර්වා",
     "මුරුවා",
     "මුව අං",
-    "මූච්ඡා",
     "මූනමල්",
     "මූර්වා",
     "යක්ෂ්ම",
@@ -21967,14 +22084,14 @@
     "වැල්මී",
     "වැලුක්",
     "විබන්ධ",
-    "විෂස්න",
+    "විෂඝ්න",
     "විසර්ප",
     "වෘද්ධි",
-    "වෘහණීය",
     "ශංඛිණී",
     "ශඞඛිණී",
     "ශර්කරා",
     "ශල්ලකි",
+    "ශ්ලිපද",
     "ශ්ලීපද",
     "ශ්වාසය",
     "සප්තලා",
@@ -22025,7 +22142,7 @@
     "එළවරා",
     "ඔසබිය",
     "කංකෝල",
-    "කට්වල",
+    "කට්ඵල",
     "කණ්ඩු",
     "කනේරු",
     "කපුරු",
@@ -22045,8 +22162,8 @@
     "කුෂ්ඨ",
     "කෙළිඳ",
     "කේබුක",
-    "කොට්ට",
     "කොහොඹ",
+    "ඛර්පර",
     "ගඩොලු",
     "ගරවිෂ",
     "ගලිස්",
@@ -22072,6 +22189,7 @@
     "නවනීත",
     "නාරම්",
     "නිකුච",
+    "පඞ්ගු",
     "පඹුරු",
     "පරිදර",
     "පරූෂක",
@@ -22091,7 +22209,7 @@
     "පුෂ්ට",
     "පෙනෙල",
     "පොඬරු",
-    "බර්පර",
+    "බක්මී",
     "බැබිල",
     "බුලත්",
     "භ්‍රම",
@@ -22115,6 +22233,7 @@
     "රසදිය",
     "ලීටර්",
     "ලෝහමල",
+    "වන හණ",
     "වනකපු",
     "ව්‍රණ",
     "වෑකොඳ",
@@ -22133,6 +22252,7 @@
     "සමභාග",
     "සස්සඳ",
     "සාතලා",
+    "සිධ්ම",
     "සිරිල",
     "සිවිය",
     "සෘෂභක",
@@ -22152,6 +22272,7 @@
     "ඇසතු",
     "ඉද්ද",
     "උදරය",
+    "එරඞු",
     "එරඩු",
     "එරඬු",
     "ඔන්ස",
@@ -22223,6 +22344,7 @@
     "ව්රණ",
     "වානේ",
     "විලඳ",
+    "වේලා",
     "ශරාව",
     "ශූලය",
     "ශෝථය",
@@ -22248,9 +22370,9 @@
     "ඉඳි",
     "ඊතණ",
     "උක්",
+    "උණට",
     "උදර",
     "උඳු",
-    "කඵල",
     "කරද",
     "කරඳ",
     "කරඹ",
@@ -22270,13 +22392,13 @@
     "දාහ",
     "දැව",
     "දොඹ",
-    "නබී",
+    "නඛී",
     "නික",
     "නුග",
     "පලං",
     "පලු",
     "පිත",
-    "බක්",
+    "බටු",
     "භාග",
     "මල්",
     "මාෂ",
@@ -22287,9 +22409,8 @@
     "වංග",
     "වරා",
     "වාහ",
+    "ශටී",
     "ශඨි",
-    "ශථී",
-    "ශයී",
     "ශාණ",
     "ශූල",
     "ශෝථ",

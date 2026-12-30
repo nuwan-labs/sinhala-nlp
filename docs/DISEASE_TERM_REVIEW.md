@@ -32,7 +32,7 @@ Ayurvedic physician.
 **Changed:** galavidradhi (throat abscess) from SP90 to SL0Y, and ඇදුම
 (asthma) from śvāsa SL42 to tamakaśvāsa SL40.
 
-All 182 disease terms in the KG were also compared with NAMASTE: 153 have the
+All 188 disease terms in the KG were also compared with NAMASTE: 159 have the
 same TM2 code there, 11 are listed without a TM2 code, 16 are not listed under
 that spelling, and 2 differ (below).
 

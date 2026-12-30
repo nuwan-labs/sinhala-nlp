@@ -46,6 +46,9 @@ import unicodedata
 from datetime import datetime, timezone
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from pdf_text import load_pages  # noqa: E402
+
 # Reuse only the NFC helper from materia_medica. The cluster_rows()
 # there uses a running-max y anchor which drifts on this table — entries
 # 22…27 (y=0.19…0.29) collapse into one cluster because each y-diff is
@@ -240,12 +243,8 @@ def parse_page(page_node, page_num: int):
 
 
 # ── full run ─────────────────────────────────────────────────────────────────
-def run(ocr_dir: Path, debug_page: int | None = None):
-    path = ocr_dir / BATCH
-    if not path.exists():
-        sys.exit(f"ERROR: OCR batch file not found: {path}")
-    print(f"  reading {path.name} …", file=sys.stderr)
-    data = json.load(open(path, encoding="utf-8"))
+def run(ocr_dir: str | None, debug_page: int | None = None):
+    data = load_pages(ocr_dir, BATCH, PAGES)
     page_index = {}
     for resp in data["responses"]:
         pg = (resp.get("context") or {}).get("pageNumber")
@@ -321,17 +320,17 @@ def _dump_debug(pg, page_node, entries):
 def main():
     here = Path(__file__).resolve().parent
     repo_root = here.parent
-    outer_root = repo_root.parent
 
     ap = argparse.ArgumentParser(description=__doc__,
                                  formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--ocr-dir", default=str(outer_root / "ocr_json"))
+    ap.add_argument("--ocr-dir", default=None,
+                    help="read Cloud Vision batch files from here instead of the PDF")
     ap.add_argument("--out",     default=str(repo_root / "data" / "lexicons"
                                               / "pratinidhi_lookup.json"))
     ap.add_argument("--debug",   type=int, default=None)
     args = ap.parse_args()
 
-    result = run(Path(args.ocr_dir), debug_page=args.debug)
+    result = run(args.ocr_dir, debug_page=args.debug)
 
     Path(args.out).parent.mkdir(parents=True, exist_ok=True)
     Path(args.out).write_text(

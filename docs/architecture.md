@@ -29,9 +29,9 @@ GCV outputs a nested block → paragraph → word tree with bounding boxes. Stag
 
 ---
 
-## Number corrections
+## Exact text of Vol I
 
-`pdf_numbers.py` finds digits the OCR misread by comparing them with the PDF's own text layer at the same position, and writes `data/rows/number_corrections.json`. `extract_pharma_v4.py` applies the file before parsing and stops if a correction no longer matches the rows, so rerun `pdf_numbers.py` after regenerating the rows.
+`pdf_text.py` decodes the glyphs of the born-digital PDF and writes the row files directly, so Stages 0–2 are used only for real scans (Yogamālāva). A block is a stretch of a line without a tab-sized gap. In Stage 3 a second ingredient list beside the first is recognised when its names start at the same x (±0.008) on three or more rows of the recipe.
 
 ---
 

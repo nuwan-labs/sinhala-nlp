@@ -42,7 +42,7 @@ def stems(word: str):
     """The word itself, then the word without its ending."""
     yield word
     for ending in ENDINGS:
-        if word.endswith(ending) and len(word) - len(ending) >= 3:
+        if word.endswith(ending) and len(word) - len(ending) >= 2:
             yield word[: -len(ending)]
 
 

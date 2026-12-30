@@ -1,6 +1,6 @@
 {
   "ද්‍රව්‍ය": {
-    "freq": 157,
+    "freq": 152,
     "resolved": true,
     "words": [
       {
@@ -13,7 +13,7 @@
     ]
   },
   "ග්‍රෑ": {
-    "freq": 141,
+    "freq": 147,
     "resolved": false,
     "words": [
       {
@@ -39,7 +39,7 @@
     ]
   },
   "ග්‍රෑම්": {
-    "freq": 131,
+    "freq": 122,
     "resolved": false,
     "words": [
       {
@@ -52,7 +52,7 @@
     ]
   },
   "යුෂ": {
-    "freq": 113,
+    "freq": 112,
     "resolved": false,
     "words": [
       {
@@ -77,19 +77,6 @@
       }
     ]
   },
-  "කෂාය": {
-    "freq": 81,
-    "resolved": true,
-    "words": [
-      {
-        "word": "කෂාය",
-        "iast": "kaṣāya",
-        "lemma": "kaṣāya",
-        "gloss": "kaṣāya mfn. astringent, MBh. xiv, 1280 and 1411; R.; Suśr.; Pañcat.; BhP.",
-        "method": "direct"
-      }
-    ]
-  },
   "විශේෂයෙන්": {
     "freq": 81,
     "resolved": false,
@@ -103,8 +90,21 @@
       }
     ]
   },
+  "කෂාය": {
+    "freq": 80,
+    "resolved": true,
+    "words": [
+      {
+        "word": "කෂාය",
+        "iast": "kaṣāya",
+        "lemma": "kaṣāya",
+        "gloss": "kaṣāya mfn. astringent, MBh. xiv, 1280 and 1411; R.; Suśr.; Pañcat.; BhP.",
+        "method": "direct"
+      }
+    ]
+  },
   "ජ්වර": {
-    "freq": 77,
+    "freq": 78,
     "resolved": true,
     "words": [
       {
@@ -117,7 +117,7 @@
     ]
   },
   "ග්‍රහණි": {
-    "freq": 73,
+    "freq": 74,
     "resolved": true,
     "words": [
       {
@@ -130,7 +130,7 @@
     ]
   },
   "මිශ්‍ර": {
-    "freq": 69,
+    "freq": 70,
     "resolved": true,
     "words": [
       {
@@ -220,19 +220,6 @@
       }
     ]
   },
-  "භාවනා": {
-    "freq": 54,
-    "resolved": true,
-    "words": [
-      {
-        "word": "භාවනා",
-        "iast": "bhāvanā",
-        "lemma": "bhāvanā",
-        "gloss": "bhāvanā (ā), f. demonstration, argument, ascertainment, Yājñ.",
-        "method": "direct"
-      }
-    ]
-  },
   "ප්‍රමේහ": {
     "freq": 53,
     "resolved": true,
@@ -242,6 +229,19 @@
         "iast": "prameha",
         "lemma": "prameha",
         "gloss": "pra-˚meha m. urinary disease (N. applied to all u˚ d˚, of which there are 21 varieties including diabetes, gleet, gonorrhoea &c.), Suśr.; Var. &c.",
+        "method": "direct"
+      }
+    ]
+  },
+  "භාවනා": {
+    "freq": 51,
+    "resolved": true,
+    "words": [
+      {
+        "word": "භාවනා",
+        "iast": "bhāvanā",
+        "lemma": "bhāvanā",
+        "gloss": "bhāvanā (ā), f. demonstration, argument, ascertainment, Yājñ.",
         "method": "direct"
       }
     ]
@@ -272,13 +272,13 @@
       }
     ]
   },
-  "යුෂින්": {
-    "freq": 35,
+  "අභ්‍යංග": {
+    "freq": 40,
     "resolved": false,
     "words": [
       {
-        "word": "යුෂින්",
-        "iast": "yuṣin",
+        "word": "අභ්‍යංග",
+        "iast": "abhyaṃga",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -286,7 +286,7 @@
     ]
   },
   "ප්‍රයෝග": {
-    "freq": 35,
+    "freq": 36,
     "resolved": true,
     "words": [
       {
@@ -298,16 +298,16 @@
       }
     ]
   },
-  "ක්‍රමය": {
-    "freq": 29,
-    "resolved": true,
+  "යුෂින්": {
+    "freq": 34,
+    "resolved": false,
     "words": [
       {
-        "word": "ක්‍රමය",
-        "iast": "kramaya",
-        "lemma": "krama",
-        "gloss": "kra/ma as, m. a step, AV. x, 5, 25 ff.; TS. iii; MBh. &c.",
-        "method": "direct"
+        "word": "යුෂින්",
+        "iast": "yuṣin",
+        "lemma": null,
+        "gloss": null,
+        "method": null
       }
     ]
   },
@@ -324,19 +324,6 @@
       }
     ]
   },
-  "ප්ලීහ": {
-    "freq": 29,
-    "resolved": true,
-    "words": [
-      {
-        "word": "ප්ලීහ",
-        "iast": "plīha",
-        "lemma": "plīha",
-        "gloss": "plīha in comp. for plīhan.",
-        "method": "direct"
-      }
-    ]
-  },
   "පරිභාෂාව": {
     "freq": 29,
     "resolved": true,
@@ -346,6 +333,32 @@
         "iast": "paribhāṣāva",
         "lemma": "paribhāṣā",
         "gloss": "pari-bhāṣā f. speech, discourse, words, MBh.; BhP.",
+        "method": "direct"
+      }
+    ]
+  },
+  "ක්‍රමය": {
+    "freq": 28,
+    "resolved": true,
+    "words": [
+      {
+        "word": "ක්‍රමය",
+        "iast": "kramaya",
+        "lemma": "krama",
+        "gloss": "kra/ma as, m. a step, AV. x, 5, 25 ff.; TS. iii; MBh. &c.",
+        "method": "direct"
+      }
+    ]
+  },
+  "ප්ලීහ": {
+    "freq": 28,
+    "resolved": true,
+    "words": [
+      {
+        "word": "ප්ලීහ",
+        "iast": "plīha",
+        "lemma": "plīha",
+        "gloss": "plīha in comp. for plīhan.",
         "method": "direct"
       }
     ]
@@ -428,19 +441,6 @@
       }
     ]
   },
-  "අභ්‍යග": {
-    "freq": 25,
-    "resolved": true,
-    "words": [
-      {
-        "word": "අභ්‍යග",
-        "iast": "abhyaga",
-        "lemma": "abhi+aga",
-        "gloss": "abhi=1. abhi/ ind. (a prefix to verbs and nouns, expressing) to,  | aga=1. aga m. a snake [in this sense perhaps rather a-ga] L.",
-        "method": "sandhi-parser"
-      }
-    ]
-  },
   "මිශ්‍රකොට": {
     "freq": 24,
     "resolved": false,
@@ -454,16 +454,16 @@
       }
     ]
   },
-  "වශයෙන්": {
-    "freq": 23,
-    "resolved": false,
+  "දෝෂ": {
+    "freq": 24,
+    "resolved": true,
     "words": [
       {
-        "word": "වශයෙන්",
-        "iast": "vaśayĕn",
-        "lemma": null,
-        "gloss": null,
-        "method": null
+        "word": "දෝෂ",
+        "iast": "doṣa",
+        "lemma": "doṣa",
+        "gloss": "1. doṣa m. evening, darkness (only BhP., where personified as one of the 8 Vasus and husband of Night, vi, 6, 11; 14)",
+        "method": "direct"
       }
     ]
   },
@@ -545,6 +545,19 @@
       }
     ]
   },
+  "ජ්වරය": {
+    "freq": 21,
+    "resolved": true,
+    "words": [
+      {
+        "word": "ජ්වරය",
+        "iast": "jvaraya",
+        "lemma": "jvara",
+        "gloss": "jvara m. (g. vṛṣādi) fever (differing according to the different Doṣas or humors of the body supposed to be affected by it; ‘leader and king of all diseases’, Suśr.), MBh. &c.",
+        "method": "direct"
+      }
+    ]
+  },
   "ද්‍රව්‍යයන්ගේ": {
     "freq": 21,
     "resolved": false,
@@ -558,16 +571,16 @@
       }
     ]
   },
-  "දෝෂ": {
-    "freq": 21,
-    "resolved": true,
+  "වශයෙන්": {
+    "freq": 20,
+    "resolved": false,
     "words": [
       {
-        "word": "දෝෂ",
-        "iast": "doṣa",
-        "lemma": "doṣa",
-        "gloss": "1. doṣa m. evening, darkness (only BhP., where personified as one of the 8 Vasus and husband of Night, vi, 6, 11; 14)",
-        "method": "direct"
+        "word": "වශයෙන්",
+        "iast": "vaśayĕn",
+        "lemma": null,
+        "gloss": null,
+        "method": null
       }
     ]
   },
@@ -597,19 +610,6 @@
       }
     ]
   },
-  "ජ්වරය": {
-    "freq": 19,
-    "resolved": true,
-    "words": [
-      {
-        "word": "ජ්වරය",
-        "iast": "jvaraya",
-        "lemma": "jvara",
-        "gloss": "jvara m. (g. vṛṣādi) fever (differing according to the different Doṣas or humors of the body supposed to be affected by it; ‘leader and king of all diseases’, Suśr.), MBh. &c.",
-        "method": "direct"
-      }
-    ]
-  },
   "හෘදය": {
     "freq": 19,
     "resolved": true,
@@ -620,6 +620,19 @@
         "lemma": "hṛdaya",
         "gloss": "hṛ/daya n. (ifc. f(ā). ) the heart (or region of the heart as the seat of feelings and sensations; hṛdaye-√ kṛ, ‘to take to heart’), soul, mind (as the seat of mental operations; capala-hṛdaya, ‘fickl",
         "method": "direct"
+      }
+    ]
+  },
+  "ජ්වරයෙහි": {
+    "freq": 19,
+    "resolved": false,
+    "words": [
+      {
+        "word": "ජ්වරයෙහි",
+        "iast": "jvarayĕhi",
+        "lemma": null,
+        "gloss": null,
+        "method": null
       }
     ]
   },
@@ -646,19 +659,6 @@
         "lemma": "pradara",
         "gloss": "pra-dara See pra-√ dṝ.",
         "method": "direct"
-      }
-    ]
-  },
-  "ජ්වරයෙහි": {
-    "freq": 18,
-    "resolved": false,
-    "words": [
-      {
-        "word": "ජ්වරයෙහි",
-        "iast": "jvarayĕhi",
-        "lemma": null,
-        "gloss": null,
-        "method": null
       }
     ]
   },
@@ -714,19 +714,6 @@
       }
     ]
   },
-  "භස්ම": {
-    "freq": 18,
-    "resolved": true,
-    "words": [
-      {
-        "word": "භස්ම",
-        "iast": "bhasma",
-        "lemma": "bhasma",
-        "gloss": "bhasma in comp. for bhasman.",
-        "method": "direct"
-      }
-    ]
-  },
   "ව්‍රණ": {
     "freq": 18,
     "resolved": true,
@@ -750,6 +737,19 @@
         "lemma": null,
         "gloss": null,
         "method": null
+      }
+    ]
+  },
+  "භස්ම": {
+    "freq": 17,
+    "resolved": true,
+    "words": [
+      {
+        "word": "භස්ම",
+        "iast": "bhasma",
+        "lemma": "bhasma",
+        "gloss": "bhasma in comp. for bhasman.",
+        "method": "direct"
       }
     ]
   },
@@ -805,28 +805,15 @@
       }
     ]
   },
-  "ඛණ්ඩය": {
+  "ශර්කරා": {
     "freq": 15,
     "resolved": true,
     "words": [
       {
-        "word": "ඛණ්ඩය",
-        "iast": "khaṇḍaya",
-        "lemma": "khaṇḍa",
-        "gloss": "khaṇḍa mf(ā)n. broken, having chasms or gaps or breaks, Suśr.; VarBṛS.; Pāṇ. ii, 1, 30, Kāś.",
-        "method": "direct"
-      }
-    ]
-  },
-  "ශුද්ධ": {
-    "freq": 15,
-    "resolved": true,
-    "words": [
-      {
-        "word": "ශුද්ධ",
-        "iast": "śuddha",
-        "lemma": "śuddha",
-        "gloss": "śuddha/ mfn. cleansed, cleared, clean, pure, clear, free from (with instr.), bright, white, RV. &c. &c.",
+        "word": "ශර්කරා",
+        "iast": "śarkarā",
+        "lemma": "śarkarā",
+        "gloss": "śa/rkarā f. (ifc. f. ā) gravel, grit, pebbles, shingle, gravelly mould or soil (mostly pl.), AV. &c. &c.",
         "method": "direct"
       }
     ]
@@ -844,6 +831,32 @@
       }
     ]
   },
+  "වෘද්ධි": {
+    "freq": 15,
+    "resolved": true,
+    "words": [
+      {
+        "word": "වෘද්ධි",
+        "iast": "vṛddhi",
+        "lemma": "vṛddhi",
+        "gloss": "1. vṛddhi f. cutting off, abscission, W.",
+        "method": "direct"
+      }
+    ]
+  },
+  "ඛණ්ඩය": {
+    "freq": 14,
+    "resolved": true,
+    "words": [
+      {
+        "word": "ඛණ්ඩය",
+        "iast": "khaṇḍaya",
+        "lemma": "khaṇḍa",
+        "gloss": "khaṇḍa mf(ā)n. broken, having chasms or gaps or breaks, Suśr.; VarBṛS.; Pāṇ. ii, 1, 30, Kāś.",
+        "method": "direct"
+      }
+    ]
+  },
   "ක්වාථය": {
     "freq": 14,
     "resolved": true,
@@ -857,28 +870,15 @@
       }
     ]
   },
-  "ශර්කරා": {
+  "ශුද්ධ": {
     "freq": 14,
     "resolved": true,
     "words": [
       {
-        "word": "ශර්කරා",
-        "iast": "śarkarā",
-        "lemma": "śarkarā",
-        "gloss": "śa/rkarā f. (ifc. f. ā) gravel, grit, pebbles, shingle, gravelly mould or soil (mostly pl.), AV. &c. &c.",
-        "method": "direct"
-      }
-    ]
-  },
-  "වෘද්ධි": {
-    "freq": 14,
-    "resolved": true,
-    "words": [
-      {
-        "word": "වෘද්ධි",
-        "iast": "vṛddhi",
-        "lemma": "vṛddhi",
-        "gloss": "1. vṛddhi f. cutting off, abscission, W.",
+        "word": "ශුද්ධ",
+        "iast": "śuddha",
+        "lemma": "śuddha",
+        "gloss": "śuddha/ mfn. cleansed, cleared, clean, pure, clear, free from (with instr.), bright, white, RV. &c. &c.",
         "method": "direct"
       }
     ]
@@ -922,16 +922,16 @@
       }
     ]
   },
-  "මූත්‍රකෘ": {
+  "ඖෂධ": {
     "freq": 13,
-    "resolved": false,
+    "resolved": true,
     "words": [
       {
-        "word": "මූත්‍රකෘ",
-        "iast": "mūtrakṛ",
-        "lemma": null,
-        "gloss": null,
-        "method": null
+        "word": "ඖෂධ",
+        "iast": "auṣadha",
+        "lemma": "auṣadha",
+        "gloss": "auṣadha/ mf(ī)n. (fr. oṣadhi), consisting of herbs, ŚBr. vii",
+        "method": "direct"
       }
     ]
   },
@@ -987,16 +987,16 @@
       }
     ]
   },
-  "ඖෂධ": {
+  "මූත්‍රකෘච්ඡ්ර": {
     "freq": 12,
-    "resolved": true,
+    "resolved": false,
     "words": [
       {
-        "word": "ඖෂධ",
-        "iast": "auṣadha",
-        "lemma": "auṣadha",
-        "gloss": "auṣadha/ mf(ī)n. (fr. oṣadhi), consisting of herbs, ŚBr. vii",
-        "method": "direct"
+        "word": "මූත්‍රකෘච්ඡ්ර",
+        "iast": "mūtrakṛcchra",
+        "lemma": null,
+        "gloss": null,
+        "method": null
       }
     ]
   },
@@ -1026,6 +1026,19 @@
       }
     ]
   },
+  "ඝෘතය": {
+    "freq": 12,
+    "resolved": true,
+    "words": [
+      {
+        "word": "ඝෘතය",
+        "iast": "ghṛtaya",
+        "lemma": "ghṛta",
+        "gloss": "1. ghṛta/ mfn. sprinkled, L.",
+        "method": "direct"
+      }
+    ]
+  },
   "ද්‍රෝණ": {
     "freq": 12,
     "resolved": true,
@@ -1036,19 +1049,6 @@
         "lemma": "droṇa",
         "gloss": "dro/ṇa n. (fr. 4. dru) a wooden vessel, bucket, trough &c.; a Soma vessel [cf. Zd. draona], RV.; MBh. &c. (ifc. f(ā). , Hcat.)",
         "method": "direct"
-      }
-    ]
-  },
-  "අෂ්ටාංග": {
-    "freq": 12,
-    "resolved": true,
-    "words": [
-      {
-        "word": "අෂ්ටාංග",
-        "iast": "aṣṭāṃga",
-        "lemma": "aṣṭā+āṅga",
-        "gloss": "aṣṭā=aṣṭā (in comp. for aṣṭan) | āṅga=āṅga mfn. (in Gr.) relating to the base (aṅga) of a word, Pā",
-        "method": "sandhi-parser"
       }
     ]
   },
@@ -1065,19 +1065,6 @@
       }
     ]
   },
-  "ප්‍රත්‍යක්ෂ": {
-    "freq": 11,
-    "resolved": true,
-    "words": [
-      {
-        "word": "ප්‍රත්‍යක්ෂ",
-        "iast": "pratyakṣa",
-        "lemma": "pratyakṣa",
-        "gloss": "praty—akṣa See s.v.",
-        "method": "direct"
-      }
-    ]
-  },
   "ශීර්ෂ": {
     "freq": 11,
     "resolved": true,
@@ -1088,6 +1075,19 @@
         "lemma": "śīrṣa",
         "gloss": "śīrṣa/ n. (connected with śiras; collateral of śīrṣa/n below, from which it is not separable in comp.; m. only in vasti-ś˚, q.v.; ifc. f(ā or ī). ), the head, skull (acc. with Caus. of √ vṛtśiras with",
         "method": "direct"
+      }
+    ]
+  },
+  "ගෘධ්රසි": {
+    "freq": 11,
+    "resolved": false,
+    "words": [
+      {
+        "word": "ගෘධ්රසි",
+        "iast": "gṛdhrasi",
+        "lemma": null,
+        "gloss": null,
+        "method": null
       }
     ]
   },
@@ -1143,6 +1143,19 @@
       }
     ]
   },
+  "රාජයක්ෂ්මා": {
+    "freq": 11,
+    "resolved": false,
+    "words": [
+      {
+        "word": "රාජයක්ෂ්මා",
+        "iast": "rājayakṣmā",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      }
+    ]
+  },
   "ක්‍රමයට": {
     "freq": 11,
     "resolved": false,
@@ -1182,16 +1195,16 @@
       }
     ]
   },
-  "යුෂයෙන්": {
+  "ප්‍රත්‍යක්ෂ": {
     "freq": 10,
-    "resolved": false,
+    "resolved": true,
     "words": [
       {
-        "word": "යුෂයෙන්",
-        "iast": "yuṣayĕn",
-        "lemma": null,
-        "gloss": null,
-        "method": null
+        "word": "ප්‍රත්‍යක්ෂ",
+        "iast": "pratyakṣa",
+        "lemma": "pratyakṣa",
+        "gloss": "praty—akṣa See s.v.",
+        "method": "direct"
       }
     ]
   },
@@ -1217,19 +1230,6 @@
         "iast": "vidhi",
         "lemma": "vidhi",
         "gloss": "1. vidhi m. (for 2. See p. 968, col. 1) a worshipper, one who does homage, AitBr.",
-        "method": "direct"
-      }
-    ]
-  },
-  "ඝෘතය": {
-    "freq": 10,
-    "resolved": true,
-    "words": [
-      {
-        "word": "ඝෘතය",
-        "iast": "ghṛtaya",
-        "lemma": "ghṛta",
-        "gloss": "1. ghṛta/ mfn. sprinkled, L.",
         "method": "direct"
       }
     ]
@@ -1260,19 +1260,6 @@
       }
     ]
   },
-  "ගෘඩ්රසි": {
-    "freq": 9,
-    "resolved": false,
-    "words": [
-      {
-        "word": "ගෘඩ්රසි",
-        "iast": "gṛḍrasi",
-        "lemma": null,
-        "gloss": null,
-        "method": null
-      }
-    ]
-  },
   "පාර්ශ්ව": {
     "freq": 9,
     "resolved": true,
@@ -1295,6 +1282,19 @@
         "iast": "yakṛt",
         "lemma": "yakṛt",
         "gloss": "ya/kṛt n. (the weak cases are optionally formed fr. a base yakan cf. Pāṇ. vi, 1, 63; nom. acc. ya/kṛt, AV.; abl. yakna/s, RV.; yakṛtas, Suśr.; instr. yaknā/, VS.; loc. yakṛti, Suśr.; ibc. only yakṛt) ",
+        "method": "direct"
+      }
+    ]
+  },
+  "ශ්විත්‍ර": {
+    "freq": 9,
+    "resolved": true,
+    "words": [
+      {
+        "word": "ශ්විත්‍ර",
+        "iast": "śvitra",
+        "lemma": "śvitra",
+        "gloss": "śvitra/ mfn. whitish, white, AV.; TS.",
         "method": "direct"
       }
     ]
@@ -1338,6 +1338,32 @@
       }
     ]
   },
+  "යුෂයෙන්": {
+    "freq": 9,
+    "resolved": false,
+    "words": [
+      {
+        "word": "යුෂයෙන්",
+        "iast": "yuṣayĕn",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      }
+    ]
+  },
+  "ජ්වරයට": {
+    "freq": 8,
+    "resolved": false,
+    "words": [
+      {
+        "word": "ජ්වරයට",
+        "iast": "jvarayaṭa",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      }
+    ]
+  },
   "කඵජ": {
     "freq": 8,
     "resolved": true,
@@ -1364,6 +1390,19 @@
       }
     ]
   },
+  "මූර්ච්ඡා": {
+    "freq": 8,
+    "resolved": false,
+    "words": [
+      {
+        "word": "මූර්ච්ඡා",
+        "iast": "mūrcchā",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      }
+    ]
+  },
   "ධාතු": {
     "freq": 8,
     "resolved": true,
@@ -1387,19 +1426,6 @@
         "lemma": "akṣi+roga",
         "gloss": "akṣi=a/kṣi n. (√ 1. aś, Uṇ.) [instr. akṣṇā dat. akṣṇe, &c., fr. a | roga=ro/ga m. (√ 1. ruj) ‘breaking up of strength’, disease, infi",
         "method": "sandhi"
-      }
-    ]
-  },
-  "ශ්විත්‍ර": {
-    "freq": 8,
-    "resolved": true,
-    "words": [
-      {
-        "word": "ශ්විත්‍ර",
-        "iast": "śvitra",
-        "lemma": "śvitra",
-        "gloss": "śvitra/ mfn. whitish, white, AV.; TS.",
-        "method": "direct"
       }
     ]
   },
@@ -1468,32 +1494,6 @@
       }
     ]
   },
-  "රාජයක්ෂ්ම": {
-    "freq": 8,
-    "resolved": true,
-    "words": [
-      {
-        "word": "රාජයක්ෂ්ම",
-        "iast": "rājayakṣma",
-        "lemma": "rājayakṣma",
-        "gloss": "rāja—yakṣma/ or rāja—yakṣman, m. a partic. kind of dangerous disease (later ‘pulmonary consumption, a trophy’), RV. &c. &c. (-yakṣman, also ‘N. of a divine being’, Hcat.)",
-        "method": "direct"
-      }
-    ]
-  },
-  "ජ්වරයට": {
-    "freq": 7,
-    "resolved": false,
-    "words": [
-      {
-        "word": "ජ්වරයට",
-        "iast": "jvarayaṭa",
-        "lemma": null,
-        "gloss": null,
-        "method": null
-      }
-    ]
-  },
   "බුද්ධරාජ": {
     "freq": 7,
     "resolved": true,
@@ -1530,19 +1530,6 @@
         "lemma": "prabala",
         "gloss": "1. pra-bala mf(ā)n. strong, powerful, mighty, great, important (as a word), violent (as pain), MBh.; Kāv. &c.",
         "method": "direct"
-      }
-    ]
-  },
-  "මූච්ඡා": {
-    "freq": 7,
-    "resolved": false,
-    "words": [
-      {
-        "word": "මූච්ඡා",
-        "iast": "mūcchā",
-        "lemma": null,
-        "gloss": null,
-        "method": null
       }
     ]
   },
@@ -1676,6 +1663,19 @@
       }
     ]
   },
+  "අභ්‍යංගය": {
+    "freq": 7,
+    "resolved": false,
+    "words": [
+      {
+        "word": "අභ්‍යංගය",
+        "iast": "abhyaṃgaya",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      }
+    ]
+  },
   "ශීතල": {
     "freq": 6,
     "resolved": true,
@@ -1767,6 +1767,19 @@
       }
     ]
   },
+  "මුර්ච්ඡා": {
+    "freq": 6,
+    "resolved": false,
+    "words": [
+      {
+        "word": "මුර්ච්ඡා",
+        "iast": "murcchā",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      }
+    ]
+  },
   "අවස්ථාවෙහි": {
     "freq": 6,
     "resolved": false,
@@ -1777,19 +1790,6 @@
         "lemma": null,
         "gloss": null,
         "method": null
-      }
-    ]
-  },
-  "ධාතකී": {
-    "freq": 6,
-    "resolved": true,
-    "words": [
-      {
-        "word": "ධාතකී",
-        "iast": "dhātakī",
-        "lemma": "dhātakī",
-        "gloss": "dhātakī f. Grislea Tomentosa, Suśr.",
-        "method": "direct"
       }
     ]
   },
@@ -1845,19 +1845,6 @@
       }
     ]
   },
-  "අෂ්ඨිලා": {
-    "freq": 6,
-    "resolved": false,
-    "words": [
-      {
-        "word": "අෂ්ඨිලා",
-        "iast": "aṣṭhilā",
-        "lemma": null,
-        "gloss": null,
-        "method": null
-      }
-    ]
-  },
   "හෘද්": {
     "freq": 6,
     "resolved": true,
@@ -1867,19 +1854,6 @@
         "iast": "hṛd",
         "lemma": "hṛd",
         "gloss": "hṛ/d n. (optionally substituted for hṛdaya in the weak cases i.e. in all except the first five inflexions; thought to be connected with śrad, q.v.) the heart (as the seat of feelings and emotions), so",
-        "method": "direct"
-      }
-    ]
-  },
-  "කෘ": {
-    "freq": 6,
-    "resolved": true,
-    "words": [
-      {
-        "word": "කෘ",
-        "iast": "kṛ",
-        "lemma": "kṛ",
-        "gloss": "1. kṛ Ved. I) cl. 2. P. 2. sg. ka/rṣi du. kṛtha/s pl. kṛtha/; Ā. 2. sg. kṛṣe/; impf. 2. and 3. sg. a/kar, 3. sg. rarely a/kat (ŚBr. iii, xi) ; 3. du. a/kartām; pl. a/karma, a/karta (also, BhP. ix), a/",
         "method": "direct"
       }
     ]
@@ -1894,6 +1868,19 @@
         "lemma": null,
         "gloss": null,
         "method": null
+      }
+    ]
+  },
+  "ජ්වරයනට": {
+    "freq": 6,
+    "resolved": true,
+    "words": [
+      {
+        "word": "ජ්වරයනට",
+        "iast": "jvarayanaṭa",
+        "lemma": "jvaraya+naṭa",
+        "gloss": "jvaraya=jvara m. (g. vṛṣādi) fever (differing according to the diffe | naṭa=naṭa m. (fr. prec.; but cf. Uṇ. iv, 104) actor, dancer, mime",
+        "method": "sandhi"
       }
     ]
   },
@@ -2118,19 +2105,6 @@
       }
     ]
   },
-  "මුච්ඡා": {
-    "freq": 5,
-    "resolved": true,
-    "words": [
-      {
-        "word": "මුච්ඡා",
-        "iast": "mucchā",
-        "lemma": "muc+chā",
-        "gloss": "muc=1. muc cl. 1. Ā. mocate, to cheat, Dhātup. vi, 12 (= √ mac,  | chā=chā f. covering, concealing (cf. √ chad), L.",
-        "method": "sandhi"
-      }
-    ]
-  },
   "ඌර්ධවගත": {
     "freq": 5,
     "resolved": true,
@@ -2170,6 +2144,19 @@
       }
     ]
   },
+  "ආධ්මාන": {
+    "freq": 5,
+    "resolved": false,
+    "words": [
+      {
+        "word": "ආධ්මාන",
+        "iast": "ādhmāna",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      }
+    ]
+  },
   "වාතාධික": {
     "freq": 5,
     "resolved": true,
@@ -2192,19 +2179,6 @@
         "iast": "ślīpada",
         "lemma": "ślīpada",
         "gloss": "ślī-pada n. (thought by some to be fr. √ śliṣ + pada; others suppose ślī to have the meaning ‘elephant’) morbid enlargement of the leg, swelled leg, elephantiasis, Suśr.; Bhpr. &c.",
-        "method": "direct"
-      }
-    ]
-  },
-  "ද්‍රව": {
-    "freq": 5,
-    "resolved": true,
-    "words": [
-      {
-        "word": "ද්‍රව",
-        "iast": "drava",
-        "lemma": "drava",
-        "gloss": "drava/ mfn. (fr. √ 2. dru) running (as a horse), RV. iv, 40, 2",
         "method": "direct"
       }
     ]
@@ -2274,6 +2248,19 @@
       }
     ]
   },
+  "අෂ්ඨිලා": {
+    "freq": 5,
+    "resolved": false,
+    "words": [
+      {
+        "word": "අෂ්ඨිලා",
+        "iast": "aṣṭhilā",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      }
+    ]
+  },
   "පුෂ්ටි": {
     "freq": 5,
     "resolved": true,
@@ -2326,6 +2313,19 @@
       }
     ]
   },
+  "කෘච්ඡ්ර": {
+    "freq": 5,
+    "resolved": false,
+    "words": [
+      {
+        "word": "කෘච්ඡ්ර",
+        "iast": "kṛcchra",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      }
+    ]
+  },
   "හෘද්‍ය": {
     "freq": 5,
     "resolved": true,
@@ -2362,6 +2362,19 @@
         "lemma": "avasthā+voc+ita",
         "gloss": "avasthā=ava-√ sthā P. -tiṣṭhati (impf. -atiṣṭhat; aor. Subj. -sthāt; | voc=voc See √ vac, p. 912, col. 1. | ita=ita mfn. ifc. gone",
         "method": "sandhi"
+      }
+    ]
+  },
+  "පඤ්චවිධ": {
+    "freq": 5,
+    "resolved": true,
+    "words": [
+      {
+        "word": "පඤ්චවිධ",
+        "iast": "pañcavidha",
+        "lemma": "pañcavidha",
+        "gloss": "pa/ñca—vidha (pa/ñca- or pañca/-), mfn. of 5 kinds, fivefold, ŚBr.",
+        "method": "direct"
       }
     ]
   },
@@ -2404,19 +2417,6 @@
       }
     ]
   },
-  "ප්‍ර": {
-    "freq": 5,
-    "resolved": true,
-    "words": [
-      {
-        "word": "ප්‍ර",
-        "iast": "pra",
-        "lemma": "pra",
-        "gloss": "1. pra/ ind. before",
-        "method": "direct"
-      }
-    ]
-  },
   "අක්ෂි": {
     "freq": 5,
     "resolved": true,
@@ -2452,19 +2452,6 @@
         "iast": "śamanaya",
         "lemma": "śamana",
         "gloss": "śamana mf(ī)n. calming, tranquillizing, soothing, allaying, extinguishing, destroying, KātyŚr.; MBh. &c.",
-        "method": "direct"
-      }
-    ]
-  },
-  "දේශීය": {
-    "freq": 4,
-    "resolved": true,
-    "words": [
-      {
-        "word": "දේශීය",
-        "iast": "deśīya",
-        "lemma": "deśīya",
-        "gloss": "deśīya mfn. peculiar or belonging to or inhabiting a country, provincial, native (esp. ifc., e.g. māgadha- a native of Magadha, ŚrS.)",
         "method": "direct"
       }
     ]
@@ -2586,6 +2573,19 @@
       }
     ]
   },
+  "ධාතකී": {
+    "freq": 4,
+    "resolved": true,
+    "words": [
+      {
+        "word": "ධාතකී",
+        "iast": "dhātakī",
+        "lemma": "dhātakī",
+        "gloss": "dhātakī f. Grislea Tomentosa, Suśr.",
+        "method": "direct"
+      }
+    ]
+  },
   "මන්‍යාස්තම්භ": {
     "freq": 4,
     "resolved": true,
@@ -2608,6 +2608,19 @@
         "iast": "bhājanaya",
         "lemma": "bhājana",
         "gloss": "bhā/jana n. (fr. Caus.) sharing, division (in arithm.), Col.",
+        "method": "direct"
+      }
+    ]
+  },
+  "ද්‍රව": {
+    "freq": 4,
+    "resolved": true,
+    "words": [
+      {
+        "word": "ද්‍රව",
+        "iast": "drava",
+        "lemma": "drava",
+        "gloss": "drava/ mfn. (fr. √ 2. dru) running (as a horse), RV. iv, 40, 2",
         "method": "direct"
       }
     ]
@@ -2729,19 +2742,6 @@
       }
     ]
   },
-  "ස්වර්ණ": {
-    "freq": 4,
-    "resolved": true,
-    "words": [
-      {
-        "word": "ස්වර්ණ",
-        "iast": "svarṇa",
-        "lemma": "svarṇa",
-        "gloss": "svarṇa m. (contracted from su-varṇa) a partic. Agni, Hariv.",
-        "method": "direct"
-      }
-    ]
-  },
   "ප්‍රයෝගය": {
     "freq": 4,
     "resolved": true,
@@ -2755,13 +2755,13 @@
       }
     ]
   },
-  "යෂ්මා": {
+  "යක්ෂ්මා": {
     "freq": 4,
     "resolved": false,
     "words": [
       {
-        "word": "යෂ්මා",
-        "iast": "yaṣmā",
+        "word": "යක්ෂ්මා",
+        "iast": "yakṣmā",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -2846,13 +2846,13 @@
       }
     ]
   },
-  "ශෘඩ්රසි": {
+  "ශෘධ්රසි": {
     "freq": 4,
     "resolved": false,
     "words": [
       {
-        "word": "ශෘඩ්රසි",
-        "iast": "śṛḍrasi",
+        "word": "ශෘධ්රසි",
+        "iast": "śṛdhrasi",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -2882,19 +2882,6 @@
         "lemma": "śiro",
         "gloss": "śiro in comp. for śiras.",
         "method": "direct"
-      }
-    ]
-  },
-  "සන්ධානය": {
-    "freq": 4,
-    "resolved": true,
-    "words": [
-      {
-        "word": "සන්ධානය",
-        "iast": "sandhānaya",
-        "lemma": "san+dhānaya",
-        "gloss": "san=san in comp. for sat. | dhānaya=dhā/na mfn. containing, holding (cf. uda-)",
-        "method": "sandhi"
       }
     ]
   },
@@ -2963,52 +2950,13 @@
       }
     ]
   },
-  "ප්‍රමාණය": {
-    "freq": 4,
-    "resolved": true,
-    "words": [
-      {
-        "word": "ප්‍රමාණය",
-        "iast": "pramāṇaya",
-        "lemma": "pramāṇaya",
-        "gloss": "pramāṇaya Nom. P. ˚yati, to regard or set up a person (acc.) as an authority in (loc.), Hit.; to use as evidence, Sarvad.",
-        "method": "direct"
-      }
-    ]
-  },
-  "පඤ්චවිධ": {
-    "freq": 4,
-    "resolved": true,
-    "words": [
-      {
-        "word": "පඤ්චවිධ",
-        "iast": "pañcavidha",
-        "lemma": "pañcavidha",
-        "gloss": "pa/ñca—vidha (pa/ñca- or pañca/-), mfn. of 5 kinds, fivefold, ŚBr.",
-        "method": "direct"
-      }
-    ]
-  },
-  "ද්විගංජා": {
-    "freq": 4,
-    "resolved": true,
-    "words": [
-      {
-        "word": "ද්විගංජා",
-        "iast": "dvigaṃjā",
-        "lemma": "dvi+gañjā",
-        "gloss": "dvi=dvi du. two (nom. dvau See dva). | gañjā=gañjā f. a tavern, Rājat. viii, 3028",
-        "method": "sandhi-parser"
-      }
-    ]
-  },
-  "රාජයක්ෂ්මි": {
+  "ද්විගුංජා": {
     "freq": 4,
     "resolved": false,
     "words": [
       {
-        "word": "රාජයක්ෂ්මි",
-        "iast": "rājayakṣmi",
+        "word": "ද්විගුංජා",
+        "iast": "dviguṃjā",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -3025,19 +2973,6 @@
         "lemma": null,
         "gloss": null,
         "method": null
-      }
-    ]
-  },
-  "ජ්වරයනට": {
-    "freq": 4,
-    "resolved": true,
-    "words": [
-      {
-        "word": "ජ්වරයනට",
-        "iast": "jvarayanaṭa",
-        "lemma": "jvaraya+naṭa",
-        "gloss": "jvaraya=jvara m. (g. vṛṣādi) fever (differing according to the diffe | naṭa=naṭa m. (fr. prec.; but cf. Uṇ. iv, 104) actor, dancer, mime",
-        "method": "sandhi"
       }
     ]
   },
@@ -3103,19 +3038,6 @@
         "lemma": "paribhāṣā+vaṭa",
         "gloss": "paribhāṣā=pari-bhāṣā f. speech, discourse, words, MBh.; BhP. | vaṭa=vaṭa m. (perhaps Prākṛt for vṛta, ‘surrounded, covered’; cf.",
         "method": "sandhi"
-      }
-    ]
-  },
-  "ව්‍යවහාර": {
-    "freq": 3,
-    "resolved": true,
-    "words": [
-      {
-        "word": "ව්‍යවහාර",
-        "iast": "vyavahāra",
-        "lemma": "vyavahāra",
-        "gloss": "vy-avahāra m. doing, performing, action, practice, conduct, behaviour, MBh.; Kāv. &c. (vyavahāraḥ kāryaḥ, with instr., ‘it should be acted according to’)",
-        "method": "direct"
       }
     ]
   },
@@ -3197,19 +3119,6 @@
       }
     ]
   },
-  "අග්නිමාන්දඃ": {
-    "freq": 3,
-    "resolved": true,
-    "words": [
-      {
-        "word": "අග්නිමාන්දඃ",
-        "iast": "agnimāndaḥ",
-        "lemma": "agni+māndaḥ",
-        "gloss": "agni=agni/ m. (√ ag, Uṇ.) fire, sacrificial fire (of three kinds, | māndaḥ=1. mā/nda mf(ā)n. (√ 1. mand) ‘gladdening’, N. of water in p",
-        "method": "sandhi"
-      }
-    ]
-  },
   "භූත": {
     "freq": 3,
     "resolved": true,
@@ -3285,19 +3194,6 @@
         "lemma": null,
         "gloss": null,
         "method": null
-      }
-    ]
-  },
-  "ප්‍රතිනිධි": {
-    "freq": 3,
-    "resolved": true,
-    "words": [
-      {
-        "word": "ප්‍රතිනිධි",
-        "iast": "pratinidhi",
-        "lemma": "pratinidhi",
-        "gloss": "prati-˚nidhi m. substitution",
-        "method": "direct"
       }
     ]
   },
@@ -3418,6 +3314,45 @@
       }
     ]
   },
+  "ඌර්ධ්ව": {
+    "freq": 3,
+    "resolved": false,
+    "words": [
+      {
+        "word": "ඌර්ධ්ව",
+        "iast": "ūrdhva",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      }
+    ]
+  },
+  "ශ්වෙත": {
+    "freq": 3,
+    "resolved": false,
+    "words": [
+      {
+        "word": "ශ්වෙත",
+        "iast": "śvĕta",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      }
+    ]
+  },
+  "කෘච්ඡ්රය": {
+    "freq": 3,
+    "resolved": false,
+    "words": [
+      {
+        "word": "කෘච්ඡ්රය",
+        "iast": "kṛcchraya",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      }
+    ]
+  },
   "ඵලදායක": {
     "freq": 3,
     "resolved": true,
@@ -3431,16 +3366,16 @@
       }
     ]
   },
-  "අෂ්ටාංගායුර්වේද": {
+  "ස්වර්ණ": {
     "freq": 3,
     "resolved": true,
     "words": [
       {
-        "word": "අෂ්ටාංගායුර්වේද",
-        "iast": "aṣṭāṃgāyurveda",
-        "lemma": "aṣṭāṅga+āyurveda",
-        "gloss": "aṣṭāṅga=aṣṭāṅga mf(ā)n. consisting of eight parts or members (as med | āyurveda=āyur—veda m. the science of health or medicine (it is classe",
-        "method": "sandhi-parser"
+        "word": "ස්වර්ණ",
+        "iast": "svarṇa",
+        "lemma": "svarṇa",
+        "gloss": "svarṇa m. (contracted from su-varṇa) a partic. Agni, Hariv.",
+        "method": "direct"
       }
     ]
   },
@@ -3535,6 +3470,19 @@
       }
     ]
   },
+  "සන්ධානය": {
+    "freq": 3,
+    "resolved": true,
+    "words": [
+      {
+        "word": "සන්ධානය",
+        "iast": "sandhānaya",
+        "lemma": "san+dhānaya",
+        "gloss": "san=san in comp. for sat. | dhānaya=dhā/na mfn. containing, holding (cf. uda-)",
+        "method": "sandhi"
+      }
+    ]
+  },
   "විධ": {
     "freq": 3,
     "resolved": true,
@@ -3561,16 +3509,16 @@
       }
     ]
   },
-  "වෘහණ": {
+  "ශ්‍රී": {
     "freq": 3,
-    "resolved": false,
+    "resolved": true,
     "words": [
       {
-        "word": "වෘහණ",
-        "iast": "vṛhaṇa",
-        "lemma": null,
-        "gloss": null,
-        "method": null
+        "word": "ශ්‍රී",
+        "iast": "śrī",
+        "lemma": "śrī",
+        "gloss": "1. śrī (cf. √ śrā) cl. 9. P. Ā. (Dhātup. xxxi, 3) śrīṇa/ti, śrīṇīte/ (Gr. also pf. śiśrāya, śiśriye; aor. aśraiṣīt, aśreṣṭa &c.; for aśiśrayuḥ See 2. abhi-√ śrī), to mix, mingle, cook (cf. abhi- and ā",
+        "method": "direct"
       }
     ]
   },
@@ -3583,32 +3531,6 @@
         "iast": "śiraḥ",
         "lemma": "śiraḥ",
         "gloss": "śiraḥ in comp. for śiras.",
-        "method": "direct"
-      }
-    ]
-  },
-  "ස්වරභේද": {
-    "freq": 3,
-    "resolved": true,
-    "words": [
-      {
-        "word": "ස්වරභේද",
-        "iast": "svarabheda",
-        "lemma": "svarabheda",
-        "gloss": "svara—bheda m. indistinctness of utterance, hoarseness, Suśr.",
-        "method": "direct"
-      }
-    ]
-  },
-  "ශ්වේත": {
-    "freq": 3,
-    "resolved": true,
-    "words": [
-      {
-        "word": "ශ්වේත",
-        "iast": "śveta",
-        "lemma": "śveta",
-        "gloss": "śveta/ mf(ā/ or śvenī)n. white, dressed, in white, bright (with pa/rvata m. ‘snow-mountain’, ŚBr.; with kaṭākṣa m. ‘a bright side-glance’, Saṃgīt.), RV. &c. &c.",
         "method": "direct"
       }
     ]
@@ -3743,19 +3665,6 @@
       }
     ]
   },
-  "සංස්කෘත": {
-    "freq": 3,
-    "resolved": true,
-    "words": [
-      {
-        "word": "සංස්කෘත",
-        "iast": "saṃskṛta",
-        "lemma": "saṃskṛta",
-        "gloss": "saṃ-skṛta/ (or sa/ṃ-skṛta), mfn. put together, constructed, well or completely formed, perfected, Lalit.",
-        "method": "direct"
-      }
-    ]
-  },
   "ශ්ලේෂ්මජ": {
     "freq": 3,
     "resolved": true,
@@ -3808,16 +3717,16 @@
       }
     ]
   },
-  "අභ්‍යගය": {
+  "ශතපුෂ්ප": {
     "freq": 3,
-    "resolved": false,
+    "resolved": true,
     "words": [
       {
-        "word": "අභ්‍යගය",
-        "iast": "abhyagaya",
-        "lemma": null,
-        "gloss": null,
-        "method": null
+        "word": "ශතපුෂ්ප",
+        "iast": "śatapuṣpa",
+        "lemma": "śatapuṣpa",
+        "gloss": "śata—puṣpa mf(ā)n. having a h˚ flowers, many-flowered, MW.",
+        "method": "direct"
       }
     ]
   },
@@ -3847,16 +3756,29 @@
       }
     ]
   },
-  "චාතුර්ථක": {
+  "ඌර්ධ්වජත්‍රැගත": {
     "freq": 3,
-    "resolved": true,
+    "resolved": false,
     "words": [
       {
-        "word": "චාතුර්ථක",
-        "iast": "cāturthaka",
-        "lemma": "cāturthaka",
-        "gloss": "cāturthaka mfn. appearing every 4th day, quartan (fever), Suśr.; Kathās.; AgP.",
-        "method": "direct"
+        "word": "ඌර්ධ්වජත්‍රැගත",
+        "iast": "ūrdhvajatrægata",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      }
+    ]
+  },
+  "චාතුර්ත්ථක": {
+    "freq": 3,
+    "resolved": false,
+    "words": [
+      {
+        "word": "චාතුර්ත්ථක",
+        "iast": "cāturtthaka",
+        "lemma": null,
+        "gloss": null,
+        "method": null
       }
     ]
   },
@@ -3899,16 +3821,29 @@
       }
     ]
   },
-  "ඛණ්ඩයෙහි": {
+  "දේශීය": {
     "freq": 2,
-    "resolved": false,
+    "resolved": true,
     "words": [
       {
-        "word": "ඛණ්ඩයෙහි",
-        "iast": "khaṇḍayĕhi",
-        "lemma": null,
-        "gloss": null,
-        "method": null
+        "word": "දේශීය",
+        "iast": "deśīya",
+        "lemma": "deśīya",
+        "gloss": "deśīya mfn. peculiar or belonging to or inhabiting a country, provincial, native (esp. ifc., e.g. māgadha- a native of Magadha, ŚrS.)",
+        "method": "direct"
+      }
+    ]
+  },
+  "ව්‍යවහාර": {
+    "freq": 2,
+    "resolved": true,
+    "words": [
+      {
+        "word": "ව්‍යවහාර",
+        "iast": "vyavahāra",
+        "lemma": "vyavahāra",
+        "gloss": "vy-avahāra m. doing, performing, action, practice, conduct, behaviour, MBh.; Kāv. &c. (vyavahāraḥ kāryaḥ, with instr., ‘it should be acted according to’)",
+        "method": "direct"
       }
     ]
   },
@@ -3921,19 +3856,6 @@
         "iast": "svarasaya",
         "lemma": "svarasa",
         "gloss": "sva—rasa m. own (unadulterated) juice or essence, MBh.; Car. &c.",
-        "method": "direct"
-      }
-    ]
-  },
-  "භස්මය": {
-    "freq": 2,
-    "resolved": true,
-    "words": [
-      {
-        "word": "භස්මය",
-        "iast": "bhasmaya",
-        "lemma": "bhasma",
-        "gloss": "bhasma in comp. for bhasman.",
         "method": "direct"
       }
     ]
@@ -4172,6 +4094,32 @@
       }
     ]
   },
+  "ප්‍රතිනිධි": {
+    "freq": 2,
+    "resolved": true,
+    "words": [
+      {
+        "word": "ප්‍රතිනිධි",
+        "iast": "pratinidhi",
+        "lemma": "pratinidhi",
+        "gloss": "prati-˚nidhi m. substitution",
+        "method": "direct"
+      }
+    ]
+  },
+  "මධුමේහයෙහි": {
+    "freq": 2,
+    "resolved": false,
+    "words": [
+      {
+        "word": "මධුමේහයෙහි",
+        "iast": "madhumehayĕhi",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      }
+    ]
+  },
   "අක්ෂිරෝගයන්හි": {
     "freq": 2,
     "resolved": false,
@@ -4237,29 +4185,16 @@
       }
     ]
   },
-  "මධුර": {
+  "පාර්ශ්වාර්ති": {
     "freq": 2,
-    "resolved": true,
+    "resolved": false,
     "words": [
       {
-        "word": "මධුර",
-        "iast": "madhura",
-        "lemma": "madhura",
-        "gloss": "madhura mf(ā)n. sweet, pleasant, charming, delightful, ĀśvGṛ.; R.; Suśr. &c.",
-        "method": "direct"
-      }
-    ]
-  },
-  "පදාර්ථ": {
-    "freq": 2,
-    "resolved": true,
-    "words": [
-      {
-        "word": "පදාර්ථ",
-        "iast": "padārtha",
-        "lemma": "padārtha",
-        "gloss": "padārtha m. the meaning of a word, VPrāt.; Prab.; BhP. &c. (ifc. also -ka, Pat.)",
-        "method": "direct"
+        "word": "පාර්ශ්වාර්ති",
+        "iast": "pārśvārti",
+        "lemma": null,
+        "gloss": null,
+        "method": null
       }
     ]
   },
@@ -4273,19 +4208,6 @@
         "lemma": "śās+raṅga+dhara",
         "gloss": "śās=1. śās (cf. √ śaṃs) cl. 2. P. (Dhātup. xxiv, 67) śāsti (Ved. | raṅga=raṅga raṅgita, raṅgin See p. 862. | dhara=dhara mf(ā)n. (√ dhṛ) bearing, supporting (scil. the world, ",
         "method": "sandhi-parser"
-      }
-    ]
-  },
-  "සුගන්ධ": {
-    "freq": 2,
-    "resolved": true,
-    "words": [
-      {
-        "word": "සුගන්ධ",
-        "iast": "sugandha",
-        "lemma": "sugandha",
-        "gloss": "su—gandha m. a fragrant smell, fragrance, R.",
-        "method": "direct"
       }
     ]
   },
@@ -4324,6 +4246,19 @@
         "iast": "koṣṭha",
         "lemma": "koṣṭha",
         "gloss": "koṣṭha m. (√ kuṣ?; probably related to kukṣi/ and ko/śa), any one of the viscera of the body (particularly the stomach, abdomen), MBh.; Suśr. &c.",
+        "method": "direct"
+      }
+    ]
+  },
+  "වෘද්ධදාරක": {
+    "freq": 2,
+    "resolved": true,
+    "words": [
+      {
+        "word": "වෘද්ධදාරක",
+        "iast": "vṛddhadāraka",
+        "lemma": "vṛddhadāraka",
+        "gloss": "vṛddha—dāra or vṛddha—dāraka, m., vṛddha—dāru, n. Argyreia Speciosa or Argentea, L.",
         "method": "direct"
       }
     ]
@@ -4390,6 +4325,32 @@
         "lemma": "dadhi+mastu",
         "gloss": "dadhi=1. da/dhi mfn. (2, 171, Vārtt. 3) giving, RV. x, 46, 1; | mastu=ma/stu n. sour cream, TS. &c. &c.",
         "method": "sandhi"
+      }
+    ]
+  },
+  "වෘක්ෂාම්ල": {
+    "freq": 2,
+    "resolved": true,
+    "words": [
+      {
+        "word": "වෘක්ෂාම්ල",
+        "iast": "vṛkṣāmla",
+        "lemma": "vṛkṣāmla",
+        "gloss": "vṛkṣāmla m. the hog-plum, Spondias Mangifera",
+        "method": "direct"
+      }
+    ]
+  },
+  "සිධ්ම": {
+    "freq": 2,
+    "resolved": false,
+    "words": [
+      {
+        "word": "සිධ්ම",
+        "iast": "sidhma",
+        "lemma": null,
+        "gloss": null,
+        "method": null
       }
     ]
   },
@@ -4484,19 +4445,6 @@
       }
     ]
   },
-  "ඌර්ධව": {
-    "freq": 2,
-    "resolved": true,
-    "words": [
-      {
-        "word": "ඌර්ධව",
-        "iast": "ūrdhava",
-        "lemma": "ūrdha",
-        "gloss": "ūrdha ūrdhaka, an incorrect spelling for ūrdhva, ūrdhvaka below.",
-        "method": "direct"
-      }
-    ]
-  },
   "ස්මරණ": {
     "freq": 2,
     "resolved": true,
@@ -4520,6 +4468,19 @@
         "lemma": "karṣa",
         "gloss": "karṣa m. (√ kṛṣ), the act of drawing, dragging, Pāṇ.",
         "method": "direct"
+      }
+    ]
+  },
+  "ජ්වය": {
+    "freq": 2,
+    "resolved": false,
+    "words": [
+      {
+        "word": "ජ්වය",
+        "iast": "jvaya",
+        "lemma": null,
+        "gloss": null,
+        "method": null
       }
     ]
   },
@@ -4556,19 +4517,6 @@
       {
         "word": "ලඝුපුටයකින්",
         "iast": "laghupuṭayakin",
-        "lemma": null,
-        "gloss": null,
-        "method": null
-      }
-    ]
-  },
-  "ශ්වෙත": {
-    "freq": 2,
-    "resolved": false,
-    "words": [
-      {
-        "word": "ශ්වෙත",
-        "iast": "śvĕta",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -4614,16 +4562,16 @@
       }
     ]
   },
-  "කෘය": {
+  "අෂ්ටාංගායුර්වේද": {
     "freq": 2,
     "resolved": true,
     "words": [
       {
-        "word": "කෘය",
-        "iast": "kṛya",
-        "lemma": "kṛ",
-        "gloss": "1. kṛ Ved. I) cl. 2. P. 2. sg. ka/rṣi du. kṛtha/s pl. kṛtha/; Ā. 2. sg. kṛṣe/; impf. 2. and 3. sg. a/kar, 3. sg. rarely a/kat (ŚBr. iii, xi) ; 3. du. a/kartām; pl. a/karma, a/karta (also, BhP. ix), a/",
-        "method": "direct"
+        "word": "අෂ්ටාංගායුර්වේද",
+        "iast": "aṣṭāṃgāyurveda",
+        "lemma": "aṣṭāṅga+āyurveda",
+        "gloss": "aṣṭāṅga=aṣṭāṅga mf(ā)n. consisting of eight parts or members (as med | āyurveda=āyur—veda m. the science of health or medicine (it is classe",
+        "method": "sandhi-parser"
       }
     ]
   },
@@ -4702,6 +4650,19 @@
         "lemma": "klānta",
         "gloss": "klānta mfn. tired, fatigued, exhausted, languishing, wearied, MBh.; R.; Śak.; Megh. &c.",
         "method": "direct"
+      }
+    ]
+  },
+  "යකෘත්රෝග": {
+    "freq": 2,
+    "resolved": true,
+    "words": [
+      {
+        "word": "යකෘත්රෝග",
+        "iast": "yakṛtroga",
+        "lemma": "yakṛt+roga",
+        "gloss": "yakṛt=ya/kṛt n. (the weak cases are optionally formed fr. a base y | roga=ro/ga m. (√ 1. ruj) ‘breaking up of strength’, disease, infi",
+        "method": "sandhi"
       }
     ]
   },
@@ -4861,42 +4822,29 @@
       }
     ]
   },
-  "ගෘධ්රැසි": {
+  "ගුදභ්රංශ": {
     "freq": 2,
     "resolved": false,
     "words": [
       {
-        "word": "ගෘධ්රැසි",
-        "iast": "gṛdhræsi",
+        "word": "ගුදභ්රංශ",
+        "iast": "gudabhraṃśa",
         "lemma": null,
         "gloss": null,
         "method": null
       }
     ]
   },
-  "ගුදශ": {
+  "හෘද්ශූල": {
     "freq": 2,
     "resolved": false,
     "words": [
       {
-        "word": "ගුදශ",
-        "iast": "gudaśa",
+        "word": "හෘද්ශූල",
+        "iast": "hṛdśūla",
         "lemma": null,
         "gloss": null,
         "method": null
-      }
-    ]
-  },
-  "හෘද්භූල": {
-    "freq": 2,
-    "resolved": true,
-    "words": [
-      {
-        "word": "හෘද්භූල",
-        "iast": "hṛdbhūla",
-        "lemma": "hṛt+bhu+ula",
-        "gloss": "hṛt=hṛt mfn. (only ifc.) bringing, carrying, carrying away, seiz | bhu=bhu mfn. (ifc.) = 2. bhū, becoming being existing, produced  | ula=ula/ m. a kind of wild animal, AV. xii, 1, 49; VS.; MaitrS.",
-        "method": "sandhi-parser"
       }
     ]
   },
@@ -4926,6 +4874,19 @@
       }
     ]
   },
+  "ශඨි": {
+    "freq": 2,
+    "resolved": false,
+    "words": [
+      {
+        "word": "ශඨි",
+        "iast": "śaṭhi",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      }
+    ]
+  },
   "කෘශතා": {
     "freq": 2,
     "resolved": true,
@@ -4949,6 +4910,19 @@
         "lemma": "akṣa",
         "gloss": "1. a/kṣa m. an axle, axis (in this sense also n., L.)",
         "method": "direct"
+      }
+    ]
+  },
+  "වෘංහණ": {
+    "freq": 2,
+    "resolved": false,
+    "words": [
+      {
+        "word": "වෘංහණ",
+        "iast": "vṛṃhaṇa",
+        "lemma": null,
+        "gloss": null,
+        "method": null
       }
     ]
   },
@@ -5017,6 +4991,19 @@
       }
     ]
   },
+  "ස්වරභේද": {
+    "freq": 2,
+    "resolved": true,
+    "words": [
+      {
+        "word": "ස්වරභේද",
+        "iast": "svarabheda",
+        "lemma": "svarabheda",
+        "gloss": "svara—bheda m. indistinctness of utterance, hoarseness, Suśr.",
+        "method": "direct"
+      }
+    ]
+  },
   "පුෂ්ටිමත්": {
     "freq": 2,
     "resolved": true,
@@ -5027,6 +5014,45 @@
         "lemma": "puṣṭimat",
         "gloss": "puṣṭi—ma/t mfn. thriving, abundant, prosperous, well off, RV. &c. &c.",
         "method": "direct"
+      }
+    ]
+  },
+  "ප්‍රමාණය": {
+    "freq": 2,
+    "resolved": true,
+    "words": [
+      {
+        "word": "ප්‍රමාණය",
+        "iast": "pramāṇaya",
+        "lemma": "pramāṇaya",
+        "gloss": "pramāṇaya Nom. P. ˚yati, to regard or set up a person (acc.) as an authority in (loc.), Hit.; to use as evidence, Sarvad.",
+        "method": "direct"
+      }
+    ]
+  },
+  "ශ්වේත": {
+    "freq": 2,
+    "resolved": true,
+    "words": [
+      {
+        "word": "ශ්වේත",
+        "iast": "śveta",
+        "lemma": "śveta",
+        "gloss": "śveta/ mf(ā/ or śvenī)n. white, dressed, in white, bright (with pa/rvata m. ‘snow-mountain’, ŚBr.; with kaṭākṣa m. ‘a bright side-glance’, Saṃgīt.), RV. &c. &c.",
+        "method": "direct"
+      }
+    ]
+  },
+  "ඵුස්ඵුස": {
+    "freq": 2,
+    "resolved": false,
+    "words": [
+      {
+        "word": "ඵුස්ඵුස",
+        "iast": "phusphusa",
+        "lemma": null,
+        "gloss": null,
+        "method": null
       }
     ]
   },
@@ -5160,6 +5186,32 @@
       }
     ]
   },
+  "ආයුෂට": {
+    "freq": 2,
+    "resolved": false,
+    "words": [
+      {
+        "word": "ආයුෂට",
+        "iast": "āyuṣaṭa",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      }
+    ]
+  },
+  "මූත්‍රකෘච්ජ්ර": {
+    "freq": 2,
+    "resolved": false,
+    "words": [
+      {
+        "word": "මූත්‍රකෘච්ජ්ර",
+        "iast": "mūtrakṛcjra",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      }
+    ]
+  },
   "ශාන්තිය": {
     "freq": 2,
     "resolved": true,
@@ -5261,19 +5313,6 @@
         "lemma": "tri",
         "gloss": "tri/ m. tra/yas f. nom. acc. tisra/s n. trī/ṇi [trī/, RV.; ŚBr. xi] 3 RV. &c. (tribhi/s & tisṛ/bhis, &c., RV.; only once tri/bhis [viii, 59, 5] with the later accentuation, cf. Pāṇ. vi, 1, 177 and 180",
         "method": "direct"
-      }
-    ]
-  },
-  "ගුදහ්රශ": {
-    "freq": 2,
-    "resolved": false,
-    "words": [
-      {
-        "word": "ගුදහ්රශ",
-        "iast": "gudahraśa",
-        "lemma": null,
-        "gloss": null,
-        "method": null
       }
     ]
   },
@@ -5524,45 +5563,6 @@
       }
     ]
   },
-  "ආසවාරිෂ්ට": {
-    "freq": 2,
-    "resolved": true,
-    "words": [
-      {
-        "word": "ආසවාරිෂ්ට",
-        "iast": "āsavāriṣṭa",
-        "lemma": "āsa+vār+iṣṭa",
-        "gloss": "āsa=1. āsa m. seat (in sv-āsa-stha/, q.v.), RV.; TS.; ŚBr. &c. | vār=vār n. (said to be fr. √ 1. vṛ) water, RV. &c. &c. (n. pl. o | iṣṭa=1. iṣṭa/ mfn. (for 2. See s.v.), sought, ŚBr.",
-        "method": "sandhi"
-      }
-    ]
-  },
-  "විඥානය": {
-    "freq": 2,
-    "resolved": true,
-    "words": [
-      {
-        "word": "විඥානය",
-        "iast": "vijñānaya",
-        "lemma": "vijñāna",
-        "gloss": "vi-jñā/na n. (ifc. f(ā). ) the act of distinguishing or discerning, understanding, comprehending, recognizing, intelligence, knowledge, AV. &c. &c.",
-        "method": "direct"
-      }
-    ]
-  },
-  "ග්‍රන්ථයන්හි": {
-    "freq": 2,
-    "resolved": false,
-    "words": [
-      {
-        "word": "ග්‍රන්ථයන්හි",
-        "iast": "granthayanhi",
-        "lemma": null,
-        "gloss": null,
-        "method": null
-      }
-    ]
-  },
   "නිශ්චලව": {
     "freq": 2,
     "resolved": true,
@@ -5628,29 +5628,16 @@
       }
     ]
   },
-  "අෂ්ටාදර": {
+  "අෂ්ටෝදර": {
     "freq": 2,
-    "resolved": true,
+    "resolved": false,
     "words": [
       {
-        "word": "අෂ්ටාදර",
-        "iast": "aṣṭādara",
-        "lemma": "aṣṭā+dara",
-        "gloss": "aṣṭā=aṣṭā (in comp. for aṣṭan) | dara=dara mfn. (Pāṇ. iii, 3, 58) (√ dṝ) ifc., cleaving, breaking ",
-        "method": "sandhi"
-      }
-    ]
-  },
-  "ශ්‍රී": {
-    "freq": 2,
-    "resolved": true,
-    "words": [
-      {
-        "word": "ශ්‍රී",
-        "iast": "śrī",
-        "lemma": "śrī",
-        "gloss": "1. śrī (cf. √ śrā) cl. 9. P. Ā. (Dhātup. xxxi, 3) śrīṇa/ti, śrīṇīte/ (Gr. also pf. śiśrāya, śiśriye; aor. aśraiṣīt, aśreṣṭa &c.; for aśiśrayuḥ See 2. abhi-√ śrī), to mix, mingle, cook (cf. abhi- and ā",
-        "method": "direct"
+        "word": "අෂ්ටෝදර",
+        "iast": "aṣṭodara",
+        "lemma": null,
+        "gloss": null,
+        "method": null
       }
     ]
   },
@@ -5680,6 +5667,19 @@
       }
     ]
   },
+  "පුෂ්ප": {
+    "freq": 2,
+    "resolved": true,
+    "words": [
+      {
+        "word": "පුෂ්ප",
+        "iast": "puṣpa",
+        "lemma": "puṣpa",
+        "gloss": "pu/ṣpa n. (for puṣka?) a flower, blossom (ifc. f(ā). , in names of plants oftener f(ī). ; cf. Pāṇ. iv, 1, 64, Vārtt. 1), AV. &c. &c.",
+        "method": "direct"
+      }
+    ]
+  },
   "සම්බන්ධ": {
     "freq": 2,
     "resolved": true,
@@ -5706,13 +5706,13 @@
       }
     ]
   },
-  "අසෘද්දර": {
+  "අසෘග්දර": {
     "freq": 2,
     "resolved": false,
     "words": [
       {
-        "word": "අසෘද්දර",
-        "iast": "asṛddara",
+        "word": "අසෘග්දර",
+        "iast": "asṛgdara",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -5758,19 +5758,6 @@
       }
     ]
   },
-  "අරිෂ්ටය": {
-    "freq": 2,
-    "resolved": true,
-    "words": [
-      {
-        "word": "අරිෂ්ටය",
-        "iast": "ariṣṭaya",
-        "lemma": "ariṣṭa",
-        "gloss": "a/-riṣṭa mf(ā)n. unhurt, RV. &c.",
-        "method": "direct"
-      }
-    ]
-  },
   "ස්මෘති": {
     "freq": 2,
     "resolved": true,
@@ -5794,6 +5781,19 @@
         "lemma": "mṛta",
         "gloss": "mṛta/ mfn. dead, deceased, death-like, torpid, rigid, RV. &c. &c.",
         "method": "direct"
+      }
+    ]
+  },
+  "අභ්‍යංගයට": {
+    "freq": 2,
+    "resolved": false,
+    "words": [
+      {
+        "word": "අභ්‍යංගයට",
+        "iast": "abhyaṃgayaṭa",
+        "lemma": null,
+        "gloss": null,
+        "method": null
       }
     ]
   },
@@ -5888,16 +5888,16 @@
       }
     ]
   },
-  "ශතපුෂ්ප": {
+  "ශීර්ෂාභ්‍යංග": {
     "freq": 2,
-    "resolved": true,
+    "resolved": false,
     "words": [
       {
-        "word": "ශතපුෂ්ප",
-        "iast": "śatapuṣpa",
-        "lemma": "śatapuṣpa",
-        "gloss": "śata—puṣpa mf(ā)n. having a h˚ flowers, many-flowered, MW.",
-        "method": "direct"
+        "word": "ශීර්ෂාභ්‍යංග",
+        "iast": "śīrṣābhyaṃga",
+        "lemma": null,
+        "gloss": null,
+        "method": null
       }
     ]
   },
@@ -5927,6 +5927,19 @@
       }
     ]
   },
+  "අභ්‍යඞ්ග": {
+    "freq": 2,
+    "resolved": false,
+    "words": [
+      {
+        "word": "අභ්‍යඞ්ග",
+        "iast": "abhyaṅga",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      }
+    ]
+  },
   "සවරභේද": {
     "freq": 2,
     "resolved": true,
@@ -5953,6 +5966,19 @@
       }
     ]
   },
+  "ගුදහ්රංශ": {
+    "freq": 2,
+    "resolved": false,
+    "words": [
+      {
+        "word": "ගුදහ්රංශ",
+        "iast": "gudahraṃśa",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      }
+    ]
+  },
   "මූත්‍රකෘච්ඡර": {
     "freq": 2,
     "resolved": true,
@@ -5966,19 +5992,6 @@
       }
     ]
   },
-  "සෘතය": {
-    "freq": 2,
-    "resolved": true,
-    "words": [
-      {
-        "word": "සෘතය",
-        "iast": "sṛtaya",
-        "lemma": "sṛta",
-        "gloss": "sṛta/ mfn. (cf. sūrta) going, running &c. (see bhujaga-śiśu-sṛta), Hariv.",
-        "method": "direct"
-      }
-    ]
-  },
   "අලක්ෂ්මිය": {
     "freq": 2,
     "resolved": false,
@@ -5989,32 +6002,6 @@
         "lemma": null,
         "gloss": null,
         "method": null
-      }
-    ]
-  },
-  "ඌර්ධජත්‍රැගත": {
-    "freq": 2,
-    "resolved": false,
-    "words": [
-      {
-        "word": "ඌර්ධජත්‍රැගත",
-        "iast": "ūrdhajatrægata",
-        "lemma": null,
-        "gloss": null,
-        "method": null
-      }
-    ]
-  },
-  "දෝෂස්න": {
-    "freq": 2,
-    "resolved": true,
-    "words": [
-      {
-        "word": "දෝෂස්න",
-        "iast": "doṣasna",
-        "lemma": "doṣa+sna",
-        "gloss": "doṣa=1. doṣa m. evening, darkness (only BhP., where personified a | sna=sna , snapana. See below.",
-        "method": "sandhi"
       }
     ]
   },
@@ -6041,6 +6028,19 @@
         "lemma": "abhiṣyanda",
         "gloss": "abhi-ṣyanda or abhisyanda, as, m. oozing or flowing, L.; running at the eyes, Suśr.; great increase or enlargement, Ragh.; Kum. (Cf. pittābhiṣyanda, raktābh˚, vātābh˚, śleṣmābh˚.)",
         "method": "direct"
+      }
+    ]
+  },
+  "ප්‍රියංගු": {
+    "freq": 2,
+    "resolved": false,
+    "words": [
+      {
+        "word": "ප්‍රියංගු",
+        "iast": "priyaṃgu",
+        "lemma": null,
+        "gloss": null,
+        "method": null
       }
     ]
   },
@@ -6161,6 +6161,19 @@
       }
     ]
   },
+  "ඛණ්ඩයෙහි": {
+    "freq": 1,
+    "resolved": false,
+    "words": [
+      {
+        "word": "ඛණ්ඩයෙහි",
+        "iast": "khaṇḍayĕhi",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      }
+    ]
+  },
   "ශාන්ත": {
     "freq": 1,
     "resolved": true,
@@ -6171,45 +6184,6 @@
         "lemma": "śānta",
         "gloss": "1. śānta mfn. (perhaps always w.r. for 1. śāta, q.v.) = śānita, L.",
         "method": "direct"
-      }
-    ]
-  },
-  "ගෞරිපාෂාණම්": {
-    "freq": 1,
-    "resolved": false,
-    "words": [
-      {
-        "word": "ගෞරිපාෂාණම්",
-        "iast": "gauripāṣāṇam",
-        "lemma": null,
-        "gloss": null,
-        "method": null
-      }
-    ]
-  },
-  "ගෞරීපාෂාණම්": {
-    "freq": 1,
-    "resolved": false,
-    "words": [
-      {
-        "word": "ගෞරීපාෂාණම්",
-        "iast": "gaurīpāṣāṇam",
-        "lemma": null,
-        "gloss": null,
-        "method": null
-      }
-    ]
-  },
-  "ලේඛනයකිනි": {
-    "freq": 1,
-    "resolved": false,
-    "words": [
-      {
-        "word": "ලේඛනයකිනි",
-        "iast": "lekhanayakini",
-        "lemma": null,
-        "gloss": null,
-        "method": null
       }
     ]
   },
@@ -6298,6 +6272,19 @@
       {
         "word": "කෂායෙකි",
         "iast": "kaṣāyĕki",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      }
+    ]
+  },
+  "විස්ඵොට": {
+    "freq": 1,
+    "resolved": false,
+    "words": [
+      {
+        "word": "විස්ඵොට",
+        "iast": "visphŏṭa",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -6681,13 +6668,13 @@
       }
     ]
   },
-  "විශිෂ්ඨයි.ගර": {
+  "විශිෂ්ඨයි": {
     "freq": 1,
     "resolved": false,
     "words": [
       {
-        "word": "විශිෂ්ඨයි.ගර",
-        "iast": "viśiṣṭhayi.gara",
+        "word": "විශිෂ්ඨයි",
+        "iast": "viśiṣṭhayi",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -6902,19 +6889,6 @@
       }
     ]
   },
-  "ආර්‍ධන": {
-    "freq": 1,
-    "resolved": true,
-    "words": [
-      {
-        "word": "ආර්‍ධන",
-        "iast": "ārdhana",
-        "lemma": "ārdh+ana",
-        "gloss": "ārdh=ārdh (ā-√ ṛdh) P. (Pot. 2. sg. ā/-ṛdhyās, RV. iii, 50, 1) to | ana=1. an-, occasionally ana-, (before a vowel) the substitute f",
-        "method": "sandhi"
-      }
-    ]
-  },
   "හෘදශූල": {
     "freq": 1,
     "resolved": true,
@@ -6941,13 +6915,13 @@
       }
     ]
   },
-  "යකෘත්මුල": {
+  "යකෘත්ශූල": {
     "freq": 1,
     "resolved": false,
     "words": [
       {
-        "word": "යකෘත්මුල",
-        "iast": "yakṛtmula",
+        "word": "යකෘත්ශූල",
+        "iast": "yakṛtśūla",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -7006,6 +6980,19 @@
       }
     ]
   },
+  "ලෝධ්ර": {
+    "freq": 1,
+    "resolved": false,
+    "words": [
+      {
+        "word": "ලෝධ්ර",
+        "iast": "lodhra",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      }
+    ]
+  },
   "අණ්ඩවෘධිය": {
     "freq": 1,
     "resolved": false,
@@ -7013,19 +7000,6 @@
       {
         "word": "අණ්ඩවෘධිය",
         "iast": "aṇḍavṛdhiya",
-        "lemma": null,
-        "gloss": null,
-        "method": null
-      }
-    ]
-  },
-  "මධුමේහයෙහි": {
-    "freq": 1,
-    "resolved": false,
-    "words": [
-      {
-        "word": "මධුමේහයෙහි",
-        "iast": "madhumehayĕhi",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -7123,16 +7097,16 @@
       }
     ]
   },
-  "විභේද": {
+  "විට්භේද": {
     "freq": 1,
-    "resolved": true,
+    "resolved": false,
     "words": [
       {
-        "word": "විභේද",
-        "iast": "vibheda",
-        "lemma": "vibheda",
-        "gloss": "vi-bheda m. breaking asunder, splitting, piercing, division, separation, MBh.; R. &c.",
-        "method": "direct"
+        "word": "විට්භේද",
+        "iast": "viṭbheda",
+        "lemma": null,
+        "gloss": null,
+        "method": null
       }
     ]
   },
@@ -7266,26 +7240,13 @@
       }
     ]
   },
-  "අෂ්ටාවශේෂිත": {
-    "freq": 1,
-    "resolved": true,
-    "words": [
-      {
-        "word": "අෂ්ටාවශේෂිත",
-        "iast": "aṣṭāvaśeṣita",
-        "lemma": "aṣṭa+avaśeṣita",
-        "gloss": "aṣṭa=1. aṣṭa mfn. (√ akṣ; cf. nir-√ akṣ) ‘marked, branded’, only  | avaśeṣita=ava-śeṣita mfn. left as a remnant, remaining, MBh. i, 5129, ",
-        "method": "sandhi-parser"
-      }
-    ]
-  },
-  "මේම්භ": {
+  "අෂ්ටාවශෙෂිත": {
     "freq": 1,
     "resolved": false,
     "words": [
       {
-        "word": "මේම්භ",
-        "iast": "membha",
+        "word": "අෂ්ටාවශෙෂිත",
+        "iast": "aṣṭāvaśĕṣita",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -7448,16 +7409,16 @@
       }
     ]
   },
-  "ෂ්මකජ්වර": {
+  "ශ්ල්ෂ්මකජ්වර": {
     "freq": 1,
-    "resolved": true,
+    "resolved": false,
     "words": [
       {
-        "word": "ෂ්මකජ්වර",
-        "iast": "ṣmakajvara",
-        "lemma": "ṣma+kaj+vara",
-        "gloss": "ṣma=sma, smā, (or ṣma, ṣmā), ind. a particle perhaps originally  | kaj=kaj cl. 1. P. kajati, to be happy; to be confused with joy o | vara=1. va/ra m. (fr. √ 1. vṛ), ‘environing’, ‘enclosing’, circum",
-        "method": "sandhi"
+        "word": "ශ්ල්ෂ්මකජ්වර",
+        "iast": "ślṣmakajvara",
+        "lemma": null,
+        "gloss": null,
+        "method": null
       }
     ]
   },
@@ -7578,16 +7539,29 @@
       }
     ]
   },
-  "ෂෝද": {
+  "මධුර": {
     "freq": 1,
-    "resolved": false,
+    "resolved": true,
     "words": [
       {
-        "word": "ෂෝද",
-        "iast": "ṣoda",
-        "lemma": null,
-        "gloss": null,
-        "method": null
+        "word": "මධුර",
+        "iast": "madhura",
+        "lemma": "madhura",
+        "gloss": "madhura mf(ā)n. sweet, pleasant, charming, delightful, ĀśvGṛ.; R.; Suśr. &c.",
+        "method": "direct"
+      }
+    ]
+  },
+  "පදාර්ථ": {
+    "freq": 1,
+    "resolved": true,
+    "words": [
+      {
+        "word": "පදාර්ථ",
+        "iast": "padārtha",
+        "lemma": "padārtha",
+        "gloss": "padārtha m. the meaning of a word, VPrāt.; Prab.; BhP. &c. (ifc. also -ka, Pat.)",
+        "method": "direct"
       }
     ]
   },
@@ -7617,6 +7591,19 @@
       }
     ]
   },
+  "සුගන්ධ": {
+    "freq": 1,
+    "resolved": true,
+    "words": [
+      {
+        "word": "සුගන්ධ",
+        "iast": "sugandha",
+        "lemma": "sugandha",
+        "gloss": "su—gandha m. a fragrant smell, fragrance, R.",
+        "method": "direct"
+      }
+    ]
+  },
   "ප්‍රමාණයෙන්": {
     "freq": 1,
     "resolved": false,
@@ -7643,13 +7630,13 @@
       }
     ]
   },
-  "සූක්ෂ්මති": {
+  "සූක්ෂ්මාති": {
     "freq": 1,
     "resolved": false,
     "words": [
       {
-        "word": "සූක්ෂ්මති",
-        "iast": "sūkṣmati",
+        "word": "සූක්ෂ්මාති",
+        "iast": "sūkṣmāti",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -7747,6 +7734,19 @@
       }
     ]
   },
+  "උෂ්ණෝදකය": {
+    "freq": 1,
+    "resolved": false,
+    "words": [
+      {
+        "word": "උෂ්ණෝදකය",
+        "iast": "uṣṇodakaya",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      }
+    ]
+  },
   "විෂමභාගව": {
     "freq": 1,
     "resolved": true,
@@ -7770,19 +7770,6 @@
         "lemma": null,
         "gloss": null,
         "method": null
-      }
-    ]
-  },
-  "වෘද්ධදාරක": {
-    "freq": 1,
-    "resolved": true,
-    "words": [
-      {
-        "word": "වෘද්ධදාරක",
-        "iast": "vṛddhadāraka",
-        "lemma": "vṛddhadāraka",
-        "gloss": "vṛddha—dāra or vṛddha—dāraka, m., vṛddha—dāru, n. Argyreia Speciosa or Argentea, L.",
-        "method": "direct"
       }
     ]
   },
@@ -7994,13 +7981,13 @@
       }
     ]
   },
-  "කඵා‍ෙද්භූත": {
+  "කඵොද්භූත": {
     "freq": 1,
     "resolved": false,
     "words": [
       {
-        "word": "කඵා‍ෙද්භූත",
-        "iast": "kaphāĕdbhūta",
+        "word": "කඵොද්භූත",
+        "iast": "kaphŏdbhūta",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -8121,19 +8108,6 @@
         "lemma": "arśas+vala",
         "gloss": "arśas=a/rśas n. piles, hemorrhoids, VS. xii, 97, &c. | vala=1. vala/ m. ‘enclosure’, a cave, cavern, RV.; AV.; Br.",
         "method": "sandhi"
-      }
-    ]
-  },
-  "වෘක්ෂාම්ල": {
-    "freq": 1,
-    "resolved": true,
-    "words": [
-      {
-        "word": "වෘක්ෂාම්ල",
-        "iast": "vṛkṣāmla",
-        "lemma": "vṛkṣāmla",
-        "gloss": "vṛkṣāmla m. the hog-plum, Spondias Mangifera",
-        "method": "direct"
       }
     ]
   },
@@ -8579,16 +8553,42 @@
       }
     ]
   },
-  "උෂ්ණාදක": {
+  "කෘච්ජ්ර": {
     "freq": 1,
-    "resolved": true,
+    "resolved": false,
     "words": [
       {
-        "word": "උෂ්ණාදක",
-        "iast": "uṣṇādaka",
-        "lemma": "uṣṇā+daka",
-        "gloss": "uṣṇā=uṣṇā (ā), f. heat, L. | daka=daka n. = ud˚, water, Phetk. xvii",
-        "method": "sandhi"
+        "word": "කෘච්ජ්ර",
+        "iast": "kṛcjra",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      }
+    ]
+  },
+  "ජ්ලීහ": {
+    "freq": 1,
+    "resolved": false,
+    "words": [
+      {
+        "word": "ජ්ලීහ",
+        "iast": "jlīha",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      }
+    ]
+  },
+  "උෂ්ණොදක": {
+    "freq": 1,
+    "resolved": false,
+    "words": [
+      {
+        "word": "උෂ්ණොදක",
+        "iast": "uṣṇŏdaka",
+        "lemma": null,
+        "gloss": null,
+        "method": null
       }
     ]
   },
@@ -8865,13 +8865,13 @@
       }
     ]
   },
-  "-ශොක": {
+  "ශොක": {
     "freq": 1,
     "resolved": false,
     "words": [
       {
-        "word": "-ශොක",
-        "iast": "-śŏka",
+        "word": "ශොක",
+        "iast": "śŏka",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -9021,19 +9021,6 @@
       }
     ]
   },
-  "යකෘරෝග": {
-    "freq": 1,
-    "resolved": false,
-    "words": [
-      {
-        "word": "යකෘරෝග",
-        "iast": "yakṛroga",
-        "lemma": null,
-        "gloss": null,
-        "method": null
-      }
-    ]
-  },
   "චිරොත්ථිත": {
     "freq": 1,
     "resolved": false,
@@ -9151,6 +9138,19 @@
       }
     ]
   },
+  "භස්මය": {
+    "freq": 1,
+    "resolved": true,
+    "words": [
+      {
+        "word": "භස්මය",
+        "iast": "bhasmaya",
+        "lemma": "bhasma",
+        "gloss": "bhasma in comp. for bhasman.",
+        "method": "direct"
+      }
+    ]
+  },
   "විධානයෙන්": {
     "freq": 1,
     "resolved": false,
@@ -9187,19 +9187,6 @@
         "lemma": null,
         "gloss": null,
         "method": null
-      }
-    ]
-  },
-  "යකෘත්රෝග": {
-    "freq": 1,
-    "resolved": true,
-    "words": [
-      {
-        "word": "යකෘත්රෝග",
-        "iast": "yakṛtroga",
-        "lemma": "yakṛt+roga",
-        "gloss": "yakṛt=ya/kṛt n. (the weak cases are optionally formed fr. a base y | roga=ro/ga m. (√ 1. ruj) ‘breaking up of strength’, disease, infi",
-        "method": "sandhi"
       }
     ]
   },
@@ -9242,13 +9229,13 @@
       }
     ]
   },
-  "ශා.සං": {
+  "ශා": {
     "freq": 1,
     "resolved": false,
     "words": [
       {
-        "word": "ශා.සං",
-        "iast": "śā.saṃ",
+        "word": "ශා",
+        "iast": "śā",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -9291,6 +9278,19 @@
         "lemma": "abhyantara",
         "gloss": "abhy-antara mf(ā)n. interior, being inside of, included in (loc.; gen. or in comp. [cf. gaṇābhyantara]), MBh. ii, 2282, &c.",
         "method": "direct"
+      }
+    ]
+  },
+  "අශ්ටාංගායුර්වේද": {
+    "freq": 1,
+    "resolved": false,
+    "words": [
+      {
+        "word": "අශ්ටාංගායුර්වේද",
+        "iast": "aśṭāṃgāyurveda",
+        "lemma": null,
+        "gloss": null,
+        "method": null
       }
     ]
   },
@@ -9528,6 +9528,19 @@
       }
     ]
   },
+  "අෂ්ඨීලා": {
+    "freq": 1,
+    "resolved": false,
+    "words": [
+      {
+        "word": "අෂ්ඨීලා",
+        "iast": "aṣṭhīlā",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      }
+    ]
+  },
   "අන්ත්‍රශූලයන්හි": {
     "freq": 1,
     "resolved": false,
@@ -9580,13 +9593,13 @@
       }
     ]
   },
-  "අර්යාංශයක්": {
+  "අර්ධාංශයක්": {
     "freq": 1,
     "resolved": false,
     "words": [
       {
-        "word": "අර්යාංශයක්",
-        "iast": "aryāṃśayak",
+        "word": "අර්ධාංශයක්",
+        "iast": "ardhāṃśayak",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -9697,26 +9710,26 @@
       }
     ]
   },
-  "ජංඝා-": {
-    "freq": 1,
-    "resolved": true,
-    "words": [
-      {
-        "word": "ජංඝා-",
-        "iast": "jaṃghā-",
-        "lemma": "jam+ghā",
-        "gloss": "jam=1. jam jmā, jma/s. See 2. kṣa/m. | ghā=ghā f. a stroke, L.",
-        "method": "sandhi-parser"
-      }
-    ]
-  },
-  "කාෂ්ඨාංෂධ": {
+  "ජංඝා": {
     "freq": 1,
     "resolved": false,
     "words": [
       {
-        "word": "කාෂ්ඨාංෂධ",
-        "iast": "kāṣṭhāṃṣadha",
+        "word": "ජංඝා",
+        "iast": "jaṃghā",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      }
+    ]
+  },
+  "කාෂ්ඨෞෂධ": {
+    "freq": 1,
+    "resolved": false,
+    "words": [
+      {
+        "word": "කාෂ්ඨෞෂධ",
+        "iast": "kāṣṭhauṣadha",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -9743,6 +9756,19 @@
       {
         "word": "ආජානුස්ථුටික",
         "iast": "ājānusthuṭika",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      }
+    ]
+  },
+  "උෂ්ණෝදක": {
+    "freq": 1,
+    "resolved": false,
+    "words": [
+      {
+        "word": "උෂ්ණෝදක",
+        "iast": "uṣṇodaka",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -9811,19 +9837,6 @@
         "lemma": "bhallātaka",
         "gloss": "bhallātaka m. id., Bhpr. (also ˚kī f., L.)",
         "method": "direct"
-      }
-    ]
-  },
-  "ශඨි": {
-    "freq": 1,
-    "resolved": false,
-    "words": [
-      {
-        "word": "ශඨි",
-        "iast": "śaṭhi",
-        "lemma": null,
-        "gloss": null,
-        "method": null
       }
     ]
   },
@@ -9944,6 +9957,19 @@
       }
     ]
   },
+  "ඵීරංග": {
+    "freq": 1,
+    "resolved": false,
+    "words": [
+      {
+        "word": "ඵීරංග",
+        "iast": "phīraṃga",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      }
+    ]
+  },
   "ප්‍රමේහජ": {
     "freq": 1,
     "resolved": false,
@@ -9967,19 +9993,6 @@
         "lemma": "dhātu+kṣa",
         "gloss": "dhātu=1. dhātu m. layer, stratum, KātyŚr.; Kauś. | kṣa=1. kṣa (fr. √ 1. or 2. kṣi) See dyukṣa/",
         "method": "sandhi"
-      }
-    ]
-  },
-  "-ශ්‍රී": {
-    "freq": 1,
-    "resolved": false,
-    "words": [
-      {
-        "word": "-ශ්‍රී",
-        "iast": "-śrī",
-        "lemma": null,
-        "gloss": null,
-        "method": null
       }
     ]
   },
@@ -10139,6 +10152,19 @@
       }
     ]
   },
+  "භික්කා": {
+    "freq": 1,
+    "resolved": false,
+    "words": [
+      {
+        "word": "භික්කා",
+        "iast": "bhikkā",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      }
+    ]
+  },
   "ස්වේද": {
     "freq": 1,
     "resolved": true,
@@ -10178,13 +10204,13 @@
       }
     ]
   },
-  "කෘඝ්ර": {
+  "කෘඡ්ර": {
     "freq": 1,
     "resolved": false,
     "words": [
       {
-        "word": "කෘඝ්ර",
-        "iast": "kṛghra",
+        "word": "කෘඡ්ර",
+        "iast": "kṛchra",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -10204,26 +10230,13 @@
       }
     ]
   },
-  "ප්‍රාම්භ": {
+  "ප්‍රාම්හ": {
     "freq": 1,
     "resolved": false,
     "words": [
       {
-        "word": "ප්‍රාම්භ",
-        "iast": "prāmbha",
-        "lemma": null,
-        "gloss": null,
-        "method": null
-      }
-    ]
-  },
-  "ඵුස්ඵුස": {
-    "freq": 1,
-    "resolved": false,
-    "words": [
-      {
-        "word": "ඵුස්ඵුස",
-        "iast": "phusphusa",
+        "word": "ප්‍රාම්හ",
+        "iast": "prāmha",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -10568,16 +10581,16 @@
       }
     ]
   },
-  "භෘංගරාජ": {
+  "හෘඞ්ගරාජ": {
     "freq": 1,
-    "resolved": true,
+    "resolved": false,
     "words": [
       {
-        "word": "භෘංගරාජ",
-        "iast": "bhṛṃgarāja",
-        "lemma": "bhṛṅga+rāja",
-        "gloss": "bhṛṅga=bhṛṅga m. (√ bhram) a species of large black bee, the humble | rāja=1. rāja m. (ifc.) = 1. rājan, a king, sovereign, chief or be",
-        "method": "sandhi-parser"
+        "word": "හෘඞ්ගරාජ",
+        "iast": "hṛṅgarāja",
+        "lemma": null,
+        "gloss": null,
+        "method": null
       }
     ]
   },
@@ -10633,19 +10646,6 @@
       }
     ]
   },
-  "ආයුෂට": {
-    "freq": 1,
-    "resolved": false,
-    "words": [
-      {
-        "word": "ආයුෂට",
-        "iast": "āyuṣaṭa",
-        "lemma": null,
-        "gloss": null,
-        "method": null
-      }
-    ]
-  },
   "වන්ධ්‍යතාවය": {
     "freq": 1,
     "resolved": true,
@@ -10659,16 +10659,16 @@
       }
     ]
   },
-  "ෂඩ්විධ": {
+  "ෂඞ්විධ": {
     "freq": 1,
-    "resolved": true,
+    "resolved": false,
     "words": [
       {
-        "word": "ෂඩ්විධ",
-        "iast": "ṣaḍvidha",
-        "lemma": "ṣaḍvidha",
-        "gloss": "ṣa/ḍ—vidha (ṣa/ḍ-), mfn. sixfold, of six sorts, Br.; ŚāṅkhŚr.; Mn. &c.",
-        "method": "direct"
+        "word": "ෂඞ්විධ",
+        "iast": "ṣaṅvidha",
+        "lemma": null,
+        "gloss": null,
+        "method": null
       }
     ]
   },
@@ -10971,6 +10971,19 @@
       }
     ]
   },
+  "ස්වාංග": {
+    "freq": 1,
+    "resolved": false,
+    "words": [
+      {
+        "word": "ස්වාංග",
+        "iast": "svāṃga",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      }
+    ]
+  },
   "මාංශ": {
     "freq": 1,
     "resolved": false,
@@ -10997,16 +11010,16 @@
       }
     ]
   },
-  "ශ්රිපද": {
+  "ශ්ලිපද": {
     "freq": 1,
-    "resolved": true,
+    "resolved": false,
     "words": [
       {
-        "word": "ශ්රිපද",
-        "iast": "śripada",
-        "lemma": "śri+pada",
-        "gloss": "śri=1. śri cl. 1. P. Ā. (Dhātup. xxi, 31) śrayati, ˚te (pf. śiśr | pada=pada/ n. (rarely m.) a step, pace, stride",
-        "method": "sandhi"
+        "word": "ශ්ලිපද",
+        "iast": "ślipada",
+        "lemma": null,
+        "gloss": null,
+        "method": null
       }
     ]
   },
@@ -11023,13 +11036,13 @@
       }
     ]
   },
-  "න්නේය": {
+  "ව්න්නේය": {
     "freq": 1,
     "resolved": false,
     "words": [
       {
-        "word": "න්නේය",
-        "iast": "nneya",
+        "word": "ව්න්නේය",
+        "iast": "vnneya",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -11127,13 +11140,26 @@
       }
     ]
   },
-  "බහුරූපීයෂ්මා": {
+  "බහුරූපීයක්ෂ්මා": {
     "freq": 1,
     "resolved": false,
     "words": [
       {
-        "word": "බහුරූපීයෂ්මා",
-        "iast": "bahurūpīyaṣmā",
+        "word": "බහුරූපීයක්ෂ්මා",
+        "iast": "bahurūpīyakṣmā",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      }
+    ]
+  },
+  "ස්වරහේද": {
+    "freq": 1,
+    "resolved": false,
+    "words": [
+      {
+        "word": "ස්වරහේද",
+        "iast": "svaraheda",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -11231,19 +11257,6 @@
       }
     ]
   },
-  "මූත්‍රකෘර": {
-    "freq": 1,
-    "resolved": false,
-    "words": [
-      {
-        "word": "මූත්‍රකෘර",
-        "iast": "mūtrakṛra",
-        "lemma": null,
-        "gloss": null,
-        "method": null
-      }
-    ]
-  },
   "දෘඪව": {
     "freq": 1,
     "resolved": true,
@@ -11335,16 +11348,16 @@
       }
     ]
   },
-  "වාංගශිත": {
+  "ස්වාංගශිත": {
     "freq": 1,
-    "resolved": true,
+    "resolved": false,
     "words": [
       {
-        "word": "වාංගශිත",
-        "iast": "vāṃgaśita",
-        "lemma": "vāṅga+śita",
-        "gloss": "vāṅga=vāṅga m. a king of the Vaṅgas, VarBṛS. (cf. Pāṇ. iv, 1, 170, | śita=1. śita/ mfn. (for 2. See p. 1071, col. 2) satisfied, regale",
-        "method": "sandhi-parser"
+        "word": "ස්වාංගශිත",
+        "iast": "svāṃgaśita",
+        "lemma": null,
+        "gloss": null,
+        "method": null
       }
     ]
   },
@@ -11358,19 +11371,6 @@
         "lemma": "medhya",
         "gloss": "me/dhya mf(ā)n. (fr. medha) full of sap, vigorous, fresh, mighty, strong, AV.",
         "method": "direct"
-      }
-    ]
-  },
-  "ය.මධුමේහයෙහි": {
-    "freq": 1,
-    "resolved": false,
-    "words": [
-      {
-        "word": "ය.මධුමේහයෙහි",
-        "iast": "ya.madhumehayĕhi",
-        "lemma": null,
-        "gloss": null,
-        "method": null
       }
     ]
   },
@@ -11426,13 +11426,13 @@
       }
     ]
   },
-  "ත්‍රිකම්පී": {
+  "ත්‍රිකම්ජී": {
     "freq": 1,
     "resolved": false,
     "words": [
       {
-        "word": "ත්‍රිකම්පී",
-        "iast": "trikampī",
+        "word": "ත්‍රිකම්ජී",
+        "iast": "trikamjī",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -11465,16 +11465,16 @@
       }
     ]
   },
-  "මුච්ඡාව": {
+  "මුර්ච්ඡාව": {
     "freq": 1,
-    "resolved": true,
+    "resolved": false,
     "words": [
       {
-        "word": "මුච්ඡාව",
-        "iast": "mucchāva",
-        "lemma": "muc+chāva",
-        "gloss": "muc=1. muc cl. 1. Ā. mocate, to cheat, Dhātup. vi, 12 (= √ mac,  | chāva=chā f. covering, concealing (cf. √ chad), L.",
-        "method": "sandhi"
+        "word": "මුර්ච්ඡාව",
+        "iast": "murcchāva",
+        "lemma": null,
+        "gloss": null,
+        "method": null
       }
     ]
   },
@@ -11608,13 +11608,13 @@
       }
     ]
   },
-  "ක්‍රෝෂ්ටක": {
+  "ක්‍රෝෂ්ටුක": {
     "freq": 1,
     "resolved": false,
     "words": [
       {
-        "word": "ක්‍රෝෂ්ටක",
-        "iast": "kroṣṭaka",
+        "word": "ක්‍රෝෂ්ටුක",
+        "iast": "kroṣṭuka",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -11673,16 +11673,16 @@
       }
     ]
   },
-  "රාජයෂ්මාව": {
+  "රාජයක්ෂ්මාව": {
     "freq": 1,
-    "resolved": true,
+    "resolved": false,
     "words": [
       {
-        "word": "රාජයෂ්මාව",
-        "iast": "rājayaṣmāva",
-        "lemma": "rājaya+ṣmāva",
-        "gloss": "rājaya=1. rāja m. (ifc.) = 1. rājan, a king, sovereign, chief or be | ṣmāva=sma, smā, (or ṣma, ṣmā), ind. a particle perhaps originally ",
-        "method": "sandhi"
+        "word": "රාජයක්ෂ්මාව",
+        "iast": "rājayakṣmāva",
+        "lemma": null,
+        "gloss": null,
+        "method": null
       }
     ]
   },
@@ -11816,19 +11816,6 @@
       }
     ]
   },
-  "කෘරය": {
-    "freq": 1,
-    "resolved": false,
-    "words": [
-      {
-        "word": "කෘරය",
-        "iast": "kṛraya",
-        "lemma": null,
-        "gloss": null,
-        "method": null
-      }
-    ]
-  },
   "මුත්‍රාඝාතය": {
     "freq": 1,
     "resolved": false,
@@ -11946,16 +11933,16 @@
       }
     ]
   },
-  "ශ්ලේෂ්මාදරය": {
+  "ශ්ලේෂ්මෝදරය": {
     "freq": 1,
-    "resolved": true,
+    "resolved": false,
     "words": [
       {
-        "word": "ශ්ලේෂ්මාදරය",
-        "iast": "śleṣmādaraya",
-        "lemma": "śleṣma+ada+raya",
-        "gloss": "śleṣma=śleṣma in comp. for śleṣman. | ada=ada or adaka, mfn. chiefly ifc., eating. | raya=raya m. (√ rī) the stream of a river, current, MBh.; Kāv. &c",
-        "method": "sandhi-parser"
+        "word": "ශ්ලේෂ්මෝදරය",
+        "iast": "śleṣmodaraya",
+        "lemma": null,
+        "gloss": null,
+        "method": null
       }
     ]
   },
@@ -12047,6 +12034,19 @@
         "lemma": "gara+doṣa",
         "gloss": "gara=gara/ mfn. (√ 2. gṝ) ‘swallowing’ (g. pacādi) See aja- | doṣa=1. doṣa m. evening, darkness (only BhP., where personified a",
         "method": "sandhi"
+      }
+    ]
+  },
+  "සංස්කෘත": {
+    "freq": 1,
+    "resolved": true,
+    "words": [
+      {
+        "word": "සංස්කෘත",
+        "iast": "saṃskṛta",
+        "lemma": "saṃskṛta",
+        "gloss": "saṃ-skṛta/ (or sa/ṃ-skṛta), mfn. put together, constructed, well or completely formed, perfected, Lalit.",
+        "method": "direct"
       }
     ]
   },
@@ -12193,26 +12193,26 @@
       }
     ]
   },
-  "ස්ථල්‍යය": {
-    "freq": 1,
-    "resolved": true,
-    "words": [
-      {
-        "word": "ස්ථල්‍යය",
-        "iast": "sthalyaya",
-        "lemma": "sthal+yaya",
-        "gloss": "sthal=sthal (connected with √ 1. sthā) cl. 1. P. sthalati, to stan | yaya=1. ya the 1st semivowel (corresponding to the vowels i and ī",
-        "method": "sandhi"
-      }
-    ]
-  },
-  "ධුප්තූර": {
+  "ස්ථෟල්‍යය": {
     "freq": 1,
     "resolved": false,
     "words": [
       {
-        "word": "ධුප්තූර",
-        "iast": "dhuptūra",
+        "word": "ස්ථෟල්‍යය",
+        "iast": "sthḷlyaya",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      }
+    ]
+  },
+  "ධුස්තූර": {
+    "freq": 1,
+    "resolved": false,
+    "words": [
+      {
+        "word": "ධුස්තූර",
+        "iast": "dhustūra",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -12297,19 +12297,6 @@
       }
     ]
   },
-  "වේ.පඤ්චවිධ": {
-    "freq": 1,
-    "resolved": false,
-    "words": [
-      {
-        "word": "වේ.පඤ්චවිධ",
-        "iast": "ve.pañcavidha",
-        "lemma": null,
-        "gloss": null,
-        "method": null
-      }
-    ]
-  },
   "ජ්වරාතීසාරය": {
     "freq": 1,
     "resolved": true,
@@ -12362,13 +12349,13 @@
       }
     ]
   },
-  "ඒකදෝෂජ": {
+  "එ්කදෝෂජ": {
     "freq": 1,
     "resolved": false,
     "words": [
       {
-        "word": "ඒකදෝෂජ",
-        "iast": "ekadoṣaja",
+        "word": "එ්කදෝෂජ",
+        "iast": "ĕkadoṣaja",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -12557,13 +12544,13 @@
       }
     ]
   },
-  "ශාගධර": {
+  "ශාර්ඞ්ගධර": {
     "freq": 1,
     "resolved": false,
     "words": [
       {
-        "word": "ශාගධර",
-        "iast": "śāgadhara",
+        "word": "ශාර්ඞ්ගධර",
+        "iast": "śārṅgadhara",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -12648,81 +12635,29 @@
       }
     ]
   },
-  "ප්‍රියාල": {
-    "freq": 1,
-    "resolved": true,
-    "words": [
-      {
-        "word": "ප්‍රියාල",
-        "iast": "priyāla",
-        "lemma": "priyāla",
-        "gloss": "priyāla m. the tree Buchanania Latifolia (commonly called Piyāl), MBh.; R.; Suśr.",
-        "method": "direct"
-      }
-    ]
-  },
-  "සම්භාරයත්": {
-    "freq": 1,
-    "resolved": true,
-    "words": [
-      {
-        "word": "සම්භාරයත්",
-        "iast": "sambhārayat",
-        "lemma": "sambhāra+yat",
-        "gloss": "sambhāra=sam-bhāra/ m. (ifc. f(ā). ) bringing together, collecting (= | yat=1. ya/t mfn. (pr. p. of √ 5. i) going, moving, RV. &c. &c. (",
-        "method": "sandhi"
-      }
-    ]
-  },
-  "ප්‍රමාණයත්": {
-    "freq": 1,
-    "resolved": true,
-    "words": [
-      {
-        "word": "ප්‍රමාණයත්",
-        "iast": "pramāṇayat",
-        "lemma": "pramāṇa+yat",
-        "gloss": "pramāṇa=pramāṇa n. (ifc. f(ā). ) measure, scale, standard | yat=1. ya/t mfn. (pr. p. of √ 5. i) going, moving, RV. &c. &c. (",
-        "method": "sandhi"
-      }
-    ]
-  },
-  "ක්‍රි": {
+  "කට්ඵල": {
     "freq": 1,
     "resolved": false,
     "words": [
       {
-        "word": "ක්‍රි",
-        "iast": "kri",
+        "word": "කට්ඵල",
+        "iast": "kaṭphala",
         "lemma": null,
         "gloss": null,
         "method": null
       }
     ]
   },
-  "ආධු": {
+  "රාජයක්ෂ්ම": {
     "freq": 1,
     "resolved": true,
     "words": [
       {
-        "word": "ආධු",
-        "iast": "ādhu",
-        "lemma": "ādhu",
-        "gloss": "ā-√ dhu or -√ dhū P. (-dhunoti [ŚBr.] 1. sg. ā/-dhūnomi [VS.] Pot. 3. sg. -dhūnuyāt [TBr.]) Ā. (3. pl. ā/-dhunvate [RV.], &c.) to stir, agitate.",
+        "word": "රාජයක්ෂ්ම",
+        "iast": "rājayakṣma",
+        "lemma": "rājayakṣma",
+        "gloss": "rāja—yakṣma/ or rāja—yakṣman, m. a partic. kind of dangerous disease (later ‘pulmonary consumption, a trophy’), RV. &c. &c. (-yakṣman, also ‘N. of a divine being’, Hcat.)",
         "method": "direct"
-      }
-    ]
-  },
-  "ස්පිරිට්": {
-    "freq": 1,
-    "resolved": false,
-    "words": [
-      {
-        "word": "ස්පිරිට්",
-        "iast": "spiriṭ",
-        "lemma": null,
-        "gloss": null,
-        "method": null
       }
     ]
   },
@@ -12908,6 +12843,19 @@
       }
     ]
   },
+  "වෘහණ": {
+    "freq": 1,
+    "resolved": false,
+    "words": [
+      {
+        "word": "වෘහණ",
+        "iast": "vṛhaṇa",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      }
+    ]
+  },
   "උග්‍රක්ෂය": {
     "freq": 1,
     "resolved": true,
@@ -12973,6 +12921,19 @@
       }
     ]
   },
+  "ප්‍ර": {
+    "freq": 1,
+    "resolved": true,
+    "words": [
+      {
+        "word": "ප්‍ර",
+        "iast": "pra",
+        "lemma": "pra",
+        "gloss": "1. pra/ ind. before",
+        "method": "direct"
+      }
+    ]
+  },
   "කර්කටකශෘංගී": {
     "freq": 1,
     "resolved": true,
@@ -13022,6 +12983,19 @@
         "lemma": "śveta+pradara",
         "gloss": "śveta=śveta/ mf(ā/ or śvenī)n. white, dressed, in white, bright (w | pradara=pra-dara See pra-√ dṝ.",
         "method": "sandhi"
+      }
+    ]
+  },
+  "ග්‍රන්ථයන්හි": {
+    "freq": 1,
+    "resolved": false,
+    "words": [
+      {
+        "word": "ග්‍රන්ථයන්හි",
+        "iast": "granthayanhi",
+        "lemma": null,
+        "gloss": null,
+        "method": null
       }
     ]
   },
@@ -13116,13 +13090,13 @@
       }
     ]
   },
-  "කාසාධ්‍ය": {
+  "කාච්ඡ්රසාධ්‍ය": {
     "freq": 1,
     "resolved": false,
     "words": [
       {
-        "word": "කාසාධ්‍ය",
-        "iast": "kāsādhya",
+        "word": "කාච්ඡ්රසාධ්‍ය",
+        "iast": "kācchrasādhya",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -13139,19 +13113,6 @@
         "lemma": "droṇaya+kaṭa",
         "gloss": "droṇaya=dro/ṇa n. (fr. 4. dru) a wooden vessel, bucket, trough &c.;  | kaṭa=ka/ṭa m. (perhaps for karta fr. √ 3. kṛt) a twist of straw o",
         "method": "sandhi"
-      }
-    ]
-  },
-  "පුෂ්ප": {
-    "freq": 1,
-    "resolved": true,
-    "words": [
-      {
-        "word": "පුෂ්ප",
-        "iast": "puṣpa",
-        "lemma": "puṣpa",
-        "gloss": "pu/ṣpa n. (for puṣka?) a flower, blossom (ifc. f(ā). , in names of plants oftener f(ī). ; cf. Pāṇ. iv, 1, 64, Vārtt. 1), AV. &c. &c.",
-        "method": "direct"
       }
     ]
   },
@@ -13311,6 +13272,32 @@
       }
     ]
   },
+  "විඥානය": {
+    "freq": 1,
+    "resolved": true,
+    "words": [
+      {
+        "word": "විඥානය",
+        "iast": "vijñānaya",
+        "lemma": "vijñāna",
+        "gloss": "vi-jñā/na n. (ifc. f(ā). ) the act of distinguishing or discerning, understanding, comprehending, recognizing, intelligence, knowledge, AV. &c. &c.",
+        "method": "direct"
+      }
+    ]
+  },
+  "අරිෂ්ටය": {
+    "freq": 1,
+    "resolved": true,
+    "words": [
+      {
+        "word": "අරිෂ්ටය",
+        "iast": "ariṣṭaya",
+        "lemma": "ariṣṭa",
+        "gloss": "a/-riṣṭa mf(ā)n. unhurt, RV. &c.",
+        "method": "direct"
+      }
+    ]
+  },
   "මහාකුෂ්ඨ": {
     "freq": 1,
     "resolved": true,
@@ -13428,26 +13415,13 @@
       }
     ]
   },
-  "යකෘවෘද්ධි": {
+  "යකෘද්වෘද්ධි": {
     "freq": 1,
     "resolved": false,
     "words": [
       {
-        "word": "යකෘවෘද්ධි",
-        "iast": "yakṛvṛddhi",
-        "lemma": null,
-        "gloss": null,
-        "method": null
-      }
-    ]
-  },
-  "ඵුස්ථුස": {
-    "freq": 1,
-    "resolved": false,
-    "words": [
-      {
-        "word": "ඵුස්ථුස",
-        "iast": "phusthusa",
+        "word": "යකෘද්වෘද්ධි",
+        "iast": "yakṛdvṛddhi",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -13714,19 +13688,6 @@
       }
     ]
   },
-  "අභ්‍යගයට": {
-    "freq": 1,
-    "resolved": false,
-    "words": [
-      {
-        "word": "අභ්‍යගයට",
-        "iast": "abhyagayaṭa",
-        "lemma": null,
-        "gloss": null,
-        "method": null
-      }
-    ]
-  },
   "ශෛශිර": {
     "freq": 1,
     "resolved": true,
@@ -13779,19 +13740,6 @@
       }
     ]
   },
-  "අෂ්ටාංගය": {
-    "freq": 1,
-    "resolved": false,
-    "words": [
-      {
-        "word": "අෂ්ටාංගය",
-        "iast": "aṣṭāṃgaya",
-        "lemma": null,
-        "gloss": null,
-        "method": null
-      }
-    ]
-  },
   "ඵලිතය": {
     "freq": 1,
     "resolved": true,
@@ -13802,19 +13750,6 @@
         "lemma": "phalita",
         "gloss": "phalita mfn. bearing or yielding fruit, producing consequences, fruitful, successful, fulfilled, developed, accomplished, MBh.; Kāv. &c. (n. impers. with instr. ‘fruit was borne by’, Rājat.; Hit.)",
         "method": "direct"
-      }
-    ]
-  },
-  "සෙම්භෝග": {
-    "freq": 1,
-    "resolved": false,
-    "words": [
-      {
-        "word": "සෙම්භෝග",
-        "iast": "sĕmbhoga",
-        "lemma": null,
-        "gloss": null,
-        "method": null
       }
     ]
   },
@@ -13883,13 +13818,13 @@
       }
     ]
   },
-  "ශීර්ෂාත්‍යංගය": {
+  "ශීර්ෂාභ්‍යංගය": {
     "freq": 1,
     "resolved": false,
     "words": [
       {
-        "word": "ශීර්ෂාත්‍යංගය",
-        "iast": "śīrṣātyaṃgaya",
+        "word": "ශීර්ෂාභ්‍යංගය",
+        "iast": "śīrṣābhyaṃgaya",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -13906,19 +13841,6 @@
         "lemma": "śīta+laṭa",
         "gloss": "śīta=śīta/ mf(ā/)n. (fr. śyai; cf. śīna) cold, cool, chilly, frig | laṭa=laṭa m. (only L.) a thief",
         "method": "sandhi"
-      }
-    ]
-  },
-  "අභ්‍යුගයට": {
-    "freq": 1,
-    "resolved": false,
-    "words": [
-      {
-        "word": "අභ්‍යුගයට",
-        "iast": "abhyugayaṭa",
-        "lemma": null,
-        "gloss": null,
-        "method": null
       }
     ]
   },
@@ -14000,13 +13922,13 @@
       }
     ]
   },
-  "අභ්‍යයට": {
+  "අභ්‍යංයට": {
     "freq": 1,
     "resolved": false,
     "words": [
       {
-        "word": "අභ්‍යයට",
-        "iast": "abhyayaṭa",
+        "word": "අභ්‍යංයට",
+        "iast": "abhyaṃyaṭa",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -14182,19 +14104,6 @@
       }
     ]
   },
-  "ශීර්ෂාභාංග": {
-    "freq": 1,
-    "resolved": true,
-    "words": [
-      {
-        "word": "ශීර්ෂාභාංග",
-        "iast": "śīrṣābhāṃga",
-        "lemma": "śīrṣā+bhāṅga",
-        "gloss": "śīrṣā=śīrṣā (ā), f. a kind of metre, Col. | bhāṅga=bhāṅga mf(ī)n. (fr. bhaṅgā) hempen, made or consisting of he",
-        "method": "sandhi-parser"
-      }
-    ]
-  },
   "වශයෙනි": {
     "freq": 1,
     "resolved": false,
@@ -14286,13 +14195,13 @@
       }
     ]
   },
-  "මේන්ධාකර": {
+  "මේධාකර": {
     "freq": 1,
     "resolved": false,
     "words": [
       {
-        "word": "මේන්ධාකර",
-        "iast": "mendhākara",
+        "word": "මේධාකර",
+        "iast": "medhākara",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -14309,6 +14218,19 @@
         "lemma": "vṛt+dhik+aroga",
         "gloss": "vṛt=1. vṛ/t (ifc.; for 2. See p. 1009, col. 2) surrounding, encl | dhik=dhik ind., used as a prefix or as an interj. of reproach, me | aroga=a-roga mf(ā)n. free from disease, healthy, well, Mn. &c.",
         "method": "sandhi-parser"
+      }
+    ]
+  },
+  "කාර්ශ්‍ය": {
+    "freq": 1,
+    "resolved": false,
+    "words": [
+      {
+        "word": "කාර්ශ්‍ය",
+        "iast": "kārśya",
+        "lemma": null,
+        "gloss": null,
+        "method": null
       }
     ]
   },
@@ -14338,13 +14260,13 @@
       }
     ]
   },
-  "ශිර්ෂාත්‍යංග": {
+  "ශිර්ෂාභ්‍යංග": {
     "freq": 1,
     "resolved": false,
     "words": [
       {
-        "word": "ශිර්ෂාත්‍යංග",
-        "iast": "śirṣātyaṃga",
+        "word": "ශිර්ෂාභ්‍යංග",
+        "iast": "śirṣābhyaṃga",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -14507,13 +14429,13 @@
       }
     ]
   },
-  "මුත්‍රාකෘජ්ර": {
+  "මුත්‍රාකෘච්ජ්ර": {
     "freq": 1,
     "resolved": false,
     "words": [
       {
-        "word": "මුත්‍රාකෘජ්ර",
-        "iast": "mutrākṛjra",
+        "word": "මුත්‍රාකෘච්ජ්ර",
+        "iast": "mutrākṛcjra",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -14676,32 +14598,6 @@
       }
     ]
   },
-  "ශීර්ෂාත්‍යංග": {
-    "freq": 1,
-    "resolved": false,
-    "words": [
-      {
-        "word": "ශීර්ෂාත්‍යංග",
-        "iast": "śīrṣātyaṃga",
-        "lemma": null,
-        "gloss": null,
-        "method": null
-      }
-    ]
-  },
-  "ඌර්ධවජත්‍රැගත": {
-    "freq": 1,
-    "resolved": false,
-    "words": [
-      {
-        "word": "ඌර්ධවජත්‍රැගත",
-        "iast": "ūrdhavajatrægata",
-        "lemma": null,
-        "gloss": null,
-        "method": null
-      }
-    ]
-  },
   "ප්‍රත්‍යක්ෂය": {
     "freq": 1,
     "resolved": true,
@@ -14728,19 +14624,6 @@
       }
     ]
   },
-  "ග්‍රහණිදෝෂ": {
-    "freq": 1,
-    "resolved": true,
-    "words": [
-      {
-        "word": "ග්‍රහණිදෝෂ",
-        "iast": "grahaṇidoṣa",
-        "lemma": "grahaṇi+doṣa",
-        "gloss": "grahaṇi=grahaṇi f. = ˚ṇī, Uṇ. | doṣa=1. doṣa m. evening, darkness (only BhP., where personified a",
-        "method": "sandhi"
-      }
-    ]
-  },
   "ද්‍රෝණයක්": {
     "freq": 1,
     "resolved": false,
@@ -14751,19 +14634,6 @@
         "lemma": null,
         "gloss": null,
         "method": null
-      }
-    ]
-  },
-  "ලාභ": {
-    "freq": 1,
-    "resolved": true,
-    "words": [
-      {
-        "word": "ලාභ",
-        "iast": "lābha",
-        "lemma": "lābha",
-        "gloss": "lābha m. meeting with, finding, Mn.; Kathās.",
-        "method": "direct"
       }
     ]
   },
@@ -14897,26 +14767,39 @@
       }
     ]
   },
-  "හෘශූල": {
+  "හෘත්ශූල": {
     "freq": 1,
     "resolved": false,
     "words": [
       {
-        "word": "හෘශූල",
-        "iast": "hṛśūla",
+        "word": "හෘත්ශූල",
+        "iast": "hṛtśūla",
         "lemma": null,
         "gloss": null,
         "method": null
       }
     ]
   },
-  "ගෘධිරසී.ශිර්ෂවාත": {
+  "ගෘධිරසී": {
     "freq": 1,
     "resolved": false,
     "words": [
       {
-        "word": "ගෘධිරසී.ශිර්ෂවාත",
-        "iast": "gṛdhirasī.śirṣavāta",
+        "word": "ගෘධිරසී",
+        "iast": "gṛdhirasī",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      }
+    ]
+  },
+  "ශිර්ෂවාත": {
+    "freq": 1,
+    "resolved": false,
+    "words": [
+      {
+        "word": "ශිර්ෂවාත",
+        "iast": "śirṣavāta",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -14930,6 +14813,19 @@
       {
         "word": "ශුන්‍යතා",
         "iast": "śunyatā",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      }
+    ]
+  },
+  "අර්ධාංගවත": {
+    "freq": 1,
+    "resolved": false,
+    "words": [
+      {
+        "word": "අර්ධාංගවත",
+        "iast": "ardhāṃgavata",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -14959,19 +14855,6 @@
         "lemma": "nyāsa",
         "gloss": "ny-āsa m. putting down or in, placing, fixing, inserting, applying, impressing, drawing, painting, writing down, MBh.; Kāv. &c. (cf. akṣara-, khura-, caraṇa-, nakha-, pada-., pāda-., bīja-, rekhā-)",
         "method": "direct"
-      }
-    ]
-  },
-  "අභෘංග": {
-    "freq": 1,
-    "resolved": false,
-    "words": [
-      {
-        "word": "අභෘංග",
-        "iast": "abhṛṃga",
-        "lemma": null,
-        "gloss": null,
-        "method": null
       }
     ]
   },
@@ -15092,32 +14975,6 @@
       }
     ]
   },
-  "අභෘංගය": {
-    "freq": 1,
-    "resolved": false,
-    "words": [
-      {
-        "word": "අභෘංගය",
-        "iast": "abhṛṃgaya",
-        "lemma": null,
-        "gloss": null,
-        "method": null
-      }
-    ]
-  },
-  "යෙදේ.ශ්විත්‍ර": {
-    "freq": 1,
-    "resolved": false,
-    "words": [
-      {
-        "word": "යෙදේ.ශ්විත්‍ර",
-        "iast": "yĕde.śvitra",
-        "lemma": null,
-        "gloss": null,
-        "method": null
-      }
-    ]
-  },
   "ඒකාංගශෝෂ": {
     "freq": 1,
     "resolved": true,
@@ -15235,13 +15092,13 @@
       }
     ]
   },
-  "දන්තොභේද": {
+  "දන්තොද්භෙද": {
     "freq": 1,
     "resolved": false,
     "words": [
       {
-        "word": "දන්තොභේද",
-        "iast": "dantŏbheda",
+        "word": "දන්තොද්භෙද",
+        "iast": "dantŏdbhĕda",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -15261,26 +15118,26 @@
       }
     ]
   },
-  "වඞක්ෂණ": {
+  "වඞ්ක්ෂණ": {
     "freq": 1,
     "resolved": false,
     "words": [
       {
-        "word": "වඞක්ෂණ",
-        "iast": "vaṅakṣaṇa",
+        "word": "වඞ්ක්ෂණ",
+        "iast": "vaṅkṣaṇa",
         "lemma": null,
         "gloss": null,
         "method": null
       }
     ]
   },
-  "ගුදහ්රශයට": {
+  "ගුදහ්රංශයට": {
     "freq": 1,
     "resolved": false,
     "words": [
       {
-        "word": "ගුදහ්රශයට",
-        "iast": "gudahraśayaṭa",
+        "word": "ගුදහ්රංශයට",
+        "iast": "gudahraṃśayaṭa",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -15482,13 +15339,13 @@
       }
     ]
   },
-  "සවාථ්‍යය": {
+  "සවාස්ථ්‍යය": {
     "freq": 1,
     "resolved": false,
     "words": [
       {
-        "word": "සවාථ්‍යය",
-        "iast": "savāthyaya",
+        "word": "සවාස්ථ්‍යය",
+        "iast": "savāsthyaya",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -15534,13 +15391,13 @@
       }
     ]
   },
-  "බාභ්‍යායාම": {
+  "අර්ශොවිකාර": {
     "freq": 1,
     "resolved": false,
     "words": [
       {
-        "word": "බාභ්‍යායාම",
-        "iast": "bābhyāyāma",
+        "word": "අර්ශොවිකාර",
+        "iast": "arśŏvikāra",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -15651,6 +15508,19 @@
       }
     ]
   },
+  "දෝෂඝ්න": {
+    "freq": 1,
+    "resolved": false,
+    "words": [
+      {
+        "word": "දෝෂඝ්න",
+        "iast": "doṣaghna",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      }
+    ]
+  },
   "විෂහර": {
     "freq": 1,
     "resolved": true,
@@ -15661,6 +15531,19 @@
         "lemma": "viṣahara",
         "gloss": "viṣa—hara mf(ā or ī)n. removing venom, antidotal, MBh.",
         "method": "direct"
+      }
+    ]
+  },
+  "දෝෂස්න": {
+    "freq": 1,
+    "resolved": true,
+    "words": [
+      {
+        "word": "දෝෂස්න",
+        "iast": "doṣasna",
+        "lemma": "doṣa+sna",
+        "gloss": "doṣa=1. doṣa m. evening, darkness (only BhP., where personified a | sna=sna , snapana. See below.",
+        "method": "sandhi"
       }
     ]
   },
@@ -15781,13 +15664,13 @@
       }
     ]
   },
-  "ම්වා": {
+  "උදරාධ්මානයෙහි": {
     "freq": 1,
     "resolved": false,
     "words": [
       {
-        "word": "ම්වා",
-        "iast": "mvā",
+        "word": "උදරාධ්මානයෙහි",
+        "iast": "udarādhmānayĕhi",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -15963,8 +15846,385 @@
       }
     ]
   },
+  "ග්‍රන්ථ": {
+    "freq": 1,
+    "resolved": false,
+    "words": [
+      {
+        "word": "ග්‍රන්ථ",
+        "iast": "grantha",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      }
+    ]
+  },
+  "ලේඛනය": {
+    "freq": 1,
+    "resolved": false,
+    "words": [
+      {
+        "word": "ලේඛනය",
+        "iast": "lekhanaya",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      }
+    ]
+  },
+  "උද්භිද": {
+    "freq": 1,
+    "resolved": true,
+    "words": [
+      {
+        "word": "උද්භිද",
+        "iast": "udbhida",
+        "lemma": "udbhida",
+        "gloss": "ud-bhida mfn. sprouting, germinating, MBh.",
+        "method": "direct"
+      }
+    ]
+  },
+  "අශෝක": {
+    "freq": 1,
+    "resolved": true,
+    "words": [
+      {
+        "word": "අශෝක",
+        "iast": "aśoka",
+        "lemma": "aśoka",
+        "gloss": "1. a-śoka mf(ā)n. (√ 1. śuc), not causing sorrow N.; Lalit.",
+        "method": "direct"
+      }
+    ]
+  },
+  "කර්කටකශෘංගි": {
+    "freq": 1,
+    "resolved": true,
+    "words": [
+      {
+        "word": "කර්කටකශෘංගි",
+        "iast": "karkaṭakaśṛṃgi",
+        "lemma": "karkaṭaka+śṛṅgi",
+        "gloss": "karkaṭaka=karkaṭaka m. a crab, Suśr.; Pañcat. &c. | śṛṅgi=1. śṛṅgi f. (= śṛṅgī) a species of fish, L.",
+        "method": "sandhi-parser"
+      }
+    ]
+  },
+  "ගන්ධප්‍රසාරණී": {
+    "freq": 1,
+    "resolved": true,
+    "words": [
+      {
+        "word": "ගන්ධප්‍රසාරණී",
+        "iast": "gandhaprasāraṇī",
+        "lemma": "gandha+prasāraṇī",
+        "gloss": "gandha=gandha/ as, m. smell, odour (nine kinds are enumerated, viz. | prasāraṇī=pra-˚sāraṇī f. = ˚saraṇi, L.",
+        "method": "sandhi"
+      }
+    ]
+  },
+  "ගොපඝෝණ්ටා": {
+    "freq": 1,
+    "resolved": false,
+    "words": [
+      {
+        "word": "ගොපඝෝණ්ටා",
+        "iast": "gŏpaghoṇṭā",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      }
+    ]
+  },
+  "ගෘද්ධරනඛ": {
+    "freq": 1,
+    "resolved": false,
+    "words": [
+      {
+        "word": "ගෘද්ධරනඛ",
+        "iast": "gṛddharanakha",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      }
+    ]
+  },
+  "චොරපුෂ්පී": {
+    "freq": 1,
+    "resolved": false,
+    "words": [
+      {
+        "word": "චොරපුෂ්පී",
+        "iast": "cŏrapuṣpī",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      }
+    ]
+  },
+  "ත්‍රායමාණා": {
+    "freq": 1,
+    "resolved": true,
+    "words": [
+      {
+        "word": "ත්‍රායමාණා",
+        "iast": "trāyamāṇā",
+        "lemma": "trāyamāṇā",
+        "gloss": "trā/yamāṇā/ (ā/), f. Ficus heterophylla, vi, 107, 1 f.; viii, 2, 6; Suśr. i, 38 and 42; iv, vi; VarBṛS. xliv, 10 (˚ṇa, m. n.) and iil, 39.",
+        "method": "direct"
+      }
+    ]
+  },
+  "නඛී": {
+    "freq": 1,
+    "resolved": false,
+    "words": [
+      {
+        "word": "නඛී",
+        "iast": "nakhī",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      }
+    ]
+  },
+  "නෙරිවිෂ": {
+    "freq": 1,
+    "resolved": false,
+    "words": [
+      {
+        "word": "නෙරිවිෂ",
+        "iast": "nĕriviṣa",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      }
+    ]
+  },
+  "පද්මකාෂ්ඨ": {
+    "freq": 1,
+    "resolved": true,
+    "words": [
+      {
+        "word": "පද්මකාෂ්ඨ",
+        "iast": "padmakāṣṭha",
+        "lemma": "padmakāṣṭha",
+        "gloss": "padma—kāṣṭha n. the wood of Cerasus Puddum, L.",
+        "method": "direct"
+      }
+    ]
+  },
+  "පරූෂක": {
+    "freq": 1,
+    "resolved": true,
+    "words": [
+      {
+        "word": "පරූෂක",
+        "iast": "parūṣaka",
+        "lemma": "parūṣaka",
+        "gloss": "parū˚ṣaka m. id.",
+        "method": "direct"
+      }
+    ]
+  },
+  "පාෂාණභේද": {
+    "freq": 1,
+    "resolved": false,
+    "words": [
+      {
+        "word": "පාෂාණභේද",
+        "iast": "pāṣāṇabheda",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      }
+    ]
+  },
+  "පෘෂ්ණි": {
+    "freq": 1,
+    "resolved": true,
+    "words": [
+      {
+        "word": "පෘෂ්ණි",
+        "iast": "pṛṣṇi",
+        "lemma": "pṛṣṇi",
+        "gloss": "pṛṣṇi mfn. (L.) = pṛśni",
+        "method": "direct"
+      }
+    ]
+  },
+  "මහරාෂ්ට්‍රී": {
+    "freq": 1,
+    "resolved": false,
+    "words": [
+      {
+        "word": "මහරාෂ්ට්‍රී",
+        "iast": "maharāṣṭrī",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      }
+    ]
+  },
+  "මාෂපර්ණි": {
+    "freq": 1,
+    "resolved": false,
+    "words": [
+      {
+        "word": "මාෂපර්ණි",
+        "iast": "māṣaparṇi",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      }
+    ]
+  },
+  "විෂ්ණු": {
+    "freq": 1,
+    "resolved": true,
+    "words": [
+      {
+        "word": "විෂ්ණු",
+        "iast": "viṣṇu",
+        "lemma": "viṣṇu",
+        "gloss": "vi/ṣṇu m. (prob. fr. √ viṣ, ‘All-pervader’ or ‘Worker’) N. of one of the principal Hindū deities (in the later mythology regarded as ‘the preserver’, and with Brahmā ‘the creator’ and Śiva ‘the destro",
+        "method": "direct"
+      }
+    ]
+  },
+  "ක්‍රාන්ති": {
+    "freq": 1,
+    "resolved": false,
+    "words": [
+      {
+        "word": "ක්‍රාන්ති",
+        "iast": "krānti",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      }
+    ]
+  },
+  "විශ්වදේවා": {
+    "freq": 1,
+    "resolved": false,
+    "words": [
+      {
+        "word": "විශ්වදේවා",
+        "iast": "viśvadevā",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      }
+    ]
+  },
+  "ශංඛිණී": {
+    "freq": 1,
+    "resolved": false,
+    "words": [
+      {
+        "word": "ශංඛිණී",
+        "iast": "śaṃkhiṇī",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      }
+    ]
+  },
+  "ශ්වෙතදුර්වා": {
+    "freq": 1,
+    "resolved": false,
+    "words": [
+      {
+        "word": "ශ්වෙතදුර්වා",
+        "iast": "śvĕtadurvā",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      }
+    ]
+  },
+  "ශල්ලකි": {
+    "freq": 1,
+    "resolved": false,
+    "words": [
+      {
+        "word": "ශල්ලකි",
+        "iast": "śallaki",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      }
+    ]
+  },
+  "ශාරංගෂ්ඨා": {
+    "freq": 1,
+    "resolved": false,
+    "words": [
+      {
+        "word": "ශාරංගෂ්ඨා",
+        "iast": "śāraṃgaṣṭhā",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      }
+    ]
+  },
+  "ශාලපර්ණී": {
+    "freq": 1,
+    "resolved": true,
+    "words": [
+      {
+        "word": "ශාලපර්ණී",
+        "iast": "śālaparṇī",
+        "lemma": "śālaparṇī",
+        "gloss": "śāla—parṇī f. Desmodium or Hedysarum Gangeticum, L.",
+        "method": "direct"
+      }
+    ]
+  },
+  "ශාලාමිශ්‍රී": {
+    "freq": 1,
+    "resolved": false,
+    "words": [
+      {
+        "word": "ශාලාමිශ්‍රී",
+        "iast": "śālāmiśrī",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      }
+    ]
+  },
+  "ශීතලචීනි": {
+    "freq": 1,
+    "resolved": false,
+    "words": [
+      {
+        "word": "ශීතලචීනි",
+        "iast": "śītalacīni",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      }
+    ]
+  },
+  "ශෛලෙය": {
+    "freq": 1,
+    "resolved": false,
+    "words": [
+      {
+        "word": "ශෛලෙය",
+        "iast": "śailĕya",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      }
+    ]
+  },
   "වැල්මී": {
-    "freq": 16,
+    "freq": 17,
     "resolved": true,
     "words": [
       {
@@ -16039,7 +16299,7 @@
     ]
   },
   "රත්නිටුල්": {
-    "freq": 5,
+    "freq": 6,
     "resolved": true,
     "words": [
       {
@@ -16084,7 +16344,7 @@
     ]
   },
   "සිවිය": {
-    "freq": 4,
+    "freq": 5,
     "resolved": true,
     "words": [
       {
@@ -16099,7 +16359,7 @@
     ]
   },
   "මල්": {
-    "freq": 3,
+    "freq": 4,
     "resolved": true,
     "words": [
       {
@@ -16174,7 +16434,7 @@
     ]
   },
   "ගොකටු": {
-    "freq": 1,
+    "freq": 2,
     "resolved": true,
     "words": [
       {

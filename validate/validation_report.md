@@ -1,17 +1,17 @@
 # KG Validation Report
 
-Generated: 2026-12-30T03:08:19+00:00
+Generated: 2026-12-30T17:19:18+00:00
 Schema version: v1.1
-Total nodes: 4276 · edges: 13735
+Total nodes: 4190 · edges: 13731
 
 ## Summary
 
 | Layer | Pass | Total | % |
 |---|---:|---:|---:|
 | 1 — anchor probe                          | 13 | 16 | 81.2 % |
-| 1 — provenance present (nodes)            | 4276 | 4276 | 100.0 % |
-| 1 — provenance present (edges)            | 13735 | 13735 | 100.0 % |
-| 1 — ID format                             | 4276 | 4276 | 100.0 % |
+| 1 — provenance present (nodes)            | 4190 | 4190 | 100.0 % |
+| 1 — provenance present (edges)            | 13731 | 13731 | 100.0 % |
+| 1 — ID format                             | 4190 | 4190 | 100.0 % |
 | 1 — Turtle file readable and complete     | YES | — | — |
 | 1 — JSON-LD file readable and complete    | YES | — | — |
 | 1 — SHACL conformance                     | YES | — | violations: 0 |
@@ -46,11 +46,11 @@ Total nodes: 4276 · edges: 13735
 ### Edge domain/range integrity
 {
   "edge_counts": {
-    "CONTAINS": 10268,
-    "TREATS": 2279,
-    "DOSED_WITH": 217,
-    "IS_TYPE": 180,
-    "HAS_PROPERTY": 436,
+    "CONTAINS": 10211,
+    "TREATS": 2327,
+    "DOSED_WITH": 219,
+    "IS_TYPE": 182,
+    "HAS_PROPERTY": 437,
     "SUBSTITUTES_FOR": 155,
     "CO_OCCURS": 200
   },

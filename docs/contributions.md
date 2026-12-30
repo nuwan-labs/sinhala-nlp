@@ -67,7 +67,7 @@ The project is structured around **six contribution categories**. Methodology an
 |---|---|---|---|---|
 | C1 | **KG schema v1.1** — 11 node types, 13 edge types, provenance-per-fact, schema-constrained extraction principle as the design-time contract (§9 of `docs/kg_schema.md`). | **DONE** | ★★ | Synthesised from comparable initiatives (GRAYU, AyurKOSH, HerbKG, Āyurjñānam); `AnimalOrigin` is a v1.1 addition for the *jāntava* substance class. |
 | C2 | **Four interoperable serialisations**: Neo4j Cypher (canonical), JSON-LD (publish), RDF/Turtle (semantic-web), JSONL (streaming). | **DONE** | ★ | Standard practice but cleanly executed. |
-| C3 | **External-authority bindings** — Disease → ICD-11 TM2, Plant → POWO IPNI LSID. | **DONE** | ★★ | 182 disease terms and 69/85 (81 %) plant names resolved. |
+| C3 | **External-authority bindings** — Disease → ICD-11 TM2, Plant → POWO IPNI LSID. | **DONE** | ★★ | 188 disease terms and 69/85 (81 %) plant names resolved. |
 | C4 | **ChEBI + Plant Ontology bindings** for `Phytochemical` and `PlantPart` nodes. | **PLAN-A** | ★ | Low-effort `skos:exactMatch` additions; lit survey v0.2 recommendation. |
 | C5 | **`SafetyFlag` node class + heavy-metal-bearing flag + GRAYU disclaimer** — the ethical minimum for a TM KG containing rasa-śāstra preparations. | **PLAN-A** | ★ | Saper *et al.* 2004/2008 + Sikder 2024 grounded. |
 | C6 | **Schema v1.2** — `USES_PART` edges, `CONSISTS_OF Plant→Phytochemical`, `HAS_SYMPTOM`, `RELIEVES`, `VARIANT_OF`. | **PLAN-A** | ★ | Already defined in v1.0 schema but not yet populated; PlantPart lexicon (B7) is the unblock. |

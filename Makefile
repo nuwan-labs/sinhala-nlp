@@ -9,10 +9,11 @@ PIPE := pipeline
 LEX := data/lexicons
 KG := knowledge_graph
 
-.PHONY: help gazetteer lexicons kg validate prose-demo audit gap clean-derived
+.PHONY: help text gazetteer lexicons kg validate prose-demo audit gap clean-derived
 
 help:
 	@echo "Targets:"
+	@echo "  text        read Vol I from its PDF, then extract the formulas"
 	@echo "  gazetteer   build data/lexicons/gazetteer.json (Block A)"
 	@echo "  lexicons    rebuild materia_medica / pratinidhi / mahakashaya"
 	@echo "  kg          rebuild the knowledge graph"
@@ -20,6 +21,13 @@ help:
 	@echo "  prose-demo  run the prose extractor on the built-in demo"
 	@echo "  audit       run the determinism / exactness / completeness gates (Block E)"
 	@echo "  gap         run the iteration-loop gap report (Block F)"
+
+# ── exact text of Vol I and the structured formulas ────────────────────────
+BATCHES := 151-to-200 201-to-250 251-to-300 301-to-350 351-to-400 401-to-450
+text:
+	$(PY) $(PIPE)/pdf_text.py
+	for b in $(BATCHES); do $(PY) $(PIPE)/extract_pharma_v4.py \
+	  data/rows/$${b}_rows.json data/structured/$${b}_structured.json || exit 1; done
 
 # ── closed-vocabulary lexicons (Stage-3 reference tables) ──────────────────
 lexicons:

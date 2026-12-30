@@ -41,18 +41,14 @@ import json, re, sys
 from decimal import Decimal
 from pathlib import Path
 
-# Numbers the OCR misread, found by pdf_numbers.py from the PDF's text layer.
-CORRECTIONS_PATH = (Path(__file__).resolve().parent.parent
-                    / 'data' / 'rows' / 'number_corrections.json')
-
 # ── Zone thresholds ────────────────────────────────────────────────────────
 ENTRY_NUM_X    = 0.15
 LABEL_X_MAX    = 0.25
 SEP_X_MAX      = 0.32
 CONTENT_X      = 0.32
-NAME_COL_GAP   = 0.15   # x-gap OR block_id change → new ingredient column
 SHARED_QTY_X   = 0.45   # unit word at x > this → shared-quantity row
 X_PRIMARY_INGR = 0.50   # right edge of primary ingredient-name zone
+X_COLUMN_MIN   = 0.42   # a second ingredient list starts right of this
 STRANDED_X     = 0.70   # minimum x for a stranded last-ingredient word
 
 # ── Vocabulary ─────────────────────────────────────────────────────────────
@@ -70,7 +66,7 @@ UNIT_WORDS = {
     'භාග',        # parts / ratio unit
     # Lankan solid/weight scale
     'රක්තිකා',    # 125 mg
-    'ගුංජා',      # 125 mg (OCR may read ගංජා → corrected below)
+    'ගුංජා',      # 125 mg
     'මංචාඩි',     # 250 mg
     'කලං',        # 5 g
     'කලන්',       # alternate spelling of කලං
@@ -93,6 +89,9 @@ UNIT_WORDS = {
     'කුඩව',       # small measure
     'බෝ',         # traditional measure
     'බෝතල',       # bottle measure
+    'නළි',         # = නැලි
+    'කුඩුව',       # = කුඩව
+    'ඇනා',        # anna, 1/16 of a rupee's weight
     # Imperial / colonial units
     'රාත්තල්',    # pound (British era)
     'ග්‍රෑම්ස්',  # grams (English loanword variant)
@@ -129,11 +128,9 @@ FIELD_KEY = {
 _TRANSITION_STATES = frozenset(FIELD_KEY) | {'YOGAYA'}
 
 # ── Word accessors  (row word = [x, block_id, para_id, text]) ──────────────
-_OCR_CORRECTIONS = {'ගංජා': 'ගුංජා'}
-
 def wx(w): return w[0]
 def wb(w): return w[1]
-def wt(w): t = w[3]; return _OCR_CORRECTIONS.get(t, t)
+def wt(w): return w[3]
 
 # ── Zone helpers ───────────────────────────────────────────────────────────
 _ENUM_RE = re.compile(r'^\d+\.?$')
@@ -277,18 +274,52 @@ def classify_row(rw):
 def split_name_columns(cw):
     """
     Split name-only content words into separate ingredient name strings.
-    Splits on x-gap > NAME_COL_GAP OR on OCR block_id change.
-    Block_id change catches multi-word ingredient names that shrink the gap
-    below the threshold (e.g. 3-column layouts).
+    A new block (a tab-sized gap) starts a new name.
     """
-    if not cw: return []
-    groups, grp = [], [cw[0]]
-    for i in range(1, len(cw)):
-        if wx(cw[i]) - wx(cw[i-1]) > NAME_COL_GAP or wb(cw[i]) != wb(cw[i-1]):
-            groups.append(to_text(grp)); grp = []
-        grp.append(cw[i])
-    groups.append(to_text(grp))
-    return [g for g in groups if g]
+    return [g for g in (to_text(b) for b in _blocks(cw)) if g]
+
+# A tab can stand inside one name ("ශෝධිත    ගන්ධක").
+_NAME_STARTS = frozenset(('ශෝධිත', 'ශුද්ධ', 'ශූද්ධ'))
+_NAME_ENDS   = frozenset(('භස්ම', 'භස්මය', 'චූර්ණ', 'චූර්ණය', 'ක්වාථ', 'ක්වාථය',
+                          'කල්ක', 'කල්කය', 'ස්වරස', 'ස්වරසය', 'යුෂ', 'යූෂ'))
+_EACH        = frozenset(('බැගින්', 'බැගිනි', 'බැගින', 'බැගින්න'))
+_COLUMN_TOL  = 0.008
+
+def _blocks(cw):
+    """Words grouped by block, with a tab inside one name closed."""
+    out = []
+    for w in cw:
+        if out and (wb(out[-1][-1]) == wb(w)
+                    or wt(out[-1][-1]) in _NAME_STARTS and wt(w) not in UNIT_WORDS
+                    or wt(w) in _NAME_ENDS):
+            out[-1].append(w)
+        else:
+            out.append([w])
+    return out
+
+def _starts_name(block):
+    t = wt(block[0])
+    if len(block) > 1 and wt(block[1])[0].isdigit(): return False   # a unit
+    return bool(re.match('[\u0d85-\u0dc6]', t)) and t not in UNIT_WORDS and t not in _EACH
+
+def _second_column(rows):
+    """
+    x of a second ingredient list printed beside the first, or None.  Its
+    names start at the same x on three or more rows of the recipe, and at
+    least two of them have a quantity of their own.
+    """
+    starts = []
+    for row in rows:
+        cw = _content_words(row['w'])
+        for b in _blocks(cw)[1:]:
+            if wx(b[0]) > X_COLUMN_MIN and _starts_name(b):
+                own = any(wt(w) in UNIT_WORDS for w in cw if wx(w) > wx(b[0]))
+                starts.append((wx(b[0]), own))
+    for x, _ in starts:
+        near = [own for y, own in starts if abs(y - x) <= _COLUMN_TOL]
+        if len(near) >= 3 and sum(near) >= 2:
+            return x
+    return None
 
 _NUMBER_WORDS = {
     'භාගය': '1/2', 'එක': '1', 'දෙක': '2', 'තුන': '3', 'හතර': '4', 'පහ': '5',
@@ -339,6 +370,9 @@ def parse_ingredient(cw):
     tail_end = next((i for i in range(unit_idx + 1, len(texts))
                      if texts[i] in UNIT_WORDS), len(texts))
     tail     = cw[unit_idx + 1:tail_end]
+    if (tail_end < len(texts) and all(wt(w) != METRIC for w in tail)
+            and not any(_SINHALA_LETTER.search(wt(w)) and wt(w) != 'යි' for w in tail)):
+        tail = cw[unit_idx + 1:]     # one amount in two units, then the metric
     metric   = next((w for w in tail if wt(w) == METRIC), None)
     before   = [wt(w) for w in tail[:tail.index(metric)]] if metric else [wt(w) for w in tail]
     return (to_text(cw[:unit_idx]), texts[unit_idx], _amount(before),
@@ -477,9 +511,13 @@ def extract_rows(rows, initial_state='PARTIAL', initial_fkey=None):
     active_fkey = None
     last_unit   = None # unit a ditto mark stands for
     pending     = []   # name-only ingredient stubs waiting for a quantity
+    column      = None # x of a second ingredient list in this recipe
+    beside      = []   # left-hand names printed beside a second list
+    each        = None # last "… බැගින්" (each) quantity of this recipe
 
     def push():
         if current:
+            flush_beside()
             if pending:          # name-only ingredients with no quantity yet
                 flush_pending()  # flush them as-is before closing the entry
             for k, v in current.items():
@@ -491,7 +529,24 @@ def extract_rows(rows, initial_state='PARTIAL', initial_fkey=None):
             _add_ing(current, _make_ing(stub, unit, amount, grams, litres))
         pending.clear()
 
-    for row in rows:
+    def flush_beside():
+        """Left-hand names of a double list take the recipe's "each" quantity."""
+        for ing in beside:
+            if each: ing.update({k: v for k, v in _make_ing('', *each).items() if k in _QTY_KEYS})
+        beside.clear()
+
+    def recipe_rows(start):
+        """Rows of the recipe that starts or continues at index start."""
+        out = []
+        for later in rows[start:]:
+            kind = classify_row(later['w'])[0]
+            if kind == 'ENTRY_HEADER' or kind in FIELD_KEY: break
+            out.append(later)
+        return out
+
+    if initial_state == 'YOGAYA': column = _second_column(recipe_rows(0))
+
+    for index, row in enumerate(rows):
         rw            = row['w']
         row_type, cw  = classify_row(rw)
 
@@ -502,7 +557,7 @@ def extract_rows(rows, initial_state='PARTIAL', initial_fkey=None):
             current = _new_entry(num)
             current['යෝග නාමය'] = to_text(cw)
             state, active_fkey  = 'ENTRY_HEADER', None
-            last_unit           = None
+            last_unit = column = each = None
             pending.clear()
             continue
 
@@ -555,6 +610,7 @@ def extract_rows(rows, initial_state='PARTIAL', initial_fkey=None):
 
             state       = row_type
             active_fkey = FIELD_KEY.get(state)
+            if state == 'YOGAYA': column = _second_column(recipe_rows(index))
 
             # Text-field transition: append content and move to next row.
             # YOGAYA has no active_fkey, so falls through to dispatch below.
@@ -571,7 +627,39 @@ def extract_rows(rows, initial_state='PARTIAL', initial_fkey=None):
             if not cw:
                 continue
 
-            cw        = _fold_metrics(_expand_ditto(cw, last_unit))
+            cw        = _expand_ditto(cw, last_unit)
+            if column:
+                # Two lists side by side: the left name has no quantity of its
+                # own, the right one is read as a row by itself.
+                blocks = _blocks(cw)
+                k = next((k for k, b in enumerate(blocks) if k and _starts_name(b)
+                          and abs(wx(b[0]) - column) <= _COLUMN_TOL), None)
+                if k:
+                    left  = _fold_metrics([w for b in blocks[:k] for w in b])
+                    right = [w for b in blocks[k:] for w in b]
+                    if not any(wt(w) in UNIT_WORDS or wt(w) == METRIC for w in left):
+                        name = parse_ingredient(_fold_metrics(right))
+                        if any(wt(w) in _EACH for w in right) and wt(right[0]) in ('මේ', 'මෙම', 'මේවා'):
+                            # "of these, 3 tolas each"
+                            pending.append(to_text(left))
+                            each = name[1:]
+                            flush_pending(*each)
+                            flush_beside()
+                            continue
+                        if name[1] or name[3] or name[4] or any(
+                                wt(w)[0].isdigit() for w in right):
+                            ing = _make_ing(to_text(left))
+                            _add_ing(current, ing)
+                            if current['යෝගය'] and current['යෝගය'][-1] is ing:
+                                beside.append(ing)
+                            _add_ing(current, _make_ing(*name))
+                            continue
+            cw        = _fold_metrics(cw)
+            if any(wt(w) in _EACH for w in cw):
+                q = parse_ingredient([w for w in cw if wt(w) not in _EACH])
+                if q[1] or q[3] or q[4]:
+                    each = q[1:]
+                    flush_beside()
             first_cw  = cw[0]
             last_unit = next((wt(w) for w in cw if wt(w) in UNIT_WORDS), last_unit)
 
@@ -688,32 +776,6 @@ def _process_batch(data):
         'partial_tail': last_partial,
     }
 
-# ── Number corrections ──────────────────────────────────────────────────────
-def _load_corrections():
-    if not CORRECTIONS_PATH.exists(): return {}
-    by_page = {}
-    for c in json.loads(CORRECTIONS_PATH.read_text(encoding='utf-8'))['corrections']:
-        by_page.setdefault(c['page'], []).append(c)
-    return by_page
-
-def _correct_rows(rows, fixes):
-    """Apply number corrections to the rows of one page (see pdf_numbers.py)."""
-    for c in fixes:
-        row = next((r for r in rows if r['y'] == c['y']), None)
-        words = row['w'] if row else []
-        if c['ocr']:
-            hit = next((i for i, w in enumerate(words)
-                        if w[0] == c['x'] and w[3] == c['ocr']), None)
-            if hit is None:
-                raise ValueError(f'number correction does not match the rows: {c}')
-            if c['pdf']: words[hit] = [*words[hit][:3], c['pdf']]
-            else:        del words[hit]
-        else:
-            if not words:
-                raise ValueError(f'number correction does not match the rows: {c}')
-            at = sum(w[0] <= c['x'] for w in words)
-            words.insert(at, [c['x'], *words[max(at - 1, 0)][1:3], c['pdf']])
-
 # ── Auto-detect format and dispatch ────────────────────────────────────────
 def process_file(path):
     """Load a rows JSON file, auto-detect its format, and return structured output."""
@@ -725,9 +787,6 @@ def process_file(path):
             and isinstance(data['pages'], list)
             and data['pages']
             and 'rows' in data['pages'][0]):
-        corrections = _load_corrections()
-        for pg in data['pages']:
-            _correct_rows(pg['rows'], corrections.get(pg['page'], []))
         return _process_batch(data)
 
     # Pair: {"page_a": [...], "page_b": [...]}

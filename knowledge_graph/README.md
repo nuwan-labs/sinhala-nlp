@@ -46,13 +46,13 @@ report.
 ## Current v1 build
 
 ```
-Nodes  4 276 total
-  ── Plant            3 113
-        310 resolved to Sanskrit (with the resolver's lemma + gloss)
-      2 803 unresolved (Sinhala surface forms only — awaiting R3/R4
+Nodes  4 190 total
+  ── Plant            3 022
+        293 resolved to Sanskrit (with the resolver's lemma + gloss)
+      2 729 unresolved (Sinhala surface forms only — awaiting R3/R4
             lexicons for tadbhava + vernacular normalisation)
   ── Formulation        846   (Vol I structured + Yogamālāva)
-  ── Disease            182   (all with ICD-11 TM2 codes from the enricher)
+  ── Disease            188   (all with ICD-11 TM2 codes from the enricher)
   ── Mineral             52   (e.g. saindhava-lavaṇa, gandhaka, bhasma family)
   ── PharmacologicalProperty  50   (mahā-kaṣāya groups)
   ── AnimalOrigin        18
@@ -60,16 +60,16 @@ Nodes  4 276 total
                                 gulika, ariṣṭa, avaleha, bhasma)
   ── Route                5   (oral, anuvāsana, nasya, basti, abhyaṅga)
 
-Edges 13 735 total
-  ── CONTAINS         10 268   one per ingredient cell (Vol I)
-  ── TREATS            2 279   formula → disease, terms found in the indication text
+Edges 13 731 total
+  ── CONTAINS         10 211   one per ingredient cell (Vol I)
+  ── TREATS            2 327   formula → disease, terms found in the indication text
                                 resolution + ICD-11 TM2 lookup
   ── HAS_PROPERTY        436   substance → mahā-kaṣāya group
-  ── DOSED_WITH          217   formula → vehicle (madhu, ghṛta, sesame oil,
+  ── DOSED_WITH          219   formula → vehicle (madhu, ghṛta, sesame oil,
                                 castor oil, milk, warm water, …)
   ── CO_OCCURS           200   plant-pair co-occurrence within formulas
                                 (capped at top 200 by count, min count 3)
-  ── IS_TYPE             180   formula → preparation type by name suffix
+  ── IS_TYPE             182   formula → preparation type by name suffix
   ── SUBSTITUTES_FOR     155   from the pratinidhi glossary
 ```
 

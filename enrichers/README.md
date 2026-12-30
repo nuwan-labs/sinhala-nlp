@@ -57,7 +57,7 @@ ICD_CLIENT_SECRET=…
 | Enricher | Coverage | Notes |
 |---|---|---|
 | POWO botanical | **69 / 85 (81 %)** — 36 already-modern names + 33 19th-century synonyms resolved to modern accepted names. 14 no-match (mostly false-positive gloss fragments like "Magadha country", "Vedic inf"). 2 zoological (Columba, Coluber) correctly rejected. | First run end-to-end took ~25 s. |
-| ICD-11 TM2 mapper | **182 disease terms** (130 WHO ICD-11 Traditional Medicine Module 2 codes) found in the indication texts; 158 by exact match with the Sanskrit names the WHO lists, 24 through a reviewed list. All 10 anchor terms have the expected code. In a blind check of 45 random indication texts, 133 of the 134 terms it linked were confirmed, and it linked 134 of the 251 conditions the annotator listed (the earlier mapper: 46). | First crawl ~30 s; subsequent runs offline. |
+| ICD-11 TM2 mapper | **188 disease terms** (133 WHO ICD-11 Traditional Medicine Module 2 codes) found in the indication texts; 165 by exact match with the Sanskrit names the WHO lists, 23 through a reviewed list. All 10 anchor terms have the expected code. In a blind check of 45 random indication texts, 133 of the 134 terms it linked were confirmed, and it linked 134 of the 251 conditions the annotator listed (the earlier mapper: 46). | First crawl ~30 s; subsequent runs offline. |
 
 ## How matching works (ICD-11 TM2)
 

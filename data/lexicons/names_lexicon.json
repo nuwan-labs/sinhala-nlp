@@ -26,7 +26,7 @@
     ]
   },
   "ඝෘතය": {
-    "freq": 23,
+    "freq": 25,
     "resolved": true,
     "words": [
       {
@@ -155,6 +155,19 @@
       }
     ]
   },
+  "ශඨ්‍යාදි": {
+    "freq": 3,
+    "resolved": false,
+    "words": [
+      {
+        "word": "ශඨ්‍යාදි",
+        "iast": "śaṭhyādi",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      }
+    ]
+  },
   "ශාරිවාදි": {
     "freq": 3,
     "resolved": true,
@@ -203,19 +216,6 @@
         "iast": "śrī",
         "lemma": "śrī",
         "gloss": "1. śrī (cf. √ śrā) cl. 9. P. Ā. (Dhātup. xxxi, 3) śrīṇa/ti, śrīṇīte/ (Gr. also pf. śiśrāya, śiśriye; aor. aśraiṣīt, aśreṣṭa &c.; for aśiśrayuḥ See 2. abhi-√ śrī), to mix, mingle, cook (cf. abhi- and ā",
-        "method": "direct"
-      }
-    ]
-  },
-  "සෘතය": {
-    "freq": 3,
-    "resolved": true,
-    "words": [
-      {
-        "word": "සෘතය",
-        "iast": "sṛtaya",
-        "lemma": "sṛta",
-        "gloss": "sṛta/ mfn. (cf. sūrta) going, running &c. (see bhujaga-śiśu-sṛta), Hariv.",
         "method": "direct"
       }
     ]
@@ -662,19 +662,6 @@
       }
     ]
   },
-  "සිඬාර්ථක": {
-    "freq": 2,
-    "resolved": false,
-    "words": [
-      {
-        "word": "සිඬාර්ථක",
-        "iast": "sin̆ḍārthaka",
-        "lemma": null,
-        "gloss": null,
-        "method": null
-      }
-    ]
-  },
   "ඡාගලාදි": {
     "freq": 2,
     "resolved": true,
@@ -870,16 +857,16 @@
       }
     ]
   },
-  "කඵලාදිය": {
+  "කට්ඵලාදිය": {
     "freq": 1,
-    "resolved": true,
+    "resolved": false,
     "words": [
       {
-        "word": "කඵලාදිය",
-        "iast": "kaphalādiya",
-        "lemma": "kap+halā+diya",
-        "gloss": "kap=kap v.l. for krap, q.v., Dhātup. xix, 9. | halā=halā (ā), f. the earth, L. | diya=di/ya mfn. deserving of gifts (= deya, or dānārha, Durga on ",
-        "method": "sandhi"
+        "word": "කට්ඵලාදිය",
+        "iast": "kaṭphalādiya",
+        "lemma": null,
+        "gloss": null,
+        "method": null
       }
     ]
   },
@@ -945,6 +932,19 @@
         "lemma": "ghana",
         "gloss": "ghana/ mf(ā/)n. (√ han) a striker, killer, destroyer, RV. i, 4, 8; iii, 49, 1; iv, 38, 1; viii, 96, 18",
         "method": "direct"
+      }
+    ]
+  },
+  "ජලඝ්න": {
+    "freq": 1,
+    "resolved": false,
+    "words": [
+      {
+        "word": "ජලඝ්න",
+        "iast": "jalaghna",
+        "lemma": null,
+        "gloss": null,
+        "method": null
       }
     ]
   },
@@ -1111,6 +1111,32 @@
       {
         "word": "ධාන්‍යාකශුණ්ඨික්වාථය",
         "iast": "dhānyākaśuṇṭhikvāthaya",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      }
+    ]
+  },
+  "නවකාර්ෂ්‍යය": {
+    "freq": 1,
+    "resolved": false,
+    "words": [
+      {
+        "word": "නවකාර්ෂ්‍යය",
+        "iast": "navakārṣyaya",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      }
+    ]
+  },
+  "නිදිග්ධිකාදි": {
+    "freq": 1,
+    "resolved": false,
+    "words": [
+      {
+        "word": "නිදිග්ධිකාදි",
+        "iast": "nidigdhikādi",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -1312,13 +1338,13 @@
       }
     ]
   },
-  "භාග්න්‍යාදි": {
+  "භාර්ග්‍යාදි": {
     "freq": 1,
     "resolved": false,
     "words": [
       {
-        "word": "භාග්න්‍යාදි",
-        "iast": "bhāgnyādi",
+        "word": "භාර්ග්‍යාදි",
+        "iast": "bhārgyādi",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -1403,13 +1429,13 @@
       }
     ]
   },
-  "යක්ෂාක්ස්වාදි": {
+  "යක්ෂාක්ෂ්‍යාදි": {
     "freq": 1,
     "resolved": false,
     "words": [
       {
-        "word": "යක්ෂාක්ස්වාදි",
-        "iast": "yakṣāksvādi",
+        "word": "යක්ෂාක්ෂ්‍යාදි",
+        "iast": "yakṣākṣyādi",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -1507,26 +1533,26 @@
       }
     ]
   },
-  "ශාලපණ්‍යාදී": {
-    "freq": 1,
-    "resolved": true,
-    "words": [
-      {
-        "word": "ශාලපණ්‍යාදී",
-        "iast": "śālapaṇyādī",
-        "lemma": "śāla+paṇi+ādī",
-        "gloss": "śāla=1. śāla/ mfn. (fr. śṛ for śri) being in a house &c., ŚBr. (˚ | paṇi=paṇi/ m. a bargainer, miser, niggard (esp. one who is sparin | ādī=ā-√ 2. dī (3. sg. impf. ā/dīdet, RV. i, 149, 3; 3. sg. aor. ",
-        "method": "sandhi-parser"
-      }
-    ]
-  },
-  "ශ්‍රීපණ්‍යාදි": {
+  "ශාලපර්ණ්‍යාදී": {
     "freq": 1,
     "resolved": false,
     "words": [
       {
-        "word": "ශ්‍රීපණ්‍යාදි",
-        "iast": "śrīpaṇyādi",
+        "word": "ශාලපර්ණ්‍යාදී",
+        "iast": "śālaparṇyādī",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      }
+    ]
+  },
+  "ශ්‍රීපර්ණ්‍යාදි": {
+    "freq": 1,
+    "resolved": false,
+    "words": [
+      {
+        "word": "ශ්‍රීපර්ණ්‍යාදි",
+        "iast": "śrīparṇyādi",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -1546,39 +1572,26 @@
       }
     ]
   },
-  "ශධ්‍යා": {
+  "ශඨ්‍යා": {
     "freq": 1,
     "resolved": false,
     "words": [
       {
-        "word": "ශධ්‍යා",
-        "iast": "śadhyā",
+        "word": "ශඨ්‍යා",
+        "iast": "śaṭhyā",
         "lemma": null,
         "gloss": null,
         "method": null
       }
     ]
   },
-  "-ශඨාදි": {
+  "ශඨාදි": {
     "freq": 1,
     "resolved": false,
     "words": [
       {
-        "word": "-ශඨාදි",
-        "iast": "-śaṭhādi",
-        "lemma": null,
-        "gloss": null,
-        "method": null
-      }
-    ]
-  },
-  "ශථ්‍යාදි": {
-    "freq": 1,
-    "resolved": false,
-    "words": [
-      {
-        "word": "ශථ්‍යාදි",
-        "iast": "śathyādi",
+        "word": "ශඨාදි",
+        "iast": "śaṭhādi",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -1663,16 +1676,16 @@
       }
     ]
   },
-  "කඵලාදි": {
+  "කට්ඵලාදි": {
     "freq": 1,
-    "resolved": true,
+    "resolved": false,
     "words": [
       {
-        "word": "කඵලාදි",
-        "iast": "kaphalādi",
-        "lemma": "kap+hal+ādi",
-        "gloss": "kap=kap v.l. for krap, q.v., Dhātup. xix, 9. | hal=1. hal (prob. invented as a source for hala) cl. 1. P. halat | ādi=1. ādi m. beginning, commencement",
-        "method": "sandhi"
+        "word": "කට්ඵලාදි",
+        "iast": "kaṭphalādi",
+        "lemma": null,
+        "gloss": null,
+        "method": null
       }
     ]
   },
@@ -1845,39 +1858,13 @@
       }
     ]
   },
-  "වෘහගංගාධර": {
-    "freq": 1,
-    "resolved": true,
-    "words": [
-      {
-        "word": "වෘහගංගාධර",
-        "iast": "vṛhagaṃgādhara",
-        "lemma": "vṛha+gaṅgādhara",
-        "gloss": "vṛha=vṛha See a-vṛha. | gaṅgādhara=gaṅgā—dhara m. ‘Ganges-receiver’, the ocean, L.",
-        "method": "sandhi-parser"
-      }
-    ]
-  },
-  "ශස්‍යාදි": {
-    "freq": 1,
-    "resolved": true,
-    "words": [
-      {
-        "word": "ශස්‍යාදි",
-        "iast": "śasyādi",
-        "lemma": "śasya+ādi",
-        "gloss": "śasya=1. śa/sya mfn. (for 2. See p. 1061, col. 2) to be recited or | ādi=1. ādi m. beginning, commencement",
-        "method": "sandhi-parser"
-      }
-    ]
-  },
-  "ශය්‍යාදි": {
+  "වෘහද්ගංගාධර": {
     "freq": 1,
     "resolved": false,
     "words": [
       {
-        "word": "ශය්‍යාදි",
-        "iast": "śayyādi",
+        "word": "වෘහද්ගංගාධර",
+        "iast": "vṛhadgaṃgādhara",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -1910,13 +1897,13 @@
       }
     ]
   },
-  "ෂධරණ": {
+  "ෂඩ්ධරණ": {
     "freq": 1,
     "resolved": false,
     "words": [
       {
-        "word": "ෂධරණ",
-        "iast": "ṣadharaṇa",
+        "word": "ෂඩ්ධරණ",
+        "iast": "ṣaḍdharaṇa",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -2508,13 +2495,13 @@
       }
     ]
   },
-  "කුෂ්ඨස්නි": {
+  "කුෂ්ඨඝ්නි": {
     "freq": 1,
     "resolved": false,
     "words": [
       {
-        "word": "කුෂ්ඨස්නි",
-        "iast": "kuṣṭhasni",
+        "word": "කුෂ්ඨඝ්නි",
+        "iast": "kuṣṭhaghni",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -2534,16 +2521,16 @@
       }
     ]
   },
-  "ක්‍රිමිස්න": {
+  "ක්‍රිමිඝ්න": {
     "freq": 1,
-    "resolved": true,
+    "resolved": false,
     "words": [
       {
-        "word": "ක්‍රිමිස්න",
-        "iast": "krimisna",
-        "lemma": "krimi+sna",
-        "gloss": "krimi=kri/mi for kṛ/mi, q.v. | sna=sna , snapana. See below.",
-        "method": "sandhi"
+        "word": "ක්‍රිමිඝ්න",
+        "iast": "krimighna",
+        "lemma": null,
+        "gloss": null,
+        "method": null
       }
     ]
   },
@@ -2781,6 +2768,19 @@
       }
     ]
   },
+  "ලඝ්වානන්ද": {
+    "freq": 1,
+    "resolved": false,
+    "words": [
+      {
+        "word": "ලඝ්වානන්ද",
+        "iast": "laghvānanda",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      }
+    ]
+  },
   "වංගාෂ්ටක": {
     "freq": 1,
     "resolved": true,
@@ -2794,16 +2794,16 @@
       }
     ]
   },
-  "වාතගජාශ": {
+  "වාතගජාඞ්කුශ": {
     "freq": 1,
-    "resolved": true,
+    "resolved": false,
     "words": [
       {
-        "word": "වාතගජාශ",
-        "iast": "vātagajāśa",
-        "lemma": "vāta+gaj+āśa",
-        "gloss": "vāta=1. vāta mfn. (for 2. See p. 939, col. 3) blown &c. | gaj=gaj (for √ garj) cl. 1. P. √ ˚jati (Dhātup. vii, 72), to sou | āśa=1. āśa m. (√ 1. aś), reaching, obtaining (cf. dur˚.)",
-        "method": "sandhi"
+        "word": "වාතගජාඞ්කුශ",
+        "iast": "vātagajāṅkuśa",
+        "lemma": null,
+        "gloss": null,
+        "method": null
       }
     ]
   },
@@ -2872,13 +2872,13 @@
       }
     ]
   },
-  "ශඛපුෂ්‍යාදි": {
+  "ශඞ්ඛපුෂ්ප්‍යාදි": {
     "freq": 1,
     "resolved": false,
     "words": [
       {
-        "word": "ශඛපුෂ්‍යාදි",
-        "iast": "śakhapuṣyādi",
+        "word": "ශඞ්ඛපුෂ්ප්‍යාදි",
+        "iast": "śaṅkhapuṣpyādi",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -2911,16 +2911,16 @@
       }
     ]
   },
-  "ශෘංගාරාභ්ර": {
+  "ශෘඞ්ගාරාභ්ර": {
     "freq": 1,
-    "resolved": true,
+    "resolved": false,
     "words": [
       {
-        "word": "ශෘංගාරාභ්ර",
-        "iast": "śṛṃgārābhra",
-        "lemma": "śṛṅgāra+ābhra",
-        "gloss": "śṛṅgāra=śṛṅgāra m. (prob. connected with śṛṅga as vṛndāra with vṛnda | ābhra=ābhra mfn. (fr. abhra), made or consisting of talc, Naiṣ.",
-        "method": "sandhi-parser"
+        "word": "ශෘඞ්ගාරාභ්ර",
+        "iast": "śṛṅgārābhra",
+        "lemma": null,
+        "gloss": null,
+        "method": null
       }
     ]
   },
@@ -3015,26 +3015,26 @@
       }
     ]
   },
-  "හෘදයාණීව": {
+  "හෘදයාර්‍ණව": {
     "freq": 1,
     "resolved": false,
     "words": [
       {
-        "word": "හෘදයාණීව",
-        "iast": "hṛdayāṇīva",
+        "word": "හෘදයාර්‍ණව",
+        "iast": "hṛdayārṇava",
         "lemma": null,
         "gloss": null,
         "method": null
       }
     ]
   },
-  "අෂ්ටාංගාව": {
+  "අෂ්ටාඞ්ගාව": {
     "freq": 1,
     "resolved": false,
     "words": [
       {
-        "word": "අෂ්ටාංගාව",
-        "iast": "aṣṭāṃgāva",
+        "word": "අෂ්ටාඞ්ගාව",
+        "iast": "aṣṭāṅgāva",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -3054,16 +3054,16 @@
       }
     ]
   },
-  "ව්‍යවන": {
+  "ච්‍යවන": {
     "freq": 1,
-    "resolved": true,
+    "resolved": false,
     "words": [
       {
-        "word": "ව්‍යවන",
-        "iast": "vyavana",
-        "lemma": "vyavana",
-        "gloss": "vyavana (a word used to explain vyoman), Nir. xi, 40.",
-        "method": "direct"
+        "word": "ච්‍යවන",
+        "iast": "cyavana",
+        "lemma": null,
+        "gloss": null,
+        "method": null
       }
     ]
   },
@@ -3145,26 +3145,13 @@
       }
     ]
   },
-  "ඛර්ජුරාසවය": {
-    "freq": 1,
-    "resolved": true,
-    "words": [
-      {
-        "word": "ඛර්ජුරාසවය",
-        "iast": "kharjurāsavaya",
-        "lemma": "kharju+rāsa+vaya",
-        "gloss": "kharju=kharju f. scratching, itching, itch, scab, L. | rāsa=rāsa m. uproar, noise, din, L. | vaya=vaya m. (fr. √ ve) one who weaves, a weaver, L.",
-        "method": "sandhi"
-      }
-    ]
-  },
-  "ජව්ශ්වාසවය": {
+  "ඛර්ජූරාසවය": {
     "freq": 1,
     "resolved": false,
     "words": [
       {
-        "word": "ජව්ශ්වාසවය",
-        "iast": "javśvāsavaya",
+        "word": "ඛර්ජූරාසවය",
+        "iast": "kharjūrāsavaya",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -3220,6 +3207,32 @@
         "lemma": "mṛga+mad+āsavaya",
         "gloss": "mṛga=mṛga/ m. (prob. ‘ranger’, ‘rover’) a forest animal or wild b | mad=1. mad base of the first pers. pron. in the sg. number (esp. | āsavaya=1. ā-sava m. distilling, distillation, L.",
         "method": "sandhi"
+      }
+    ]
+  },
+  "ලෝධ්රාසවය": {
+    "freq": 1,
+    "resolved": false,
+    "words": [
+      {
+        "word": "ලෝධ්රාසවය",
+        "iast": "lodhrāsavaya",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      }
+    ]
+  },
+  "මධ්වාසවය": {
+    "freq": 1,
+    "resolved": false,
+    "words": [
+      {
+        "word": "මධ්වාසවය",
+        "iast": "madhvāsavaya",
+        "lemma": null,
+        "gloss": null,
+        "method": null
       }
     ]
   },
@@ -3340,13 +3353,13 @@
       }
     ]
   },
-  "ඛජූරාරිෂ්ටය": {
+  "ඛර්ජූරාරිෂ්ටය": {
     "freq": 1,
     "resolved": false,
     "words": [
       {
-        "word": "ඛජූරාරිෂ්ටය",
-        "iast": "khajūrāriṣṭaya",
+        "word": "ඛර්ජූරාරිෂ්ටය",
+        "iast": "kharjūrāriṣṭaya",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -3808,16 +3821,16 @@
       }
     ]
   },
-  "ලශුනෛරණ්ඩ": {
+  "ලශු": {
     "freq": 1,
-    "resolved": true,
+    "resolved": false,
     "words": [
       {
-        "word": "ලශුනෛරණ්ඩ",
-        "iast": "laśunairaṇḍa",
-        "lemma": "laśuna+eraṇḍa",
-        "gloss": "laśuna=laśuna n. or (rarely) m. (Uṇ. iii, 57; sometimes written las | eraṇḍa=eraṇḍa m. the castor-oil plant, Ricinus Communis or Palma Ch",
-        "method": "sandhi-parser"
+        "word": "ලශු",
+        "iast": "laśu",
+        "lemma": null,
+        "gloss": null,
+        "method": null
       }
     ]
   },
@@ -3951,16 +3964,16 @@
       }
     ]
   },
-  "ෂඩ්වින්දු": {
+  "ෂඩ්බින්දු": {
     "freq": 1,
-    "resolved": true,
+    "resolved": false,
     "words": [
       {
-        "word": "ෂඩ්වින්දු",
-        "iast": "ṣaḍvindu",
-        "lemma": "ṣaḍ+vindu",
-        "gloss": "ṣaḍ=ṣaḍ in comp. for ṣaṣ. | vindu=1. vindu mfn. finding, getting, acquiring, procuring, Pañcav",
-        "method": "sandhi"
+        "word": "ෂඩ්බින්දු",
+        "iast": "ṣaḍbindu",
+        "lemma": null,
+        "gloss": null,
+        "method": null
       }
     ]
   },
@@ -3984,6 +3997,19 @@
       {
         "word": "සිඬාර්ථ",
         "iast": "sin̆ḍārtha",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      }
+    ]
+  },
+  "සිඬාර්ථක": {
+    "freq": 1,
+    "resolved": false,
+    "words": [
+      {
+        "word": "සිඬාර්ථක",
+        "iast": "sin̆ḍārthaka",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -4029,16 +4055,16 @@
       }
     ]
   },
-  "ෂට්වල": {
+  "ෂට්ඵල": {
     "freq": 1,
-    "resolved": true,
+    "resolved": false,
     "words": [
       {
-        "word": "ෂට්වල",
-        "iast": "ṣaṭvala",
-        "lemma": "ṣaṭ+vala",
-        "gloss": "ṣaṭ=ṣaṭ , ṣaḍ (in comp. for ṣaṣ) See below. | vala=1. vala/ m. ‘enclosure’, a cave, cavern, RV.; AV.; Br.",
-        "method": "sandhi"
+        "word": "ෂට්ඵල",
+        "iast": "ṣaṭphala",
+        "lemma": null,
+        "gloss": null,
+        "method": null
       }
     ]
   },
@@ -4052,6 +4078,32 @@
         "lemma": "brāhmī",
         "gloss": "brāhmī/ (ī), f., see brāhmī",
         "method": "direct"
+      }
+    ]
+  },
+  "සෘතය": {
+    "freq": 1,
+    "resolved": true,
+    "words": [
+      {
+        "word": "සෘතය",
+        "iast": "sṛtaya",
+        "lemma": "sṛta",
+        "gloss": "sṛta/ mfn. (cf. sūrta) going, running &c. (see bhujaga-śiśu-sṛta), Hariv.",
+        "method": "direct"
+      }
+    ]
+  },
+  "සිඬාර්ත්ථක": {
+    "freq": 1,
+    "resolved": false,
+    "words": [
+      {
+        "word": "සිඬාර්ත්ථක",
+        "iast": "sin̆ḍārtthaka",
+        "lemma": null,
+        "gloss": null,
+        "method": null
       }
     ]
   },
@@ -4120,13 +4172,13 @@
       }
     ]
   },
-  "ග්ලිපදයෙහි": {
+  "ශ්ලිපදයෙහි": {
     "freq": 1,
     "resolved": false,
     "words": [
       {
-        "word": "ග්ලිපදයෙහි",
-        "iast": "glipadayĕhi",
+        "word": "ශ්ලිපදයෙහි",
+        "iast": "ślipadayĕhi",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -4169,6 +4221,19 @@
         "lemma": "lākṣā+ādī",
         "gloss": "lākṣā=lākṣā f. (cf. rākṣā and Uṇ. iii, 62, Sch.) a species of plan | ādī=ā-√ 2. dī (3. sg. impf. ā/dīdet, RV. i, 149, 3; 3. sg. aor. ",
         "method": "sandhi-parser"
+      }
+    ]
+  },
+  "ලෝධ්‍රාදී": {
+    "freq": 1,
+    "resolved": false,
+    "words": [
+      {
+        "word": "ලෝධ්‍රාදී",
+        "iast": "lodhrādī",
+        "lemma": null,
+        "gloss": null,
+        "method": null
       }
     ]
   },

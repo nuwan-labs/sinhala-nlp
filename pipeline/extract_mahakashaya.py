@@ -64,6 +64,9 @@ import unicodedata
 from datetime import datetime, timezone
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from pdf_text import load_pages  # noqa: E402
+
 EXTRACTOR_VERSION = "mahakashaya_v1"
 
 # Page range.  The text starts at p.82 ("1. ප්‍රථම වර්ගය") and ends near
@@ -232,12 +235,8 @@ def reverse_index(entries):
 
 
 # ── full run ─────────────────────────────────────────────────────────────────
-def run(ocr_dir: Path, debug_page=None):
-    path = ocr_dir / BATCH
-    if not path.exists():
-        sys.exit(f"ERROR: OCR batch file not found: {path}")
-    print(f"  reading {path.name} …", file=sys.stderr)
-    data = json.load(open(path, encoding="utf-8"))
+def run(ocr_dir: str | None, debug_page=None):
+    data = load_pages(ocr_dir, BATCH, PAGES)
 
     # Concatenate text for pp. PAGES[0]..PAGES[-1] in page order.
     parts = []
@@ -283,17 +282,17 @@ def run(ocr_dir: Path, debug_page=None):
 def main():
     here = Path(__file__).resolve().parent
     repo_root = here.parent
-    outer_root = repo_root.parent
 
     ap = argparse.ArgumentParser(description=__doc__,
                                  formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--ocr-dir", default=str(outer_root / "ocr_json"))
+    ap.add_argument("--ocr-dir", default=None,
+                    help="read Cloud Vision batch files from here instead of the PDF")
     ap.add_argument("--out", default=str(repo_root / "data" / "lexicons"
                                           / "mahakashaya_groups.json"))
     ap.add_argument("--debug", type=int, default=None)
     args = ap.parse_args()
 
-    result = run(Path(args.ocr_dir), debug_page=args.debug)
+    result = run(args.ocr_dir, debug_page=args.debug)
 
     Path(args.out).parent.mkdir(parents=True, exist_ok=True)
     Path(args.out).write_text(json.dumps(result, ensure_ascii=False, indent=2),

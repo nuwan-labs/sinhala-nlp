@@ -1,6 +1,6 @@
 {
   "ශෝධිත ගන්ධක": {
-    "freq": 53,
+    "freq": 55,
     "resolved": true,
     "words": [
       {
@@ -20,7 +20,7 @@
     ]
   },
   "ශතපුෂ්ප": {
-    "freq": 48,
+    "freq": 50,
     "resolved": true,
     "words": [
       {
@@ -33,7 +33,7 @@
     ]
   },
   "ශෝධිත රසදිය": {
-    "freq": 43,
+    "freq": 44,
     "resolved": true,
     "words": [
       {
@@ -53,7 +53,7 @@
     ]
   },
   "ධාතකී": {
-    "freq": 39,
+    "freq": 41,
     "resolved": true,
     "words": [
       {
@@ -98,6 +98,19 @@
       }
     ]
   },
+  "ශඨි": {
+    "freq": 22,
+    "resolved": false,
+    "words": [
+      {
+        "word": "ශඨි",
+        "iast": "śaṭhi",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      }
+    ]
+  },
   "ලෞහ භස්මය": {
     "freq": 22,
     "resolved": true,
@@ -131,13 +144,13 @@
       }
     ]
   },
-  "ශයී": {
+  "ලෝධ්ර": {
     "freq": 20,
     "resolved": false,
     "words": [
       {
-        "word": "ශයී",
-        "iast": "śayī",
+        "word": "ලෝධ්ර",
+        "iast": "lodhra",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -157,16 +170,69 @@
       }
     ]
   },
-  "කඵල": {
+  "කර්කටකශෘංගි": {
     "freq": 16,
     "resolved": true,
     "words": [
       {
-        "word": "කඵල",
-        "iast": "kaphala",
-        "lemma": "kaphala",
-        "gloss": "kaphala mfn. phlegmatic, Suśr.",
+        "word": "කර්කටකශෘංගි",
+        "iast": "karkaṭakaśṛṃgi",
+        "lemma": "karkaṭaka+śṛṅgi",
+        "gloss": "karkaṭaka=karkaṭaka m. a crab, Suśr.; Pañcat. &c. | śṛṅgi=1. śṛṅgi f. (= śṛṅgī) a species of fish, L.",
+        "method": "sandhi-parser"
+      }
+    ]
+  },
+  "කට්ඵල": {
+    "freq": 16,
+    "resolved": false,
+    "words": [
+      {
+        "word": "කට්ඵල",
+        "iast": "kaṭphala",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      }
+    ]
+  },
+  "අභ්ර භස්ම": {
+    "freq": 15,
+    "resolved": true,
+    "words": [
+      {
+        "word": "අභ්ර",
+        "iast": "abhra",
+        "lemma": "abhra",
+        "gloss": "abhra/ n. (sometimes spelt abbhra, according to the derivation ab-bhra, ‘water-bearer’; cf. Comm. on ChUp. ii, 15, 1) (rarely m., AV. ix, 6, 47 and TS.) cloud, thunder-cloud, rainy weather, RV. &c.",
         "method": "direct"
+      },
+      {
+        "word": "භස්ම",
+        "iast": "bhasma",
+        "lemma": "bhasma",
+        "gloss": "bhasma in comp. for bhasman.",
+        "method": "direct"
+      }
+    ]
+  },
+  "ශෝධිත වච්චනාවි": {
+    "freq": 15,
+    "resolved": true,
+    "words": [
+      {
+        "word": "ශෝධිත",
+        "iast": "śodhita",
+        "lemma": "śodhita",
+        "gloss": "śodhita mfn. (fr. id.) cleansed, purified refined corrected &c.",
+        "method": "direct"
+      },
+      {
+        "word": "වච්චනාවි",
+        "iast": "vaccanāvi",
+        "lemma": "vac+can+āvi",
+        "gloss": "vac=vac cl. 2. P. (Dhātup. xxiv, 55) vakti (occurs only in sg. v | can=1. can cl. 1. ˚nati, to sound, utter a sound, L.; to hurt, i | āvi=āvi f(i and ī/). (perhaps √ vī), pain, suffering, Suśr.; TS.",
+        "method": "sandhi"
       }
     ]
   },
@@ -187,19 +253,6 @@
         "lemma": "bhasma",
         "gloss": "bhasma in comp. for bhasman.",
         "method": "direct"
-      }
-    ]
-  },
-  "කර්කටකශෘංගි": {
-    "freq": 14,
-    "resolved": true,
-    "words": [
-      {
-        "word": "කර්කටකශෘංගි",
-        "iast": "karkaṭakaśṛṃgi",
-        "lemma": "karkaṭaka+śṛṅgi",
-        "gloss": "karkaṭaka=karkaṭaka m. a crab, Suśr.; Pañcat. &c. | śṛṅgi=1. śṛṅgi f. (= śṛṅgī) a species of fish, L.",
-        "method": "sandhi-parser"
       }
     ]
   },
@@ -264,28 +317,15 @@
       }
     ]
   },
-  "ශෝධිත": {
+  "ස්වර්ණ භස්ම": {
     "freq": 13,
     "resolved": true,
     "words": [
       {
-        "word": "ශෝධිත",
-        "iast": "śodhita",
-        "lemma": "śodhita",
-        "gloss": "śodhita mfn. (fr. id.) cleansed, purified refined corrected &c.",
-        "method": "direct"
-      }
-    ]
-  },
-  "අභ්ර භස්ම": {
-    "freq": 12,
-    "resolved": true,
-    "words": [
-      {
-        "word": "අභ්ර",
-        "iast": "abhra",
-        "lemma": "abhra",
-        "gloss": "abhra/ n. (sometimes spelt abbhra, according to the derivation ab-bhra, ‘water-bearer’; cf. Comm. on ChUp. ii, 15, 1) (rarely m., AV. ix, 6, 47 and TS.) cloud, thunder-cloud, rainy weather, RV. &c.",
+        "word": "ස්වර්ණ",
+        "iast": "svarṇa",
+        "lemma": "svarṇa",
+        "gloss": "svarṇa m. (contracted from su-varṇa) a partic. Agni, Hariv.",
         "method": "direct"
       },
       {
@@ -297,15 +337,35 @@
       }
     ]
   },
-  "ගන්ධක": {
+  "ප්‍රියංගු": {
+    "freq": 12,
+    "resolved": false,
+    "words": [
+      {
+        "word": "ප්‍රියංගු",
+        "iast": "priyaṃgu",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      }
+    ]
+  },
+  "ස්වර්ණ භස්මය": {
     "freq": 11,
     "resolved": true,
     "words": [
       {
-        "word": "ගන්ධක",
-        "iast": "gandhaka",
-        "lemma": "gandhaka",
-        "gloss": "gandhaka mf(ikā)n. ifc. ‘having the smell of, scenting’, see aja-, avi-",
+        "word": "ස්වර්ණ",
+        "iast": "svarṇa",
+        "lemma": "svarṇa",
+        "gloss": "svarṇa m. (contracted from su-varṇa) a partic. Agni, Hariv.",
+        "method": "direct"
+      },
+      {
+        "word": "භස්මය",
+        "iast": "bhasmaya",
+        "lemma": "bhasma",
+        "gloss": "bhasma in comp. for bhasman.",
         "method": "direct"
       }
     ]
@@ -323,19 +383,6 @@
       }
     ]
   },
-  "ශඨි": {
-    "freq": 10,
-    "resolved": false,
-    "words": [
-      {
-        "word": "ශඨි",
-        "iast": "śaṭhi",
-        "lemma": null,
-        "gloss": null,
-        "method": null
-      }
-    ]
-  },
   "ශිලාජතු": {
     "freq": 10,
     "resolved": true,
@@ -349,6 +396,19 @@
       }
     ]
   },
+  "ශඨී": {
+    "freq": 10,
+    "resolved": false,
+    "words": [
+      {
+        "word": "ශඨී",
+        "iast": "śaṭhī",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      }
+    ]
+  },
   "ත්‍රිඵලා": {
     "freq": 10,
     "resolved": true,
@@ -358,6 +418,19 @@
         "iast": "triphalā",
         "lemma": "triphalā",
         "gloss": "tri—phalā f. (Pāṇ. iv, 1, 64, Vārtt. 3) the 3 Myrobalans (fruits of Terminalia Chebula, T˚, and Phyllanthus Emblica; also tṛph˚, L.), Suśr.; VarBṛS. xvi; Kathās. lxx; KātyŚr., Sch.",
+        "method": "direct"
+      }
+    ]
+  },
+  "ගන්ධක": {
+    "freq": 10,
+    "resolved": true,
+    "words": [
+      {
+        "word": "ගන්ධක",
+        "iast": "gandhaka",
+        "lemma": "gandhaka",
+        "gloss": "gandhaka mf(ikā)n. ifc. ‘having the smell of, scenting’, see aja-, avi-",
         "method": "direct"
       }
     ]
@@ -388,13 +461,40 @@
       }
     ]
   },
-  "ප්‍රියංගු": {
-    "freq": 8,
-    "resolved": false,
+  "වංග භස්ම": {
+    "freq": 9,
+    "resolved": true,
     "words": [
       {
-        "word": "ප්‍රියංගු",
-        "iast": "priyaṃgu",
+        "word": "වංග",
+        "iast": "vaṃga",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      },
+      {
+        "word": "භස්ම",
+        "iast": "bhasma",
+        "lemma": "bhasma",
+        "gloss": "bhasma in comp. for bhasman.",
+        "method": "direct"
+      }
+    ]
+  },
+  "ශෝධිත ටංකණ": {
+    "freq": 9,
+    "resolved": true,
+    "words": [
+      {
+        "word": "ශෝධිත",
+        "iast": "śodhita",
+        "lemma": "śodhita",
+        "gloss": "śodhita mfn. (fr. id.) cleansed, purified refined corrected &c.",
+        "method": "direct"
+      },
+      {
+        "word": "ටංකණ",
+        "iast": "ṭaṃkaṇa",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -474,46 +574,6 @@
       }
     ]
   },
-  "වංග භස්ම": {
-    "freq": 8,
-    "resolved": true,
-    "words": [
-      {
-        "word": "වංග",
-        "iast": "vaṃga",
-        "lemma": null,
-        "gloss": null,
-        "method": null
-      },
-      {
-        "word": "භස්ම",
-        "iast": "bhasma",
-        "lemma": "bhasma",
-        "gloss": "bhasma in comp. for bhasman.",
-        "method": "direct"
-      }
-    ]
-  },
-  "ශෝධිත ටංකණ": {
-    "freq": 8,
-    "resolved": true,
-    "words": [
-      {
-        "word": "ශෝධිත",
-        "iast": "śodhita",
-        "lemma": "śodhita",
-        "gloss": "śodhita mfn. (fr. id.) cleansed, purified refined corrected &c.",
-        "method": "direct"
-      },
-      {
-        "word": "ටංකණ",
-        "iast": "ṭaṃkaṇa",
-        "lemma": null,
-        "gloss": null,
-        "method": null
-      }
-    ]
-  },
   "ශුද්ධ ගුගුල්": {
     "freq": 7,
     "resolved": true,
@@ -581,60 +641,6 @@
       }
     ]
   },
-  "සමභාගව ගන්නේ ය .": {
-    "freq": 7,
-    "resolved": true,
-    "words": [
-      {
-        "word": "සමභාගව",
-        "iast": "samabhāgava",
-        "lemma": "samabhāga",
-        "gloss": "sama—bhāga m. an equal share, MW.",
-        "method": "direct"
-      },
-      {
-        "word": "ගන්නේ",
-        "iast": "ganne",
-        "lemma": null,
-        "gloss": null,
-        "method": null
-      },
-      {
-        "word": "ය",
-        "iast": "ya",
-        "lemma": "ya",
-        "gloss": "1. ya the 1st semivowel (corresponding to the vowels i and ī, and having the sound of the English y, in Bengal usually pronounced j).",
-        "method": "direct"
-      },
-      {
-        "word": ".",
-        "iast": ".",
-        "lemma": null,
-        "gloss": null,
-        "method": null
-      }
-    ]
-  },
-  "ශෝධිත වච්චනාවි": {
-    "freq": 7,
-    "resolved": true,
-    "words": [
-      {
-        "word": "ශෝධිත",
-        "iast": "śodhita",
-        "lemma": "śodhita",
-        "gloss": "śodhita mfn. (fr. id.) cleansed, purified refined corrected &c.",
-        "method": "direct"
-      },
-      {
-        "word": "වච්චනාවි",
-        "iast": "vaccanāvi",
-        "lemma": "vac+can+āvi",
-        "gloss": "vac=vac cl. 2. P. (Dhātup. xxiv, 55) vakti (occurs only in sg. v | can=1. can cl. 1. ˚nati, to sound, utter a sound, L.; to hurt, i | āvi=āvi f(i and ī/). (perhaps √ vī), pain, suffering, Suśr.; TS.",
-        "method": "sandhi"
-      }
-    ]
-  },
   "වංග භස්මය": {
     "freq": 7,
     "resolved": true,
@@ -655,26 +661,6 @@
       }
     ]
   },
-  "ස්වර්ණ භමය": {
-    "freq": 7,
-    "resolved": true,
-    "words": [
-      {
-        "word": "ස්වර්ණ",
-        "iast": "svarṇa",
-        "lemma": "svarṇa",
-        "gloss": "svarṇa m. (contracted from su-varṇa) a partic. Agni, Hariv.",
-        "method": "direct"
-      },
-      {
-        "word": "භමය",
-        "iast": "bhamaya",
-        "lemma": "bha+maya",
-        "gloss": "bha=1. bha aspirate of ba. | maya=1. maya m. (√ 3. mā) N. of an Asura (the artificer or archit",
-        "method": "sandhi"
-      }
-    ]
-  },
   "පුෂ්කර": {
     "freq": 7,
     "resolved": true,
@@ -685,6 +671,19 @@
         "lemma": "puṣkara",
         "gloss": "pu/ṣkara n. (rather fr. puṣka + ra than fr. puṣ + kara; but cf. Uṇ. iv, 4) a blue lotus-flower, a lotus, Nelumbium Speciosum or Nymphaea Nelumbo (ifc. f(ā). ), AV. &c. &c. (met. ‘the heart’, MBh. v, 1",
         "method": "direct"
+      }
+    ]
+  },
+  "කර්කටකශෘංගී": {
+    "freq": 6,
+    "resolved": true,
+    "words": [
+      {
+        "word": "කර්කටකශෘංගී",
+        "iast": "karkaṭakaśṛṃgī",
+        "lemma": "karkaṭaka+śṛṅgī",
+        "gloss": "karkaṭaka=karkaṭaka m. a crab, Suśr.; Pañcat. &c. | śṛṅgī=śṛṅgī (ī), f., see s.v.",
+        "method": "sandhi-parser"
       }
     ]
   },
@@ -783,6 +782,26 @@
       }
     ]
   },
+  "ශෝධිත ටංගණ": {
+    "freq": 6,
+    "resolved": true,
+    "words": [
+      {
+        "word": "ශෝධිත",
+        "iast": "śodhita",
+        "lemma": "śodhita",
+        "gloss": "śodhita mfn. (fr. id.) cleansed, purified refined corrected &c.",
+        "method": "direct"
+      },
+      {
+        "word": "ටංගණ",
+        "iast": "ṭaṃgaṇa",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      }
+    ]
+  },
   "ශාලපර්ණි": {
     "freq": 6,
     "resolved": false,
@@ -796,23 +815,16 @@
       }
     ]
   },
-  "ස්වර්ණ භම": {
+  "භස්ම": {
     "freq": 6,
     "resolved": true,
     "words": [
       {
-        "word": "ස්වර්ණ",
-        "iast": "svarṇa",
-        "lemma": "svarṇa",
-        "gloss": "svarṇa m. (contracted from su-varṇa) a partic. Agni, Hariv.",
+        "word": "භස්ම",
+        "iast": "bhasma",
+        "lemma": "bhasma",
+        "gloss": "bhasma in comp. for bhasman.",
         "method": "direct"
-      },
-      {
-        "word": "භම",
-        "iast": "bhama",
-        "lemma": null,
-        "gloss": null,
-        "method": null
       }
     ]
   },
@@ -842,13 +854,20 @@
       }
     ]
   },
-  "කර්කටකශෲංගී": {
+  "ලෝධ්ර පොතු": {
     "freq": 5,
     "resolved": false,
     "words": [
       {
-        "word": "කර්කටකශෲංගී",
-        "iast": "karkaṭakaśṝṃgī",
+        "word": "ලෝධ්ර",
+        "iast": "lodhra",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      },
+      {
+        "word": "පොතු",
+        "iast": "pŏtu",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -936,26 +955,6 @@
       }
     ]
   },
-  "ස්වර්ණ භස්ම": {
-    "freq": 5,
-    "resolved": true,
-    "words": [
-      {
-        "word": "ස්වර්ණ",
-        "iast": "svarṇa",
-        "lemma": "svarṇa",
-        "gloss": "svarṇa m. (contracted from su-varṇa) a partic. Agni, Hariv.",
-        "method": "direct"
-      },
-      {
-        "word": "භස්ම",
-        "iast": "bhasma",
-        "lemma": "bhasma",
-        "gloss": "bhasma in comp. for bhasman.",
-        "method": "direct"
-      }
-    ]
-  },
   "මුක්තා භස්ම": {
     "freq": 5,
     "resolved": true,
@@ -989,19 +988,6 @@
       }
     ]
   },
-  "භස්ම": {
-    "freq": 5,
-    "resolved": true,
-    "words": [
-      {
-        "word": "භස්ම",
-        "iast": "bhasma",
-        "lemma": "bhasma",
-        "gloss": "bhasma in comp. for bhasman.",
-        "method": "direct"
-      }
-    ]
-  },
   "කෝමාරිකා යුෂ": {
     "freq": 5,
     "resolved": false,
@@ -1022,20 +1008,20 @@
       }
     ]
   },
-  "ශෝධිත ටංගණ": {
+  "කීකිරිඳිය යුෂ": {
     "freq": 5,
-    "resolved": true,
+    "resolved": false,
     "words": [
       {
-        "word": "ශෝධිත",
-        "iast": "śodhita",
-        "lemma": "śodhita",
-        "gloss": "śodhita mfn. (fr. id.) cleansed, purified refined corrected &c.",
-        "method": "direct"
+        "word": "කීකිරිඳිය",
+        "iast": "kīkirin̆diya",
+        "lemma": null,
+        "gloss": null,
+        "method": null
       },
       {
-        "word": "ටංගණ",
-        "iast": "ṭaṃgaṇa",
+        "word": "යුෂ",
+        "iast": "yuṣa",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -1072,19 +1058,6 @@
         "lemma": "vṛddhi",
         "gloss": "1. vṛddhi f. cutting off, abscission, W.",
         "method": "direct"
-      }
-    ]
-  },
-  "ලෝධි": {
-    "freq": 5,
-    "resolved": false,
-    "words": [
-      {
-        "word": "ලෝධි",
-        "iast": "lodhi",
-        "lemma": null,
-        "gloss": null,
-        "method": null
       }
     ]
   },
@@ -1145,6 +1118,19 @@
         "lemma": null,
         "gloss": null,
         "method": null
+      }
+    ]
+  },
+  "ඝෘත": {
+    "freq": 5,
+    "resolved": true,
+    "words": [
+      {
+        "word": "ඝෘත",
+        "iast": "ghṛta",
+        "lemma": "ghṛta",
+        "gloss": "1. ghṛta/ mfn. sprinkled, L.",
+        "method": "direct"
       }
     ]
   },
@@ -1227,43 +1213,71 @@
       }
     ]
   },
-  "ප්‍රියං ගු": {
+  "භාර්ගි ( සිරිතේක්කු )": {
     "freq": 4,
     "resolved": true,
     "words": [
       {
-        "word": "ප්‍රියං",
-        "iast": "priyaṃ",
+        "word": "භාර්ගි",
+        "iast": "bhārgi",
+        "lemma": "bhārgi",
+        "gloss": "bhārgi m. patr. fr. bharga, Pāṇ. iv, 1, 111, Sch.",
+        "method": "direct"
+      },
+      {
+        "word": "(",
+        "iast": "(",
         "lemma": null,
         "gloss": null,
         "method": null
       },
       {
-        "word": "ගු",
-        "iast": "gu",
-        "lemma": "gu",
-        "gloss": "1. gu (cf. √ 1. gā) cl. 1. Ā. ga/vate, to go, Naigh. ii, 14.",
-        "method": "direct"
+        "word": "සිරිතේක්කු",
+        "iast": "siritekku",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      },
+      {
+        "word": ")",
+        "iast": ")",
+        "lemma": null,
+        "gloss": null,
+        "method": null
       }
     ]
   },
-  "ශත පුෂ්ප": {
+  "සමභාගව ගන්නේ ය .": {
     "freq": 4,
     "resolved": true,
     "words": [
       {
-        "word": "ශත",
-        "iast": "śata",
-        "lemma": "śata",
-        "gloss": "śata/ n. (rarely m.; ifc. f(ī). ) a hundred (used with other numerals thus, ekādhikaṃ śatam, or eka-ś˚, a h˚ + one, 101 viṃśaty-adhikaṃ śatam or viṃśaṃ ś˚, a h˚ + twenty, 120; śate or dve śate or dvi-",
+        "word": "සමභාගව",
+        "iast": "samabhāgava",
+        "lemma": "samabhāga",
+        "gloss": "sama—bhāga m. an equal share, MW.",
         "method": "direct"
       },
       {
-        "word": "පුෂ්ප",
-        "iast": "puṣpa",
-        "lemma": "puṣpa",
-        "gloss": "pu/ṣpa n. (for puṣka?) a flower, blossom (ifc. f(ā). , in names of plants oftener f(ī). ; cf. Pāṇ. iv, 1, 64, Vārtt. 1), AV. &c. &c.",
+        "word": "ගන්නේ",
+        "iast": "ganne",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      },
+      {
+        "word": "ය",
+        "iast": "ya",
+        "lemma": "ya",
+        "gloss": "1. ya the 1st semivowel (corresponding to the vowels i and ī, and having the sound of the English y, in Bengal usually pronounced j).",
         "method": "direct"
+      },
+      {
+        "word": ".",
+        "iast": ".",
+        "lemma": null,
+        "gloss": null,
+        "method": null
       }
     ]
   },
@@ -1379,23 +1393,23 @@
       }
     ]
   },
-  "කීකිරිඳිය යුෂ": {
+  "අභ්රක භස්ම": {
     "freq": 4,
-    "resolved": false,
+    "resolved": true,
     "words": [
       {
-        "word": "කීකිරිඳිය",
-        "iast": "kīkirin̆diya",
-        "lemma": null,
-        "gloss": null,
-        "method": null
+        "word": "අභ්රක",
+        "iast": "abhraka",
+        "lemma": "abhraka",
+        "gloss": "abhraka n. talc, mica, Bhpr. &c.",
+        "method": "direct"
       },
       {
-        "word": "යුෂ",
-        "iast": "yuṣa",
-        "lemma": null,
-        "gloss": null,
-        "method": null
+        "word": "භස්ම",
+        "iast": "bhasma",
+        "lemma": "bhasma",
+        "gloss": "bhasma in comp. for bhasman.",
+        "method": "direct"
       }
     ]
   },
@@ -1446,7 +1460,7 @@
       }
     ]
   },
-  "ශෝධිත වචනාවි": {
+  "ශෝධිත සාදිලිංගම්": {
     "freq": 4,
     "resolved": true,
     "words": [
@@ -1458,31 +1472,31 @@
         "method": "direct"
       },
       {
-        "word": "වචනාවි",
-        "iast": "vacanāvi",
+        "word": "සාදිලිංගම්",
+        "iast": "sādiliṃgam",
         "lemma": null,
         "gloss": null,
         "method": null
       }
     ]
   },
-  "ස්වර්ණ භස්මය": {
+  "ශෝධිත හිංගුල": {
     "freq": 4,
     "resolved": true,
     "words": [
       {
-        "word": "ස්වර්ණ",
-        "iast": "svarṇa",
-        "lemma": "svarṇa",
-        "gloss": "svarṇa m. (contracted from su-varṇa) a partic. Agni, Hariv.",
+        "word": "ශෝධිත",
+        "iast": "śodhita",
+        "lemma": "śodhita",
+        "gloss": "śodhita mfn. (fr. id.) cleansed, purified refined corrected &c.",
         "method": "direct"
       },
       {
-        "word": "භස්මය",
-        "iast": "bhasmaya",
-        "lemma": "bhasma",
-        "gloss": "bhasma in comp. for bhasman.",
-        "method": "direct"
+        "word": "හිංගුල",
+        "iast": "hiṃgula",
+        "lemma": "him+gula",
+        "gloss": "him=1. hi/m ind. an exclamation (interchangeable with hi/ṅ, q.v. | gula=gula m. (= guḍa) raw or unrefined sugar, molasses, L.",
+        "method": "sandhi-parser"
       }
     ]
   },
@@ -1539,6 +1553,54 @@
       }
     ]
   },
+  "- සමභාගව ගත යුතු ය .": {
+    "freq": 4,
+    "resolved": true,
+    "words": [
+      {
+        "word": "-",
+        "iast": "-",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      },
+      {
+        "word": "සමභාගව",
+        "iast": "samabhāgava",
+        "lemma": "samabhāga",
+        "gloss": "sama—bhāga m. an equal share, MW.",
+        "method": "direct"
+      },
+      {
+        "word": "ගත",
+        "iast": "gata",
+        "lemma": "gata",
+        "gloss": "gata/ mfn. gone, gone away, departed, departed from the world, deceased, dead, RV. i, 119, 4; AV. &c.",
+        "method": "direct"
+      },
+      {
+        "word": "යුතු",
+        "iast": "yutu",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      },
+      {
+        "word": "ය",
+        "iast": "ya",
+        "lemma": "ya",
+        "gloss": "1. ya the 1st semivowel (corresponding to the vowels i and ī, and having the sound of the English y, in Bengal usually pronounced j).",
+        "method": "direct"
+      },
+      {
+        "word": ".",
+        "iast": ".",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      }
+    ]
+  },
   "ක්ෂීරකාකෝලී": {
     "freq": 4,
     "resolved": true,
@@ -1562,19 +1624,6 @@
         "lemma": null,
         "gloss": null,
         "method": null
-      }
-    ]
-  },
-  "ඝෘත": {
-    "freq": 4,
-    "resolved": true,
-    "words": [
-      {
-        "word": "ඝෘත",
-        "iast": "ghṛta",
-        "lemma": "ghṛta",
-        "gloss": "1. ghṛta/ mfn. sprinkled, L.",
-        "method": "direct"
       }
     ]
   },
@@ -1604,53 +1653,6 @@
       }
     ]
   },
-  "භාර්ගි ( සිරිතේක්කු )": {
-    "freq": 3,
-    "resolved": true,
-    "words": [
-      {
-        "word": "භාර්ගි",
-        "iast": "bhārgi",
-        "lemma": "bhārgi",
-        "gloss": "bhārgi m. patr. fr. bharga, Pāṇ. iv, 1, 111, Sch.",
-        "method": "direct"
-      },
-      {
-        "word": "(",
-        "iast": "(",
-        "lemma": null,
-        "gloss": null,
-        "method": null
-      },
-      {
-        "word": "සිරිතේක්කු",
-        "iast": "siritekku",
-        "lemma": null,
-        "gloss": null,
-        "method": null
-      },
-      {
-        "word": ")",
-        "iast": ")",
-        "lemma": null,
-        "gloss": null,
-        "method": null
-      }
-    ]
-  },
-  "ලෝධර": {
-    "freq": 3,
-    "resolved": true,
-    "words": [
-      {
-        "word": "ලෝධර",
-        "iast": "lodhara",
-        "lemma": "las+adhara",
-        "gloss": "las=1. las cl. 1. P., (Dhātup. xvii, 64) lasati (only p. lasat,  | adhara=a/dhara mfn. (connected with adha/s), lower, inferior, tendi",
-        "method": "sandhi-parser"
-      }
-    ]
-  },
   "පරූෂක": {
     "freq": 3,
     "resolved": true,
@@ -1673,19 +1675,6 @@
         "iast": "trivṛt",
         "lemma": "trivṛt",
         "gloss": "tri—vṛ/t mfn. threefold, triple, triform, consisting of 3 parts or folds &c., RV. &c.",
-        "method": "direct"
-      }
-    ]
-  },
-  "ලෝධ": {
-    "freq": 3,
-    "resolved": true,
-    "words": [
-      {
-        "word": "ලෝධ",
-        "iast": "lodha",
-        "lemma": "lodha",
-        "gloss": "lodha m. (prob.) a species of red animal, RV. iii, 53, 23 (cf. rudhira, Nir. & Sāy. -lubdha)",
         "method": "direct"
       }
     ]
@@ -1797,6 +1786,33 @@
       {
         "word": "කුඹුරු",
         "iast": "kum̆buru",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      },
+      {
+        "word": "කොළ",
+        "iast": "kŏl̤a",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      },
+      {
+        "word": "යුෂ",
+        "iast": "yuṣa",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      }
+    ]
+  },
+  "කොහොඹ කොළ යුෂ": {
+    "freq": 3,
+    "resolved": false,
+    "words": [
+      {
+        "word": "කොහොඹ",
+        "iast": "kŏhŏm̆ba",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -1973,23 +1989,37 @@
       }
     ]
   },
-  "ශෝධිත හිංගුල": {
+  "ත්‍රිකටු ( ප්‍රත්‍යෙකව )": {
     "freq": 3,
     "resolved": true,
     "words": [
       {
-        "word": "ශෝධිත",
-        "iast": "śodhita",
-        "lemma": "śodhita",
-        "gloss": "śodhita mfn. (fr. id.) cleansed, purified refined corrected &c.",
+        "word": "ත්‍රිකටු",
+        "iast": "trikaṭu",
+        "lemma": "trikaṭu",
+        "gloss": "tri—kaṭu n. the 3 spices (black and long pepper and dry ginger), Suśr.",
         "method": "direct"
       },
       {
-        "word": "හිංගුල",
-        "iast": "hiṃgula",
-        "lemma": "him+gula",
-        "gloss": "him=1. hi/m ind. an exclamation (interchangeable with hi/ṅ, q.v. | gula=gula m. (= guḍa) raw or unrefined sugar, molasses, L.",
-        "method": "sandhi-parser"
+        "word": "(",
+        "iast": "(",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      },
+      {
+        "word": "ප්‍රත්‍යෙකව",
+        "iast": "pratyĕkava",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      },
+      {
+        "word": ")",
+        "iast": ")",
+        "lemma": null,
+        "gloss": null,
+        "method": null
       }
     ]
   },
@@ -2053,7 +2083,81 @@
       }
     ]
   },
-  "ත්‍රිජාත ( මිලිතව": {
+  "රිදී භස්ම": {
+    "freq": 3,
+    "resolved": true,
+    "words": [
+      {
+        "word": "රිදී",
+        "iast": "ridī",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      },
+      {
+        "word": "භස්ම",
+        "iast": "bhasma",
+        "lemma": "bhasma",
+        "gloss": "bhasma in comp. for bhasman.",
+        "method": "direct"
+      }
+    ]
+  },
+  "ශෝධිත ටඞ්කණ": {
+    "freq": 3,
+    "resolved": true,
+    "words": [
+      {
+        "word": "ශෝධිත",
+        "iast": "śodhita",
+        "lemma": "śodhita",
+        "gloss": "śodhita mfn. (fr. id.) cleansed, purified refined corrected &c.",
+        "method": "direct"
+      },
+      {
+        "word": "ටඞ්කණ",
+        "iast": "ṭaṅkaṇa",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      }
+    ]
+  },
+  "ව්‍යොෂ ( මිලිතව )": {
+    "freq": 3,
+    "resolved": true,
+    "words": [
+      {
+        "word": "ව්‍යොෂ",
+        "iast": "vyŏṣa",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      },
+      {
+        "word": "(",
+        "iast": "(",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      },
+      {
+        "word": "මිලිතව",
+        "iast": "militava",
+        "lemma": "milita",
+        "gloss": "milita mfn. met, encountered, united &c.",
+        "method": "direct"
+      },
+      {
+        "word": ")",
+        "iast": ")",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      }
+    ]
+  },
+  "ත්‍රිජාත ( මිලිතව )": {
     "freq": 3,
     "resolved": true,
     "words": [
@@ -2077,6 +2181,13 @@
         "lemma": "milita",
         "gloss": "milita mfn. met, encountered, united &c.",
         "method": "direct"
+      },
+      {
+        "word": ")",
+        "iast": ")",
+        "lemma": null,
+        "gloss": null,
+        "method": null
       }
     ]
   },
@@ -2116,6 +2227,19 @@
         "iast": "kākoli",
         "lemma": "kākoli",
         "gloss": "kākoli f. a medicinal plant, Suśr.",
+        "method": "direct"
+      }
+    ]
+  },
+  "පෘෂ්ණිපර්ණී": {
+    "freq": 3,
+    "resolved": true,
+    "words": [
+      {
+        "word": "පෘෂ්ණිපර්ණී",
+        "iast": "pṛṣṇiparṇī",
+        "lemma": "pṛṣṇiparṇī",
+        "gloss": "pṛṣṇi-parṇī w.r. for pṛśni-p˚.",
         "method": "direct"
       }
     ]
@@ -2161,19 +2285,6 @@
       {
         "word": "ශෛලෙය",
         "iast": "śailĕya",
-        "lemma": null,
-        "gloss": null,
-        "method": null
-      }
-    ]
-  },
-  "යුෂ": {
-    "freq": 3,
-    "resolved": false,
-    "words": [
-      {
-        "word": "යුෂ",
-        "iast": "yuṣa",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -2395,16 +2506,16 @@
       }
     ]
   },
-  "ග්රීවේර ( ඉරිවේරිය )": {
+  "හ්රීවේර ( ඉරිවේරිය )": {
     "freq": 2,
-    "resolved": true,
+    "resolved": false,
     "words": [
       {
-        "word": "ග්රීවේර",
-        "iast": "grīvera",
-        "lemma": "grīva+īra",
-        "gloss": "grīva=grīva m. the neck, ĀrṣBr. | īra=īra m. wind.",
-        "method": "sandhi-parser"
+        "word": "හ්රීවේර",
+        "iast": "hrīvera",
+        "lemma": null,
+        "gloss": null,
+        "method": null
       },
       {
         "word": "(",
@@ -2442,6 +2553,26 @@
       }
     ]
   },
+  "ශත පුෂ්ප": {
+    "freq": 2,
+    "resolved": true,
+    "words": [
+      {
+        "word": "ශත",
+        "iast": "śata",
+        "lemma": "śata",
+        "gloss": "śata/ n. (rarely m.; ifc. f(ī). ) a hundred (used with other numerals thus, ekādhikaṃ śatam, or eka-ś˚, a h˚ + one, 101 viṃśaty-adhikaṃ śatam or viṃśaṃ ś˚, a h˚ + twenty, 120; śate or dve śate or dvi-",
+        "method": "direct"
+      },
+      {
+        "word": "පුෂ්ප",
+        "iast": "puṣpa",
+        "lemma": "puṣpa",
+        "gloss": "pu/ṣpa n. (for puṣka?) a flower, blossom (ifc. f(ā). , in names of plants oftener f(ī). ; cf. Pāṇ. iv, 1, 64, Vārtt. 1), AV. &c. &c.",
+        "method": "direct"
+      }
+    ]
+  },
   "පුෂ්කරමූල": {
     "freq": 2,
     "resolved": true,
@@ -2452,6 +2583,40 @@
         "lemma": "puṣkaramūla",
         "gloss": "puṣkara—mūla (Bhpr.) n. the root of Costus Speciosus or Arabicus.",
         "method": "direct"
+      }
+    ]
+  },
+  "කුෂ්ඨ ( කොට්ටං )": {
+    "freq": 2,
+    "resolved": true,
+    "words": [
+      {
+        "word": "කුෂ්ඨ",
+        "iast": "kuṣṭha",
+        "lemma": "kuṣṭha",
+        "gloss": "ku/ṣṭha as, am, m. n. (fr. 1. ku + stha, Pāṇ. viii, 3, 97) the plant Costus speciosus or arabicus (used as a remedy for the disease called takma/n), AV.; Kauś. 35; R. ii, 94, 23; Suśr.",
+        "method": "direct"
+      },
+      {
+        "word": "(",
+        "iast": "(",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      },
+      {
+        "word": "කොට්ටං",
+        "iast": "kŏṭṭaṃ",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      },
+      {
+        "word": ")",
+        "iast": ")",
+        "lemma": null,
+        "gloss": null,
+        "method": null
       }
     ]
   },
@@ -2475,13 +2640,13 @@
       }
     ]
   },
-  "පෘශ්ණපර්ණි": {
+  "පෘශ්ණිපර්ණි": {
     "freq": 2,
     "resolved": false,
     "words": [
       {
-        "word": "පෘශ්ණපර්ණි",
-        "iast": "pṛśṇaparṇi",
+        "word": "පෘශ්ණිපර්ණි",
+        "iast": "pṛśṇiparṇi",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -2529,26 +2694,6 @@
       }
     ]
   },
-  "අභ්ර හස්ම": {
-    "freq": 2,
-    "resolved": true,
-    "words": [
-      {
-        "word": "අභ්ර",
-        "iast": "abhra",
-        "lemma": "abhra",
-        "gloss": "abhra/ n. (sometimes spelt abbhra, according to the derivation ab-bhra, ‘water-bearer’; cf. Comm. on ChUp. ii, 15, 1) (rarely m., AV. ix, 6, 47 and TS.) cloud, thunder-cloud, rainy weather, RV. &c.",
-        "method": "direct"
-      },
-      {
-        "word": "හස්ම",
-        "iast": "hasma",
-        "lemma": null,
-        "gloss": null,
-        "method": null
-      }
-    ]
-  },
   "වෛක්‍රාන්ත භස්ම": {
     "freq": 2,
     "resolved": true,
@@ -2589,46 +2734,6 @@
       }
     ]
   },
-  "කොහොඹ කොළ යුෂ": {
-    "freq": 2,
-    "resolved": false,
-    "words": [
-      {
-        "word": "කොහොඹ",
-        "iast": "kŏhŏm̆ba",
-        "lemma": null,
-        "gloss": null,
-        "method": null
-      },
-      {
-        "word": "කොළ",
-        "iast": "kŏl̤a",
-        "lemma": null,
-        "gloss": null,
-        "method": null
-      },
-      {
-        "word": "යුෂ",
-        "iast": "yuṣa",
-        "lemma": null,
-        "gloss": null,
-        "method": null
-      }
-    ]
-  },
-  "ම්මිරිස්": {
-    "freq": 2,
-    "resolved": false,
-    "words": [
-      {
-        "word": "ම්මිරිස්",
-        "iast": "mmiris",
-        "lemma": null,
-        "gloss": null,
-        "method": null
-      }
-    ]
-  },
   "ත්‍රිඵලා ප්‍රත්‍යෙකව": {
     "freq": 2,
     "resolved": true,
@@ -2659,19 +2764,6 @@
         "lemma": "hapuṣā",
         "gloss": "hapuṣā or habuṣā f. N. of a partic. substance forming an article of trade (commonly called Habush, and said to be of a long form and black colour, and smelling like raw meat or fish; it is of two kind",
         "method": "direct"
-      }
-    ]
-  },
-  "කර්කටකශෲංගි": {
-    "freq": 2,
-    "resolved": false,
-    "words": [
-      {
-        "word": "කර්කටකශෲංගි",
-        "iast": "karkaṭakaśṝṃgi",
-        "lemma": null,
-        "gloss": null,
-        "method": null
       }
     ]
   },
@@ -2742,28 +2834,22 @@
       }
     ]
   },
-  "සෘත": {
+  "ශෝධිත වච්චනාවී": {
     "freq": 2,
     "resolved": true,
     "words": [
       {
-        "word": "සෘත",
-        "iast": "sṛta",
-        "lemma": "sṛta",
-        "gloss": "sṛta/ mfn. (cf. sūrta) going, running &c. (see bhujaga-śiśu-sṛta), Hariv.",
+        "word": "ශෝධිත",
+        "iast": "śodhita",
+        "lemma": "śodhita",
+        "gloss": "śodhita mfn. (fr. id.) cleansed, purified refined corrected &c.",
         "method": "direct"
-      }
-    ]
-  },
-  "ත්‍රස්තවාලු": {
-    "freq": 2,
-    "resolved": true,
-    "words": [
+      },
       {
-        "word": "ත්‍රස්තවාලු",
-        "iast": "trastavālu",
-        "lemma": "trasta+vālu",
-        "gloss": "trasta=trasta mfn. quivering, trembling, frighted, MBh. &c. | vālu=vālu m. = elavālu, L.",
+        "word": "වච්චනාවී",
+        "iast": "vaccanāvī",
+        "lemma": "vac+can+āvī",
+        "gloss": "vac=vac cl. 2. P. (Dhātup. xxiv, 55) vakti (occurs only in sg. v | can=1. can cl. 1. ˚nati, to sound, utter a sound, L.; to hurt, i | āvī=āvī f. pl. (yas) pangs of childbirth, Suśr.",
         "method": "sandhi"
       }
     ]
@@ -2846,40 +2932,6 @@
         "lemma": "bhasma",
         "gloss": "bhasma in comp. for bhasman.",
         "method": "direct"
-      }
-    ]
-  },
-  "ත්‍රිකටු ( ප්‍රත්‍යෙකව )": {
-    "freq": 2,
-    "resolved": true,
-    "words": [
-      {
-        "word": "ත්‍රිකටු",
-        "iast": "trikaṭu",
-        "lemma": "trikaṭu",
-        "gloss": "tri—kaṭu n. the 3 spices (black and long pepper and dry ginger), Suśr.",
-        "method": "direct"
-      },
-      {
-        "word": "(",
-        "iast": "(",
-        "lemma": null,
-        "gloss": null,
-        "method": null
-      },
-      {
-        "word": "ප්‍රත්‍යෙකව",
-        "iast": "pratyĕkava",
-        "lemma": null,
-        "gloss": null,
-        "method": null
-      },
-      {
-        "word": ")",
-        "iast": ")",
-        "lemma": null,
-        "gloss": null,
-        "method": null
       }
     ]
   },
@@ -2981,26 +3033,6 @@
         "lemma": "bhasma",
         "gloss": "bhasma in comp. for bhasman.",
         "method": "direct"
-      }
-    ]
-  },
-  "ශෝධිත අභිඵෙන": {
-    "freq": 2,
-    "resolved": true,
-    "words": [
-      {
-        "word": "ශෝධිත",
-        "iast": "śodhita",
-        "lemma": "śodhita",
-        "gloss": "śodhita mfn. (fr. id.) cleansed, purified refined corrected &c.",
-        "method": "direct"
-      },
-      {
-        "word": "අභිඵෙන",
-        "iast": "abhiphĕna",
-        "lemma": null,
-        "gloss": null,
-        "method": null
       }
     ]
   },
@@ -3139,56 +3171,16 @@
       }
     ]
   },
-  "බර්පර භස්ම": {
+  "ඛර්පර භස්ම": {
     "freq": 2,
     "resolved": true,
     "words": [
       {
-        "word": "බර්පර",
-        "iast": "barpara",
+        "word": "ඛර්පර",
+        "iast": "kharpara",
         "lemma": null,
         "gloss": null,
         "method": null
-      },
-      {
-        "word": "භස්ම",
-        "iast": "bhasma",
-        "lemma": "bhasma",
-        "gloss": "bhasma in comp. for bhasman.",
-        "method": "direct"
-      }
-    ]
-  },
-  "ස්වර්ණ හම": {
-    "freq": 2,
-    "resolved": true,
-    "words": [
-      {
-        "word": "ස්වර්ණ",
-        "iast": "svarṇa",
-        "lemma": "svarṇa",
-        "gloss": "svarṇa m. (contracted from su-varṇa) a partic. Agni, Hariv.",
-        "method": "direct"
-      },
-      {
-        "word": "හම",
-        "iast": "hama",
-        "lemma": "hama",
-        "gloss": "hama m. a partic. personification, Gaut.",
-        "method": "direct"
-      }
-    ]
-  },
-  "අභ්රක භස්ම": {
-    "freq": 2,
-    "resolved": true,
-    "words": [
-      {
-        "word": "අභ්රක",
-        "iast": "abhraka",
-        "lemma": "abhraka",
-        "gloss": "abhraka n. talc, mica, Bhpr. &c.",
-        "method": "direct"
       },
       {
         "word": "භස්ම",
@@ -3219,47 +3211,6 @@
       }
     ]
   },
-  "සමභාගව ගත යුතු ය .": {
-    "freq": 2,
-    "resolved": true,
-    "words": [
-      {
-        "word": "සමභාගව",
-        "iast": "samabhāgava",
-        "lemma": "samabhāga",
-        "gloss": "sama—bhāga m. an equal share, MW.",
-        "method": "direct"
-      },
-      {
-        "word": "ගත",
-        "iast": "gata",
-        "lemma": "gata",
-        "gloss": "gata/ mfn. gone, gone away, departed, departed from the world, deceased, dead, RV. i, 119, 4; AV. &c.",
-        "method": "direct"
-      },
-      {
-        "word": "යුතු",
-        "iast": "yutu",
-        "lemma": null,
-        "gloss": null,
-        "method": null
-      },
-      {
-        "word": "ය",
-        "iast": "ya",
-        "lemma": "ya",
-        "gloss": "1. ya the 1st semivowel (corresponding to the vowels i and ī, and having the sound of the English y, in Bengal usually pronounced j).",
-        "method": "direct"
-      },
-      {
-        "word": ".",
-        "iast": ".",
-        "lemma": null,
-        "gloss": null,
-        "method": null
-      }
-    ]
-  },
   "ස්වර්ණමාක්ෂික භස්මය": {
     "freq": 2,
     "resolved": true,
@@ -3277,67 +3228,6 @@
         "lemma": "bhasma",
         "gloss": "bhasma in comp. for bhasman.",
         "method": "direct"
-      }
-    ]
-  },
-  "-සමභාගව ගත යුතු ය .": {
-    "freq": 2,
-    "resolved": true,
-    "words": [
-      {
-        "word": "-සමභාගව",
-        "iast": "-samabhāgava",
-        "lemma": null,
-        "gloss": null,
-        "method": null
-      },
-      {
-        "word": "ගත",
-        "iast": "gata",
-        "lemma": "gata",
-        "gloss": "gata/ mfn. gone, gone away, departed, departed from the world, deceased, dead, RV. i, 119, 4; AV. &c.",
-        "method": "direct"
-      },
-      {
-        "word": "යුතු",
-        "iast": "yutu",
-        "lemma": null,
-        "gloss": null,
-        "method": null
-      },
-      {
-        "word": "ය",
-        "iast": "ya",
-        "lemma": "ya",
-        "gloss": "1. ya the 1st semivowel (corresponding to the vowels i and ī, and having the sound of the English y, in Bengal usually pronounced j).",
-        "method": "direct"
-      },
-      {
-        "word": ".",
-        "iast": ".",
-        "lemma": null,
-        "gloss": null,
-        "method": null
-      }
-    ]
-  },
-  "ශෝධිත ටකණ": {
-    "freq": 2,
-    "resolved": true,
-    "words": [
-      {
-        "word": "ශෝධිත",
-        "iast": "śodhita",
-        "lemma": "śodhita",
-        "gloss": "śodhita mfn. (fr. id.) cleansed, purified refined corrected &c.",
-        "method": "direct"
-      },
-      {
-        "word": "ටකණ",
-        "iast": "ṭakaṇa",
-        "lemma": null,
-        "gloss": null,
-        "method": null
       }
     ]
   },
@@ -3421,16 +3311,16 @@
       }
     ]
   },
-  "ව්‍යොෂ ( මිලිතව": {
+  "පෞෂ්කර ( සුවඳ කොට්ටම් )": {
     "freq": 2,
     "resolved": true,
     "words": [
       {
-        "word": "ව්‍යොෂ",
-        "iast": "vyŏṣa",
-        "lemma": null,
-        "gloss": null,
-        "method": null
+        "word": "පෞෂ්කර",
+        "iast": "pauṣkara",
+        "lemma": "pauṣkara",
+        "gloss": "pauṣkara mf(ī)n. relating to or made of or connected with the blue lotus, MBh.; Hariv.; Pur.",
+        "method": "direct"
       },
       {
         "word": "(",
@@ -3440,11 +3330,25 @@
         "method": null
       },
       {
-        "word": "මිලිතව",
-        "iast": "militava",
-        "lemma": "milita",
-        "gloss": "milita mfn. met, encountered, united &c.",
-        "method": "direct"
+        "word": "සුවඳ",
+        "iast": "suvan̆da",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      },
+      {
+        "word": "කොට්ටම්",
+        "iast": "kŏṭṭam",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      },
+      {
+        "word": ")",
+        "iast": ")",
+        "lemma": null,
+        "gloss": null,
+        "method": null
       }
     ]
   },
@@ -3502,13 +3406,20 @@
       }
     ]
   },
-  "පෘෂ්ණපර්ණී": {
+  "අමුකහ යුෂ": {
     "freq": 2,
     "resolved": false,
     "words": [
       {
-        "word": "පෘෂ්ණපර්ණී",
-        "iast": "pṛṣṇaparṇī",
+        "word": "අමුකහ",
+        "iast": "amukaha",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      },
+      {
+        "word": "යුෂ",
+        "iast": "yuṣa",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -3729,6 +3640,67 @@
       }
     ]
   },
+  "පෘෂ්ණි පර්ණි": {
+    "freq": 2,
+    "resolved": true,
+    "words": [
+      {
+        "word": "පෘෂ්ණි",
+        "iast": "pṛṣṇi",
+        "lemma": "pṛṣṇi",
+        "gloss": "pṛṣṇi mfn. (L.) = pṛśni",
+        "method": "direct"
+      },
+      {
+        "word": "පර්ණි",
+        "iast": "parṇi",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      }
+    ]
+  },
+  "- සමභාගව ගන්නේ ය .": {
+    "freq": 2,
+    "resolved": true,
+    "words": [
+      {
+        "word": "-",
+        "iast": "-",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      },
+      {
+        "word": "සමභාගව",
+        "iast": "samabhāgava",
+        "lemma": "samabhāga",
+        "gloss": "sama—bhāga m. an equal share, MW.",
+        "method": "direct"
+      },
+      {
+        "word": "ගන්නේ",
+        "iast": "ganne",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      },
+      {
+        "word": "ය",
+        "iast": "ya",
+        "lemma": "ya",
+        "gloss": "1. ya the 1st semivowel (corresponding to the vowels i and ī, and having the sound of the English y, in Bengal usually pronounced j).",
+        "method": "direct"
+      },
+      {
+        "word": ".",
+        "iast": ".",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      }
+    ]
+  },
   "ඇඹුල් දොඩම් යුෂ ( වරකට )": {
     "freq": 1,
     "resolved": true,
@@ -3805,6 +3777,19 @@
       {
         "word": ".",
         "iast": ".",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      }
+    ]
+  },
+  "ක්‍රිමිශස්ත්‍රැ": {
+    "freq": 1,
+    "resolved": false,
+    "words": [
+      {
+        "word": "ක්‍රිමිශස්ත්‍රැ",
+        "iast": "krimiśastræ",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -4166,7 +4151,7 @@
       }
     ]
   },
-  "පද්මකාෂ්ඨ ( ප්‍රතිනිධි නෙළූ අල )": {
+  "පද්මකාෂ්ඨ ( ප්‍රතිනිධි නෙළුං අල )": {
     "freq": 1,
     "resolved": true,
     "words": [
@@ -4192,8 +4177,8 @@
         "method": "direct"
       },
       {
-        "word": "නෙළූ",
-        "iast": "nĕl̤ū",
+        "word": "නෙළුං",
+        "iast": "nĕl̤uṃ",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -4262,16 +4247,16 @@
       }
     ]
   },
-  "කතෘණ ( ප්‍රතිනිධි ) , සැවැන්දරා": {
+  "කට්තෘණ ( ප්‍රතිනිධි ) , සැවැන්දරා": {
     "freq": 1,
     "resolved": true,
     "words": [
       {
-        "word": "කතෘණ",
-        "iast": "katṛṇa",
-        "lemma": "kat+ṛṇa",
-        "gloss": "kat=kat (in comp. for 2. kad above). | ṛṇa=ṛṇa/ mfn. going, flying, fugitive (as a thief), RV. vi, 12, ",
-        "method": "sandhi"
+        "word": "කට්තෘණ",
+        "iast": "kaṭtṛṇa",
+        "lemma": null,
+        "gloss": null,
+        "method": null
       },
       {
         "word": "(",
@@ -4391,9 +4376,9 @@
       }
     ]
   },
-  "ලොත් ( ලෝධීර )": {
+  "ලොත් ( ලෝධ්ර )": {
     "freq": 1,
-    "resolved": true,
+    "resolved": false,
     "words": [
       {
         "word": "ලොත්",
@@ -4410,11 +4395,11 @@
         "method": null
       },
       {
-        "word": "ලෝධීර",
-        "iast": "lodhīra",
-        "lemma": "las+dhīra",
-        "gloss": "las=1. las cl. 1. P., (Dhātup. xvii, 64) lasati (only p. lasat,  | dhīra=1. dhī/ra mf(ī/ or ā)n. intelligent, wise, skilful, clever, ",
-        "method": "sandhi-parser"
+        "word": "ලෝධ්ර",
+        "iast": "lodhra",
+        "lemma": null,
+        "gloss": null,
+        "method": null
       },
       {
         "word": ")",
@@ -4508,16 +4493,16 @@
       }
     ]
   },
-  "ග්රීවේර , ( බාලක )": {
+  "හ්රීවේර , ( බාලක )": {
     "freq": 1,
     "resolved": true,
     "words": [
       {
-        "word": "ග්රීවේර",
-        "iast": "grīvera",
-        "lemma": "grīva+īra",
-        "gloss": "grīva=grīva m. the neck, ĀrṣBr. | īra=īra m. wind.",
-        "method": "sandhi-parser"
+        "word": "හ්රීවේර",
+        "iast": "hrīvera",
+        "lemma": null,
+        "gloss": null,
+        "method": null
       },
       {
         "word": ",",
@@ -4796,7 +4781,7 @@
       }
     ]
   },
-  "පද්මකාෂ්ඨ ( ප්‍රතිනිධි නෙළුඅල )": {
+  "පද්මකාෂ්ඨ ( ප්‍රතිනිධි නෙළුංඅල )": {
     "freq": 1,
     "resolved": true,
     "words": [
@@ -4822,8 +4807,8 @@
         "method": "direct"
       },
       {
-        "word": "නෙළුඅල",
-        "iast": "nĕl̤uala",
+        "word": "නෙළුංඅල",
+        "iast": "nĕl̤uṃala",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -4877,13 +4862,13 @@
       }
     ]
   },
-  "ත්රංජන ( කොත්තමල්ලි හෝ කරාබු )": {
+  "භ්රංජන ( කොත්තමල්ලි හෝ කරාබු )": {
     "freq": 1,
     "resolved": true,
     "words": [
       {
-        "word": "ත්රංජන",
-        "iast": "traṃjana",
+        "word": "භ්රංජන",
+        "iast": "bhraṃjana",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -4953,123 +4938,6 @@
       {
         "word": ")",
         "iast": ")",
-        "lemma": null,
-        "gloss": null,
-        "method": null
-      }
-    ]
-  },
-  "මෙහි විශේෂයක් ලෙස හිම් යන්නට සුදුහඳුන් යෙදේ . එහෙත් යෝගයෙහි": {
-    "freq": 1,
-    "resolved": true,
-    "words": [
-      {
-        "word": "මෙහි",
-        "iast": "mĕhi",
-        "lemma": null,
-        "gloss": null,
-        "method": null
-      },
-      {
-        "word": "විශේෂයක්",
-        "iast": "viśeṣayak",
-        "lemma": null,
-        "gloss": null,
-        "method": null
-      },
-      {
-        "word": "ලෙස",
-        "iast": "lĕsa",
-        "lemma": null,
-        "gloss": null,
-        "method": null
-      },
-      {
-        "word": "හිම්",
-        "iast": "him",
-        "lemma": "him",
-        "gloss": "1. hi/m ind. an exclamation (interchangeable with hi/ṅ, q.v.)",
-        "method": "direct"
-      },
-      {
-        "word": "යන්නට",
-        "iast": "yannaṭa",
-        "lemma": "yan+naṭa",
-        "gloss": "yan=yan in comp. for yad. | naṭa=naṭa m. (fr. prec.; but cf. Uṇ. iv, 104) actor, dancer, mime",
-        "method": "sandhi"
-      },
-      {
-        "word": "සුදුහඳුන්",
-        "iast": "suduhan̆dun",
-        "lemma": null,
-        "gloss": null,
-        "method": null
-      },
-      {
-        "word": "යෙදේ",
-        "iast": "yĕde",
-        "lemma": null,
-        "gloss": null,
-        "method": null
-      },
-      {
-        "word": ".",
-        "iast": ".",
-        "lemma": null,
-        "gloss": null,
-        "method": null
-      },
-      {
-        "word": "එහෙත්",
-        "iast": "ĕhĕt",
-        "lemma": null,
-        "gloss": null,
-        "method": null
-      },
-      {
-        "word": "යෝගයෙහි",
-        "iast": "yogayĕhi",
-        "lemma": null,
-        "gloss": null,
-        "method": null
-      }
-    ]
-  },
-  "යෝගයේ හිම කෂාය යි .": {
-    "freq": 1,
-    "resolved": true,
-    "words": [
-      {
-        "word": "යෝගයේ",
-        "iast": "yogaye",
-        "lemma": "yok+aye",
-        "gloss": "yok=yok ind. = jyok, for a long time g. svar-ādi. | aye=aye ind. a vocative particle, an interjection (of surprise, ",
-        "method": "sandhi-parser"
-      },
-      {
-        "word": "හිම",
-        "iast": "hima",
-        "lemma": "hima",
-        "gloss": "hima/ m. cold, frost, RV. &c. &c.",
-        "method": "direct"
-      },
-      {
-        "word": "කෂාය",
-        "iast": "kaṣāya",
-        "lemma": "kaṣāya",
-        "gloss": "kaṣāya mfn. astringent, MBh. xiv, 1280 and 1411; R.; Suśr.; Pañcat.; BhP.",
-        "method": "direct"
-      },
-      {
-        "word": "යි",
-        "iast": "yi",
-        "lemma": null,
-        "gloss": null,
-        "method": null
-      },
-      {
-        "word": ".",
-        "iast": ".",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -5255,10 +5123,17 @@
       }
     ]
   },
-  "මේවායේ ශීත කෂාය .": {
+  "යන මේවායේ ශීත කෂාය .": {
     "freq": 1,
     "resolved": true,
     "words": [
+      {
+        "word": "යන",
+        "iast": "yana",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      },
       {
         "word": "මේවායේ",
         "iast": "mevāye",
@@ -5350,13 +5225,13 @@
       }
     ]
   },
-  "ග්රීවෙර ( බාලක )": {
+  "හ්රීවෙර ( බාලක )": {
     "freq": 1,
     "resolved": true,
     "words": [
       {
-        "word": "ග්රීවෙර",
-        "iast": "grīvĕra",
+        "word": "හ්රීවෙර",
+        "iast": "hrīvĕra",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -5658,15 +5533,15 @@
       }
     ]
   },
-  "ස්පර්ශ ( වැල්කහඹිලියා )": {
+  "දුඃස්පර්ශ ( වැල්කහඹිලියා )": {
     "freq": 1,
     "resolved": true,
     "words": [
       {
-        "word": "ස්පර්ශ",
-        "iast": "sparśa",
-        "lemma": "sparśa",
-        "gloss": "sparśa , ˚śana &c. See p. 1269.",
+        "word": "දුඃස්පර්ශ",
+        "iast": "duḥsparśa",
+        "lemma": "duḥsparśa",
+        "gloss": "duḥ—sparśa mfn. difficult to be touched or unpleasant to the touch, MBh.; BhP.",
         "method": "direct"
       },
       {
@@ -5843,7 +5718,7 @@
       }
     ]
   },
-  "( ලඝු ) පඤ්චමූල ( සුළුපස්මුල )": {
+  "( ලඝු ) පද්චමූල ( සුළුපස්මුල )": {
     "freq": 1,
     "resolved": true,
     "words": [
@@ -5869,8 +5744,8 @@
         "method": null
       },
       {
-        "word": "පඤ්චමූල",
-        "iast": "pañcamūla",
+        "word": "පද්චමූල",
+        "iast": "padcamūla",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -6037,19 +5912,6 @@
         "lemma": null,
         "gloss": null,
         "method": null
-      }
-    ]
-  },
-  "කර්කටකශෘංගී": {
-    "freq": 1,
-    "resolved": true,
-    "words": [
-      {
-        "word": "කර්කටකශෘංගී",
-        "iast": "karkaṭakaśṛṃgī",
-        "lemma": "karkaṭaka+śṛṅgī",
-        "gloss": "karkaṭaka=karkaṭaka m. a crab, Suśr.; Pañcat. &c. | śṛṅgī=śṛṅgī (ī), f., see s.v.",
-        "method": "sandhi-parser"
       }
     ]
   },
@@ -7189,7 +7051,7 @@
       }
     ]
   },
-  "හපුෂා ( ප්‍ර.නි .": {
+  "හපුෂා ( ප්‍ර . නි .": {
     "freq": 1,
     "resolved": true,
     "words": [
@@ -7208,11 +7070,11 @@
         "method": null
       },
       {
-        "word": "ප්‍ර.නි",
-        "iast": "pra.ni",
-        "lemma": null,
-        "gloss": null,
-        "method": null
+        "word": "ප්‍ර",
+        "iast": "pra",
+        "lemma": "pra",
+        "gloss": "1. pra/ ind. before",
+        "method": "direct"
       },
       {
         "word": ".",
@@ -7220,37 +7082,17 @@
         "lemma": null,
         "gloss": null,
         "method": null
-      }
-    ]
-  },
-  "කුෂ්ඨ ( කොල්ලං )": {
-    "freq": 1,
-    "resolved": true,
-    "words": [
-      {
-        "word": "කුෂ්ඨ",
-        "iast": "kuṣṭha",
-        "lemma": "kuṣṭha",
-        "gloss": "ku/ṣṭha as, am, m. n. (fr. 1. ku + stha, Pāṇ. viii, 3, 97) the plant Costus speciosus or arabicus (used as a remedy for the disease called takma/n), AV.; Kauś. 35; R. ii, 94, 23; Suśr.",
-        "method": "direct"
       },
       {
-        "word": "(",
-        "iast": "(",
+        "word": "නි",
+        "iast": "ni",
         "lemma": null,
         "gloss": null,
         "method": null
       },
       {
-        "word": "කොල්ලං",
-        "iast": "kŏllaṃ",
-        "lemma": null,
-        "gloss": null,
-        "method": null
-      },
-      {
-        "word": ")",
-        "iast": ")",
+        "word": ".",
+        "iast": ".",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -7453,7 +7295,7 @@
       }
     ]
   },
-  "පද්මකේශර ( නෙළුම්ඊණු )": {
+  "පද්මකේශර ( නෙළුම්රේණු )": {
     "freq": 1,
     "resolved": true,
     "words": [
@@ -7472,8 +7314,8 @@
         "method": null
       },
       {
-        "word": "නෙළුම්ඊණු",
-        "iast": "nĕl̤umīṇu",
+        "word": "නෙළුම්රේණු",
+        "iast": "nĕl̤umreṇu",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -7660,26 +7502,6 @@
       {
         "word": ".",
         "iast": ".",
-        "lemma": null,
-        "gloss": null,
-        "method": null
-      }
-    ]
-  },
-  "ලෝධර පොතු": {
-    "freq": 1,
-    "resolved": true,
-    "words": [
-      {
-        "word": "ලෝධර",
-        "iast": "lodhara",
-        "lemma": "las+adhara",
-        "gloss": "las=1. las cl. 1. P., (Dhātup. xvii, 64) lasati (only p. lasat,  | adhara=a/dhara mfn. (connected with adha/s), lower, inferior, tendi",
-        "method": "sandhi-parser"
-      },
-      {
-        "word": "පොතු",
-        "iast": "pŏtu",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -7877,55 +7699,7 @@
       }
     ]
   },
-  "ශෝධිත ටංගණ ඇනා 6 යි .": {
-    "freq": 1,
-    "resolved": true,
-    "words": [
-      {
-        "word": "ශෝධිත",
-        "iast": "śodhita",
-        "lemma": "śodhita",
-        "gloss": "śodhita mfn. (fr. id.) cleansed, purified refined corrected &c.",
-        "method": "direct"
-      },
-      {
-        "word": "ටංගණ",
-        "iast": "ṭaṃgaṇa",
-        "lemma": null,
-        "gloss": null,
-        "method": null
-      },
-      {
-        "word": "ඇනා",
-        "iast": "ænā",
-        "lemma": null,
-        "gloss": null,
-        "method": null
-      },
-      {
-        "word": "6",
-        "iast": "6",
-        "lemma": null,
-        "gloss": null,
-        "method": null
-      },
-      {
-        "word": "යි",
-        "iast": "yi",
-        "lemma": null,
-        "gloss": null,
-        "method": null
-      },
-      {
-        "word": ".",
-        "iast": ".",
-        "lemma": null,
-        "gloss": null,
-        "method": null
-      }
-    ]
-  },
-  "( අබින් ) අභිඵෙන ඇනා 2 යි .": {
+  "( අබින් ) අභිඵෙන": {
     "freq": 1,
     "resolved": false,
     "words": [
@@ -7956,44 +7730,36 @@
         "lemma": null,
         "gloss": null,
         "method": null
-      },
-      {
-        "word": "ඇනා",
-        "iast": "ænā",
-        "lemma": null,
-        "gloss": null,
-        "method": null
-      },
-      {
-        "word": "2",
-        "iast": "2",
-        "lemma": null,
-        "gloss": null,
-        "method": null
-      },
-      {
-        "word": "යි",
-        "iast": "yi",
-        "lemma": null,
-        "gloss": null,
-        "method": null
-      },
-      {
-        "word": ".",
-        "iast": ".",
-        "lemma": null,
-        "gloss": null,
-        "method": null
       }
     ]
   },
-  "ව්‍යාෂ": {
+  "කුරිඤඤ්ඥං මුල්": {
+    "freq": 1,
+    "resolved": true,
+    "words": [
+      {
+        "word": "කුරිඤඤ්ඥං",
+        "iast": "kuriñañjñaṃ",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      },
+      {
+        "word": "මුල්",
+        "iast": "mul",
+        "lemma": "mul",
+        "gloss": "mul v.l. for √ mūl (q.v.), Dhātup. xxxii, 63.",
+        "method": "direct"
+      }
+    ]
+  },
+  "ව්‍යොෂ": {
     "freq": 1,
     "resolved": false,
     "words": [
       {
-        "word": "ව්‍යාෂ",
-        "iast": "vyāṣa",
+        "word": "ව්‍යොෂ",
+        "iast": "vyŏṣa",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -8354,7 +8120,7 @@
       }
     ]
   },
-  "සෞරාෂ්ට්‍රමෘත්තිකා": {
+  "සෞරාෂ්ට්‍රමෘත්තිකා ( සුරත්මැටි )": {
     "freq": 1,
     "resolved": true,
     "words": [
@@ -8364,13 +8130,62 @@
         "lemma": "saurāṣṭramṛttikā",
         "gloss": "saurāṣṭra—mṛttikā f. S˚ earth, MW.",
         "method": "direct"
+      },
+      {
+        "word": "(",
+        "iast": "(",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      },
+      {
+        "word": "සුරත්මැටි",
+        "iast": "suratmæṭi",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      },
+      {
+        "word": ")",
+        "iast": ")",
+        "lemma": null,
+        "gloss": null,
+        "method": null
       }
     ]
   },
-  "හිං මදුරුතලා සහමුලින් ) භාර්ගී , වාසා මුලේ පොතු ,": {
+  "සුරසා ( තුලසි - හිං මදුරුතලා සහමුලින් ) භාර්ගී , වාසා මුලේ පොතු ,": {
     "freq": 1,
     "resolved": true,
     "words": [
+      {
+        "word": "සුරසා",
+        "iast": "surasā",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      },
+      {
+        "word": "(",
+        "iast": "(",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      },
+      {
+        "word": "තුලසි",
+        "iast": "tulasi",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      },
+      {
+        "word": "-",
+        "iast": "-",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      },
       {
         "word": "හිං",
         "iast": "hiṃ",
@@ -9061,20 +8876,13 @@
       }
     ]
   },
-  "සමභාගවයි .": {
+  "සමභාගවයි": {
     "freq": 1,
     "resolved": false,
     "words": [
       {
         "word": "සමභාගවයි",
         "iast": "samabhāgavayi",
-        "lemma": null,
-        "gloss": null,
-        "method": null
-      },
-      {
-        "word": ".",
-        "iast": ".",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -9223,6 +9031,19 @@
       }
     ]
   },
+  "වංගභස්ම": {
+    "freq": 1,
+    "resolved": true,
+    "words": [
+      {
+        "word": "වංගභස්ම",
+        "iast": "vaṃgabhasma",
+        "lemma": "vaṅga+bhasma",
+        "gloss": "vaṅga=vaṅga m. Bengal proper or the eastern parts of the modern pr | bhasma=bhasma in comp. for bhasman.",
+        "method": "sandhi-parser"
+      }
+    ]
+  },
   "අහ්රභස්ම": {
     "freq": 1,
     "resolved": false,
@@ -9262,13 +9083,13 @@
       }
     ]
   },
-  "අන්තර්ටූමදග්ධ - මෘගචර්ම භස්මය ( මුවහං භස්මය )": {
+  "අන්තර්ධූමදග්ධ - මෘගචර්ම භස්මය ( මුවහං භස්මය )": {
     "freq": 1,
     "resolved": true,
     "words": [
       {
-        "word": "අන්තර්ටූමදග්ධ",
-        "iast": "antarṭūmadagdha",
+        "word": "අන්තර්ධූමදග්ධ",
+        "iast": "antardhūmadagdha",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -9687,13 +9508,13 @@
       }
     ]
   },
-  "මඩූර භස්ම": {
+  "මණ්ඩූර භස්ම": {
     "freq": 1,
     "resolved": true,
     "words": [
       {
-        "word": "මඩූර",
-        "iast": "maḍūra",
+        "word": "මණ්ඩූර",
+        "iast": "maṇḍūra",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -9754,30 +9575,17 @@
       }
     ]
   },
-  "ක්‍රිමි ශත්‍රැ": {
+  "මේ යුෂයෙන් අඹරා": {
     "freq": 1,
     "resolved": true,
     "words": [
       {
-        "word": "ක්‍රිමි",
-        "iast": "krimi",
-        "lemma": "krimi",
-        "gloss": "kri/mi for kṛ/mi, q.v.",
+        "word": "මේ",
+        "iast": "me",
+        "lemma": "me",
+        "gloss": "1. me cl. 1. Ā. (Dhātup. xxii, 65) mayate (ep. also P. mayati; pf. mame Gr.; aor. amāsta, ib.; fut. mātā, māsyate, ib.; ind.p. -mitya or -māya, ib.). to exchange, barter (cf. apa-. and ni-√ me) : Caus",
         "method": "direct"
       },
-      {
-        "word": "ශත්‍රැ",
-        "iast": "śatræ",
-        "lemma": null,
-        "gloss": null,
-        "method": null
-      }
-    ]
-  },
-  "යුෂයෙන් අඹරා": {
-    "freq": 1,
-    "resolved": false,
-    "words": [
       {
         "word": "යුෂයෙන්",
         "iast": "yuṣayĕn",
@@ -9895,10 +9703,17 @@
       }
     ]
   },
-  "පාෂාණම් පස්වගය ( ප්‍රත්‍යෙකව )": {
+  "ලබු පාෂාණම් පස්වගය ( ප්‍රත්‍යෙකව )": {
     "freq": 1,
     "resolved": true,
     "words": [
+      {
+        "word": "ලබු",
+        "iast": "labu",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      },
       {
         "word": "පාෂාණම්",
         "iast": "pāṣāṇam",
@@ -10045,13 +9860,13 @@
       }
     ]
   },
-  "අභිඵෙන = අබින්": {
+  "අහිඵෙන = අබින්": {
     "freq": 1,
     "resolved": false,
     "words": [
       {
-        "word": "අභිඵෙන",
-        "iast": "abhiphĕna",
+        "word": "අහිඵෙන",
+        "iast": "ahiphĕna",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -10503,10 +10318,24 @@
       }
     ]
   },
-  "කංසා කොළ යුෂ": {
+  "2 . කංසා කොළ යුෂ": {
     "freq": 1,
     "resolved": true,
     "words": [
+      {
+        "word": "2",
+        "iast": "2",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      },
+      {
+        "word": ".",
+        "iast": ".",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      },
       {
         "word": "කංසා",
         "iast": "kaṃsā",
@@ -11044,6 +10873,54 @@
       }
     ]
   },
+  "චතුර්ථාංගය යි . ( 1/4 )": {
+    "freq": 1,
+    "resolved": false,
+    "words": [
+      {
+        "word": "චතුර්ථාංගය",
+        "iast": "caturthāṃgaya",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      },
+      {
+        "word": "යි",
+        "iast": "yi",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      },
+      {
+        "word": ".",
+        "iast": ".",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      },
+      {
+        "word": "(",
+        "iast": "(",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      },
+      {
+        "word": "1/4",
+        "iast": "1/4",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      },
+      {
+        "word": ")",
+        "iast": ")",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      }
+    ]
+  },
   "ජ්‍යොතිෂ්මතී = දුහුදු": {
     "freq": 1,
     "resolved": false,
@@ -11409,13 +11286,13 @@
       }
     ]
   },
-  "· සමභාගව ගත යුතුයි": {
+  "- සමභාගව ගත යුතුයි": {
     "freq": 1,
     "resolved": true,
     "words": [
       {
-        "word": "·",
-        "iast": "̈",
+        "word": "-",
+        "iast": "-",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -11546,13 +11423,13 @@
       }
     ]
   },
-  "නාමල්වේණු , තිරස්සවාලු මුල් , මෙම ද්‍රව්‍ය කර්ෂය බැගින් , සියුම් චූර්ණය ,": {
+  "නාමල්රේණු , තිරස්සවාලු මුල් , මෙම ද්‍රව්‍ය කර්ෂය බැගින් , සියුම් චූර්ණය ,": {
     "freq": 1,
     "resolved": true,
     "words": [
       {
-        "word": "නාමල්වේණු",
-        "iast": "nāmalveṇu",
+        "word": "නාමල්රේණු",
+        "iast": "nāmalreṇu",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -11967,10 +11844,17 @@
       }
     ]
   },
-  "සම භාගව ගෙන චූර්ණ කර ශුද්ධ ගුගුල් සම බරක් ගන්නේ ය .": {
+  "- සම භාගව ගෙන චූර්ණ කර ශුද්ධ ගුගුල් සම බරක් ගන්නේ ය .": {
     "freq": 1,
     "resolved": true,
     "words": [
+      {
+        "word": "-",
+        "iast": "-",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      },
       {
         "word": "සම",
         "iast": "sama",
@@ -12165,7 +12049,7 @@
       }
     ]
   },
-  "දුරාලභා ( ප්‍රතිනිධි වැල්කහඹිලිය )": {
+  "දුරාලභා ( ප්‍රතිනිධි වැල්කහඹිලිය ) අම්ලවේතස": {
     "freq": 1,
     "resolved": true,
     "words": [
@@ -12203,26 +12087,13 @@
         "lemma": null,
         "gloss": null,
         "method": null
-      }
-    ]
-  },
-  "අභ්රක හස්ම": {
-    "freq": 1,
-    "resolved": true,
-    "words": [
-      {
-        "word": "අභ්රක",
-        "iast": "abhraka",
-        "lemma": "abhraka",
-        "gloss": "abhraka n. talc, mica, Bhpr. &c.",
-        "method": "direct"
       },
       {
-        "word": "හස්ම",
-        "iast": "hasma",
-        "lemma": null,
-        "gloss": null,
-        "method": null
+        "word": "අම්ලවේතස",
+        "iast": "amlavetasa",
+        "lemma": "amlavetasa",
+        "gloss": "amla—vetasa m. a kind of dock or sorrel, Rumex Vesicarius, MBh. iii, 11568; Suśr.",
+        "method": "direct"
       }
     ]
   },
@@ -12513,75 +12384,13 @@
       }
     ]
   },
-  "ශංඛපුෂ්පි යව": {
+  "ශංඛපුෂ්පි": {
     "freq": 1,
-    "resolved": true,
+    "resolved": false,
     "words": [
       {
         "word": "ශංඛපුෂ්පි",
         "iast": "śaṃkhapuṣpi",
-        "lemma": null,
-        "gloss": null,
-        "method": null
-      },
-      {
-        "word": "යව",
-        "iast": "yava",
-        "lemma": "yava",
-        "gloss": "1. ya/va m. the first half of a month (generally in pl.; accord. to Comm. = pūrva-pakṣāḥ; also written yāva), VS.; ŚBr.; Kāṭh.",
-        "method": "direct"
-      }
-    ]
-  },
-  "භාර්ගි ( සිරිතේක්කු ) මී පැණි කුඩුව": {
-    "freq": 1,
-    "resolved": true,
-    "words": [
-      {
-        "word": "භාර්ගි",
-        "iast": "bhārgi",
-        "lemma": "bhārgi",
-        "gloss": "bhārgi m. patr. fr. bharga, Pāṇ. iv, 1, 111, Sch.",
-        "method": "direct"
-      },
-      {
-        "word": "(",
-        "iast": "(",
-        "lemma": null,
-        "gloss": null,
-        "method": null
-      },
-      {
-        "word": "සිරිතේක්කු",
-        "iast": "siritekku",
-        "lemma": null,
-        "gloss": null,
-        "method": null
-      },
-      {
-        "word": ")",
-        "iast": ")",
-        "lemma": null,
-        "gloss": null,
-        "method": null
-      },
-      {
-        "word": "මී",
-        "iast": "mī",
-        "lemma": "mī",
-        "gloss": "1. mī cl. 9. P. Ā. (Dhātup. xxxi, 4) mīnāti, mīnīte (Ved. also minā/ti and minoti; mī/yate or mīya/te [Dhātup. xxvi, 28]; mimītas, mimīyāt [?]; pf. mimāya, RV.; mīmaya, AV.; mamau, mimye Gr.; aor. amā",
-        "method": "direct"
-      },
-      {
-        "word": "පැණි",
-        "iast": "pæṇi",
-        "lemma": null,
-        "gloss": null,
-        "method": null
-      },
-      {
-        "word": "කුඩුව",
-        "iast": "kuḍuva",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -13269,7 +13078,7 @@
       }
     ]
   },
-  "වළඟසාල් ශයී": {
+  "වළඟසාල් ශඨි": {
     "freq": 1,
     "resolved": false,
     "words": [
@@ -13281,8 +13090,8 @@
         "method": null
       },
       {
-        "word": "ශයී",
-        "iast": "śayī",
+        "word": "ශඨි",
+        "iast": "śaṭhi",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -13343,9 +13152,9 @@
       }
     ]
   },
-  "කටුපෙඳගෙඩි ( ශෘංගාටක )": {
+  "කටුපෙඳගෙඩි ( ශෘඞ්ගාටක )": {
     "freq": 1,
-    "resolved": true,
+    "resolved": false,
     "words": [
       {
         "word": "කටුපෙඳගෙඩි",
@@ -13362,11 +13171,11 @@
         "method": null
       },
       {
-        "word": "ශෘංගාටක",
-        "iast": "śṛṃgāṭaka",
-        "lemma": "śṛṅga+āṭaka",
-        "gloss": "śṛṅga=śṛṅga n. (perhaps connected with śiras, śīrṣan; ifc. f(ā or  | āṭaka=āṭaka mf(ikā)n. going. See kāraskarāṭikā.",
-        "method": "sandhi-parser"
+        "word": "ශෘඞ්ගාටක",
+        "iast": "śṛṅgāṭaka",
+        "lemma": null,
+        "gloss": null,
+        "method": null
       },
       {
         "word": ")",
@@ -13797,10 +13606,17 @@
       }
     ]
   },
-  "කොළ - මල් යුෂ": {
+  "රණවරා කොළ - මල් යුෂ": {
     "freq": 1,
     "resolved": true,
     "words": [
+      {
+        "word": "රණවරා",
+        "iast": "raṇavarā",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      },
       {
         "word": "කොළ",
         "iast": "kŏl̤a",
@@ -13878,7 +13694,20 @@
       }
     ]
   },
-  "මද ගින්නෙන් මැටි භාජනයක පාක": {
+  "සෘත": {
+    "freq": 1,
+    "resolved": true,
+    "words": [
+      {
+        "word": "සෘත",
+        "iast": "sṛta",
+        "lemma": "sṛta",
+        "gloss": "sṛta/ mfn. (cf. sūrta) going, running &c. (see bhujaga-śiśu-sṛta), Hariv.",
+        "method": "direct"
+      }
+    ]
+  },
+  "මද ගින්නෙන් මැටි භාජනයක පාක කොට": {
     "freq": 1,
     "resolved": true,
     "words": [
@@ -13916,6 +13745,26 @@
         "lemma": "pāka",
         "gloss": "1. pā/ka mfn. (either fr. √ 1. pā + ka, ‘drinking, sucking’, or fr. √ 2. pac, ‘ripening, growing’) very young, GṛS.",
         "method": "direct"
+      },
+      {
+        "word": "කොට",
+        "iast": "kŏṭa",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      }
+    ]
+  },
+  "ත්‍රස්තවාලූ": {
+    "freq": 1,
+    "resolved": false,
+    "words": [
+      {
+        "word": "ත්‍රස්තවාලූ",
+        "iast": "trastavālū",
+        "lemma": null,
+        "gloss": null,
+        "method": null
       }
     ]
   },
@@ -14035,26 +13884,6 @@
       }
     ]
   },
-  "ශෝධිත වච්චනාවී": {
-    "freq": 1,
-    "resolved": true,
-    "words": [
-      {
-        "word": "ශෝධිත",
-        "iast": "śodhita",
-        "lemma": "śodhita",
-        "gloss": "śodhita mfn. (fr. id.) cleansed, purified refined corrected &c.",
-        "method": "direct"
-      },
-      {
-        "word": "වච්චනාවී",
-        "iast": "vaccanāvī",
-        "lemma": "vac+can+āvī",
-        "gloss": "vac=vac cl. 2. P. (Dhātup. xxiv, 55) vakti (occurs only in sg. v | can=1. can cl. 1. ˚nati, to sound, utter a sound, L.; to hurt, i | āvī=āvī f. pl. (yas) pangs of childbirth, Suśr.",
-        "method": "sandhi"
-      }
-    ]
-  },
   "කපර්ද භස්ම": {
     "freq": 1,
     "resolved": true,
@@ -14088,7 +13917,7 @@
       }
     ]
   },
-  "යන ද්‍රව්‍ය සම භාගව චූර්ණ": {
+  "යන ද්‍රව්‍ය සම භාගව චූර්ණ කොට ගත යුතු ය .": {
     "freq": 1,
     "resolved": true,
     "words": [
@@ -14126,6 +13955,41 @@
         "lemma": "cūrṇa",
         "gloss": "cūrṇa mfn. (√ carv) minute, VarBṛS. lxxxi, 6",
         "method": "direct"
+      },
+      {
+        "word": "කොට",
+        "iast": "kŏṭa",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      },
+      {
+        "word": "ගත",
+        "iast": "gata",
+        "lemma": "gata",
+        "gloss": "gata/ mfn. gone, gone away, departed, departed from the world, deceased, dead, RV. i, 119, 4; AV. &c.",
+        "method": "direct"
+      },
+      {
+        "word": "යුතු",
+        "iast": "yutu",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      },
+      {
+        "word": "ය",
+        "iast": "ya",
+        "lemma": "ya",
+        "gloss": "1. ya the 1st semivowel (corresponding to the vowels i and ī, and having the sound of the English y, in Bengal usually pronounced j).",
+        "method": "direct"
+      },
+      {
+        "word": ".",
+        "iast": ".",
+        "lemma": null,
+        "gloss": null,
+        "method": null
       }
     ]
   },
@@ -14339,20 +14203,27 @@
       }
     ]
   },
-  "කුඹුක්පාතු චූර්ණය- සමභාගව ගන්නේ ය .": {
+  "කුඹුක්පොතු චූර්ණය - සමභාගව ගන්නේ ය .": {
     "freq": 1,
     "resolved": true,
     "words": [
       {
-        "word": "කුඹුක්පාතු",
-        "iast": "kum̆bukpātu",
+        "word": "කුඹුක්පොතු",
+        "iast": "kum̆bukpŏtu",
         "lemma": null,
         "gloss": null,
         "method": null
       },
       {
-        "word": "චූර්ණය-",
-        "iast": "cūrṇaya-",
+        "word": "චූර්ණය",
+        "iast": "cūrṇaya",
+        "lemma": "cūrṇa",
+        "gloss": "cūrṇa mfn. (√ carv) minute, VarBṛS. lxxxi, 6",
+        "method": "direct"
+      },
+      {
+        "word": "-",
+        "iast": "-",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -14407,13 +14278,13 @@
       }
     ]
   },
-  "· සමභාගව ගත යුතු ය": {
+  "- සමභාගව ගත යුතු ය": {
     "freq": 1,
     "resolved": true,
     "words": [
       {
-        "word": "·",
-        "iast": "̈",
+        "word": "-",
+        "iast": "-",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -14448,7 +14319,7 @@
       }
     ]
   },
-  "ශෝධිත ගෙරික": {
+  "ශෝධිත ගෛරික": {
     "freq": 1,
     "resolved": true,
     "words": [
@@ -14460,8 +14331,8 @@
         "method": "direct"
       },
       {
-        "word": "ගෙරික",
-        "iast": "gĕrika",
+        "word": "ගෛරික",
+        "iast": "gairika",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -15077,13 +14948,20 @@
       }
     ]
   },
-  "-යන ද්‍රව්‍ය සමභාගව වේ .": {
+  "- යන ද්‍රව්‍ය සමභාගව වේ .": {
     "freq": 1,
     "resolved": true,
     "words": [
       {
-        "word": "-යන",
-        "iast": "-yana",
+        "word": "-",
+        "iast": "-",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      },
+      {
+        "word": "යන",
+        "iast": "yana",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -15138,7 +15016,7 @@
       }
     ]
   },
-  "ශෝධිත හිඬගුල": {
+  "ශෝධිත හිඞගුල": {
     "freq": 1,
     "resolved": true,
     "words": [
@@ -15150,8 +15028,8 @@
         "method": "direct"
       },
       {
-        "word": "හිඬගුල",
-        "iast": "hin̆ḍagula",
+        "word": "හිඞගුල",
+        "iast": "hiṅagula",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -15468,13 +15346,13 @@
       }
     ]
   },
-  "තීක්ෂ්යලෞහ භස්ම": {
+  "තීක්ෂ්ණලෞහ භස්ම": {
     "freq": 1,
     "resolved": true,
     "words": [
       {
-        "word": "තීක්ෂ්යලෞහ",
-        "iast": "tīkṣyalauha",
+        "word": "තීක්ෂ්ණලෞහ",
+        "iast": "tīkṣṇalauha",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -15806,7 +15684,7 @@
       }
     ]
   },
-  "කාංස්‍ය භමය": {
+  "කාංස්‍ය භස්මය": {
     "freq": 1,
     "resolved": true,
     "words": [
@@ -15818,11 +15696,11 @@
         "method": "direct"
       },
       {
-        "word": "භමය",
-        "iast": "bhamaya",
-        "lemma": "bha+maya",
-        "gloss": "bha=1. bha aspirate of ba. | maya=1. maya m. (√ 3. mā) N. of an Asura (the artificer or archit",
-        "method": "sandhi"
+        "word": "භස්මය",
+        "iast": "bhasmaya",
+        "lemma": "bhasma",
+        "gloss": "bhasma in comp. for bhasman.",
+        "method": "direct"
       }
     ]
   },
@@ -15941,6 +15819,26 @@
       }
     ]
   },
+  "ශෝධිත අහිඵෙන": {
+    "freq": 1,
+    "resolved": true,
+    "words": [
+      {
+        "word": "ශෝධිත",
+        "iast": "śodhita",
+        "lemma": "śodhita",
+        "gloss": "śodhita mfn. (fr. id.) cleansed, purified refined corrected &c.",
+        "method": "direct"
+      },
+      {
+        "word": "අහිඵෙන",
+        "iast": "ahiphĕna",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      }
+    ]
+  },
   "උණකපුර ( තුගාක්ෂිරි )": {
     "freq": 1,
     "resolved": true,
@@ -15991,26 +15889,6 @@
         "iast": "cūrṇaya",
         "lemma": "cūrṇa",
         "gloss": "cūrṇa mfn. (√ carv) minute, VarBṛS. lxxxi, 6",
-        "method": "direct"
-      }
-    ]
-  },
-  "අහ්රක භස්ම": {
-    "freq": 1,
-    "resolved": true,
-    "words": [
-      {
-        "word": "අහ්රක",
-        "iast": "ahraka",
-        "lemma": null,
-        "gloss": null,
-        "method": null
-      },
-      {
-        "word": "භස්ම",
-        "iast": "bhasma",
-        "lemma": "bhasma",
-        "gloss": "bhasma in comp. for bhasman.",
         "method": "direct"
       }
     ]
@@ -16082,13 +15960,33 @@
       }
     ]
   },
-  "ලෝධි චූර්ණය": {
+  "ලොෟහ භස්ම": {
     "freq": 1,
     "resolved": true,
     "words": [
       {
-        "word": "ලෝධි",
-        "iast": "lodhi",
+        "word": "ලොෟහ",
+        "iast": "lŏḷha",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      },
+      {
+        "word": "භස්ම",
+        "iast": "bhasma",
+        "lemma": "bhasma",
+        "gloss": "bhasma in comp. for bhasman.",
+        "method": "direct"
+      }
+    ]
+  },
+  "ලෝධ්ර චූර්ණය": {
+    "freq": 1,
+    "resolved": true,
+    "words": [
+      {
+        "word": "ලෝධ්ර",
+        "iast": "lodhra",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -16292,16 +16190,16 @@
       }
     ]
   },
-  "චිචාක්ෂාරය ( සියඹලාපොතු ක්ෂාරය )": {
+  "චිඤ්චාක්ෂාරය ( සියඹලාපොතු ක්ෂාරය )": {
     "freq": 1,
     "resolved": true,
     "words": [
       {
-        "word": "චිචාක්ෂාරය",
-        "iast": "cicākṣāraya",
-        "lemma": "cic+ākṣāraya",
-        "gloss": "cic=cic in comp. for cit. | ākṣāraya=ā-kṣāra n. N. of a Sāman, PBr.",
-        "method": "sandhi"
+        "word": "චිඤ්චාක්ෂාරය",
+        "iast": "ciñcākṣāraya",
+        "lemma": null,
+        "gloss": null,
+        "method": null
       },
       {
         "word": "(",
@@ -16434,10 +16332,17 @@
       }
     ]
   },
-  "සමභාගව ගන්නේ ය": {
+  "- සමභාගව ගන්නේ ය": {
     "freq": 1,
     "resolved": true,
     "words": [
+      {
+        "word": "-",
+        "iast": "-",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      },
       {
         "word": "සමභාගව",
         "iast": "samabhāgava",
@@ -16522,7 +16427,7 @@
       }
     ]
   },
-  "තුත්ථක භස්මය ය": {
+  "තුත්ථක භස්මය": {
     "freq": 1,
     "resolved": true,
     "words": [
@@ -16538,13 +16443,6 @@
         "iast": "bhasmaya",
         "lemma": "bhasma",
         "gloss": "bhasma in comp. for bhasman.",
-        "method": "direct"
-      },
-      {
-        "word": "ය",
-        "iast": "ya",
-        "lemma": "ya",
-        "gloss": "1. ya the 1st semivowel (corresponding to the vowels i and ī, and having the sound of the English y, in Bengal usually pronounced j).",
         "method": "direct"
       }
     ]
@@ -16703,7 +16601,7 @@
       }
     ]
   },
-  "ස්වර්ණ හස්මො": {
+  "ස්වර්ණ භස්මො": {
     "freq": 1,
     "resolved": true,
     "words": [
@@ -16715,31 +16613,11 @@
         "method": "direct"
       },
       {
-        "word": "හස්මො",
-        "iast": "hasmŏ",
+        "word": "භස්මො",
+        "iast": "bhasmŏ",
         "lemma": null,
         "gloss": null,
         "method": null
-      }
-    ]
-  },
-  "රිදී භස්ම": {
-    "freq": 1,
-    "resolved": true,
-    "words": [
-      {
-        "word": "රිදී",
-        "iast": "ridī",
-        "lemma": null,
-        "gloss": null,
-        "method": null
-      },
-      {
-        "word": "භස්ම",
-        "iast": "bhasma",
-        "lemma": "bhasma",
-        "gloss": "bhasma in comp. for bhasman.",
-        "method": "direct"
       }
     ]
   },
@@ -16926,26 +16804,6 @@
       }
     ]
   },
-  "අහ්ර භස්ම": {
-    "freq": 1,
-    "resolved": true,
-    "words": [
-      {
-        "word": "අහ්ර",
-        "iast": "ahra",
-        "lemma": null,
-        "gloss": null,
-        "method": null
-      },
-      {
-        "word": "භස්ම",
-        "iast": "bhasma",
-        "lemma": "bhasma",
-        "gloss": "bhasma in comp. for bhasman.",
-        "method": "direct"
-      }
-    ]
-  },
   "ශුණ්ඨි": {
     "freq": 1,
     "resolved": true,
@@ -16959,13 +16817,13 @@
       }
     ]
   },
-  "මඩූර භස්මය": {
+  "මණ්ඩූර භස්මය": {
     "freq": 1,
     "resolved": true,
     "words": [
       {
-        "word": "මඩූර",
-        "iast": "maḍūra",
+        "word": "මණ්ඩූර",
+        "iast": "maṇḍūra",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -16992,7 +16850,7 @@
       }
     ]
   },
-  "මෙහි ලා ගෝමූත්‍රයෙන් ශෝධිත පුරාතණ මණ්ඩුර භස්මය ගත යුතු වේ . ඉදින්": {
+  "මෙහි ලා ගෝමූත්‍රයෙන් ශෝධිත පුරාතණ මණ්ඩූර භස්මය ගත යුතු වේ . ඉදින්": {
     "freq": 1,
     "resolved": true,
     "words": [
@@ -17032,8 +16890,8 @@
         "method": null
       },
       {
-        "word": "මණ්ඩුර",
-        "iast": "maṇḍura",
+        "word": "මණ්ඩූර",
+        "iast": "maṇḍūra",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -17082,10 +16940,38 @@
       }
     ]
   },
-  "භස්මය ගත යුතු වේ . රසදිය මණ්ඩුකපර්ණි": {
+  "එය නොමැත , ලෞහ භස්මය ගත යුතු වේ . රසදිය මණ්ඩූකපර්ණි": {
     "freq": 1,
     "resolved": true,
     "words": [
+      {
+        "word": "එය",
+        "iast": "ĕya",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      },
+      {
+        "word": "නොමැත",
+        "iast": "nŏmæta",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      },
+      {
+        "word": ",",
+        "iast": ",",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      },
+      {
+        "word": "ලෞහ",
+        "iast": "lauha",
+        "lemma": "lauha",
+        "gloss": "lauha mf(ī)n. (fr. loha) made of copper or iron or any metal, coppery, iron, metallic, GṛŚrS.; MBh. &c.",
+        "method": "direct"
+      },
       {
         "word": "භස්මය",
         "iast": "bhasmaya",
@@ -17129,15 +17015,15 @@
         "method": "sandhi"
       },
       {
-        "word": "මණ්ඩුකපර්ණි",
-        "iast": "maṇḍukaparṇi",
+        "word": "මණ්ඩූකපර්ණි",
+        "iast": "maṇḍūkaparṇi",
         "lemma": null,
         "gloss": null,
         "method": null
       }
     ]
   },
-  "ස්වරසයෙන් ශෝධනය": {
+  "ස්වරසයෙන් ශෝධනය කොට ගත යුතු වේ .": {
     "freq": 1,
     "resolved": true,
     "words": [
@@ -17154,6 +17040,41 @@
         "lemma": "śodhana",
         "gloss": "śodhana mfn. cleaning, purifying, cleansing, refining, purgative, Mn.; MBh.; Suśr.",
         "method": "direct"
+      },
+      {
+        "word": "කොට",
+        "iast": "kŏṭa",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      },
+      {
+        "word": "ගත",
+        "iast": "gata",
+        "lemma": "gata",
+        "gloss": "gata/ mfn. gone, gone away, departed, departed from the world, deceased, dead, RV. i, 119, 4; AV. &c.",
+        "method": "direct"
+      },
+      {
+        "word": "යුතු",
+        "iast": "yutu",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      },
+      {
+        "word": "වේ",
+        "iast": "ve",
+        "lemma": "ve",
+        "gloss": "1. ve (cf. √ ūy) cl. 1. P. Ā. (Dhātup. xxiii, 37) va/yati, ˚te (pf. p. vavau or uvāya; 2. sg. uvayitha Gr.; 3. pl. vavuḥ, ib.; ūvuḥ, RV.; ūyuḥ, Bhaṭṭ.; Ā. vave, ūve, ūye Gr.; aor. avāsīt, avāsta Gr.; ",
+        "method": "direct"
+      },
+      {
+        "word": ".",
+        "iast": ".",
+        "lemma": null,
+        "gloss": null,
+        "method": null
       }
     ]
   },
@@ -17267,6 +17188,47 @@
       }
     ]
   },
+  "සමභාගව ගත යුතු ය .": {
+    "freq": 1,
+    "resolved": true,
+    "words": [
+      {
+        "word": "සමභාගව",
+        "iast": "samabhāgava",
+        "lemma": "samabhāga",
+        "gloss": "sama—bhāga m. an equal share, MW.",
+        "method": "direct"
+      },
+      {
+        "word": "ගත",
+        "iast": "gata",
+        "lemma": "gata",
+        "gloss": "gata/ mfn. gone, gone away, departed, departed from the world, deceased, dead, RV. i, 119, 4; AV. &c.",
+        "method": "direct"
+      },
+      {
+        "word": "යුතු",
+        "iast": "yutu",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      },
+      {
+        "word": "ය",
+        "iast": "ya",
+        "lemma": "ya",
+        "gloss": "1. ya the 1st semivowel (corresponding to the vowels i and ī, and having the sound of the English y, in Bengal usually pronounced j).",
+        "method": "direct"
+      },
+      {
+        "word": ".",
+        "iast": ".",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      }
+    ]
+  },
   "හිංගුලෝත්ථ රසදිය": {
     "freq": 1,
     "resolved": true,
@@ -17307,13 +17269,13 @@
       }
     ]
   },
-  "බර්පර භස්මය": {
+  "ඛර්පර භස්මය": {
     "freq": 1,
     "resolved": true,
     "words": [
       {
-        "word": "බර්පර",
-        "iast": "barpara",
+        "word": "ඛර්පර",
+        "iast": "kharpara",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -17533,13 +17495,33 @@
       }
     ]
   },
-  "ශඛපුෂ්පී": {
+  "ශෝධිත අභිඵෙන": {
+    "freq": 1,
+    "resolved": true,
+    "words": [
+      {
+        "word": "ශෝධිත",
+        "iast": "śodhita",
+        "lemma": "śodhita",
+        "gloss": "śodhita mfn. (fr. id.) cleansed, purified refined corrected &c.",
+        "method": "direct"
+      },
+      {
+        "word": "අභිඵෙන",
+        "iast": "abhiphĕna",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      }
+    ]
+  },
+  "ශඞ්ඛපුෂ්පී": {
     "freq": 1,
     "resolved": false,
     "words": [
       {
-        "word": "ශඛපුෂ්පී",
-        "iast": "śakhapuṣpī",
+        "word": "ශඞ්ඛපුෂ්පී",
+        "iast": "śaṅkhapuṣpī",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -17619,13 +17601,20 @@
       }
     ]
   },
-  "1. කෘෂ්ණ අභ්ර භස්මය": {
+  "1 . කෘෂ්ණ අභ්ර භස්මය": {
     "freq": 1,
     "resolved": true,
     "words": [
       {
-        "word": "1.",
-        "iast": "1.",
+        "word": "1",
+        "iast": "1",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      },
+      {
+        "word": ".",
+        "iast": ".",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -17815,13 +17804,13 @@
       }
     ]
   },
-  "ෂගුණබලිජාරිත මකරධ්වජ": {
+  "ෂඩ්ගුණබලිජාරිත මකරධ්වජ": {
     "freq": 1,
     "resolved": true,
     "words": [
       {
-        "word": "ෂගුණබලිජාරිත",
-        "iast": "ṣaguṇabalijārita",
+        "word": "ෂඩ්ගුණබලිජාරිත",
+        "iast": "ṣaḍguṇabalijārita",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -17835,7 +17824,7 @@
       }
     ]
   },
-  "ශෝධිත හිගුලෝත්ථ": {
+  "ශෝධිත හිඞ්ගුලෝත්ථ": {
     "freq": 1,
     "resolved": true,
     "words": [
@@ -17847,28 +17836,8 @@
         "method": "direct"
       },
       {
-        "word": "හිගුලෝත්ථ",
-        "iast": "higulottha",
-        "lemma": null,
-        "gloss": null,
-        "method": null
-      }
-    ]
-  },
-  "ශෝධිත ටඩ්කණ": {
-    "freq": 1,
-    "resolved": true,
-    "words": [
-      {
-        "word": "ශෝධිත",
-        "iast": "śodhita",
-        "lemma": "śodhita",
-        "gloss": "śodhita mfn. (fr. id.) cleansed, purified refined corrected &c.",
-        "method": "direct"
-      },
-      {
-        "word": "ටඩ්කණ",
-        "iast": "ṭaḍkaṇa",
+        "word": "හිඞ්ගුලෝත්ථ",
+        "iast": "hiṅgulottha",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -17902,13 +17871,13 @@
       }
     ]
   },
-  "ශුඞඛ භස්ම": {
+  "ශඞඛ භස්ම": {
     "freq": 1,
     "resolved": true,
     "words": [
       {
-        "word": "ශුඞඛ",
-        "iast": "śuṅakha",
+        "word": "ශඞඛ",
+        "iast": "śaṅakha",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -17942,7 +17911,7 @@
       }
     ]
   },
-  "ශෝධිත අහ්රක භස්මය": {
+  "ශෝධිත අභ්රක භස්මය": {
     "freq": 1,
     "resolved": true,
     "words": [
@@ -17954,17 +17923,30 @@
         "method": "direct"
       },
       {
-        "word": "අහ්රක",
-        "iast": "ahraka",
-        "lemma": null,
-        "gloss": null,
-        "method": null
+        "word": "අභ්රක",
+        "iast": "abhraka",
+        "lemma": "abhraka",
+        "gloss": "abhraka n. talc, mica, Bhpr. &c.",
+        "method": "direct"
       },
       {
         "word": "භස්මය",
         "iast": "bhasmaya",
         "lemma": "bhasma",
         "gloss": "bhasma in comp. for bhasman.",
+        "method": "direct"
+      }
+    ]
+  },
+  "ශෝධිත": {
+    "freq": 1,
+    "resolved": true,
+    "words": [
+      {
+        "word": "ශෝධිත",
+        "iast": "śodhita",
+        "lemma": "śodhita",
+        "gloss": "śodhita mfn. (fr. id.) cleansed, purified refined corrected &c.",
         "method": "direct"
       }
     ]
@@ -18130,94 +18112,6 @@
       }
     ]
   },
-  "ශෝධිත සාදිලිංගම්": {
-    "freq": 1,
-    "resolved": true,
-    "words": [
-      {
-        "word": "ශෝධිත",
-        "iast": "śodhita",
-        "lemma": "śodhita",
-        "gloss": "śodhita mfn. (fr. id.) cleansed, purified refined corrected &c.",
-        "method": "direct"
-      },
-      {
-        "word": "සාදිලිංගම්",
-        "iast": "sādiliṃgam",
-        "lemma": null,
-        "gloss": null,
-        "method": null
-      }
-    ]
-  },
-  "ශෝධිත වචනාවී": {
-    "freq": 1,
-    "resolved": true,
-    "words": [
-      {
-        "word": "ශෝධිත",
-        "iast": "śodhita",
-        "lemma": "śodhita",
-        "gloss": "śodhita mfn. (fr. id.) cleansed, purified refined corrected &c.",
-        "method": "direct"
-      },
-      {
-        "word": "වචනාවී",
-        "iast": "vacanāvī",
-        "lemma": "vacana+āvī",
-        "gloss": "vacana=vacana/ mfn. speaking, a speaker, eloquent, RV. | āvī=āvī f. pl. (yas) pangs of childbirth, Suśr.",
-        "method": "sandhi-parser"
-      }
-    ]
-  },
-  "- සමභාගව ගත යුතු ය .": {
-    "freq": 1,
-    "resolved": true,
-    "words": [
-      {
-        "word": "-",
-        "iast": "-",
-        "lemma": null,
-        "gloss": null,
-        "method": null
-      },
-      {
-        "word": "සමභාගව",
-        "iast": "samabhāgava",
-        "lemma": "samabhāga",
-        "gloss": "sama—bhāga m. an equal share, MW.",
-        "method": "direct"
-      },
-      {
-        "word": "ගත",
-        "iast": "gata",
-        "lemma": "gata",
-        "gloss": "gata/ mfn. gone, gone away, departed, departed from the world, deceased, dead, RV. i, 119, 4; AV. &c.",
-        "method": "direct"
-      },
-      {
-        "word": "යුතු",
-        "iast": "yutu",
-        "lemma": null,
-        "gloss": null,
-        "method": null
-      },
-      {
-        "word": "ය",
-        "iast": "ya",
-        "lemma": "ya",
-        "gloss": "1. ya the 1st semivowel (corresponding to the vowels i and ī, and having the sound of the English y, in Bengal usually pronounced j).",
-        "method": "direct"
-      },
-      {
-        "word": ".",
-        "iast": ".",
-        "lemma": null,
-        "gloss": null,
-        "method": null
-      }
-    ]
-  },
   "වැල්කහඹිලියා ( ප්‍රතිනිධි )": {
     "freq": 1,
     "resolved": true,
@@ -18252,7 +18146,7 @@
       }
     ]
   },
-  "ධන්වයාස ( වැල්කහඹිලිය": {
+  "ධන්වයාස ( වැල්කහඹිලිය )": {
     "freq": 1,
     "resolved": true,
     "words": [
@@ -18273,6 +18167,13 @@
       {
         "word": "වැල්කහඹිලිය",
         "iast": "vælkaham̆biliya",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      },
+      {
+        "word": ")",
+        "iast": ")",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -18388,13 +18289,13 @@
       }
     ]
   },
-  "පෘග්නිපර්ණි": {
+  "පෘශ්නිපර්ණි": {
     "freq": 1,
     "resolved": false,
     "words": [
       {
-        "word": "පෘග්නිපර්ණි",
-        "iast": "pṛgniparṇi",
+        "word": "පෘශ්නිපර්ණි",
+        "iast": "pṛśniparṇi",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -18837,26 +18738,6 @@
       }
     ]
   },
-  "උටංගනබීජ ධාතකී": {
-    "freq": 1,
-    "resolved": true,
-    "words": [
-      {
-        "word": "උටංගනබීජ",
-        "iast": "uṭaṃganabīja",
-        "lemma": null,
-        "gloss": null,
-        "method": null
-      },
-      {
-        "word": "ධාතකී",
-        "iast": "dhātakī",
-        "lemma": "dhātakī",
-        "gloss": "dhātakī f. Grislea Tomentosa, Suśr.",
-        "method": "direct"
-      }
-    ]
-  },
   "වාල්මොලඟු ( ශීතලචිනී )": {
     "freq": 1,
     "resolved": false,
@@ -18885,19 +18766,6 @@
       {
         "word": ")",
         "iast": ")",
-        "lemma": null,
-        "gloss": null,
-        "method": null
-      }
-    ]
-  },
-  "චිරෞෂංජි": {
-    "freq": 1,
-    "resolved": false,
-    "words": [
-      {
-        "word": "චිරෞෂංජි",
-        "iast": "cirauṣaṃji",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -19005,7 +18873,7 @@
       }
     ]
   },
-  "ඇද්දෙමට ගෙඩි ( අභාවයෙහි පොතු ) ශඨි": {
+  "ඇද්දෙමට ගෙඩි ( අභාවයෙහි පොතු ) ශඨී": {
     "freq": 1,
     "resolved": false,
     "words": [
@@ -19052,8 +18920,8 @@
         "method": null
       },
       {
-        "word": "ශඨි",
-        "iast": "śaṭhi",
+        "word": "ශඨී",
+        "iast": "śaṭhī",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -19507,7 +19375,7 @@
       }
     ]
   },
-  "පෞෂ්කර මූල ( සුවඳ කොට්ට )": {
+  "පෞෂ්කර මූල ( සුවඳ කොට්ටං )": {
     "freq": 1,
     "resolved": true,
     "words": [
@@ -19540,8 +19408,8 @@
         "method": null
       },
       {
-        "word": "කොට්ට",
-        "iast": "kŏṭṭa",
+        "word": "කොට්ටං",
+        "iast": "kŏṭṭaṃ",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -19829,13 +19697,13 @@
       }
     ]
   },
-  "ආථූකඵල ( අබිං ගෙඩියේ ලෙලි )": {
+  "ආඵූකඵල ( අබිං ගෙඩියේ ලෙලි )": {
     "freq": 1,
     "resolved": false,
     "words": [
       {
-        "word": "ආථූකඵල",
-        "iast": "āthūkaphala",
+        "word": "ආඵූකඵල",
+        "iast": "āphūkaphala",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -19874,33 +19742,6 @@
         "lemma": null,
         "gloss": null,
         "method": null
-      }
-    ]
-  },
-  "සැවැන්දරා මුල් ධාතකී": {
-    "freq": 1,
-    "resolved": true,
-    "words": [
-      {
-        "word": "සැවැන්දරා",
-        "iast": "sævændarā",
-        "lemma": null,
-        "gloss": null,
-        "method": null
-      },
-      {
-        "word": "මුල්",
-        "iast": "mul",
-        "lemma": "mul",
-        "gloss": "mul v.l. for √ mūl (q.v.), Dhātup. xxxii, 63.",
-        "method": "direct"
-      },
-      {
-        "word": "ධාතකී",
-        "iast": "dhātakī",
-        "lemma": "dhātakī",
-        "gloss": "dhātakī f. Grislea Tomentosa, Suśr.",
-        "method": "direct"
       }
     ]
   },
@@ -20347,33 +20188,6 @@
       }
     ]
   },
-  "ත්‍රිකටු ( ප්‍රත්‍යෙකව": {
-    "freq": 1,
-    "resolved": true,
-    "words": [
-      {
-        "word": "ත්‍රිකටු",
-        "iast": "trikaṭu",
-        "lemma": "trikaṭu",
-        "gloss": "tri—kaṭu n. the 3 spices (black and long pepper and dry ginger), Suśr.",
-        "method": "direct"
-      },
-      {
-        "word": "(",
-        "iast": "(",
-        "lemma": null,
-        "gloss": null,
-        "method": null
-      },
-      {
-        "word": "ප්‍රත්‍යෙකව",
-        "iast": "pratyĕkava",
-        "lemma": null,
-        "gloss": null,
-        "method": null
-      }
-    ]
-  },
   "මිදි යුෂ": {
     "freq": 1,
     "resolved": false,
@@ -20470,40 +20284,6 @@
       {
         "word": ")",
         "iast": ")",
-        "lemma": null,
-        "gloss": null,
-        "method": null
-      }
-    ]
-  },
-  "තේජපත්‍ර නාමල් රේණු -කර්ෂ": {
-    "freq": 1,
-    "resolved": true,
-    "words": [
-      {
-        "word": "තේජපත්‍ර",
-        "iast": "tejapatra",
-        "lemma": "tej+apa+tra",
-        "gloss": "tej=tej ˚jati, to protect, Dhātup. vii, 56. | apa=a/pa ind. (as a prefix to nouns and verbs, expresses) away,  | tra=1. tra mf(ā)n. (√ trai, Pāṇ. iii, 2, 3) ifc. ‘protecting’, s",
-        "method": "sandhi"
-      },
-      {
-        "word": "නාමල්",
-        "iast": "nāmal",
-        "lemma": null,
-        "gloss": null,
-        "method": null
-      },
-      {
-        "word": "රේණු",
-        "iast": "reṇu",
-        "lemma": "reṇu",
-        "gloss": "reṇu/ m. (or f., Siddh.; or n. g. ardharcādi; fr. √ ri, rī) dust, a grain or atom of dust, sand &c., RV. &c. &c.",
-        "method": "direct"
-      },
-      {
-        "word": "-කර්ෂ",
-        "iast": "-karṣa",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -21042,7 +20822,7 @@
       }
     ]
   },
-  "ශෝථ , ගුල්ම , කාස , කථාමය යන රෝග නස යි . මල මූත්‍ර ප්‍රවර්තකය යි . දෝෂ": {
+  "ශෝථ , ගුල්ම , කාස , කඵාමය යන රෝග නස යි . මල මූත්‍ර ප්‍රවර්තකය යි . දෝෂ": {
     "freq": 1,
     "resolved": true,
     "words": [
@@ -21089,11 +20869,11 @@
         "method": null
       },
       {
-        "word": "කථාමය",
-        "iast": "kathāmaya",
-        "lemma": "kathā+maya",
-        "gloss": "kathā=1. kathā f. (for 2. See col. 3) conversation, speech, talkin | maya=1. maya m. (√ 3. mā) N. of an Asura (the artificer or archit",
-        "method": "sandhi"
+        "word": "කඵාමය",
+        "iast": "kaphāmaya",
+        "lemma": null,
+        "gloss": null,
+        "method": null
       },
       {
         "word": "යන",
@@ -21366,7 +21146,7 @@
       }
     ]
   },
-  "ඇද්දෙමට ගෙඩි ( අභාවයෙහි පොතු": {
+  "ඇද්දෙමට ගෙඩි ( අභාවයෙහි පොතු )": {
     "freq": 1,
     "resolved": false,
     "words": [
@@ -21401,6 +21181,13 @@
       {
         "word": "පොතු",
         "iast": "pŏtu",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      },
+      {
+        "word": ")",
+        "iast": ")",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -21618,40 +21405,6 @@
       }
     ]
   },
-  "පෞෂ්කර ( සුවඳ කොට්ටම්": {
-    "freq": 1,
-    "resolved": true,
-    "words": [
-      {
-        "word": "පෞෂ්කර",
-        "iast": "pauṣkara",
-        "lemma": "pauṣkara",
-        "gloss": "pauṣkara mf(ī)n. relating to or made of or connected with the blue lotus, MBh.; Hariv.; Pur.",
-        "method": "direct"
-      },
-      {
-        "word": "(",
-        "iast": "(",
-        "lemma": null,
-        "gloss": null,
-        "method": null
-      },
-      {
-        "word": "සුවඳ",
-        "iast": "suvan̆da",
-        "lemma": null,
-        "gloss": null,
-        "method": null
-      },
-      {
-        "word": "කොට්ටම්",
-        "iast": "kŏṭṭam",
-        "lemma": null,
-        "gloss": null,
-        "method": null
-      }
-    ]
-  },
   "දුරාලභා ( වැල්කහඹිලිය )": {
     "freq": 1,
     "resolved": true,
@@ -21673,40 +21426,6 @@
       {
         "word": "වැල්කහඹිලිය",
         "iast": "vælkaham̆biliya",
-        "lemma": null,
-        "gloss": null,
-        "method": null
-      },
-      {
-        "word": ")",
-        "iast": ")",
-        "lemma": null,
-        "gloss": null,
-        "method": null
-      }
-    ]
-  },
-  "කුෂ්ඨ ( කොට්ට )": {
-    "freq": 1,
-    "resolved": true,
-    "words": [
-      {
-        "word": "කුෂ්ඨ",
-        "iast": "kuṣṭha",
-        "lemma": "kuṣṭha",
-        "gloss": "ku/ṣṭha as, am, m. n. (fr. 1. ku + stha, Pāṇ. viii, 3, 97) the plant Costus speciosus or arabicus (used as a remedy for the disease called takma/n), AV.; Kauś. 35; R. ii, 94, 23; Suśr.",
-        "method": "direct"
-      },
-      {
-        "word": "(",
-        "iast": "(",
-        "lemma": null,
-        "gloss": null,
-        "method": null
-      },
-      {
-        "word": "කොට්ට",
-        "iast": "kŏṭṭa",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -21816,16 +21535,23 @@
       }
     ]
   },
-  "වෘද්ධි- මේවා එකින්": {
+  "වෘද්ධි - මේවා එකින්": {
     "freq": 1,
     "resolved": true,
     "words": [
       {
-        "word": "වෘද්ධි-",
-        "iast": "vṛddhi-",
-        "lemma": "vṛt+dhi",
-        "gloss": "vṛt=1. vṛ/t (ifc.; for 2. See p. 1009, col. 2) surrounding, encl | dhi=1. dhi cl. 6. P. dhiyati (didhāya, dheṣyati &c.) to hold (Dh",
-        "method": "sandhi-parser"
+        "word": "වෘද්ධි",
+        "iast": "vṛddhi",
+        "lemma": "vṛddhi",
+        "gloss": "1. vṛddhi f. cutting off, abscission, W.",
+        "method": "direct"
+      },
+      {
+        "word": "-",
+        "iast": "-",
+        "lemma": null,
+        "gloss": null,
+        "method": null
       },
       {
         "word": "මේවා",
@@ -21895,33 +21621,6 @@
         "lemma": null,
         "gloss": null,
         "method": null
-      }
-    ]
-  },
-  "ව්‍යාෂ ( මිලිතව": {
-    "freq": 1,
-    "resolved": true,
-    "words": [
-      {
-        "word": "ව්‍යාෂ",
-        "iast": "vyāṣa",
-        "lemma": null,
-        "gloss": null,
-        "method": null
-      },
-      {
-        "word": "(",
-        "iast": "(",
-        "lemma": null,
-        "gloss": null,
-        "method": null
-      },
-      {
-        "word": "මිලිතව",
-        "iast": "militava",
-        "lemma": "milita",
-        "gloss": "milita mfn. met, encountered, united &c.",
-        "method": "direct"
       }
     ]
   },
@@ -22690,20 +22389,20 @@
       }
     ]
   },
-  "ප්‍රියගු": {
+  "ප්‍රියඞ්ගු": {
     "freq": 1,
     "resolved": false,
     "words": [
       {
-        "word": "ප්‍රියගු",
-        "iast": "priyagu",
+        "word": "ප්‍රියඞ්ගු",
+        "iast": "priyaṅgu",
         "lemma": null,
         "gloss": null,
         "method": null
       }
     ]
   },
-  "බ්‍රාහ්මී ( ලුණු විල": {
+  "බ්‍රාහ්මී ( ලුණු විල )": {
     "freq": 1,
     "resolved": true,
     "words": [
@@ -22734,6 +22433,13 @@
         "lemma": "vila",
         "gloss": "vila &c. See bila.",
         "method": "direct"
+      },
+      {
+        "word": ")",
+        "iast": ")",
+        "lemma": null,
+        "gloss": null,
+        "method": null
       }
     ]
   },
@@ -22853,7 +22559,7 @@
       }
     ]
   },
-  "බිංතල් අල මේවා යුෂ": {
+  "බිංතල් අල - මේවා යුෂ": {
     "freq": 1,
     "resolved": true,
     "words": [
@@ -22870,6 +22576,13 @@
         "lemma": "ala",
         "gloss": "ala n. the sting in the tail of a scorpion (or a bee), L. (cf. ali and alin)",
         "method": "direct"
+      },
+      {
+        "word": "-",
+        "iast": "-",
+        "lemma": null,
+        "gloss": null,
+        "method": null
       },
       {
         "word": "මේවා",
@@ -23181,13 +22894,13 @@
       }
     ]
   },
-  "පෘශ්යිපර්ණ": {
+  "පෘශ්නිපර්ණ": {
     "freq": 1,
     "resolved": false,
     "words": [
       {
-        "word": "පෘශ්යිපර්ණ",
-        "iast": "pṛśyiparṇa",
+        "word": "පෘශ්නිපර්ණ",
+        "iast": "pṛśniparṇa",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -23242,26 +22955,6 @@
       }
     ]
   },
-  "අමුකහ යුෂ": {
-    "freq": 1,
-    "resolved": false,
-    "words": [
-      {
-        "word": "අමුකහ",
-        "iast": "amukaha",
-        "lemma": null,
-        "gloss": null,
-        "method": null
-      },
-      {
-        "word": "යුෂ",
-        "iast": "yuṣa",
-        "lemma": null,
-        "gloss": null,
-        "method": null
-      }
-    ]
-  },
   "කහ දෙමට ගෙඩි යුෂ": {
     "freq": 1,
     "resolved": false,
@@ -23296,7 +22989,7 @@
       }
     ]
   },
-  "අහුමුල් යුෂ මේවා නැලිය": {
+  "අහුමුල් යුෂ - මේවා නැලිය": {
     "freq": 1,
     "resolved": true,
     "words": [
@@ -23310,6 +23003,13 @@
       {
         "word": "යුෂ",
         "iast": "yuṣa",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      },
+      {
+        "word": "-",
+        "iast": "-",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -23467,7 +23167,7 @@
       }
     ]
   },
-  "තෛලපාක හරිභාෂා ක්‍රමයට සාදා , අභ්‍යග සඳහා ශ්වාස , කාස , ක්ෂය": {
+  "තෛලපාක හරිභාෂා ක්‍රමයට සාදා , අභ්‍යංග සඳහා ශ්වාස , කාස , ක්ෂය": {
     "freq": 1,
     "resolved": true,
     "words": [
@@ -23507,11 +23207,11 @@
         "method": null
       },
       {
-        "word": "අභ්‍යග",
-        "iast": "abhyaga",
-        "lemma": "abhi+aga",
-        "gloss": "abhi=1. abhi/ ind. (a prefix to verbs and nouns, expressing) to,  | aga=1. aga m. a snake [in this sense perhaps rather a-ga] L.",
-        "method": "sandhi-parser"
+        "word": "අභ්‍යංග",
+        "iast": "abhyaṃga",
+        "lemma": null,
+        "gloss": null,
+        "method": null
       },
       {
         "word": "සඳහා",
@@ -23557,7 +23257,7 @@
       }
     ]
   },
-  "රෝගයන්හි යෙදේ . පෙනහලු තුවාල සහිත ක්ෂය රෝගීන්ට අත්‍යංගය": {
+  "රෝගයන්හි යෙදේ . පෙනහලු තුවාල සහිත ක්ෂය රෝගීන්ට අභ්‍යංගය": {
     "freq": 1,
     "resolved": true,
     "words": [
@@ -23618,8 +23318,8 @@
         "method": null
       },
       {
-        "word": "අත්‍යංගය",
-        "iast": "atyaṃgaya",
+        "word": "අභ්‍යංගය",
+        "iast": "abhyaṃgaya",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -23686,7 +23386,7 @@
       }
     ]
   },
-  "අශ්වමාර ස්නුහී ක්ෂීර": {
+  "අශ්වමාර": {
     "freq": 1,
     "resolved": true,
     "words": [
@@ -23696,7 +23396,13 @@
         "lemma": "aśvamāra",
         "gloss": "aśva—māra or aśva—māraka, m. = -ghna, q.v., Suśr.",
         "method": "direct"
-      },
+      }
+    ]
+  },
+  "ස්නුහී ක්ෂීර": {
+    "freq": 1,
+    "resolved": true,
+    "words": [
       {
         "word": "ස්නුහී",
         "iast": "snuhī",
@@ -23767,7 +23473,7 @@
       }
     ]
   },
-  "ශෝධිත භලාතක": {
+  "ශෝධිත භල්ලාතක": {
     "freq": 1,
     "resolved": true,
     "words": [
@@ -23779,11 +23485,11 @@
         "method": "direct"
       },
       {
-        "word": "භලාතක",
-        "iast": "bhalātaka",
-        "lemma": "bhal+ātaka",
-        "gloss": "bhal=bhal (or bal) cl. 1. Ā. bhalate, to describe or expound or h | ātaka=ātaka m. N. of a Nāga demon, MBh. i, 2154.",
-        "method": "sandhi"
+        "word": "භල්ලාතක",
+        "iast": "bhallātaka",
+        "lemma": "bhallātaka",
+        "gloss": "bhallātaka m. id., Bhpr. (also ˚kī f., L.)",
+        "method": "direct"
       }
     ]
   },
@@ -24224,10 +23930,17 @@
       }
     ]
   },
-  "මේ වර්ග වෙන වෙනම කොටා යුෂ": {
+  "- මේ වර්ග වෙන වෙනම කොටා යුෂ": {
     "freq": 1,
     "resolved": true,
     "words": [
+      {
+        "word": "-",
+        "iast": "-",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      },
       {
         "word": "මේ",
         "iast": "me",
@@ -24292,10 +24005,17 @@
       }
     ]
   },
-  "එකින් යුෂ නැලිය": {
+  "- එකින් යුෂ නැලිය": {
     "freq": 1,
     "resolved": false,
     "words": [
+      {
+        "word": "-",
+        "iast": "-",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      },
       {
         "word": "එකින්",
         "iast": "ĕkin",
@@ -25175,13 +24895,13 @@
       }
     ]
   },
-  "සෙළුෑණය ( ග්‍රන්ථිපර්ණී )": {
+  "සෙථෟණෙය ( ග්‍රන්ථිපර්ණී )": {
     "freq": 1,
     "resolved": true,
     "words": [
       {
-        "word": "සෙළුෑණය",
-        "iast": "sĕl̤uǣṇaya",
+        "word": "සෙථෟණෙය",
+        "iast": "sĕthḷṇĕya",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -25359,61 +25079,7 @@
       }
     ]
   },
-  "අමුකහ යුෂ නළි": {
-    "freq": 1,
-    "resolved": false,
-    "words": [
-      {
-        "word": "අමුකහ",
-        "iast": "amukaha",
-        "lemma": null,
-        "gloss": null,
-        "method": null
-      },
-      {
-        "word": "යුෂ",
-        "iast": "yuṣa",
-        "lemma": null,
-        "gloss": null,
-        "method": null
-      },
-      {
-        "word": "නළි",
-        "iast": "nal̤i",
-        "lemma": null,
-        "gloss": null,
-        "method": null
-      }
-    ]
-  },
-  "කීකිරිඳිය යුෂ නළි": {
-    "freq": 1,
-    "resolved": false,
-    "words": [
-      {
-        "word": "කීකිරිඳිය",
-        "iast": "kīkirin̆diya",
-        "lemma": null,
-        "gloss": null,
-        "method": null
-      },
-      {
-        "word": "යුෂ",
-        "iast": "yuṣa",
-        "lemma": null,
-        "gloss": null,
-        "method": null
-      },
-      {
-        "word": "නළි",
-        "iast": "nal̤i",
-        "lemma": null,
-        "gloss": null,
-        "method": null
-      }
-    ]
-  },
-  "මුකුණුවැන්න යුෂ නළි": {
+  "මුකුණුවැන්න යුෂ": {
     "freq": 1,
     "resolved": false,
     "words": [
@@ -25427,13 +25093,6 @@
       {
         "word": "යුෂ",
         "iast": "yuṣa",
-        "lemma": null,
-        "gloss": null,
-        "method": null
-      },
-      {
-        "word": "නළි",
-        "iast": "nal̤i",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -26745,26 +26404,6 @@
       }
     ]
   },
-  "ම්වා සියල්ලෙන්": {
-    "freq": 1,
-    "resolved": false,
-    "words": [
-      {
-        "word": "ම්වා",
-        "iast": "mvā",
-        "lemma": null,
-        "gloss": null,
-        "method": null
-      },
-      {
-        "word": "සියල්ලෙන්",
-        "iast": "siyallĕn",
-        "lemma": null,
-        "gloss": null,
-        "method": null
-      }
-    ]
-  },
   "හිඟුරු පට්ට යුෂ දෙපතකින් අඹරා කල්කයට අයත් ඖෂධ තෙලට යෙදිය": {
     "freq": 1,
     "resolved": true,
@@ -27031,13 +26670,13 @@
       }
     ]
   },
-  "සබෙරු ( ශංඛිනි ) යක්වේරිය": {
+  "සක්බෙරු ( ශංඛිනි ) යක්බේරිය": {
     "freq": 1,
     "resolved": false,
     "words": [
       {
-        "word": "සබෙරු",
-        "iast": "sabĕru",
+        "word": "සක්බෙරු",
+        "iast": "sakbĕru",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -27064,8 +26703,8 @@
         "method": null
       },
       {
-        "word": "යක්වේරිය",
-        "iast": "yakveriya",
+        "word": "යක්බේරිය",
+        "iast": "yakberiya",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -27423,6 +27062,19 @@
       }
     ]
   },
+  "ත්‍රස්තවාලු": {
+    "freq": 1,
+    "resolved": true,
+    "words": [
+      {
+        "word": "ත්‍රස්තවාලු",
+        "iast": "trastavālu",
+        "lemma": "trasta+vālu",
+        "gloss": "trasta=trasta mfn. quivering, trembling, frighted, MBh. &c. | vālu=vālu m. = elavālu, L.",
+        "method": "sandhi"
+      }
+    ]
+  },
   "රතුලූණු යුෂ": {
     "freq": 1,
     "resolved": false,
@@ -27563,19 +27215,6 @@
       }
     ]
   },
-  "පෘෂ්ණිපර්ණී": {
-    "freq": 1,
-    "resolved": true,
-    "words": [
-      {
-        "word": "පෘෂ්ණිපර්ණී",
-        "iast": "pṛṣṇiparṇī",
-        "lemma": "pṛṣṇiparṇī",
-        "gloss": "pṛṣṇi-parṇī w.r. for pṛśni-p˚.",
-        "method": "direct"
-      }
-    ]
-  },
   "ශතාවරී": {
     "freq": 1,
     "resolved": true,
@@ -27623,7 +27262,7 @@
       }
     ]
   },
-  "ගුරුල්ල ( කාකජඝා )": {
+  "ගුරුල්ල ( කාකජඬ්ඝා )": {
     "freq": 1,
     "resolved": true,
     "words": [
@@ -27642,8 +27281,8 @@
         "method": null
       },
       {
-        "word": "කාකජඝා",
-        "iast": "kākajaghā",
+        "word": "කාකජඬ්ඝා",
+        "iast": "kākajan̆ḍghā",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -27778,6 +27417,53 @@
       }
     ]
   },
+  "දෙමටගෙඩි යුෂ": {
+    "freq": 1,
+    "resolved": false,
+    "words": [
+      {
+        "word": "දෙමටගෙඩි",
+        "iast": "dĕmaṭagĕḍi",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      },
+      {
+        "word": "යුෂ",
+        "iast": "yuṣa",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      }
+    ]
+  },
+  "මදුරුතලා කොළ යුෂ": {
+    "freq": 1,
+    "resolved": true,
+    "words": [
+      {
+        "word": "මදුරුතලා",
+        "iast": "madurutalā",
+        "lemma": "mad+uru+talā",
+        "gloss": "mad=1. mad base of the first pers. pron. in the sg. number (esp. | uru=uru/ mf(vī/)n. (√ 1. vṛ; √ ūrṇu, Uṇ. i, 32), wide, broad, sp | talā=talā f. id., L.",
+        "method": "sandhi"
+      },
+      {
+        "word": "කොළ",
+        "iast": "kŏl̤a",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      },
+      {
+        "word": "යුෂ",
+        "iast": "yuṣa",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      }
+    ]
+  },
   "කර්ෂය": {
     "freq": 1,
     "resolved": true,
@@ -27824,7 +27510,7 @@
       }
     ]
   },
-  "ස්වර්ජික්ෂාර වදකහ එකින්": {
+  "ස්වර්ජික්ෂාර වදකහ - එකින්": {
     "freq": 1,
     "resolved": true,
     "words": [
@@ -27838,6 +27524,13 @@
       {
         "word": "වදකහ",
         "iast": "vadakaha",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      },
+      {
+        "word": "-",
+        "iast": "-",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -28134,13 +27827,13 @@
       }
     ]
   },
-  "ඵ්වාලාමුඛී ස්වරස ( සූර්‍ය්‍යකාන්ත )": {
+  "ජ්වාලාමුඛී ස්වරස ( සූර්‍ය්‍යකාන්ත )": {
     "freq": 1,
     "resolved": true,
     "words": [
       {
-        "word": "ඵ්වාලාමුඛී",
-        "iast": "phvālāmukhī",
+        "word": "ජ්වාලාමුඛී",
+        "iast": "jvālāmukhī",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -28682,9 +28375,9 @@
       }
     ]
   },
-  "යොදා මූච්ඡා": {
+  "යොදා මූර්ච්ඡා කොට ගන්නේ ය . )": {
     "freq": 1,
-    "resolved": false,
+    "resolved": true,
     "words": [
       {
         "word": "යොදා",
@@ -28694,8 +28387,43 @@
         "method": null
       },
       {
-        "word": "මූච්ඡා",
-        "iast": "mūcchā",
+        "word": "මූර්ච්ඡා",
+        "iast": "mūrcchā",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      },
+      {
+        "word": "කොට",
+        "iast": "kŏṭa",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      },
+      {
+        "word": "ගන්නේ",
+        "iast": "ganne",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      },
+      {
+        "word": "ය",
+        "iast": "ya",
+        "lemma": "ya",
+        "gloss": "1. ya the 1st semivowel (corresponding to the vowels i and ī, and having the sound of the English y, in Bengal usually pronounced j).",
+        "method": "direct"
+      },
+      {
+        "word": ".",
+        "iast": ".",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      },
+      {
+        "word": ")",
+        "iast": ")",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -28754,13 +28482,27 @@
       }
     ]
   },
-  "5 ඝෘතපාක පරිභාෂාවෙන් සිද්ධ කරන්නේ ය . ඝෘතය සිසිල් වූ පසු සීනි": {
+  "( 5 ) ඝෘතපාක පරිභාෂාවෙන් සිද්ධ කරන්නේ ය . ඝෘතය සිසිල් වූ පසු සීනි": {
     "freq": 1,
     "resolved": true,
     "words": [
       {
+        "word": "(",
+        "iast": "(",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      },
+      {
         "word": "5",
         "iast": "5",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      },
+      {
+        "word": ")",
+        "iast": ")",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -28953,26 +28695,6 @@
       }
     ]
   },
-  "පෘෂ්ණි පණි": {
-    "freq": 1,
-    "resolved": true,
-    "words": [
-      {
-        "word": "පෘෂ්ණි",
-        "iast": "pṛṣṇi",
-        "lemma": "pṛṣṇi",
-        "gloss": "pṛṣṇi mfn. (L.) = pṛśni",
-        "method": "direct"
-      },
-      {
-        "word": "පණි",
-        "iast": "paṇi",
-        "lemma": "paṇi",
-        "gloss": "paṇi/ m. a bargainer, miser, niggard (esp. one who is sparing of sacrificial oblations), RV.; AV.",
-        "method": "direct"
-      }
-    ]
-  },
   "ක්ෂීරකාකෝලි": {
     "freq": 1,
     "resolved": true,
@@ -28986,13 +28708,13 @@
       }
     ]
   },
-  "ග්රීවෙර": {
+  "හ්රීවෙර": {
     "freq": 1,
     "resolved": false,
     "words": [
       {
-        "word": "ග්රීවෙර",
-        "iast": "grīvĕra",
+        "word": "හ්රීවෙර",
+        "iast": "hrīvĕra",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -29019,13 +28741,13 @@
       }
     ]
   },
-  "ප්‍රෙපෟණ්ඩ්යකයුෂ ( උක්රස )": {
+  "ප්‍රෙපෟණ්ඩ්රකයුෂ ( උක්රස )": {
     "freq": 1,
     "resolved": false,
     "words": [
       {
-        "word": "ප්‍රෙපෟණ්ඩ්යකයුෂ",
-        "iast": "prĕpḷṇḍyakayuṣa",
+        "word": "ප්‍රෙපෟණ්ඩ්රකයුෂ",
+        "iast": "prĕpḷṇḍrakayuṣa",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -29154,13 +28876,34 @@
       }
     ]
   },
-  "එම කෂාය තුන ම සංයෝග": {
+  "( 4 ) මෙම කෂාය තුන ම සංයෝග": {
     "freq": 1,
     "resolved": true,
     "words": [
       {
-        "word": "එම",
-        "iast": "ĕma",
+        "word": "(",
+        "iast": "(",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      },
+      {
+        "word": "4",
+        "iast": "4",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      },
+      {
+        "word": ")",
+        "iast": ")",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      },
+      {
+        "word": "මෙම",
+        "iast": "mĕma",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -29208,13 +28951,13 @@
       }
     ]
   },
-  "හාර්ගීමූල ( සිරිතේක්කු ප්‍රතිනිධි )": {
+  "භාර්ගීමූල ( සිරිතේක්කු ප්‍රතිනිධි )": {
     "freq": 1,
     "resolved": true,
     "words": [
       {
-        "word": "හාර්ගීමූල",
-        "iast": "hārgīmūla",
+        "word": "භාර්ගීමූල",
+        "iast": "bhārgīmūla",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -29531,47 +29274,6 @@
       {
         "word": "කරල්",
         "iast": "karal",
-        "lemma": null,
-        "gloss": null,
-        "method": null
-      },
-      {
-        "word": ")",
-        "iast": ")",
-        "lemma": null,
-        "gloss": null,
-        "method": null
-      }
-    ]
-  },
-  "පෞෂ්කර ( සුවඳ කොට්ටම් )": {
-    "freq": 1,
-    "resolved": true,
-    "words": [
-      {
-        "word": "පෞෂ්කර",
-        "iast": "pauṣkara",
-        "lemma": "pauṣkara",
-        "gloss": "pauṣkara mf(ī)n. relating to or made of or connected with the blue lotus, MBh.; Hariv.; Pur.",
-        "method": "direct"
-      },
-      {
-        "word": "(",
-        "iast": "(",
-        "lemma": null,
-        "gloss": null,
-        "method": null
-      },
-      {
-        "word": "සුවඳ",
-        "iast": "suvan̆da",
-        "lemma": null,
-        "gloss": null,
-        "method": null
-      },
-      {
-        "word": "කොට්ටම්",
-        "iast": "kŏṭṭam",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -29904,13 +29606,13 @@
       }
     ]
   },
-  "පිණ්ඩඛර්පූර ( රටඉඳි )": {
+  "පිණ්ඩඛර්ජූර ( රටඉඳි )": {
     "freq": 1,
     "resolved": false,
     "words": [
       {
-        "word": "පිණ්ඩඛර්පූර",
-        "iast": "piṇḍakharpūra",
+        "word": "පිණ්ඩඛර්ජූර",
+        "iast": "piṇḍakharjūra",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -29932,26 +29634,6 @@
       {
         "word": ")",
         "iast": ")",
-        "lemma": null,
-        "gloss": null,
-        "method": null
-      }
-    ]
-  },
-  "පෘෂ්ණි පර්ණි": {
-    "freq": 1,
-    "resolved": true,
-    "words": [
-      {
-        "word": "පෘෂ්ණි",
-        "iast": "pṛṣṇi",
-        "lemma": "pṛṣṇi",
-        "gloss": "pṛṣṇi mfn. (L.) = pṛśni",
-        "method": "direct"
-      },
-      {
-        "word": "පර්ණි",
-        "iast": "parṇi",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -30209,13 +29891,13 @@
       }
     ]
   },
-  "ශ්වේතකර්හී ( එල ඔලිඳ )": {
+  "ශ්වේතකට්හී ( එල ඔලිඳ )": {
     "freq": 1,
     "resolved": false,
     "words": [
       {
-        "word": "ශ්වේතකර්හී",
-        "iast": "śvetakarhī",
+        "word": "ශ්වේතකට්හී",
+        "iast": "śvetakaṭ_hī",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -30304,16 +29986,16 @@
       }
     ]
   },
-  "මෘද්දරශෘංග": {
+  "මෘද්දාරශෘංග": {
     "freq": 1,
-    "resolved": true,
+    "resolved": false,
     "words": [
       {
-        "word": "මෘද්දරශෘංග",
-        "iast": "mṛddaraśṛṃga",
-        "lemma": "mṛd+dara+śṛṅga",
-        "gloss": "mṛd=1. mṛd (cf. √ mrad and mṛḍ) cl. 9. P. mṛdnāti (cl. 1. P. Ā.  | dara=dara mfn. (Pāṇ. iii, 3, 58) (√ dṝ) ifc., cleaving, breaking  | śṛṅga=śṛṅga n. (perhaps connected with śiras, śīrṣan; ifc. f(ā or ",
-        "method": "sandhi-parser"
+        "word": "මෘද්දාරශෘංග",
+        "iast": "mṛddāraśṛṃga",
+        "lemma": null,
+        "gloss": null,
+        "method": null
       }
     ]
   },
@@ -30351,10 +30033,17 @@
       }
     ]
   },
-  "සමභාගව ගන්නේ": {
+  "- සමභාගව ගන්නේ": {
     "freq": 1,
     "resolved": true,
     "words": [
+      {
+        "word": "-",
+        "iast": "-",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      },
       {
         "word": "සමභාගව",
         "iast": "samabhāgava",
@@ -30626,6 +30315,61 @@
       }
     ]
   },
+  "ඇහැළ දළු - සමභාගව ගන්නේ ය .": {
+    "freq": 1,
+    "resolved": true,
+    "words": [
+      {
+        "word": "ඇහැළ",
+        "iast": "æhæl̤a",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      },
+      {
+        "word": "දළු",
+        "iast": "dal̤u",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      },
+      {
+        "word": "-",
+        "iast": "-",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      },
+      {
+        "word": "සමභාගව",
+        "iast": "samabhāgava",
+        "lemma": "samabhāga",
+        "gloss": "sama—bhāga m. an equal share, MW.",
+        "method": "direct"
+      },
+      {
+        "word": "ගන්නේ",
+        "iast": "ganne",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      },
+      {
+        "word": "ය",
+        "iast": "ya",
+        "lemma": "ya",
+        "gloss": "1. ya the 1st semivowel (corresponding to the vowels i and ī, and having the sound of the English y, in Bengal usually pronounced j).",
+        "method": "direct"
+      },
+      {
+        "word": ".",
+        "iast": ".",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      }
+    ]
+  },
   "රත්හඳුන් , වැල් මදට , ලෝධ්‍ර පොතු , කොට්ටම් , පුවඟු , නුගකරටි , පරිප්පු": {
     "freq": 1,
     "resolved": true,
@@ -30737,7 +30481,7 @@
       }
     ]
   },
-  "අමු කහ- සමභාගව ගන්නේ ය .": {
+  "අමු කහ - සමභාගව ගන්නේ ය .": {
     "freq": 1,
     "resolved": true,
     "words": [
@@ -30749,8 +30493,15 @@
         "method": "direct"
       },
       {
-        "word": "කහ-",
-        "iast": "kaha-",
+        "word": "කහ",
+        "iast": "kaha",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      },
+      {
+        "word": "-",
+        "iast": "-",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -30805,7 +30556,7 @@
       }
     ]
   },
-  "ලාක්ෂා ( කැප්පෙටි ලාකඩ ) ,": {
+  "ලාක්ෂා ( කැප්පෙටි ලාකඩ ) , කොට්ටම් , අබ , හොරමැලියම් හෝ හල්": {
     "freq": 1,
     "resolved": true,
     "words": [
@@ -30847,6 +30598,55 @@
       {
         "word": ",",
         "iast": ",",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      },
+      {
+        "word": "කොට්ටම්",
+        "iast": "kŏṭṭam",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      },
+      {
+        "word": ",",
+        "iast": ",",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      },
+      {
+        "word": "අබ",
+        "iast": "aba",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      },
+      {
+        "word": ",",
+        "iast": ",",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      },
+      {
+        "word": "හොරමැලියම්",
+        "iast": "hŏramæliyam",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      },
+      {
+        "word": "හෝ",
+        "iast": "ho",
+        "lemma": "ho",
+        "gloss": "ho/ ind. (a vocative particle [g. cādi] used in calling to a person or in challenging) ho! hallo! &c. (also expressive of surprise &c.), TS.; &c.",
+        "method": "direct"
+      },
+      {
+        "word": "හල්",
+        "iast": "hal",
         "lemma": null,
         "gloss": null,
         "method": null
@@ -31080,10 +30880,17 @@
       }
     ]
   },
-  "සම භාගව ගත යුතු ය .": {
+  "- සම භාගව ගත යුතු ය .": {
     "freq": 1,
     "resolved": true,
     "words": [
+      {
+        "word": "-",
+        "iast": "-",
+        "lemma": null,
+        "gloss": null,
+        "method": null
+      },
       {
         "word": "සම",
         "iast": "sama",
@@ -31129,7 +30936,7 @@
     ]
   },
   "වැල්මී": {
-    "freq": 134,
+    "freq": 136,
     "resolved": true,
     "words": [
       {
@@ -31174,7 +30981,7 @@
     ]
   },
   "රත්නිටුල්": {
-    "freq": 37,
+    "freq": 38,
     "resolved": true,
     "words": [
       {
@@ -31189,7 +30996,7 @@
     ]
   },
   "සිවිය": {
-    "freq": 19,
+    "freq": 23,
     "resolved": true,
     "words": [
       {
@@ -31402,7 +31209,7 @@
     ]
   },
   "වරාකිරි": {
-    "freq": 1,
+    "freq": 2,
     "resolved": true,
     "words": [
       {

@@ -52,6 +52,9 @@ import unicodedata
 from datetime import datetime, timezone
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from pdf_text import load_pages  # noqa: E402
+
 EXTRACTOR_VERSION = "materia_medica_v1"
 
 Y_TOL = 0.012       # max y-spread within one visual row
@@ -224,7 +227,7 @@ def parse_page(page_node: dict, page_num: int, starting_section: str | None):
 
 
 # ── full run ─────────────────────────────────────────────────────────────────
-def run(ocr_dir: Path, debug_page: int | None = None):
+def run(ocr_dir: str | None, debug_page: int | None = None):
     # Group pages by batch file so each large JSON is opened once.
     by_batch: dict[str, list[int]] = {}
     for pg, fn in PAGE_BATCH.items():
@@ -235,11 +238,7 @@ def run(ocr_dir: Path, debug_page: int | None = None):
     diagnostics: dict[int, dict] = {}
 
     for fn in sorted(by_batch):
-        path = ocr_dir / fn
-        if not path.exists():
-            sys.exit(f"ERROR: OCR batch file not found: {path}")
-        print(f"  reading {path.name} …", file=sys.stderr)
-        data = json.load(open(path, encoding="utf-8"))
+        data = load_pages(ocr_dir, fn, by_batch[fn])
         wanted = set(by_batch[fn])
         page_index: dict[int, dict] = {}
         for resp in data["responses"]:
@@ -324,13 +323,11 @@ def _dump_debug(pg: int, page_node, entries, dbg):
 def main():
     here = Path(__file__).resolve().parent          # …/pipeline/
     repo_root = here.parent                         # …/sinhala-traditional-medicine-nlp/
-    outer_root = repo_root.parent                   # …/Pipeline/
 
     ap = argparse.ArgumentParser(description=__doc__,
                                  formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--ocr-dir", default=str(outer_root / "ocr_json"),
-                    help="directory containing OCR batch files "
-                         "(default: ../../ocr_json relative to repo)")
+    ap.add_argument("--ocr-dir", default=None,
+                    help="read Cloud Vision batch files from here instead of the PDF")
     ap.add_argument("--out", default=str(repo_root / "data" / "lexicons"
                                           / "materia_medica.json"),
                     help="output lexicon path")
@@ -338,7 +335,7 @@ def main():
                     help="dump per-row layout for this page (e.g. 451)")
     args = ap.parse_args()
 
-    result = run(Path(args.ocr_dir), debug_page=args.debug)
+    result = run(args.ocr_dir, debug_page=args.debug)
 
     Path(args.out).parent.mkdir(parents=True, exist_ok=True)
     Path(args.out).write_text(

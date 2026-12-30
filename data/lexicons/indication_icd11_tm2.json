@@ -8,16 +8,17 @@
     "matched_via": "sanskrit_exact",
     "confidence": 1.0,
     "surfaces": {
-      "ජ්වර": 62,
+      "ජ්වර": 63,
       "උණ": 46,
-      "ජ්වරය": 14,
+      "ජ්වරය": 15,
+      "උණට": 14,
       "ජ්වරයෙහි": 12,
-      "ජ්වරයට": 5,
-      "ජ්වරයනට": 3,
+      "ජ්වරයට": 6,
+      "ජ්වරයනට": 5,
       "ජ්වරයන්හි": 2,
       "ජ්වරයන්": 1
     },
-    "freq": 145,
+    "freq": 164,
     "sinhala_surface": "ජ්වර"
   },
   "kāsa": {
@@ -65,13 +66,13 @@
     "matched_via": "sanskrit_exact",
     "confidence": 1.0,
     "surfaces": {
-      "ග්‍රහණි": 70,
+      "ග්‍රහණි": 71,
       "ග්‍රහණියට": 2,
       "ග්‍රහණියෙහි": 1,
       "ග්‍රහණිය": 1,
       "ග්‍රහණී": 1
     },
-    "freq": 75,
+    "freq": 76,
     "sinhala_surface": "ග්‍රහණි"
   },
   "kuṣṭha": {
@@ -99,10 +100,10 @@
     "matched_via": "sanskrit_exact",
     "confidence": 1.0,
     "surfaces": {
-      "ගුල්ම": 65,
+      "ගුල්ම": 66,
       "ගුල්මය": 1
     },
-    "freq": 66,
+    "freq": 67,
     "sinhala_surface": "ගුල්ම"
   },
   "pāṇḍuroga": {
@@ -181,7 +182,7 @@
     "matched_via": "sanskrit_exact",
     "confidence": 1.0,
     "surfaces": {
-      "ශූල": 33,
+      "ශූල": 34,
       "ශූලය": 5,
       "කුක්ෂිශූල": 4,
       "ශූලයට": 3,
@@ -194,7 +195,7 @@
       "ආම ශූලය": 1,
       "උදර ශූල": 1
     },
-    "freq": 58,
+    "freq": 59,
     "sinhala_surface": "ශූල"
   },
   "raktapitta": {
@@ -208,13 +209,13 @@
     "surfaces": {
       "රත්පිත්": 20,
       "රක්ත පිත්ත": 18,
-      "රක්තපිත්ත": 9,
+      "රක්තපිත්ත": 10,
       "රත්පිත": 6,
       "රත්පිතට": 3,
       "රක්තපිත්තය": 1,
       "රක්ත පිත්තය": 1
     },
-    "freq": 58,
+    "freq": 59,
     "sinhala_surface": "රත්පිත්"
   },
   "arocaka": {
@@ -412,11 +413,11 @@
     "matched_via": "sanskrit_exact",
     "confidence": 1.0,
     "surfaces": {
-      "හික්කා": 25,
+      "හික්කා": 24,
       "හික්කාවට": 2,
       "හික්කාව": 2
     },
-    "freq": 29,
+    "freq": 28,
     "sinhala_surface": "හික්කා"
   },
   "plīharoga": {
@@ -429,10 +430,10 @@
     "confidence": 1.0,
     "surfaces": {
       "ප්ලීහ": 21,
-      "ප්ලීහ රෝග": 5,
+      "ප්ලීහ රෝග": 4,
       "ප්ලීහරෝග": 2
     },
-    "freq": 28,
+    "freq": 27,
     "sinhala_surface": "ප්ලීහ"
   },
   "vraṇa": {
@@ -469,6 +470,23 @@
     },
     "freq": 26,
     "sinhala_surface": "තෘෂ්ණා"
+  },
+  "agnimāndya": {
+    "tm2_code": "SM3B",
+    "tm2_uri": "http://id.who.int/icd/release/11/2025-01/mms/11955507",
+    "tm2_title_en": "Indigestion disorder (TM2)",
+    "tm2_traditional_label": "agnimāndyam",
+    "tm2_foundation_ref": "http://id.who.int/icd/entity/1472822825",
+    "matched_via": "sanskrit_exact",
+    "confidence": 1.0,
+    "surfaces": {
+      "අග්නිමාන්ද්‍ය": 16,
+      "අග්නිමාද්‍ය": 5,
+      "අග්නිමාන්ද්‍යය": 3,
+      "අග්නි මාන්ද්‍ය": 2
+    },
+    "freq": 26,
+    "sinhala_surface": "අග්නිමාන්ද්‍ය"
   },
   "bhagandara": {
     "tm2_code": "SM52",
@@ -523,6 +541,26 @@
     "freq": 23,
     "sinhala_surface": "සන්නිපාත ජ්වර"
   },
+  "mūtrakṛcchra": {
+    "tm2_code": "SM87",
+    "tm2_uri": "http://id.who.int/icd/release/11/2025-01/mms/1570058131",
+    "tm2_title_en": "Dysuria disorder (TM2)",
+    "tm2_traditional_label": "mūtrakṛcchram",
+    "tm2_foundation_ref": "",
+    "matched_via": "reviewed",
+    "confidence": 0.8,
+    "note": "printed both ways",
+    "evidence": "official",
+    "surfaces": {
+      "මූත්‍රකෘච්ඡ්ර": 12,
+      "මූත්‍ර කෘච්ඡ්ර": 5,
+      "මූත්‍ර කෘච්ඡ්රය": 3,
+      "මූත්‍රකෘච්ජ්ර": 2,
+      "මූත්‍ර කෘච්ජ්ර": 1
+    },
+    "freq": 23,
+    "sinhala_surface": "මූත්‍රකෘච්ඡ්ර"
+  },
   "mandāgni": {
     "tm2_code": "SS13",
     "tm2_uri": "http://id.who.int/icd/release/11/2025-01/mms/686330030",
@@ -555,43 +593,6 @@
     },
     "freq": 22,
     "sinhala_surface": "විෂමජ්වර"
-  },
-  "agnimāndya": {
-    "tm2_code": "SM3B",
-    "tm2_uri": "http://id.who.int/icd/release/11/2025-01/mms/11955507",
-    "tm2_title_en": "Indigestion disorder (TM2)",
-    "tm2_traditional_label": "agnimāndyam",
-    "tm2_foundation_ref": "http://id.who.int/icd/entity/1472822825",
-    "matched_via": "reviewed",
-    "confidence": 0.8,
-    "note": "printed අග්නිමාන්ද්‍ය or අග්නිමාද්‍ය",
-    "evidence": "official",
-    "surfaces": {
-      "අග්නිමාද්‍ය": 10,
-      "අග්නිමාන්ඩ්‍ය": 8,
-      "අග්නිමාන්ඩ්‍යය": 2,
-      "අග්නිමාද්‍යය": 1
-    },
-    "freq": 21,
-    "sinhala_surface": "අග්නිමාද්‍ය"
-  },
-  "mūtrakṛcchra": {
-    "tm2_code": "SM87",
-    "tm2_uri": "http://id.who.int/icd/release/11/2025-01/mms/1570058131",
-    "tm2_title_en": "Dysuria disorder (TM2)",
-    "tm2_traditional_label": "mūtrakṛcchram",
-    "tm2_foundation_ref": "",
-    "matched_via": "reviewed",
-    "confidence": 0.8,
-    "note": "printed මූත්‍රකෘච්ඡ්‍ර; the OCR drops the last letter group",
-    "evidence": "official",
-    "surfaces": {
-      "මූත්‍රකෘ": 13,
-      "මූත්‍ර කෘ": 6,
-      "මූත්‍ර කෘය": 2
-    },
-    "freq": 21,
-    "sinhala_surface": "මූත්‍රකෘ"
   },
   "apasmāra": {
     "tm2_code": "SK31",
@@ -721,6 +722,37 @@
     "freq": 17,
     "sinhala_surface": "සූතිකා රෝග"
   },
+  "gṛdhrasī": {
+    "tm2_code": "SP41",
+    "tm2_uri": "http://id.who.int/icd/release/11/2025-01/mms/17088197",
+    "tm2_title_en": "Sciatica disorder (TM2)",
+    "tm2_traditional_label": "gṛdhrasī",
+    "tm2_foundation_ref": "",
+    "matched_via": "sanskrit_exact",
+    "confidence": 1.0,
+    "surfaces": {
+      "ගෘධ්රසි": 11,
+      "ශෘධ්රසි": 4,
+      "ගෘධ්‍රසි": 1
+    },
+    "freq": 16,
+    "sinhala_surface": "ගෘධ්රසි"
+  },
+  "meha": {
+    "tm2_code": "SM8D",
+    "tm2_uri": "http://id.who.int/icd/release/11/2025-01/mms/1280110553",
+    "tm2_title_en": "Polyuria disorder (TM2)",
+    "matched_via": "reviewed",
+    "confidence": 0.8,
+    "note": "synonym of prameha",
+    "evidence": "reference",
+    "surfaces": {
+      "මේහ": 14,
+      "මේහයට": 2
+    },
+    "freq": 16,
+    "sinhala_surface": "මේහ"
+  },
   "ardita": {
     "tm2_code": "SK20",
     "tm2_uri": "http://id.who.int/icd/release/11/2025-01/mms/673947354",
@@ -734,21 +766,6 @@
     },
     "freq": 15,
     "sinhala_surface": "අර්දිත"
-  },
-  "meha": {
-    "tm2_code": "SM8D",
-    "tm2_uri": "http://id.who.int/icd/release/11/2025-01/mms/1280110553",
-    "tm2_title_en": "Polyuria disorder (TM2)",
-    "matched_via": "reviewed",
-    "confidence": 0.8,
-    "note": "synonym of prameha",
-    "evidence": "reference",
-    "surfaces": {
-      "මේහ": 13,
-      "මේහයට": 2
-    },
-    "freq": 15,
-    "sinhala_surface": "මේහ"
   },
   "tamakaśvāsa": {
     "tm2_code": "SL40",
@@ -765,6 +782,23 @@
     },
     "freq": 13,
     "sinhala_surface": "ඇදුම"
+  },
+  "mūrcchā": {
+    "tm2_code": "SP98",
+    "tm2_uri": "http://id.who.int/icd/release/11/2025-01/mms/2069056577",
+    "tm2_title_en": "Syncope disorder (TM2)",
+    "tm2_traditional_label": "mūrcchā",
+    "tm2_foundation_ref": "",
+    "matched_via": "reviewed",
+    "confidence": 0.8,
+    "note": "spelled with short or long u",
+    "evidence": "official",
+    "surfaces": {
+      "මූර්ච්ඡා": 7,
+      "මුර්ච්ඡා": 6
+    },
+    "freq": 13,
+    "sinhala_surface": "මූර්ච්ඡා"
   },
   "ānāha": {
     "tm2_code": "SM31",
@@ -813,6 +847,26 @@
     "freq": 12,
     "sinhala_surface": "පාර්ශ්ව ශූල"
   },
+  "paittikajvara": {
+    "tm2_code": "SP53",
+    "tm2_uri": "http://id.who.int/icd/release/11/2025-01/mms/412234144",
+    "tm2_title_en": "High fever disorder with yellow discouloration (TM2)",
+    "tm2_traditional_label": "paittikajvaraḥ",
+    "tm2_foundation_ref": "",
+    "matched_via": "reviewed",
+    "confidence": 0.8,
+    "note": "short form",
+    "evidence": "official",
+    "surfaces": {
+      "පිත්ත ජ්වර": 5,
+      "පිත්තජ්වර": 4,
+      "පිත්තජ්වරයට": 1,
+      "පිත්තජ්වරය": 1,
+      "පිත්ත ජ්වරය": 1
+    },
+    "freq": 12,
+    "sinhala_surface": "පිත්ත ජ්වර"
+  },
   "pradara": {
     "tm2_code": "SM98",
     "tm2_uri": "http://id.who.int/icd/release/11/2025-01/mms/1258745981",
@@ -828,41 +882,19 @@
     "freq": 12,
     "sinhala_surface": "ප්‍රදර"
   },
-  "paittikajvara": {
-    "tm2_code": "SP53",
-    "tm2_uri": "http://id.who.int/icd/release/11/2025-01/mms/412234144",
-    "tm2_title_en": "High fever disorder with yellow discouloration (TM2)",
-    "tm2_traditional_label": "paittikajvaraḥ",
+  "rājayakṣmā": {
+    "tm2_code": "SP5B",
+    "tm2_uri": "http://id.who.int/icd/release/11/2025-01/mms/499264364",
+    "tm2_title_en": "Consumptive disorder (TM2)",
+    "tm2_traditional_label": "rājayakṣmā",
     "tm2_foundation_ref": "",
-    "matched_via": "reviewed",
-    "confidence": 0.8,
-    "note": "short form",
-    "evidence": "official",
+    "matched_via": "sanskrit_exact",
+    "confidence": 1.0,
     "surfaces": {
-      "පිත්ත ජ්වර": 5,
-      "පිත්තජ්වර": 4,
-      "පිත්තජ්වරයට": 1,
-      "පිත්තජ්වරය": 1
+      "රාජයක්ෂ්මා": 11
     },
     "freq": 11,
-    "sinhala_surface": "පිත්ත ජ්වර"
-  },
-  "mūrcchā": {
-    "tm2_code": "SP98",
-    "tm2_uri": "http://id.who.int/icd/release/11/2025-01/mms/2069056577",
-    "tm2_title_en": "Syncope disorder (TM2)",
-    "tm2_traditional_label": "mūrcchā",
-    "tm2_foundation_ref": "",
-    "matched_via": "reviewed",
-    "confidence": 0.8,
-    "note": "printed මූර්ච්ඡා; OCR spelling",
-    "evidence": "official",
-    "surfaces": {
-      "මූච්ඡා": 6,
-      "මුච්ඡා": 5
-    },
-    "freq": 11,
-    "sinhala_surface": "මූච්ඡා"
+    "sinhala_surface": "රාජයක්ෂ්මා"
   },
   "visarpa": {
     "tm2_code": "SN5Y",
@@ -891,21 +923,6 @@
     },
     "freq": 10,
     "sinhala_surface": "කණ්ඩු"
-  },
-  "gṛdhrasī": {
-    "tm2_code": "SP41",
-    "tm2_uri": "http://id.who.int/icd/release/11/2025-01/mms/17088197",
-    "tm2_title_en": "Sciatica disorder (TM2)",
-    "tm2_traditional_label": "gṛdhrasī",
-    "tm2_foundation_ref": "",
-    "matched_via": "sanskrit_exact",
-    "confidence": 1.0,
-    "surfaces": {
-      "ගෘඩ්රසි": 9,
-      "ගෘධ්‍රසි": 1
-    },
-    "freq": 10,
-    "sinhala_surface": "ගෘඩ්රසි"
   },
   "udāvarta": {
     "tm2_code": "SM35",
@@ -1000,6 +1017,20 @@
     "freq": 9,
     "sinhala_surface": "ඡර්දි"
   },
+  "śvitra": {
+    "tm2_code": "SN4D",
+    "tm2_uri": "http://id.who.int/icd/release/11/2025-01/mms/655567499",
+    "tm2_title_en": "Vitiligo disorder (TM2)",
+    "tm2_traditional_label": "śvitraḥ",
+    "tm2_foundation_ref": "",
+    "matched_via": "sanskrit_exact",
+    "confidence": 1.0,
+    "surfaces": {
+      "ශ්විත්‍ර": 9
+    },
+    "freq": 9,
+    "sinhala_surface": "ශ්විත්‍ර"
+  },
   "udararoga": {
     "tm2_code": "SM32",
     "tm2_uri": "http://id.who.int/icd/release/11/2025-01/mms/1149003012",
@@ -1067,19 +1098,23 @@
     "freq": 8,
     "sinhala_surface": "රක්ත ප්‍රදර"
   },
-  "śvitra": {
-    "tm2_code": "SN4D",
-    "tm2_uri": "http://id.who.int/icd/release/11/2025-01/mms/655567499",
-    "tm2_title_en": "Vitiligo disorder (TM2)",
-    "tm2_traditional_label": "śvitraḥ",
+  "madhumeha": {
+    "tm2_code": "SP60",
+    "tm2_uri": "http://id.who.int/icd/release/11/2025-01/mms/298183636",
+    "tm2_title_en": "Diabetes mellitus disorder (TM2)",
+    "tm2_traditional_label": "madhumehaḥ",
     "tm2_foundation_ref": "",
     "matched_via": "sanskrit_exact",
     "confidence": 1.0,
     "surfaces": {
-      "ශ්විත්‍ර": 8
+      "මධුමේහ": 3,
+      "මධුමේහයෙහි": 2,
+      "මධු මේහයට": 1,
+      "මධුමේහ වලට": 1,
+      "මධුමේහයට": 1
     },
     "freq": 8,
-    "sinhala_surface": "ශ්විත්‍ර"
+    "sinhala_surface": "මධුමේහ"
   },
   "upadaṃśa": {
     "tm2_code": "SN30",
@@ -1109,6 +1144,21 @@
     "freq": 8,
     "sinhala_surface": "විසූචිකා"
   },
+  "vṛddhi": {
+    "tm2_code": "SN01",
+    "tm2_uri": "http://id.who.int/icd/release/11/2025-01/mms/1389908912",
+    "tm2_title_en": "Hydrocele disorder (TM2)",
+    "tm2_traditional_label": "vṛddhiḥ",
+    "tm2_foundation_ref": "",
+    "matched_via": "sanskrit_exact",
+    "confidence": 1.0,
+    "surfaces": {
+      "වෘද්ධි": 7,
+      "වෘද්ධිය": 1
+    },
+    "freq": 8,
+    "sinhala_surface": "වෘද්ධි"
+  },
   "arbuda": {
     "tm2_code": "SP72",
     "tm2_uri": "http://id.who.int/icd/release/11/2025-01/mms/632952224",
@@ -1122,24 +1172,6 @@
     },
     "freq": 8,
     "sinhala_surface": "අර්බුද"
-  },
-  "madhumeha": {
-    "tm2_code": "SP60",
-    "tm2_uri": "http://id.who.int/icd/release/11/2025-01/mms/298183636",
-    "tm2_title_en": "Diabetes mellitus disorder (TM2)",
-    "tm2_traditional_label": "madhumehaḥ",
-    "tm2_foundation_ref": "",
-    "matched_via": "sanskrit_exact",
-    "confidence": 1.0,
-    "surfaces": {
-      "මධුමේහ": 3,
-      "මධු මේහයට": 1,
-      "මධුමේහ වලට": 1,
-      "මධුමේහයෙහි": 1,
-      "මධුමේහයට": 1
-    },
-    "freq": 7,
-    "sinhala_surface": "මධුමේහ"
   },
   "avabāhuka": {
     "tm2_code": "SP15",
@@ -1155,21 +1187,6 @@
     "freq": 7,
     "sinhala_surface": "අවබාහුක"
   },
-  "vṛddhi": {
-    "tm2_code": "SN01",
-    "tm2_uri": "http://id.who.int/icd/release/11/2025-01/mms/1389908912",
-    "tm2_title_en": "Hydrocele disorder (TM2)",
-    "tm2_traditional_label": "vṛddhiḥ",
-    "tm2_foundation_ref": "",
-    "matched_via": "sanskrit_exact",
-    "confidence": 1.0,
-    "surfaces": {
-      "වෘද්ධි": 6,
-      "වෘද්ධිය": 1
-    },
-    "freq": 7,
-    "sinhala_surface": "වෘද්ධි"
-  },
   "pravāhikā": {
     "tm2_code": "SM38",
     "tm2_uri": "http://id.who.int/icd/release/11/2025-01/mms/1054784997",
@@ -1183,20 +1200,6 @@
     },
     "freq": 7,
     "sinhala_surface": "ප්‍රවාහිකා"
-  },
-  "rājayakṣmā": {
-    "tm2_code": "SP5B",
-    "tm2_uri": "http://id.who.int/icd/release/11/2025-01/mms/499264364",
-    "tm2_title_en": "Consumptive disorder (TM2)",
-    "tm2_traditional_label": "rājayakṣmā",
-    "tm2_foundation_ref": "",
-    "matched_via": "sanskrit_exact",
-    "confidence": 1.0,
-    "surfaces": {
-      "රාජයක්ෂ්ම": 7
-    },
-    "freq": 7,
-    "sinhala_surface": "රාජයක්ෂ්ම"
   },
   "śiraḥśūla": {
     "tm2_code": "SK00",
@@ -1272,6 +1275,21 @@
     },
     "freq": 6,
     "sinhala_surface": "අන්තරායාම"
+  },
+  "ślīpada": {
+    "tm2_code": "SM01",
+    "tm2_uri": "http://id.who.int/icd/release/11/2025-01/mms/353597412",
+    "tm2_title_en": "Elephantiasis disorder (TM2)",
+    "tm2_traditional_label": "ślīpadaḥ",
+    "tm2_foundation_ref": "",
+    "matched_via": "sanskrit_exact",
+    "confidence": 1.0,
+    "surfaces": {
+      "ශ්ලීපද": 5,
+      "ශ්ලිපද": 1
+    },
+    "freq": 6,
+    "sinhala_surface": "ශ්ලීපද"
   },
   "pratiśyāya": {
     "tm2_code": "SK95",
@@ -1378,19 +1396,19 @@
     "freq": 5,
     "sinhala_surface": "විශ්වාචී"
   },
-  "ślīpada": {
-    "tm2_code": "SM01",
-    "tm2_uri": "http://id.who.int/icd/release/11/2025-01/mms/353597412",
-    "tm2_title_en": "Elephantiasis disorder (TM2)",
-    "tm2_traditional_label": "ślīpadaḥ",
+  "ādhmāna": {
+    "tm2_code": "SM31",
+    "tm2_uri": "http://id.who.int/icd/release/11/2025-01/mms/1886136086",
+    "tm2_title_en": "Abdominal distension disorder (TM2)",
+    "tm2_traditional_label": "ādhmānam",
     "tm2_foundation_ref": "",
     "matched_via": "sanskrit_exact",
     "confidence": 1.0,
     "surfaces": {
-      "ශ්ලීපද": 5
+      "ආධ්මාන": 5
     },
     "freq": 5,
-    "sinhala_surface": "ශ්ලීපද"
+    "sinhala_surface": "ආධ්මාන"
   },
   "manyāstambha": {
     "tm2_code": "SP44",
@@ -1531,6 +1549,22 @@
     "freq": 4,
     "sinhala_surface": "ප්‍රමේහ පිඩකා"
   },
+  "kroṣṭukaśīrṣa": {
+    "tm2_code": "SP10",
+    "tm2_uri": "http://id.who.int/icd/release/11/2025-01/mms/383282991",
+    "tm2_title_en": "Polyarthritis disorder (TM2)",
+    "tm2_traditional_label": "kroṣṭukaśīrṣaḥ",
+    "tm2_foundation_ref": "http://id.who.int/icd/entity/1538054187",
+    "matched_via": "sanskrit_exact",
+    "confidence": 1.0,
+    "surfaces": {
+      "ක්‍රොෂ්ටුක ශීර්ෂ": 2,
+      "ක්‍රොෂ්ටුක ශිර්ෂ": 1,
+      "ක්‍රෝෂ්ටුක ශීර්ෂ": 1
+    },
+    "freq": 4,
+    "sinhala_surface": "ක්‍රොෂ්ටුක ශීර්ෂ"
+  },
   "galagraha": {
     "tm2_code": "SM19",
     "tm2_uri": "http://id.who.int/icd/release/11/2025-01/mms/923541522",
@@ -1635,21 +1669,6 @@
     "freq": 4,
     "sinhala_surface": "ගලගණ්ඩ"
   },
-  "svarabheda": {
-    "tm2_code": "SL03",
-    "tm2_uri": "http://id.who.int/icd/release/11/2025-01/mms/1736505922",
-    "tm2_title_en": "Indistinct- abnormal voice disorder (TM2)",
-    "tm2_traditional_label": "svarabhedaḥ",
-    "tm2_foundation_ref": "",
-    "matched_via": "sanskrit_exact",
-    "confidence": 1.0,
-    "surfaces": {
-      "ස්වරභේද": 3,
-      "ස්වර භේදයන්හි": 1
-    },
-    "freq": 4,
-    "sinhala_surface": "ස්වරභේද"
-  },
   "śiroroga": {
     "tm2_code": "SK00",
     "tm2_uri": "http://id.who.int/icd/release/11/2025-01/mms/1488428775",
@@ -1679,37 +1698,6 @@
     },
     "freq": 3,
     "sinhala_surface": "කර්ණ ශූල"
-  },
-  "sūryāvarta": {
-    "tm2_code": "SK00",
-    "tm2_uri": "http://id.who.int/icd/release/11/2025-01/mms/1488428775",
-    "tm2_title_en": "Cephalalgia disorder (TM2)",
-    "tm2_traditional_label": "sūryāvartaḥ",
-    "tm2_foundation_ref": "http://id.who.int/icd/entity/1993804663",
-    "matched_via": "sanskrit_exact",
-    "confidence": 1.0,
-    "surfaces": {
-      "සූර්යාවර්ත": 1,
-      "සූර්යාවර්තයට": 1,
-      "සුර්යාවර්තයෙහි": 1
-    },
-    "freq": 3,
-    "sinhala_surface": "සූර්යාවර්ත"
-  },
-  "kroṣṭukaśīrṣa": {
-    "tm2_code": "SP10",
-    "tm2_uri": "http://id.who.int/icd/release/11/2025-01/mms/383282991",
-    "tm2_title_en": "Polyarthritis disorder (TM2)",
-    "tm2_traditional_label": "kroṣṭukaśīrṣaḥ",
-    "tm2_foundation_ref": "http://id.who.int/icd/entity/1538054187",
-    "matched_via": "sanskrit_exact",
-    "confidence": 1.0,
-    "surfaces": {
-      "ක්‍රොෂ්ටුක ශීර්ෂ": 2,
-      "ක්‍රොෂ්ටුක ශිර්ෂ": 1
-    },
-    "freq": 3,
-    "sinhala_surface": "ක්‍රොෂ්ටුක ශීර්ෂ"
   },
   "apatānaka": {
     "tm2_code": "SK30",
@@ -1811,6 +1799,21 @@
     },
     "freq": 3,
     "sinhala_surface": "උදර්ද"
+  },
+  "svarabheda": {
+    "tm2_code": "SL03",
+    "tm2_uri": "http://id.who.int/icd/release/11/2025-01/mms/1736505922",
+    "tm2_title_en": "Indistinct- abnormal voice disorder (TM2)",
+    "tm2_traditional_label": "svarabhedaḥ",
+    "tm2_foundation_ref": "",
+    "matched_via": "sanskrit_exact",
+    "confidence": 1.0,
+    "surfaces": {
+      "ස්වරභේද": 2,
+      "ස්වර භේදයන්හි": 1
+    },
+    "freq": 3,
+    "sinhala_surface": "ස්වරභේද"
   },
   "śvetapradara": {
     "tm2_code": "SM93",
@@ -1914,10 +1917,10 @@
     "note": "quartan fever, listed as caturthaka-viṣamajvara",
     "evidence": "official",
     "surfaces": {
-      "චාතුර්ථක": 3
+      "චාතුර්ත්ථක": 3
     },
     "freq": 3,
-    "sinhala_surface": "චාතුර්ථක"
+    "sinhala_surface": "චාතුර්ත්ථක"
   },
   "mukhaśoṣa": {
     "tm2_code": "SM1N",
@@ -1991,6 +1994,20 @@
     "freq": 2,
     "sinhala_surface": "මණ්ඩලකුෂ්ඨ"
   },
+  "sidhma": {
+    "tm2_code": "SN4A",
+    "tm2_uri": "http://id.who.int/icd/release/11/2025-01/mms/1012096783",
+    "tm2_title_en": "Psoriasis disorder (TM2)",
+    "tm2_traditional_label": "sidhmaḥ",
+    "tm2_foundation_ref": "",
+    "matched_via": "sanskrit_exact",
+    "confidence": 1.0,
+    "surfaces": {
+      "සිධ්ම": 2
+    },
+    "freq": 2,
+    "sinhala_surface": "සිධ්ම"
+  },
   "vicarcikā": {
     "tm2_code": "SN43",
     "tm2_uri": "http://id.who.int/icd/release/11/2025-01/mms/295973128",
@@ -2005,6 +2022,20 @@
     },
     "freq": 2,
     "sinhala_surface": "විචර්චිකා"
+  },
+  "gudabhraṃśa": {
+    "tm2_code": "SM55",
+    "tm2_uri": "http://id.who.int/icd/release/11/2025-01/mms/1086007413",
+    "tm2_title_en": "Rectal prolapse disorder (TM2)",
+    "tm2_traditional_label": "gudabhraṃśaḥ",
+    "tm2_foundation_ref": "",
+    "matched_via": "sanskrit_exact",
+    "confidence": 1.0,
+    "surfaces": {
+      "ගුදභ්රංශ": 2
+    },
+    "freq": 2,
+    "sinhala_surface": "ගුදභ්රංශ"
   },
   "śirograha": {
     "tm2_code": "SK5Y",
@@ -2043,13 +2074,13 @@
     "tm2_foundation_ref": "",
     "matched_via": "reviewed",
     "confidence": 0.8,
-    "note": "printed අසෘග්දර; OCR spelling",
+    "note": "as printed",
     "evidence": "official",
     "surfaces": {
-      "අසෘද්දර": 2
+      "අසෘග්දර": 2
     },
     "freq": 2,
-    "sinhala_surface": "අසෘද්දර"
+    "sinhala_surface": "අසෘග්දර"
   },
   "khālitya": {
     "tm2_code": "SN71",
@@ -2078,6 +2109,21 @@
     },
     "freq": 2,
     "sinhala_surface": "නීලිකා"
+  },
+  "paṅgu": {
+    "tm2_code": "SK21",
+    "tm2_uri": "http://id.who.int/icd/release/11/2025-01/mms/1338037818",
+    "tm2_title_en": "Paraplegia disorder (TM2)",
+    "tm2_traditional_label": "paṅguḥ",
+    "tm2_foundation_ref": "",
+    "matched_via": "sanskrit_exact",
+    "confidence": 1.0,
+    "surfaces": {
+      "පංගු": 1,
+      "පඞ්ගු": 1
+    },
+    "freq": 2,
+    "sinhala_surface": "පංගු"
   },
   "daṇḍāpatānaka": {
     "tm2_code": "SK30",
@@ -2305,6 +2351,20 @@
     },
     "freq": 1,
     "sinhala_surface": "කිටිභ"
+  },
+  "ūrdhvavāta": {
+    "tm2_code": "SM75",
+    "tm2_uri": "http://id.who.int/icd/release/11/2025-01/mms/460984650",
+    "tm2_title_en": "Dynamic intestinal obstruction disorder (TM2)",
+    "tm2_traditional_label": "ūrdhvavātaḥ",
+    "tm2_foundation_ref": "",
+    "matched_via": "sanskrit_exact",
+    "confidence": 1.0,
+    "surfaces": {
+      "ඌර්ධ්ව වාත": 1
+    },
+    "freq": 1,
+    "sinhala_surface": "ඌර්ධ්ව වාත"
   },
   "raktakṣaya": {
     "tm2_code": "SR44",
@@ -2628,6 +2688,20 @@
     "freq": 1,
     "sinhala_surface": "අකාල පලිතයට"
   },
+  "sūryāvarta": {
+    "tm2_code": "SK00",
+    "tm2_uri": "http://id.who.int/icd/release/11/2025-01/mms/1488428775",
+    "tm2_title_en": "Cephalalgia disorder (TM2)",
+    "tm2_traditional_label": "sūryāvartaḥ",
+    "tm2_foundation_ref": "http://id.who.int/icd/entity/1993804663",
+    "matched_via": "sanskrit_exact",
+    "confidence": 1.0,
+    "surfaces": {
+      "සුර්යාවර්තයෙහි": 1
+    },
+    "freq": 1,
+    "sinhala_surface": "සුර්යාවර්තයෙහි"
+  },
   "sarvāṅgavāta": {
     "tm2_code": "SK22",
     "tm2_uri": "http://id.who.int/icd/release/11/2025-01/mms/559754689",
@@ -2656,6 +2730,20 @@
     "freq": 1,
     "sinhala_surface": "මාංසක්ෂය"
   },
+  "kārśya": {
+    "tm2_code": "SP61",
+    "tm2_uri": "http://id.who.int/icd/release/11/2025-01/mms/683889528",
+    "tm2_title_en": "Emaciation disorder (TM2)",
+    "tm2_traditional_label": "kārśyam",
+    "tm2_foundation_ref": "",
+    "matched_via": "sanskrit_exact",
+    "confidence": 1.0,
+    "surfaces": {
+      "කාර්ශ්‍ය": 1
+    },
+    "freq": 1,
+    "sinhala_surface": "කාර්ශ්‍ය"
+  },
   "grīvāstambha": {
     "tm2_code": "SP45",
     "tm2_uri": "http://id.who.int/icd/release/11/2025-01/mms/212111852",
@@ -2683,20 +2771,6 @@
     },
     "freq": 1,
     "sinhala_surface": "වාත වෘද්ධි"
-  },
-  "paṅgu": {
-    "tm2_code": "SK21",
-    "tm2_uri": "http://id.who.int/icd/release/11/2025-01/mms/1338037818",
-    "tm2_title_en": "Paraplegia disorder (TM2)",
-    "tm2_traditional_label": "paṅguḥ",
-    "tm2_foundation_ref": "",
-    "matched_via": "sanskrit_exact",
-    "confidence": 1.0,
-    "surfaces": {
-      "පංගු": 1
-    },
-    "freq": 1,
-    "sinhala_surface": "පංගු"
   },
   "pāṅgulya": {
     "tm2_code": "SK21",
@@ -2753,6 +2827,20 @@
     },
     "freq": 1,
     "sinhala_surface": "ආර්තව ක්ෂය"
+  },
+  "bāhyāyāma": {
+    "tm2_code": "SK30",
+    "tm2_uri": "http://id.who.int/icd/release/11/2025-01/mms/462864539",
+    "tm2_title_en": "Seizure disorder (TM2)",
+    "tm2_traditional_label": "bāhyāyāmaḥ",
+    "tm2_foundation_ref": "http://id.who.int/icd/entity/531113391",
+    "matched_via": "sanskrit_exact",
+    "confidence": 1.0,
+    "surfaces": {
+      "බාහ්‍යායාම": 1
+    },
+    "freq": 1,
+    "sinhala_surface": "බාහ්‍යායාම"
   },
   "vātakaṇṭaka": {
     "tm2_code": "SP40",
