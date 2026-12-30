@@ -1,11 +1,11 @@
 {
   "metadata": {
     "extractor_version": "gazetteer_v1",
-    "built_at": "2026-12-30T02:14:02+00:00",
-    "n_surface_forms": 1108,
+    "built_at": "2026-12-30T02:39:56+00:00",
+    "n_surface_forms": 1444,
     "n_by_type": {
       "FieldLabel": 5,
-      "Indication": 50,
+      "Indication": 388,
       "Ingredient": 925,
       "PharmacologicalProperty": 50,
       "Unit": 72,
@@ -21,7 +21,7 @@
       "mahakashaya_ganas": 50,
       "units": 72,
       "vehicles": 11,
-      "indications": 50
+      "indications": 388
     },
     "note": "Closed-vocabulary gazetteer for Sinhala-surface entity identification (distant-supervision stage 1). Each surface carries all candidate schema types; the span labeller picks by field context. Latin binomials are a separate index."
   },
@@ -1422,15 +1422,19 @@
     },
     "උණ": {
       "types": [
-        "Ingredient"
+        "Ingredient",
+        "Indication"
       ],
       "ids": {
-        "Ingredient": "plant:_si_උණ"
+        "Ingredient": "plant:_si_උණ",
+        "Indication": "disease:jvara"
       },
       "sources": [
-        "materia_medica"
+        "materia_medica",
+        "icd11_tm2"
       ],
       "subtype": "plant",
+      "icd11_tm2": "SP51",
       "primary": "Ingredient"
     },
     "කරිවිල": {
@@ -6857,15 +6861,19 @@
     },
     "වෘද්ධි": {
       "types": [
-        "Ingredient"
+        "Ingredient",
+        "Indication"
       ],
       "ids": {
-        "Ingredient": "plant:_si_වෘද්ධි"
+        "Ingredient": "plant:_si_වෘද්ධි",
+        "Indication": "disease:vṛddhi"
       },
       "sources": [
-        "materia_medica"
+        "materia_medica",
+        "icd11_tm2"
       ],
       "subtype": "plant",
+      "icd11_tm2": "SN01",
       "primary": "Ingredient"
     },
     "රාස්නා අරතත": {
@@ -13993,20 +14001,6 @@
       "subtype": null,
       "primary": "FieldLabel"
     },
-    "ශ්වාස": {
-      "types": [
-        "Indication"
-      ],
-      "ids": {
-        "Indication": "disease:śvāsa"
-      },
-      "sources": [
-        "icd11_tm2"
-      ],
-      "subtype": null,
-      "icd11_tm2": "SL42",
-      "primary": "Indication"
-    },
     "ජ්වර": {
       "types": [
         "Indication"
@@ -14021,6 +14015,328 @@
       "icd11_tm2": "SP51",
       "primary": "Indication"
     },
+    "ජ්වරය": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:jvara"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SP51",
+      "primary": "Indication"
+    },
+    "ජ්වරයෙහි": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:jvara"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SP51",
+      "primary": "Indication"
+    },
+    "ජ්වරයට": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:jvara"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SP51",
+      "primary": "Indication"
+    },
+    "ජ්වරයනට": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:jvara"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SP51",
+      "primary": "Indication"
+    },
+    "ජ්වරයන්හි": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:jvara"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SP51",
+      "primary": "Indication"
+    },
+    "ජ්වරයන්": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:jvara"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SP51",
+      "primary": "Indication"
+    },
+    "කාස": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:kāsa"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SL41",
+      "primary": "Indication"
+    },
+    "කැස්ස": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:kāsa"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SL41",
+      "primary": "Indication"
+    },
+    "කැස්සට": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:kāsa"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SL41",
+      "primary": "Indication"
+    },
+    "කාසයට": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:kāsa"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SL41",
+      "primary": "Indication"
+    },
+    "කාසය": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:kāsa"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SL41",
+      "primary": "Indication"
+    },
+    "කාසයනට": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:kāsa"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SL41",
+      "primary": "Indication"
+    },
+    "ශ්වාස": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:śvāsa"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SL42",
+      "primary": "Indication"
+    },
+    "ඇදුම": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:śvāsa"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SL42",
+      "primary": "Indication"
+    },
+    "ශ්වාසය": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:śvāsa"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SL42",
+      "primary": "Indication"
+    },
+    "ඇදුමට": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:śvāsa"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SL42",
+      "primary": "Indication"
+    },
+    "හතිය": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:śvāsa"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SL42",
+      "primary": "Indication"
+    },
+    "ශ්වාසයට": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:śvāsa"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SL42",
+      "primary": "Indication"
+    },
+    "ග්‍රහණි": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:grahaṇī"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM36",
+      "primary": "Indication"
+    },
+    "ග්‍රහණියට": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:grahaṇī"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM36",
+      "primary": "Indication"
+    },
+    "ග්‍රහණියෙහි": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:grahaṇī"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM36",
+      "primary": "Indication"
+    },
+    "ග්‍රහණිය": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:grahaṇī"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM36",
+      "primary": "Indication"
+    },
+    "ග්‍රහණී": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:grahaṇī"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM36",
+      "primary": "Indication"
+    },
     "කුෂ්ඨ": {
       "types": [
         "Indication"
@@ -14033,6 +14349,118 @@
       ],
       "subtype": null,
       "icd11_tm2": "SN49",
+      "primary": "Indication"
+    },
+    "කුෂ්ඨය": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:kuṣṭha"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SN49",
+      "primary": "Indication"
+    },
+    "කුෂ්ඨවලට": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:kuṣṭha"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SN49",
+      "primary": "Indication"
+    },
+    "ගුල්ම": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:gulma"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM3K",
+      "primary": "Indication"
+    },
+    "ගුල්මය": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:gulma"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM3K",
+      "primary": "Indication"
+    },
+    "පාණ්ඩු": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:pāṇḍuroga"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SL80",
+      "primary": "Indication"
+    },
+    "පාණ්ඩු රෝග": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:pāṇḍuroga"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SL80",
+      "primary": "Indication"
+    },
+    "පාණ්ඩුරෝග": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:pāṇḍuroga"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SL80",
+      "primary": "Indication"
+    },
+    "පාණ්ඩු රෝගයෙහි": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:pāṇḍuroga"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SL80",
       "primary": "Indication"
     },
     "අර්ශස්": {
@@ -14060,7 +14488,441 @@
         "icd11_tm2"
       ],
       "subtype": null,
-      "icd11_tm2": "SP91",
+      "icd11_tm2": "SP92",
+      "primary": "Indication"
+    },
+    "ශෝථය": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:śotha"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SP92",
+      "primary": "Indication"
+    },
+    "ශෝථයට": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:śotha"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SP92",
+      "primary": "Indication"
+    },
+    "ශෝථයෙහි": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:śotha"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SP92",
+      "primary": "Indication"
+    },
+    "ශෝථයන්හි": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:śotha"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SP92",
+      "primary": "Indication"
+    },
+    "අතීසාර": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:atisāra"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM37",
+      "primary": "Indication"
+    },
+    "අතීසාරය": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:atisāra"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM37",
+      "primary": "Indication"
+    },
+    "අතීසාරයට": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:atisāra"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM37",
+      "primary": "Indication"
+    },
+    "අතීසාරයෙහි": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:atisāra"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM37",
+      "primary": "Indication"
+    },
+    "අතිසාර": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:atisāra"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM37",
+      "primary": "Indication"
+    },
+    "ශූල": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:śūla"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM33",
+      "primary": "Indication"
+    },
+    "ශූලය": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:śūla"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM33",
+      "primary": "Indication"
+    },
+    "කුක්ෂිශූල": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:śūla"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM33",
+      "primary": "Indication"
+    },
+    "ශූලයට": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:śūla"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM33",
+      "primary": "Indication"
+    },
+    "උදර රුජා": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:śūla"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM33",
+      "primary": "Indication"
+    },
+    "ආමශූල": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:śūla"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM33",
+      "primary": "Indication"
+    },
+    "කුක්ෂි ශූල": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:śūla"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM33",
+      "primary": "Indication"
+    },
+    "ආමජ ශූල": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:śūla"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM33",
+      "primary": "Indication"
+    },
+    "ආම ශූල": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:śūla"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM33",
+      "primary": "Indication"
+    },
+    "ආමශූලයනට": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:śūla"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM33",
+      "primary": "Indication"
+    },
+    "ආම ශූලය": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:śūla"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM33",
+      "primary": "Indication"
+    },
+    "උදර ශූල": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:śūla"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM33",
+      "primary": "Indication"
+    },
+    "රත්පිත්": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:raktapitta"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SL81",
+      "primary": "Indication"
+    },
+    "රක්ත පිත්ත": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:raktapitta"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SL81",
+      "primary": "Indication"
+    },
+    "රක්තපිත්ත": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:raktapitta"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SL81",
+      "primary": "Indication"
+    },
+    "රත්පිත": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:raktapitta"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SL81",
+      "primary": "Indication"
+    },
+    "රත්පිතට": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:raktapitta"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SL81",
+      "primary": "Indication"
+    },
+    "රක්තපිත්තය": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:raktapitta"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SL81",
+      "primary": "Indication"
+    },
+    "රක්ත පිත්තය": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:raktapitta"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SL81",
+      "primary": "Indication"
+    },
+    "අරුචි": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:arocaka"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM71",
+      "primary": "Indication"
+    },
+    "අරෝචක": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:arocaka"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM71",
+      "primary": "Indication"
+    },
+    "අරුචිය": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:arocaka"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM71",
       "primary": "Indication"
     },
     "ප්‍රමේහ": {
@@ -14077,32 +14939,592 @@
       "icd11_tm2": "SM8D",
       "primary": "Indication"
     },
-    "ජ්වරය": {
+    "ප්‍රමේහය": {
       "types": [
         "Indication"
       ],
       "ids": {
-        "Indication": "disease:jvara"
+        "Indication": "disease:prameha"
       },
       "sources": [
         "icd11_tm2"
       ],
       "subtype": null,
-      "icd11_tm2": "SP51",
+      "icd11_tm2": "SM8D",
       "primary": "Indication"
     },
-    "අශ්මරී": {
+    "ක්ෂය": {
       "types": [
         "Indication"
       ],
       "ids": {
-        "Indication": "disease:aśmarī"
+        "Indication": "disease:kṣaya"
       },
       "sources": [
         "icd11_tm2"
       ],
       "subtype": null,
-      "icd11_tm2": "SM8C",
+      "icd11_tm2": "SP5B",
+      "primary": "Indication"
+    },
+    "වාතරක්ත": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:vātarakta"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SP10",
+      "primary": "Indication"
+    },
+    "වාත රක්ත": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:vātarakta"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SP10",
+      "primary": "Indication"
+    },
+    "වාතරක්තයෙහි": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:vātarakta"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SP10",
+      "primary": "Indication"
+    },
+    "වාතරක්තයට": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:vātarakta"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SP10",
+      "primary": "Indication"
+    },
+    "වාත රක්තයට": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:vātarakta"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SP10",
+      "primary": "Indication"
+    },
+    "වාතරක්තය": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:vātarakta"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SP10",
+      "primary": "Indication"
+    },
+    "වාත රක්තය": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:vātarakta"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SP10",
+      "primary": "Indication"
+    },
+    "උදර": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:udara"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM32",
+      "primary": "Indication"
+    },
+    "උදරය": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:udara"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM32",
+      "primary": "Indication"
+    },
+    "උදරයට": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:udara"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM32",
+      "primary": "Indication"
+    },
+    "දාහ": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:dāha"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SP9Y",
+      "primary": "Indication"
+    },
+    "දාහය": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:dāha"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SP9Y",
+      "primary": "Indication"
+    },
+    "දාහයන්හි": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:dāha"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SP9Y",
+      "primary": "Indication"
+    },
+    "කාමලා": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:kāmalā"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM41",
+      "primary": "Indication"
+    },
+    "ආමවාත": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:āmavāta"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SP11",
+      "primary": "Indication"
+    },
+    "ආමවාතයට": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:āmavāta"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SP11",
+      "primary": "Indication"
+    },
+    "ආම වාත": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:āmavāta"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SP11",
+      "primary": "Indication"
+    },
+    "ආමවාතයෙහි": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:āmavāta"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SP11",
+      "primary": "Indication"
+    },
+    "ක්‍රිමි": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:kṛmi"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SQ50",
+      "primary": "Indication"
+    },
+    "කෘමි": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:kṛmi"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SQ50",
+      "primary": "Indication"
+    },
+    "ක්‍රිමිරෝග": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:kṛmi"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SQ50",
+      "primary": "Indication"
+    },
+    "කෘමිරෝග": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:kṛmi"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SQ50",
+      "primary": "Indication"
+    },
+    "උදර ක්‍රිමි": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:kṛmi"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SQ50",
+      "primary": "Indication"
+    },
+    "කෘමිරෝගයෙහි": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:kṛmi"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SQ50",
+      "primary": "Indication"
+    },
+    "කෘමිරෝගය": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:kṛmi"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SQ50",
+      "primary": "Indication"
+    },
+    "ක්‍රිමිරෝගයට": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:kṛmi"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SQ50",
+      "primary": "Indication"
+    },
+    "උන්මාද": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:unmāda"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SQ03",
+      "primary": "Indication"
+    },
+    "උන්මාදයට": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:unmāda"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SQ03",
+      "primary": "Indication"
+    },
+    "උන්මාදයෙහි": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:unmāda"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SQ03",
+      "primary": "Indication"
+    },
+    "උන්මාදයන්හි": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:unmāda"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SQ03",
+      "primary": "Indication"
+    },
+    "උන්මාදය": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:unmāda"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SQ03",
+      "primary": "Indication"
+    },
+    "පීනස": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:pīnasa"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SK95",
+      "primary": "Indication"
+    },
+    "පීනස්": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:pīnasa"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SK95",
+      "primary": "Indication"
+    },
+    "පීනසට": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:pīnasa"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SK95",
+      "primary": "Indication"
+    },
+    "හික්කා": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:hikkā"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM74",
+      "primary": "Indication"
+    },
+    "හික්කාවට": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:hikkā"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM74",
+      "primary": "Indication"
+    },
+    "හික්කාව": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:hikkā"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM74",
+      "primary": "Indication"
+    },
+    "ප්ලීහ": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:plīharoga"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM44",
+      "primary": "Indication"
+    },
+    "ප්ලීහ රෝග": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:plīharoga"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM44",
+      "primary": "Indication"
+    },
+    "ප්ලීහරෝග": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:plīharoga"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM44",
       "primary": "Indication"
     },
     "ව්‍රණ": {
@@ -14119,396 +15541,18 @@
       "icd11_tm2": "SN4W",
       "primary": "Indication"
     },
-    "විෂමජ්වර": {
+    "වණ": {
       "types": [
         "Indication"
       ],
       "ids": {
-        "Indication": "disease:viṣamajvara"
+        "Indication": "disease:vraṇa"
       },
       "sources": [
         "icd11_tm2"
       ],
       "subtype": null,
-      "icd11_tm2": "SP57",
-      "primary": "Indication"
-    },
-    "කඵ": {
-      "types": [
-        "Indication"
-      ],
-      "ids": {
-        "Indication": "disease:kapha"
-      },
-      "sources": [
-        "icd11_tm2"
-      ],
-      "subtype": null,
-      "icd11_tm2": "SR20",
-      "primary": "Indication"
-    },
-    "කඵජ": {
-      "types": [
-        "Indication"
-      ],
-      "ids": {
-        "Indication": "disease:kaphaja"
-      },
-      "sources": [
-        "icd11_tm2"
-      ],
-      "subtype": null,
-      "icd11_tm2": "SN3Y",
-      "primary": "Indication"
-    },
-    "ඡර්දි": {
-      "types": [
-        "Indication"
-      ],
-      "ids": {
-        "Indication": "disease:chardi"
-      },
-      "sources": [
-        "icd11_tm2"
-      ],
-      "subtype": null,
-      "icd11_tm2": "SM3L",
-      "primary": "Indication"
-    },
-    "රාජයක්ෂ්ම": {
-      "types": [
-        "Indication"
-      ],
-      "ids": {
-        "Indication": "disease:rājayakṣma"
-      },
-      "sources": [
-        "icd11_tm2"
-      ],
-      "subtype": null,
-      "icd11_tm2": "SP5B",
-      "primary": "Indication"
-    },
-    "ප්‍රබල": {
-      "types": [
-        "Indication"
-      ],
-      "ids": {
-        "Indication": "disease:prabala"
-      },
-      "sources": [
-        "icd11_tm2"
-      ],
-      "subtype": null,
-      "icd11_tm2": "SK51",
-      "primary": "Indication"
-    },
-    "ප්‍රවාහිකා": {
-      "types": [
-        "Indication"
-      ],
-      "ids": {
-        "Indication": "disease:pravāhikā"
-      },
-      "sources": [
-        "icd11_tm2"
-      ],
-      "subtype": null,
-      "icd11_tm2": "SM38",
-      "primary": "Indication"
-    },
-    "ප්‍රතිශ්‍යාය": {
-      "types": [
-        "Indication"
-      ],
-      "ids": {
-        "Indication": "disease:pratiśyāya"
-      },
-      "sources": [
-        "icd11_tm2"
-      ],
-      "subtype": null,
-      "icd11_tm2": "SK95",
-      "primary": "Indication"
-    },
-    "ජ්වරාතීසාර": {
-      "types": [
-        "Indication"
-      ],
-      "ids": {
-        "Indication": "disease:jvarātīsāra"
-      },
-      "sources": [
-        "icd11_tm2"
-      ],
-      "subtype": null,
-      "icd11_tm2": "SM76",
-      "primary": "Indication"
-    },
-    "ශ්වාසය": {
-      "types": [
-        "Indication"
-      ],
-      "ids": {
-        "Indication": "disease:śvāsa"
-      },
-      "sources": [
-        "icd11_tm2"
-      ],
-      "subtype": null,
-      "icd11_tm2": "SL42",
-      "primary": "Indication"
-    },
-    "පාර්ශ්වශූල": {
-      "types": [
-        "Indication"
-      ],
-      "ids": {
-        "Indication": "disease:pārśvaśūla"
-      },
-      "sources": [
-        "icd11_tm2"
-      ],
-      "subtype": null,
-      "icd11_tm2": "SM70",
-      "primary": "Indication"
-    },
-    "විද්‍රධි": {
-      "types": [
-        "Indication"
-      ],
-      "ids": {
-        "Indication": "disease:vidradhi"
-      },
-      "sources": [
-        "icd11_tm2"
-      ],
-      "subtype": null,
-      "icd11_tm2": "SP90",
-      "primary": "Indication"
-    },
-    "මධුමේහ": {
-      "types": [
-        "Indication"
-      ],
-      "ids": {
-        "Indication": "disease:madhumeha"
-      },
-      "sources": [
-        "icd11_tm2"
-      ],
-      "subtype": null,
-      "icd11_tm2": "SP60",
-      "primary": "Indication"
-    },
-    "කෝඨ": {
-      "types": [
-        "Indication"
-      ],
-      "ids": {
-        "Indication": "disease:koṭha"
-      },
-      "sources": [
-        "icd11_tm2"
-      ],
-      "subtype": null,
-      "icd11_tm2": "SN4L",
-      "primary": "Indication"
-    },
-    "කුක්ෂිශූල": {
-      "types": [
-        "Indication"
-      ],
-      "ids": {
-        "Indication": "disease:kukṣiśūla"
-      },
-      "sources": [
-        "icd11_tm2"
-      ],
-      "subtype": null,
-      "icd11_tm2": "SM83",
-      "primary": "Indication"
-    },
-    "කඵජ්වර": {
-      "types": [
-        "Indication"
-      ],
-      "ids": {
-        "Indication": "disease:kaphajvara"
-      },
-      "sources": [
-        "icd11_tm2"
-      ],
-      "subtype": null,
-      "icd11_tm2": "SP52",
-      "primary": "Indication"
-    },
-    "ත්‍රිදෝෂ": {
-      "types": [
-        "Indication"
-      ],
-      "ids": {
-        "Indication": "disease:tridoṣa"
-      },
-      "sources": [
-        "icd11_tm2"
-      ],
-      "subtype": null,
-      "icd11_tm2": "SS56",
-      "primary": "Indication"
-    },
-    "මූත්‍රදෝෂ": {
-      "types": [
-        "Indication"
-      ],
-      "ids": {
-        "Indication": "disease:mūtradoṣa"
-      },
-      "sources": [
-        "icd11_tm2"
-      ],
-      "subtype": null,
-      "icd11_tm2": null,
-      "primary": "Indication"
-    },
-    "ශෝථය": {
-      "types": [
-        "Indication"
-      ],
-      "ids": {
-        "Indication": "disease:śotha"
-      },
-      "sources": [
-        "icd11_tm2"
-      ],
-      "subtype": null,
-      "icd11_tm2": "SP91",
-      "primary": "Indication"
-    },
-    "ශිරෝරෝග": {
-      "types": [
-        "Indication"
-      ],
-      "ids": {
-        "Indication": "disease:śiroroga"
-      },
-      "sources": [
-        "icd11_tm2"
-      ],
-      "subtype": null,
-      "icd11_tm2": "SK00",
-      "primary": "Indication"
-    },
-    "චාතුර්ථක": {
-      "types": [
-        "Indication"
-      ],
-      "ids": {
-        "Indication": "disease:cāturthaka"
-      },
-      "sources": [
-        "icd11_tm2"
-      ],
-      "subtype": null,
-      "icd11_tm2": "SP57",
-      "primary": "Indication"
-    },
-    "ආමශූල": {
-      "types": [
-        "Indication"
-      ],
-      "ids": {
-        "Indication": "disease:āmaśūla"
-      },
-      "sources": [
-        "icd11_tm2"
-      ],
-      "subtype": null,
-      "icd11_tm2": "SM3D",
-      "primary": "Indication"
-    },
-    "මූත්‍රාඝාත": {
-      "types": [
-        "Indication"
-      ],
-      "ids": {
-        "Indication": "disease:mūtrāghāta"
-      },
-      "sources": [
-        "icd11_tm2"
-      ],
-      "subtype": null,
-      "icd11_tm2": "SM82",
-      "primary": "Indication"
-    },
-    "ශීතපිත්ත": {
-      "types": [
-        "Indication"
-      ],
-      "ids": {
-        "Indication": "disease:śītapitta"
-      },
-      "sources": [
-        "icd11_tm2"
-      ],
-      "subtype": null,
-      "icd11_tm2": "SN4K",
-      "primary": "Indication"
-    },
-    "ශාන්තිය": {
-      "types": [
-        "Indication"
-      ],
-      "ids": {
-        "Indication": "disease:śānti"
-      },
-      "sources": [
-        "icd11_tm2"
-      ],
-      "subtype": null,
-      "icd11_tm2": "SK51",
-      "primary": "Indication"
-    },
-    "අණ්ඩවෘද්ධි": {
-      "types": [
-        "Indication"
-      ],
-      "ids": {
-        "Indication": "disease:aṇḍavṛddhi"
-      },
-      "sources": [
-        "icd11_tm2"
-      ],
-      "subtype": null,
-      "icd11_tm2": "SN0Y",
-      "primary": "Indication"
-    },
-    "ප්‍රතිශ්‍යා": {
-      "types": [
-        "Indication"
-      ],
-      "ids": {
-        "Indication": "disease:pratiśyā"
-      },
-      "sources": [
-        "icd11_tm2"
-      ],
-      "subtype": null,
-      "icd11_tm2": "SK95",
-      "primary": "Indication"
-    },
-    "යක්ෂ්ම": {
-      "types": [
-        "Indication"
-      ],
-      "ids": {
-        "Indication": "disease:yakṣma"
-      },
-      "sources": [
-        "icd11_tm2"
-      ],
-      "subtype": null,
-      "icd11_tm2": "SP5B",
+      "icd11_tm2": "SN4W",
       "primary": "Indication"
     },
     "ව්රණ": {
@@ -14525,130 +15569,354 @@
       "icd11_tm2": "SN4W",
       "primary": "Indication"
     },
-    "ක්ෂයජ": {
+    "ව්‍රණයන්හි": {
       "types": [
         "Indication"
       ],
       "ids": {
-        "Indication": "disease:kṣayaja"
+        "Indication": "disease:vraṇa"
       },
       "sources": [
         "icd11_tm2"
       ],
       "subtype": null,
-      "icd11_tm2": "SK00",
+      "icd11_tm2": "SN4W",
       "primary": "Indication"
     },
-    "අභින්‍යාසය": {
+    "තෘෂ්ණා": {
       "types": [
         "Indication"
       ],
       "ids": {
-        "Indication": "disease:abhinyāsa"
+        "Indication": "disease:tṛṣṇā"
       },
       "sources": [
         "icd11_tm2"
       ],
       "subtype": null,
-      "icd11_tm2": "SP50",
+      "icd11_tm2": "SP63",
       "primary": "Indication"
     },
-    "ගලවිද්‍රධි": {
+    "පිපාසා": {
       "types": [
         "Indication"
       ],
       "ids": {
-        "Indication": "disease:galavidradhi"
+        "Indication": "disease:tṛṣṇā"
       },
       "sources": [
         "icd11_tm2"
       ],
       "subtype": null,
-      "icd11_tm2": "SP90",
+      "icd11_tm2": "SP63",
       "primary": "Indication"
     },
-    "මනෝව්‍යථා": {
+    "පිපාස": {
       "types": [
         "Indication"
       ],
       "ids": {
-        "Indication": "disease:manovyathā"
+        "Indication": "disease:tṛṣṇā"
       },
       "sources": [
         "icd11_tm2"
       ],
       "subtype": null,
-      "icd11_tm2": "SK51",
+      "icd11_tm2": "SP63",
       "primary": "Indication"
     },
-    "කුෂ්ඨය": {
+    "තෘෂ්ණ": {
       "types": [
         "Indication"
       ],
       "ids": {
-        "Indication": "disease:kuṣṭha"
+        "Indication": "disease:tṛṣṇā"
       },
       "sources": [
         "icd11_tm2"
       ],
       "subtype": null,
-      "icd11_tm2": "SN49",
+      "icd11_tm2": "SP63",
       "primary": "Indication"
     },
-    "ශීතපිත්තය": {
+    "පිපාසය": {
       "types": [
         "Indication"
       ],
       "ids": {
-        "Indication": "disease:śītapitta"
+        "Indication": "disease:tṛṣṇā"
       },
       "sources": [
         "icd11_tm2"
       ],
       "subtype": null,
-      "icd11_tm2": "SN4K",
+      "icd11_tm2": "SP63",
       "primary": "Indication"
     },
-    "ප්ලීහෝදරය": {
+    "භගන්දර": {
       "types": [
         "Indication"
       ],
       "ids": {
-        "Indication": "disease:plīhodara"
+        "Indication": "disease:bhagandara"
       },
       "sources": [
         "icd11_tm2"
       ],
       "subtype": null,
-      "icd11_tm2": null,
+      "icd11_tm2": "SM52",
       "primary": "Indication"
     },
-    "ප්‍රමේහය": {
+    "භගන්දරයෙහි": {
       "types": [
         "Indication"
       ],
       "ids": {
-        "Indication": "disease:prameha"
+        "Indication": "disease:bhagandara"
       },
       "sources": [
         "icd11_tm2"
       ],
       "subtype": null,
-      "icd11_tm2": "SM8D",
+      "icd11_tm2": "SM52",
       "primary": "Indication"
     },
-    "ඡර්දිය": {
+    "අජීර්ණ": {
       "types": [
         "Indication"
       ],
       "ids": {
-        "Indication": "disease:chardi"
+        "Indication": "disease:ajīrṇa"
       },
       "sources": [
         "icd11_tm2"
       ],
       "subtype": null,
-      "icd11_tm2": "SM3L",
+      "icd11_tm2": "SM3B",
+      "primary": "Indication"
+    },
+    "අජීර්ණය": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:ajīrṇa"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM3B",
+      "primary": "Indication"
+    },
+    "අජිර්ණ": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:ajīrṇa"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM3B",
+      "primary": "Indication"
+    },
+    "සන්නිපාත ජ්වර": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:sannipātajajvara"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SP5Y",
+      "primary": "Indication"
+    },
+    "සන්නිපාතජ්වරයෙහි": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:sannipātajajvara"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SP5Y",
+      "primary": "Indication"
+    },
+    "සන්නිපාත ජ්වරයෙහි": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:sannipātajajvara"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SP5Y",
+      "primary": "Indication"
+    },
+    "සන්නිපාත ජ්වරය": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:sannipātajajvara"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SP5Y",
+      "primary": "Indication"
+    },
+    "සන්නිපාත උණට": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:sannipātajajvara"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SP5Y",
+      "primary": "Indication"
+    },
+    "සන්නිපාත ජ්වරයට": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:sannipātajajvara"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SP5Y",
+      "primary": "Indication"
+    },
+    "සන්නිපාතජ්වර": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:sannipātajajvara"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SP5Y",
+      "primary": "Indication"
+    },
+    "සන්නිපාත උණ": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:sannipātajajvara"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SP5Y",
+      "primary": "Indication"
+    },
+    "සන්නිපාතජ ජ්වර": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:sannipātajajvara"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SP5Y",
+      "primary": "Indication"
+    },
+    "මන්දාග්නි": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:mandāgni"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SS13",
+      "primary": "Indication"
+    },
+    "මන්දාග්නිය": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:mandāgni"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SS13",
+      "primary": "Indication"
+    },
+    "විෂමජ්වර": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:viṣamajvara"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SP57",
+      "primary": "Indication"
+    },
+    "විෂමජ්වරයට": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:viṣamajvara"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SP57",
+      "primary": "Indication"
+    },
+    "විෂමජ්වරයනට": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:viṣamajvara"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SP57",
       "primary": "Indication"
     },
     "විෂමජ්වරය": {
@@ -14665,6 +15933,566 @@
       "icd11_tm2": "SP57",
       "primary": "Indication"
     },
+    "විෂම ජ්වර": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:viṣamajvara"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SP57",
+      "primary": "Indication"
+    },
+    "අග්නිමාද්‍ය": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:agnimāndya"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM3B",
+      "primary": "Indication"
+    },
+    "අග්නිමාන්ඩ්‍ය": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:agnimāndya"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM3B",
+      "primary": "Indication"
+    },
+    "අග්නිමාන්ඩ්‍යය": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:agnimāndya"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM3B",
+      "primary": "Indication"
+    },
+    "අග්නිමාද්‍යය": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:agnimāndya"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM3B",
+      "primary": "Indication"
+    },
+    "මූත්‍රකෘ": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:mūtrakṛcchra"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM87",
+      "primary": "Indication"
+    },
+    "මූත්‍ර කෘ": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:mūtrakṛcchra"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM87",
+      "primary": "Indication"
+    },
+    "මූත්‍ර කෘය": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:mūtrakṛcchra"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM87",
+      "primary": "Indication"
+    },
+    "අපස්මාර": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:apasmāra"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SK31",
+      "primary": "Indication"
+    },
+    "අපස්මාරයට": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:apasmāra"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SK31",
+      "primary": "Indication"
+    },
+    "අපස්මාරය": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:apasmāra"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SK31",
+      "primary": "Indication"
+    },
+    "වලිප්පු": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:ākṣepaka"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SK30",
+      "primary": "Indication"
+    },
+    "ආක්ෂේපක": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:ākṣepaka"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SK30",
+      "primary": "Indication"
+    },
+    "අශ්මරී": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:aśmarī"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM8C",
+      "primary": "Indication"
+    },
+    "භ්‍රම": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:bhrama"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SK10",
+      "primary": "Indication"
+    },
+    "භ්‍රමය": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:bhrama"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SK10",
+      "primary": "Indication"
+    },
+    "පක්ෂාඝාත": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:pakṣāghāta"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SK22",
+      "primary": "Indication"
+    },
+    "පක්ෂාඝාතය": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:pakṣāghāta"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SK22",
+      "primary": "Indication"
+    },
+    "පක්ෂාඝාතයෙහි": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:pakṣāghāta"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SK22",
+      "primary": "Indication"
+    },
+    "අම්ලපිත්ත": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:amlapitta"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM39",
+      "primary": "Indication"
+    },
+    "අම්ල පිත්ත": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:amlapitta"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM39",
+      "primary": "Indication"
+    },
+    "අම්ල පිත්තය": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:amlapitta"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM39",
+      "primary": "Indication"
+    },
+    "අම්ලපිත්තය": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:amlapitta"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM39",
+      "primary": "Indication"
+    },
+    "හෘද්‍රෝග": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:hṛdroga"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SL61",
+      "primary": "Indication"
+    },
+    "හෘද්රෝග": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:hṛdroga"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SL61",
+      "primary": "Indication"
+    },
+    "හෘද් රෝග": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:hṛdroga"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SL61",
+      "primary": "Indication"
+    },
+    "හෘද්‍රෝගය": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:hṛdroga"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SL61",
+      "primary": "Indication"
+    },
+    "හෘද්‍රෝගවලට": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:hṛdroga"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SL61",
+      "primary": "Indication"
+    },
+    "සූතිකා රෝග": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:sūtikāroga"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SN1Y",
+      "primary": "Indication"
+    },
+    "සූතීකා රෝග": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:sūtikāroga"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SN1Y",
+      "primary": "Indication"
+    },
+    "සූතිකා රෝගවලට": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:sūtikāroga"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SN1Y",
+      "primary": "Indication"
+    },
+    "සූතිකා රෝගයන්ට": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:sūtikāroga"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SN1Y",
+      "primary": "Indication"
+    },
+    "අර්දිත": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:ardita"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SK20",
+      "primary": "Indication"
+    },
+    "මේහ": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:meha"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM8D",
+      "primary": "Indication"
+    },
+    "මේහයට": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:meha"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM8D",
+      "primary": "Indication"
+    },
+    "ආනාහ": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:ānāha"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM31",
+      "primary": "Indication"
+    },
+    "ජ්වරාතීසාර": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:jvarātīsāra"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM37",
+      "primary": "Indication"
+    },
+    "ජ්වරාතීසාරයෙහි": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:jvarātīsāra"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM37",
+      "primary": "Indication"
+    },
+    "ජ්වරාතීසාරයට": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:jvarātīsāra"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM37",
+      "primary": "Indication"
+    },
+    "ජ්වරාතීසාරයන්හි": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:jvarātīsāra"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM37",
+      "primary": "Indication"
+    },
     "ජ්වරාතීසාරය": {
       "types": [
         "Indication"
@@ -14676,21 +16504,2905 @@
         "icd11_tm2"
       ],
       "subtype": null,
-      "icd11_tm2": "SM76",
+      "icd11_tm2": "SM37",
       "primary": "Indication"
     },
-    "ග්‍රහණී": {
+    "පාර්ශ්ව ශූල": {
       "types": [
         "Indication"
       ],
       "ids": {
-        "Indication": "disease:grahaṇī"
+        "Indication": "disease:pārśvaśūla"
       },
       "sources": [
         "icd11_tm2"
       ],
       "subtype": null,
-      "icd11_tm2": "SM36",
+      "icd11_tm2": "SM70",
+      "primary": "Indication"
+    },
+    "පාර්ශ්වශූල": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:pārśvaśūla"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM70",
+      "primary": "Indication"
+    },
+    "ප්‍රදර": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:pradara"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM98",
+      "primary": "Indication"
+    },
+    "ප්‍රදරයට": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:pradara"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM98",
+      "primary": "Indication"
+    },
+    "පිත්ත ජ්වර": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:paittikajvara"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SP53",
+      "primary": "Indication"
+    },
+    "පිත්තජ්වර": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:paittikajvara"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SP53",
+      "primary": "Indication"
+    },
+    "පිත්තජ්වරයට": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:paittikajvara"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SP53",
+      "primary": "Indication"
+    },
+    "පිත්තජ්වරය": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:paittikajvara"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SP53",
+      "primary": "Indication"
+    },
+    "මූච්ඡා": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:mūrcchā"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SP98",
+      "primary": "Indication"
+    },
+    "මුච්ඡා": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:mūrcchā"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SP98",
+      "primary": "Indication"
+    },
+    "විසර්ප": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:visarpa"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SN5Y",
+      "primary": "Indication"
+    },
+    "කණ්ඩු": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:kaṇḍū"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SP99",
+      "primary": "Indication"
+    },
+    "ගෘඩ්රසි": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:gṛdhrasī"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SP41",
+      "primary": "Indication"
+    },
+    "ගෘධ්‍රසි": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:gṛdhrasī"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SP41",
+      "primary": "Indication"
+    },
+    "උදාවර්ත": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:udāvarta"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM35",
+      "primary": "Indication"
+    },
+    "උදාවර්‍ත": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:udāvarta"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM35",
+      "primary": "Indication"
+    },
+    "උදාවර්තයෙහි": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:udāvarta"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM35",
+      "primary": "Indication"
+    },
+    "හනුස්තම්භ": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:hanugraha"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SK5Y",
+      "primary": "Indication"
+    },
+    "හනුස්තම්භය": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:hanugraha"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SK5Y",
+      "primary": "Indication"
+    },
+    "හනුග්‍රහ": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:hanugraha"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SK5Y",
+      "primary": "Indication"
+    },
+    "හලීමක": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:halīmaka"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM41",
+      "primary": "Indication"
+    },
+    "තිමිර": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:timira"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SK65",
+      "primary": "Indication"
+    },
+    "රක්තාතීසාර": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:raktātisāra"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM37",
+      "primary": "Indication"
+    },
+    "රක්තාතීසාරයෙහි": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:raktātisāra"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM37",
+      "primary": "Indication"
+    },
+    "රක්තාතීසාරයට": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:raktātisāra"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM37",
+      "primary": "Indication"
+    },
+    "රක්තාතීසාරයන්හි": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:raktātisāra"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM37",
+      "primary": "Indication"
+    },
+    "රක්තාතිසාරයට": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:raktātisāra"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM37",
+      "primary": "Indication"
+    },
+    "ඡර්දි": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:chardi"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM3L",
+      "primary": "Indication"
+    },
+    "ඡර්දිය": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:chardi"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM3L",
+      "primary": "Indication"
+    },
+    "උදර රෝග": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:udararoga"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM32",
+      "primary": "Indication"
+    },
+    "උදර රෝගයට": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:udararoga"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM32",
+      "primary": "Indication"
+    },
+    "උදර රෝගයෙහි": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:udararoga"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM32",
+      "primary": "Indication"
+    },
+    "ග්‍රන්ථි": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:granthi"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SP71",
+      "primary": "Indication"
+    },
+    "මුත්‍රාඝාත": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:mūtrāghāta"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM82",
+      "primary": "Indication"
+    },
+    "මූත්‍රාඝාත": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:mūtrāghāta"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM82",
+      "primary": "Indication"
+    },
+    "මූත්‍රාඝතය": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:mūtrāghāta"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM82",
+      "primary": "Indication"
+    },
+    "මුත්‍රා ඝාත": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:mūtrāghāta"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM82",
+      "primary": "Indication"
+    },
+    "මුත්‍රාඝාතය": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:mūtrāghāta"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM82",
+      "primary": "Indication"
+    },
+    "මුත්‍රා ඝාතය": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:mūtrāghāta"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM82",
+      "primary": "Indication"
+    },
+    "රක්ත ප්‍රදර": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:raktapradara"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM98",
+      "primary": "Indication"
+    },
+    "රක්ත ප්‍රදරයෙහි": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:raktapradara"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM98",
+      "primary": "Indication"
+    },
+    "ශ්විත්‍ර": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:śvitra"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SN4D",
+      "primary": "Indication"
+    },
+    "උපදංශ": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:upadaṃśa"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SN30",
+      "primary": "Indication"
+    },
+    "විසූචිකා": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:visūcikā"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM76",
+      "primary": "Indication"
+    },
+    "අර්බුද": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:arbuda"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SP72",
+      "primary": "Indication"
+    },
+    "මධුමේහ": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:madhumeha"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SP60",
+      "primary": "Indication"
+    },
+    "මධු මේහයට": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:madhumeha"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SP60",
+      "primary": "Indication"
+    },
+    "මධුමේහ වලට": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:madhumeha"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SP60",
+      "primary": "Indication"
+    },
+    "මධුමේහයෙහි": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:madhumeha"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SP60",
+      "primary": "Indication"
+    },
+    "මධුමේහයට": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:madhumeha"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SP60",
+      "primary": "Indication"
+    },
+    "අවබාහුක": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:avabāhuka"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SP15",
+      "primary": "Indication"
+    },
+    "වෘද්ධිය": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:vṛddhi"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SN01",
+      "primary": "Indication"
+    },
+    "ප්‍රවාහිකා": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:pravāhikā"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM38",
+      "primary": "Indication"
+    },
+    "රාජයක්ෂ්ම": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:rājayakṣmā"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SP5B",
+      "primary": "Indication"
+    },
+    "හිසරුජා": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:śiraḥśūla"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SK00",
+      "primary": "Indication"
+    },
+    "ශීර්ෂ ශූල": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:śiraḥśūla"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SK00",
+      "primary": "Indication"
+    },
+    "ශිරඃ ශූල": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:śiraḥśūla"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SK00",
+      "primary": "Indication"
+    },
+    "ශීත පිත්ත": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:śītapitta"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SN4K",
+      "primary": "Indication"
+    },
+    "ශීතපිත්ත": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:śītapitta"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SN4K",
+      "primary": "Indication"
+    },
+    "ශීතපිත්තය": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:śītapitta"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SN4K",
+      "primary": "Indication"
+    },
+    "රක්තාර්ශස්": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:raktārśas"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM53",
+      "primary": "Indication"
+    },
+    "ඌරුස්තම්භ": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:ūrustambha"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SK55",
+      "primary": "Indication"
+    },
+    "ඌරුස්තම්භය": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:ūrustambha"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SK55",
+      "primary": "Indication"
+    },
+    "අන්තරායාම": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:antarāyāma"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SK30",
+      "primary": "Indication"
+    },
+    "ප්‍රතිශ්‍යාය": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:pratiśyāya"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SK95",
+      "primary": "Indication"
+    },
+    "ප්‍රතිශ්‍යා": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:pratiśyāya"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SK95",
+      "primary": "Indication"
+    },
+    "බිහිරි": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:bādhirya"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SK81",
+      "primary": "Indication"
+    },
+    "බාධිර්යය": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:bādhirya"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SK81",
+      "primary": "Indication"
+    },
+    "බාධීර්යය": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:bādhirya"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SK81",
+      "primary": "Indication"
+    },
+    "ගණ්ඩමාලා": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:gaṇḍamālā"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SL08",
+      "primary": "Indication"
+    },
+    "ගණ්ඩමාල": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:gaṇḍamālā"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SL08",
+      "primary": "Indication"
+    },
+    "ගණ්ඩ මාලා": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:gaṇḍamālā"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SL08",
+      "primary": "Indication"
+    },
+    "නාඩිව්‍රණ": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:nāḍīvraṇa"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SN9Y",
+      "primary": "Indication"
+    },
+    "නාඩි ව්‍රණ": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:nāḍīvraṇa"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SN9Y",
+      "primary": "Indication"
+    },
+    "තන්ද්‍රා": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:tandrā"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SQ4Y",
+      "primary": "Indication"
+    },
+    "විබන්ධ": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:vibandha"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM34",
+      "primary": "Indication"
+    },
+    "විශ්වාචී": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:viśvācī"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SK51",
+      "primary": "Indication"
+    },
+    "විශ්වාචි": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:viśvācī"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SK51",
+      "primary": "Indication"
+    },
+    "ශ්ලීපද": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:ślīpada"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM01",
+      "primary": "Indication"
+    },
+    "මන්‍යාස්තම්භ": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:manyāstambha"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SP44",
+      "primary": "Indication"
+    },
+    "මන්‍යාස්තම්භය": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:manyāstambha"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SP44",
+      "primary": "Indication"
+    },
+    "ආමදෝෂ": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:āmadoṣa"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SS15",
+      "primary": "Indication"
+    },
+    "අමදෝෂ": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:āmadoṣa"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SS15",
+      "primary": "Indication"
+    },
+    "ප්ලීහ වෘද්ධි": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:plīhavruddhi"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM44",
+      "primary": "Indication"
+    },
+    "ප්ලීහවෘද්ධි": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:plīhavruddhi"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM44",
+      "primary": "Indication"
+    },
+    "කටීශූල": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:kaṭiśūla"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SP42",
+      "primary": "Indication"
+    },
+    "කටී ශූලය": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:kaṭiśūla"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SP42",
+      "primary": "Indication"
+    },
+    "විද්‍රධි": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:vidradhi"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SP90",
+      "primary": "Indication"
+    },
+    "ව්‍යංග": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:vyaṅga"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SN4G",
+      "primary": "Indication"
+    },
+    "කාච": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:kāca"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SK65",
+      "primary": "Indication"
+    },
+    "කඵජ්වර": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:kaphajajvara"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SP52",
+      "primary": "Indication"
+    },
+    "කඵජ්වරයෙහි": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:kaphajajvara"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SP52",
+      "primary": "Indication"
+    },
+    "ප්‍රමේහ පිඩකා": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:pramehapiḍakā"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SN92",
+      "primary": "Indication"
+    },
+    "ප්‍රමේහපිඩකා": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:pramehapiḍakā"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SN92",
+      "primary": "Indication"
+    },
+    "ගලග්‍රහ": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:galagraha"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM19",
+      "primary": "Indication"
+    },
+    "බහිරායාම": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:bahirāyāma"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SK30",
+      "primary": "Indication"
+    },
+    "බාහිරායාම": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:bahirāyāma"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SK30",
+      "primary": "Indication"
+    },
+    "කර්ණනාද": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:karṇanāda"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SK86",
+      "primary": "Indication"
+    },
+    "කර්ණනාදය": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:karṇanāda"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SK86",
+      "primary": "Indication"
+    },
+    "අණ්ඩ වෘද්ධි": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:aṇḍavṛddhi"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SN0Y",
+      "primary": "Indication"
+    },
+    "අණ්ඩවෘද්ධි": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:aṇḍavṛddhi"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SN0Y",
+      "primary": "Indication"
+    },
+    "කෝඨ": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:koṭha"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SN4L",
+      "primary": "Indication"
+    },
+    "පරිණාමශූල": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:pariṇāmaśūla"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM3D",
+      "primary": "Indication"
+    },
+    "පරිණම ශූලය": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:pariṇāmaśūla"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM3D",
+      "primary": "Indication"
+    },
+    "පරිණාමශූලය": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:pariṇāmaśūla"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM3D",
+      "primary": "Indication"
+    },
+    "පරිණාම ශූලය": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:pariṇāmaśūla"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM3D",
+      "primary": "Indication"
+    },
+    "ගලගණ්ඩ": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:galagaṇḍa"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SL0Y",
+      "primary": "Indication"
+    },
+    "ස්වරභේද": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:svarabheda"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SL03",
+      "primary": "Indication"
+    },
+    "ස්වර භේදයන්හි": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:svarabheda"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SL03",
+      "primary": "Indication"
+    },
+    "ශිරෝරෝග": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:śiroroga"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SK00",
+      "primary": "Indication"
+    },
+    "ගිරෝරෝග": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:śiroroga"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SK00",
+      "primary": "Indication"
+    },
+    "කර්ණ ශූල": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:karṇaśūla"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SK87",
+      "primary": "Indication"
+    },
+    "කර්ණශූල": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:karṇaśūla"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SK87",
+      "primary": "Indication"
+    },
+    "සූර්යාවර්ත": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:sūryāvarta"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SK00",
+      "primary": "Indication"
+    },
+    "සූර්යාවර්තයට": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:sūryāvarta"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SK00",
+      "primary": "Indication"
+    },
+    "සුර්යාවර්තයෙහි": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:sūryāvarta"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SK00",
+      "primary": "Indication"
+    },
+    "ක්‍රොෂ්ටුක ශීර්ෂ": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:kroṣṭukaśīrṣa"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SP10",
+      "primary": "Indication"
+    },
+    "ක්‍රොෂ්ටුක ශිර්ෂ": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:kroṣṭukaśīrṣa"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SP10",
+      "primary": "Indication"
+    },
+    "අපතානක": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:apatānaka"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SK30",
+      "primary": "Indication"
+    },
+    "ධාතුගත උණ": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:dhātugatajvara"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SP5Y",
+      "primary": "Indication"
+    },
+    "ධාතුගත ජ්වරය": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:dhātugatajvara"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SP5Y",
+      "primary": "Indication"
+    },
+    "ධාතුගත ජ්වරයනට": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:dhātugatajvara"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SP5Y",
+      "primary": "Indication"
+    },
+    "කම්ප": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:kampa"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SK52",
+      "primary": "Indication"
+    },
+    "ගරවිෂ": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:garaviṣa"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SQ61",
+      "primary": "Indication"
+    },
+    "සන්ධිගත වාත": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:sandhigatavāta"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SP12",
+      "primary": "Indication"
+    },
+    "අන්ත්‍ර වෘද්ධි": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:antravṛddhi"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM3G",
+      "primary": "Indication"
+    },
+    "අන්ත්‍රවෘද්ධි": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:antravṛddhi"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM3G",
+      "primary": "Indication"
+    },
+    "උදර්ද": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:udarda"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SN4K",
+      "primary": "Indication"
+    },
+    "ශ්වේත ප්‍රදර": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:śvetapradara"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM93",
+      "primary": "Indication"
+    },
+    "ශ්වේතප්‍රදර": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:śvetapradara"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM93",
+      "primary": "Indication"
+    },
+    "ශුක්‍ර ක්ෂය": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:śukrakṣaya"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SN03",
+      "primary": "Indication"
+    },
+    "ශුක්‍රක්ෂය": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:śukrakṣaya"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SN03",
+      "primary": "Indication"
+    },
+    "ශිරඃකම්ප": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:śiraḥkampa"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SK52",
+      "primary": "Indication"
+    },
+    "ශිරඃකම්පය": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:śiraḥkampa"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SK52",
+      "primary": "Indication"
+    },
+    "ශුක්‍රමේහයට": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:śukrameha"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM8D",
+      "primary": "Indication"
+    },
+    "ශුක්‍රමේහ": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:śukrameha"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM8D",
+      "primary": "Indication"
+    },
+    "ශුක්‍ර මේහය": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:śukrameha"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM8D",
+      "primary": "Indication"
+    },
+    "පිඩකා": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:piḍakā"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SN92",
+      "primary": "Indication"
+    },
+    "කලායඛඤ්ජ": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:kalāyakhañja"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SK5Y",
+      "primary": "Indication"
+    },
+    "කලාය ඛඤ්ජ": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:kalāyakhañja"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SK5Y",
+      "primary": "Indication"
+    },
+    "චාතුර්ථක": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:cāturthaka"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SP57",
+      "primary": "Indication"
+    },
+    "මුඛශෝෂ": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:mukhaśoṣa"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM1N",
+      "primary": "Indication"
+    },
+    "ප්‍රසෙක": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:praseka"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM16",
+      "primary": "Indication"
+    },
+    "ප්‍රසේක": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:praseka"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM16",
+      "primary": "Indication"
+    },
+    "මක්කල්ල": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:makkalla"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM9C",
+      "primary": "Indication"
+    },
+    "තූනී": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:tūnī"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM83",
+      "primary": "Indication"
+    },
+    "මණ්ඩලකුෂ්ඨ": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:maṇḍalakuṣṭha"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SN49",
+      "primary": "Indication"
+    },
+    "මණ්ඩල කුෂ්ඨ": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:maṇḍalakuṣṭha"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SN49",
+      "primary": "Indication"
+    },
+    "විචර්චිකා": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:vicarcikā"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SN43",
+      "primary": "Indication"
+    },
+    "විචර්විකා": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:vicarcikā"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SN43",
+      "primary": "Indication"
+    },
+    "තමකශ්වාස": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:tamakaśvāsa"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SL40",
+      "primary": "Indication"
+    },
+    "ශිරෝ ග්‍රහ": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:śirograha"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SK5Y",
+      "primary": "Indication"
+    },
+    "ශිරොග්‍රහ": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:śirograha"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SK5Y",
+      "primary": "Indication"
+    },
+    "මදාත්‍යය": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:madātyaya"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SQ20",
+      "primary": "Indication"
+    },
+    "අසෘද්දර": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:asṛgdara"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM98",
+      "primary": "Indication"
+    },
+    "ඛාලිත්‍ය": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:khālitya"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SN71",
+      "primary": "Indication"
+    },
+    "නීලිකා": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:nīlikā"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SN41",
+      "primary": "Indication"
+    },
+    "දණ්ඩාපතානක": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:daṇḍāpatānaka"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SK30",
+      "primary": "Indication"
+    },
+    "මින්මින": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:minmina"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SL21",
+      "primary": "Indication"
+    },
+    "ඛඤ්ජ": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:khañja"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SK2Y",
+      "primary": "Indication"
+    },
+    "අපතන්ත්‍රක": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:apatantraka"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SK30",
+      "primary": "Indication"
+    },
+    "ඉන්ද්‍ර ලුප්ත": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:indralupta"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SN90",
+      "primary": "Indication"
+    },
+    "අභිෂ්‍යන්ද": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:abhiṣyanda"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SK66",
+      "primary": "Indication"
+    },
+    "ශෛත්‍යය": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:śaitya"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SP9Y",
+      "primary": "Indication"
+    },
+    "අර්ධවභේදක": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:ardhāvabhedaka"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SK01",
+      "primary": "Indication"
+    },
+    "ක්ලම": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:klama"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SP97",
+      "primary": "Indication"
+    },
+    "පාර්ශ්වරුජා": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:pārśvaruja"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM70",
+      "primary": "Indication"
+    },
+    "සන්තත": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:santata"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SP58",
+      "primary": "Indication"
+    },
+    "ශුක්‍රාශ්මරි": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:śukrāśmarī"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM8C",
+      "primary": "Indication"
+    },
+    "යක්ෂ්ම": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:yakṣma"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SP5B",
+      "primary": "Indication"
+    },
+    "උදුම්බරකුෂ්ඨ": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:udumbarakuṣṭha"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SN49",
+      "primary": "Indication"
+    },
+    "විප්ලුතා": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:viplutā"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM9B",
+      "primary": "Indication"
+    },
+    "කිටිභ": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:kiṭibha"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SN4A",
+      "primary": "Indication"
+    },
+    "රක්තක්ෂය": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:raktakṣaya"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SR44",
+      "primary": "Indication"
+    },
+    "අභින්‍යාසය": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:abhinyāsa"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SP5Y",
+      "primary": "Indication"
+    },
+    "අපචී": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:apacī"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM00",
+      "primary": "Indication"
+    },
+    "ගලවිද්‍රධි": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:galavidradhi"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SP90",
+      "primary": "Indication"
+    },
+    "කටීග්‍රහ": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:kaṭigraha"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SP42",
+      "primary": "Indication"
+    },
+    "කුම්භ කාමලා": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:kumbhakāmalā"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM41",
+      "primary": "Indication"
+    },
+    "ශුක්ලමේහ": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:śuklameha"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM8D",
+      "primary": "Indication"
+    },
+    "සිකතාමේහ": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:sikatāmeha"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM8D",
+      "primary": "Indication"
+    },
+    "පාරිගර්භික": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:pārigarbhika"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SR05",
+      "primary": "Indication"
+    },
+    "ජලෝදර": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:jalodara"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM32",
+      "primary": "Indication"
+    },
+    "ප්ලීහෝදරය": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:plīhodara"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM32",
+      "primary": "Indication"
+    },
+    "අන්නද්‍රව ශූලය": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:annadravaśūla"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM3E",
+      "primary": "Indication"
+    },
+    "හස්ති මේහය": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:hastimeha"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM8D",
+      "primary": "Indication"
+    },
+    "ලාලා මේහය": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:lālāmeha"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM8D",
+      "primary": "Indication"
+    },
+    "පාද දාහයන්හි": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:pādadāha"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SP9Y",
+      "primary": "Indication"
+    },
+    "දන්ත භේද": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:dantabheda"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM1A",
+      "primary": "Indication"
+    },
+    "ශිතාද": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:śītāda"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM1Y",
+      "primary": "Indication"
+    },
+    "දන්තහර්ෂ": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:dantaharṣa"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM1J",
+      "primary": "Indication"
+    },
+    "දාලන": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:dālana"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM1A",
+      "primary": "Indication"
+    },
+    "පරිදර": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:paridara"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SM1B",
+      "primary": "Indication"
+    },
+    "බාහුශෝෂ": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:bāhuśoṣa"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SP4Y",
+      "primary": "Indication"
+    },
+    "පූතිකර්ණ": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:pūtikarṇa"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SK88",
+      "primary": "Indication"
+    },
+    "අකාල පලිතයට": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:akālapalita"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SN73",
+      "primary": "Indication"
+    },
+    "සර්වාංග වාත": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:sarvāṅgavāta"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SK22",
+      "primary": "Indication"
+    },
+    "මාංසක්ෂය": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:māṃsakṣaya"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SR46",
+      "primary": "Indication"
+    },
+    "ග්‍රීවා ස්තම්භ": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:grīvāstambha"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SP45",
+      "primary": "Indication"
+    },
+    "වාත වෘද්ධි": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:vātavṛddhi"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SR12",
+      "primary": "Indication"
+    },
+    "පංගු": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:paṅgu"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SK21",
+      "primary": "Indication"
+    },
+    "පාංගුල්‍ය": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:pāṅgulya"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SK21",
+      "primary": "Indication"
+    },
+    "ජිහ්වාස්තම්භ": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:jihvāstambha"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SK22",
+      "primary": "Indication"
+    },
+    "කර්ණපාක": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:karṇapāka"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SK88",
+      "primary": "Indication"
+    },
+    "ආර්තව ක්ෂය": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:ārtavakṣaya"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SR4K",
+      "primary": "Indication"
+    },
+    "වාතකණ්ටක": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:vātakaṇṭaka"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SP40",
+      "primary": "Indication"
+    },
+    "සර්වාංග රෝග": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:sarvāṅgaroga"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SK22",
       "primary": "Indication"
     }
   },
@@ -15622,6 +20334,396 @@
       "හොඬල",
       "හොර"
     ],
+    "Indication": [
+      "අකාල පලිතයට",
+      "අග්නිමාද්‍ය",
+      "අග්නිමාද්‍යය",
+      "අග්නිමාන්ඩ්‍ය",
+      "අග්නිමාන්ඩ්‍යය",
+      "අජිර්ණ",
+      "අජීර්ණ",
+      "අජීර්ණය",
+      "අණ්ඩ වෘද්ධි",
+      "අණ්ඩවෘද්ධි",
+      "අතිසාර",
+      "අතීසාර",
+      "අතීසාරය",
+      "අතීසාරයට",
+      "අතීසාරයෙහි",
+      "අන්තරායාම",
+      "අන්ත්‍ර වෘද්ධි",
+      "අන්ත්‍රවෘද්ධි",
+      "අන්නද්‍රව ශූලය",
+      "අපචී",
+      "අපතන්ත්‍රක",
+      "අපතානක",
+      "අපස්මාර",
+      "අපස්මාරය",
+      "අපස්මාරයට",
+      "අභින්‍යාසය",
+      "අභිෂ්‍යන්ද",
+      "අමදෝෂ",
+      "අම්ල පිත්ත",
+      "අම්ල පිත්තය",
+      "අම්ලපිත්ත",
+      "අම්ලපිත්තය",
+      "අර්දිත",
+      "අර්ධවභේදක",
+      "අර්බුද",
+      "අර්ශස්",
+      "අරුචි",
+      "අරුචිය",
+      "අරෝචක",
+      "අවබාහුක",
+      "අශ්මරී",
+      "අසෘද්දර",
+      "ආක්ෂේපක",
+      "ආනාහ",
+      "ආම වාත",
+      "ආම ශූල",
+      "ආම ශූලය",
+      "ආමජ ශූල",
+      "ආමදෝෂ",
+      "ආමවාත",
+      "ආමවාතයට",
+      "ආමවාතයෙහි",
+      "ආමශූල",
+      "ආමශූලයනට",
+      "ආර්තව ක්ෂය",
+      "ඇදුම",
+      "ඇදුමට",
+      "ඉන්ද්‍ර ලුප්ත",
+      "උණ",
+      "උදර",
+      "උදර ක්‍රිමි",
+      "උදර රුජා",
+      "උදර රෝග",
+      "උදර රෝගයට",
+      "උදර රෝගයෙහි",
+      "උදර ශූල",
+      "උදරය",
+      "උදරයට",
+      "උදර්ද",
+      "උදාවර්ත",
+      "උදාවර්තයෙහි",
+      "උදාවර්‍ත",
+      "උදුම්බරකුෂ්ඨ",
+      "උන්මාද",
+      "උන්මාදය",
+      "උන්මාදයට",
+      "උන්මාදයන්හි",
+      "උන්මාදයෙහි",
+      "උපදංශ",
+      "ඌරුස්තම්භ",
+      "ඌරුස්තම්භය",
+      "කටී ශූලය",
+      "කටීග්‍රහ",
+      "කටීශූල",
+      "කණ්ඩු",
+      "කඵජ්වර",
+      "කඵජ්වරයෙහි",
+      "කම්ප",
+      "කර්ණ ශූල",
+      "කර්ණනාද",
+      "කර්ණනාදය",
+      "කර්ණපාක",
+      "කර්ණශූල",
+      "කලාය ඛඤ්ජ",
+      "කලායඛඤ්ජ",
+      "ක්ලම",
+      "ක්ෂය",
+      "ක්‍රිමි",
+      "ක්‍රිමිරෝග",
+      "ක්‍රිමිරෝගයට",
+      "ක්‍රොෂ්ටුක ශිර්ෂ",
+      "ක්‍රොෂ්ටුක ශීර්ෂ",
+      "කාච",
+      "කාමලා",
+      "කාස",
+      "කාසය",
+      "කාසයට",
+      "කාසයනට",
+      "කැස්ස",
+      "කැස්සට",
+      "කිටිභ",
+      "කුක්ෂි ශූල",
+      "කුක්ෂිශූල",
+      "කුම්භ කාමලා",
+      "කුෂ්ඨ",
+      "කුෂ්ඨය",
+      "කුෂ්ඨවලට",
+      "කෘමි",
+      "කෘමිරෝග",
+      "කෘමිරෝගය",
+      "කෘමිරෝගයෙහි",
+      "කෝඨ",
+      "ඛඤ්ජ",
+      "ඛාලිත්‍ය",
+      "ගණ්ඩ මාලා",
+      "ගණ්ඩමාල",
+      "ගණ්ඩමාලා",
+      "ගරවිෂ",
+      "ගලගණ්ඩ",
+      "ගලග්‍රහ",
+      "ගලවිද්‍රධි",
+      "ග්‍රන්ථි",
+      "ග්‍රහණි",
+      "ග්‍රහණිය",
+      "ග්‍රහණියට",
+      "ග්‍රහණියෙහි",
+      "ග්‍රහණී",
+      "ග්‍රීවා ස්තම්භ",
+      "ගිරෝරෝග",
+      "ගුල්ම",
+      "ගුල්මය",
+      "ගෘඩ්රසි",
+      "ගෘධ්‍රසි",
+      "චාතුර්ථක",
+      "ඡර්දි",
+      "ඡර්දිය",
+      "ජලෝදර",
+      "ජ්වර",
+      "ජ්වරය",
+      "ජ්වරයට",
+      "ජ්වරයනට",
+      "ජ්වරයන්",
+      "ජ්වරයන්හි",
+      "ජ්වරයෙහි",
+      "ජ්වරාතීසාර",
+      "ජ්වරාතීසාරය",
+      "ජ්වරාතීසාරයට",
+      "ජ්වරාතීසාරයන්හි",
+      "ජ්වරාතීසාරයෙහි",
+      "ජිහ්වාස්තම්භ",
+      "තන්ද්‍රා",
+      "තමකශ්වාස",
+      "තිමිර",
+      "තූනී",
+      "තෘෂ්ණ",
+      "තෘෂ්ණා",
+      "දණ්ඩාපතානක",
+      "දන්ත භේද",
+      "දන්තහර්ෂ",
+      "දාලන",
+      "දාහ",
+      "දාහය",
+      "දාහයන්හි",
+      "ධාතුගත උණ",
+      "ධාතුගත ජ්වරය",
+      "ධාතුගත ජ්වරයනට",
+      "නාඩි ව්‍රණ",
+      "නාඩිව්‍රණ",
+      "නීලිකා",
+      "පංගු",
+      "පක්ෂාඝාත",
+      "පක්ෂාඝාතය",
+      "පක්ෂාඝාතයෙහි",
+      "පරිණම ශූලය",
+      "පරිණාම ශූලය",
+      "පරිණාමශූල",
+      "පරිණාමශූලය",
+      "පරිදර",
+      "ප්ලීහ",
+      "ප්ලීහ රෝග",
+      "ප්ලීහ වෘද්ධි",
+      "ප්ලීහරෝග",
+      "ප්ලීහවෘද්ධි",
+      "ප්ලීහෝදරය",
+      "ප්‍රතිශ්‍යා",
+      "ප්‍රතිශ්‍යාය",
+      "ප්‍රදර",
+      "ප්‍රදරයට",
+      "ප්‍රමේහ",
+      "ප්‍රමේහ පිඩකා",
+      "ප්‍රමේහපිඩකා",
+      "ප්‍රමේහය",
+      "ප්‍රවාහිකා",
+      "ප්‍රසෙක",
+      "ප්‍රසේක",
+      "පාංගුල්‍ය",
+      "පාණ්ඩු",
+      "පාණ්ඩු රෝග",
+      "පාණ්ඩු රෝගයෙහි",
+      "පාණ්ඩුරෝග",
+      "පාද දාහයන්හි",
+      "පාර්ශ්ව ශූල",
+      "පාර්ශ්වරුජා",
+      "පාර්ශ්වශූල",
+      "පාරිගර්භික",
+      "පිඩකා",
+      "පිත්ත ජ්වර",
+      "පිත්තජ්වර",
+      "පිත්තජ්වරය",
+      "පිත්තජ්වරයට",
+      "පිපාස",
+      "පිපාසය",
+      "පිපාසා",
+      "පීනස",
+      "පීනසට",
+      "පීනස්",
+      "පූතිකර්ණ",
+      "බහිරායාම",
+      "බාධිර්යය",
+      "බාධීර්යය",
+      "බාහිරායාම",
+      "බාහුශෝෂ",
+      "බිහිරි",
+      "භගන්දර",
+      "භගන්දරයෙහි",
+      "භ්‍රම",
+      "භ්‍රමය",
+      "මක්කල්ල",
+      "මණ්ඩල කුෂ්ඨ",
+      "මණ්ඩලකුෂ්ඨ",
+      "මදාත්‍යය",
+      "මධු මේහයට",
+      "මධුමේහ",
+      "මධුමේහ වලට",
+      "මධුමේහයට",
+      "මධුමේහයෙහි",
+      "මන්දාග්නි",
+      "මන්දාග්නිය",
+      "මන්‍යාස්තම්භ",
+      "මන්‍යාස්තම්භය",
+      "මාංසක්ෂය",
+      "මින්මින",
+      "මුඛශෝෂ",
+      "මුච්ඡා",
+      "මුත්‍රා ඝාත",
+      "මුත්‍රා ඝාතය",
+      "මුත්‍රාඝාත",
+      "මුත්‍රාඝාතය",
+      "මූච්ඡා",
+      "මූත්‍ර කෘ",
+      "මූත්‍ර කෘය",
+      "මූත්‍රකෘ",
+      "මූත්‍රාඝතය",
+      "මූත්‍රාඝාත",
+      "මේහ",
+      "මේහයට",
+      "යක්ෂ්ම",
+      "රක්ත ප්‍රදර",
+      "රක්ත ප්‍රදරයෙහි",
+      "රක්ත පිත්ත",
+      "රක්ත පිත්තය",
+      "රක්තක්ෂය",
+      "රක්තපිත්ත",
+      "රක්තපිත්තය",
+      "රක්තාතිසාරයට",
+      "රක්තාතීසාර",
+      "රක්තාතීසාරයට",
+      "රක්තාතීසාරයන්හි",
+      "රක්තාතීසාරයෙහි",
+      "රක්තාර්ශස්",
+      "රත්පිත",
+      "රත්පිතට",
+      "රත්පිත්",
+      "රාජයක්ෂ්ම",
+      "ලාලා මේහය",
+      "වණ",
+      "වලිප්පු",
+      "ව්රණ",
+      "ව්‍යංග",
+      "ව්‍රණ",
+      "ව්‍රණයන්හි",
+      "වාත රක්ත",
+      "වාත රක්තය",
+      "වාත රක්තයට",
+      "වාත වෘද්ධි",
+      "වාතකණ්ටක",
+      "වාතරක්ත",
+      "වාතරක්තය",
+      "වාතරක්තයට",
+      "වාතරක්තයෙහි",
+      "විචර්චිකා",
+      "විචර්විකා",
+      "විද්‍රධි",
+      "විප්ලුතා",
+      "විබන්ධ",
+      "විශ්වාචි",
+      "විශ්වාචී",
+      "විෂම ජ්වර",
+      "විෂමජ්වර",
+      "විෂමජ්වරය",
+      "විෂමජ්වරයට",
+      "විෂමජ්වරයනට",
+      "විසර්ප",
+      "විසූචිකා",
+      "වෘද්ධි",
+      "වෘද්ධිය",
+      "ශ්ලීපද",
+      "ශ්වාස",
+      "ශ්වාසය",
+      "ශ්වාසයට",
+      "ශ්විත්‍ර",
+      "ශ්වේත ප්‍රදර",
+      "ශ්වේතප්‍රදර",
+      "ශිතාද",
+      "ශිරඃ ශූල",
+      "ශිරඃකම්ප",
+      "ශිරඃකම්පය",
+      "ශිරොග්‍රහ",
+      "ශිරෝ ග්‍රහ",
+      "ශිරෝරෝග",
+      "ශීත පිත්ත",
+      "ශීතපිත්ත",
+      "ශීතපිත්තය",
+      "ශීර්ෂ ශූල",
+      "ශුක්ලමේහ",
+      "ශුක්‍ර ක්ෂය",
+      "ශුක්‍ර මේහය",
+      "ශුක්‍රක්ෂය",
+      "ශුක්‍රමේහ",
+      "ශුක්‍රමේහයට",
+      "ශුක්‍රාශ්මරි",
+      "ශූල",
+      "ශූලය",
+      "ශූලයට",
+      "ශෛත්‍යය",
+      "ශෝථ",
+      "ශෝථය",
+      "ශෝථයට",
+      "ශෝථයන්හි",
+      "ශෝථයෙහි",
+      "සන්තත",
+      "සන්ධිගත වාත",
+      "සන්නිපාත උණ",
+      "සන්නිපාත උණට",
+      "සන්නිපාත ජ්වර",
+      "සන්නිපාත ජ්වරය",
+      "සන්නිපාත ජ්වරයට",
+      "සන්නිපාත ජ්වරයෙහි",
+      "සන්නිපාතජ ජ්වර",
+      "සන්නිපාතජ්වර",
+      "සන්නිපාතජ්වරයෙහි",
+      "සර්වාංග රෝග",
+      "සර්වාංග වාත",
+      "ස්වර භේදයන්හි",
+      "ස්වරභේද",
+      "සිකතාමේහ",
+      "සුර්යාවර්තයෙහි",
+      "සූතිකා රෝග",
+      "සූතිකා රෝගයන්ට",
+      "සූතිකා රෝගවලට",
+      "සූතීකා රෝග",
+      "සූර්යාවර්ත",
+      "සූර්යාවර්තයට",
+      "හතිය",
+      "හනුග්‍රහ",
+      "හනුස්තම්භ",
+      "හනුස්තම්භය",
+      "හලීමක",
+      "හස්ති මේහය",
+      "හික්කා",
+      "හික්කාව",
+      "හික්කාවට",
+      "හිසරුජා",
+      "හෘද් රෝග",
+      "හෘද්රෝග",
+      "හෘද්‍රෝග",
+      "හෘද්‍රෝගය",
+      "හෘද්‍රෝගවලට"
+    ],
     "Vehicle": [
       "උනු වතුර",
       "උනුවතුර",
@@ -15767,58 +20869,6 @@
       "මාත්‍රාව",
       "යෝගය",
       "සංස්කරණය"
-    ],
-    "Indication": [
-      "අණ්ඩවෘද්ධි",
-      "අභින්‍යාසය",
-      "අර්ශස්",
-      "අශ්මරී",
-      "ආමශූල",
-      "කඵ",
-      "කඵජ",
-      "කඵජ්වර",
-      "ක්ෂයජ",
-      "කුක්ෂිශූල",
-      "කුෂ්ඨ",
-      "කුෂ්ඨය",
-      "කෝඨ",
-      "ගලවිද්‍රධි",
-      "ග්‍රහණී",
-      "චාතුර්ථක",
-      "ඡර්දි",
-      "ඡර්දිය",
-      "ජ්වර",
-      "ජ්වරය",
-      "ජ්වරාතීසාර",
-      "ජ්වරාතීසාරය",
-      "ත්‍රිදෝෂ",
-      "ප්ලීහෝදරය",
-      "ප්‍රතිශ්‍යා",
-      "ප්‍රතිශ්‍යාය",
-      "ප්‍රබල",
-      "ප්‍රමේහ",
-      "ප්‍රමේහය",
-      "ප්‍රවාහිකා",
-      "පාර්ශ්වශූල",
-      "මධුමේහ",
-      "මනෝව්‍යථා",
-      "මූත්‍රදෝෂ",
-      "මූත්‍රාඝාත",
-      "යක්ෂ්ම",
-      "රාජයක්ෂ්ම",
-      "ව්රණ",
-      "ව්‍රණ",
-      "විද්‍රධි",
-      "විෂමජ්වර",
-      "විෂමජ්වරය",
-      "ශ්වාස",
-      "ශ්වාසය",
-      "ශාන්තිය",
-      "ශිරෝරෝග",
-      "ශීතපිත්ත",
-      "ශීතපිත්තය",
-      "ශෝථ",
-      "ශෝථය"
     ]
   },
   "ordered_keys": [
@@ -15842,18 +20892,23 @@
     "ඇටි කෙහෙල් මැලියම්",
     "වියලි පුපුරණ ලද මඩ",
     "ශතපත්‍ර නම් නෙළුම්",
+    "සන්නිපාත ජ්වරයෙහි",
     "සුදුමල් මඳුරු තලා",
     "එන්සාල් අම්ලවේතස",
     "කටුඉඹුල් මැලියම්",
+    "ක්‍රොෂ්ටුක ශිර්ෂ",
+    "ක්‍රොෂ්ටුක ශීර්ෂ",
     "පුරීෂ සංග්‍රහණීය",
     "රසකිඳ පිටි ඝනසාර",
     "විෂ්ණු ක්‍රාන්ති",
+    "සන්නිපාතජ්වරයෙහි",
     "සමන්පිච්ච දෑසමන්",
     "හීන් කුරුඳු පොතු",
     "එලඉඹුල් මැලියම්",
     "කත්තිරික්කා බටු",
     "කලු තිරැස්සවාලු",
     "කාලාදනා නිලකගම්",
+    "ජ්වරාතීසාරයන්හි",
     "තිප්පිලි කොට්ටු",
     "දඬුවැල් බෑ පැණි",
     "පුෂ්ප ප්‍රියංගු",
@@ -15862,26 +20917,44 @@
     "මයිසූර් පරිප්පු",
     "මූත්‍ර විරේචනීය",
     "මූත්‍ර සංග්‍රහණ",
+    "රක්ත ප්‍රදරයෙහි",
+    "රක්තාතීසාරයන්හි",
     "රතු සාරණ. ගොකටු",
     "වැල් රුක් අත්තන",
+    "සන්නිපාත ජ්වරයට",
     "හීන් කටුවැල්බටු",
     "අංගමර්දප්‍රශමන",
+    "අග්නිමාන්ඩ්‍යය",
+    "අන්ත්‍ර වෘද්ධි",
+    "අන්නද්‍රව ශූලය",
     "අමු දෑසමන් කොළ",
     "ඇහැළ කරල් පැණි",
     "ඉරමුසු කිරිබදු",
     "කොළොම් මැලියම්",
+    "ග්‍රීවා ස්තම්භ",
+    "ජ්වරාතීසාරයෙහි",
     "තුන්පත් කුරුඳු",
     "තෘෂ්ණානිග්‍රහණ",
+    "ධාතුගත ජ්වරයනට",
+    "පාණ්ඩු රෝගයෙහි",
     "පාරසීක යමානිකා",
     "මූත්‍ර විරජනීය",
+    "රක්තාතීසාරයෙහි",
     "වැල්කැප්පෙටියා",
     "වෙල්ලි පරිත්ති",
     "ශර්කරා) දුර්වා",
+    "සන්නිපාත ජ්වරය",
+    "සන්නිපාතජ ජ්වර",
     "සැවැන්දරා මුල්",
     "සිරිවැඩි බැබිල",
+    "සුර්යාවර්තයෙහි",
+    "සූතිකා රෝගයන්ට",
     "හික්කානිග්‍රහණ",
     "හීන් නිදිකුම්බ",
     "Indian Walnut",
+    "අග්නිමාන්ඩ්‍ය",
+    "අන්ත්‍රවෘද්ධි",
+    "ඉන්ද්‍ර ලුප්ත",
     "ඉඹුල් මැලියම්",
     "උදර්ද ප්‍රශමන",
     "කටුකරඩු දෙවගය",
@@ -15894,8 +20967,10 @@
     "ඡර්දිනිග්‍රහණ",
     "තිප්පිලි මුල්",
     "තෙල්ඵඬරු මුල්",
+    "ප්‍රමේහ පිඩකා",
     "පුරීෂ විරජනීය",
     "මත්ස්‍යණ්ඩිකා",
+    "මන්‍යාස්තම්භය",
     "මහ කටුවැල්බටු",
     "මොණරකුඩුම්බිය",
     "යව සැටදා හැල්",
@@ -15903,12 +20978,17 @@
     "රෞප්‍යමාක්ෂික",
     "වල් ගම්මිරිස්",
     "ශිරෝවිරේචනෝපග",
+    "සන්නිපාත ජ්වර",
+    "ස්වර භේදයන්හි",
     "සුදු වඳුරු මෑ",
     "සුරාබීජ මුහුං",
+    "සූතිකා රෝගවලට",
     "හිඟුරුපට වැල්",
+    "අග්නිමාද්‍යය",
     "ඇත් තුත්තිරි",
     "ඇද්දෙමට ගෙඩි",
     "ඇඹුල් ඇඹිලිය",
+    "උදුම්බරකුෂ්ඨ",
     "උරුලෑ සට්ටම්",
     "එළ ගම්මිරිස්",
     "කතුරුමුරුංගා",
@@ -15917,20 +20997,32 @@
     "කවුඩු උඩත්තා",
     "කහ කීකිරිඳිය",
     "කහ දෙමට ගෙඩි",
+    "ක්‍රිමිරෝගයට",
     "කිතුල් හකුරු",
     "කිරිගරුඬ ගල්",
     "කෛවර්තමුස්තක",
     "කොටළු මූත්‍ර",
+    "ජ්වරාතීසාරයට",
+    "ජිහ්වාස්තම්භ",
     "තල හා එම තෙල",
     "තිත්තවැටකොළු",
     "දාරුහරිද්‍රා",
+    "ධාතුගත ජ්වරය",
+    "පක්ෂාඝාතයෙහි",
     "පල්මානික්කම්",
+    "ප්ලීහ වෘද්ධි",
     "ප්‍රජාස්ථාපන",
     "ප්‍රතිශ්‍යාය",
+    "ප්‍රමේහපිඩකා",
+    "පාද දාහයන්හි",
     "පෘෂ්ණි පර්‍ණ",
     "බිම්කරල් හැබ",
+    "මන්‍යාස්තම්භ",
     "මහරාෂ්ටී මල්",
+    "මුත්‍රා ඝාතය",
     "මුද්දරප්පලම්",
+    "රක්තාතිසාරයට",
+    "රක්තාතීසාරයට",
     "රත්මල් රතඹලා",
     "වං ඇපල ආඩතෝඩ",
     "වල් අසමෝදගම්",
@@ -15939,18 +21031,31 @@
     "වියන් දුඹුලු",
     "වෙල්ලන්ගිරිය",
     "ශ්වෙත දුර්වා",
+    "ශ්වේත ප්‍රදර",
+    "ශුක්‍රාශ්මරි",
+    "සන්නිපාත උණට",
+    "සන්නිපාතජ්වර",
     "ස්තන්‍ය ශෝධන",
     "ස්වර්ජික්ෂාර",
     "සුගන්ධබාකුචි",
     "සුදු කිරිබදු",
     "සුදු කොබෝලීල",
     "සුදු පාෂාණම්",
+    "සූර්යාවර්තයට",
     "හාල්පානු දිය",
     "හිඟුරු පියලි",
     "හීන් එන්සාල්",
     "හෙළ කටු කරඬු",
+    "අකාල පලිතයට",
+    "අග්නිමාද්‍ය",
+    "අණ්ඩ වෘද්ධි",
+    "අම්ල පිත්තය",
     "ඇඹුල් දොඩම්",
+    "උදර ක්‍රිමි",
+    "උදර රෝගයෙහි",
     "උද්භිද ලුණු",
+    "උදාවර්තයෙහි",
+    "උන්මාදයන්හි",
     "එල පිටවක්කා",
     "කච්චුක්කායි",
     "කට්ටකුමංජල්",
@@ -15967,9 +21072,12 @@
     "කැහිපිත්තන්",
     "කිතුල් පැණි",
     "කුකුරුමුවන්",
+    "කුම්භ කාමලා",
     "කෘමි ශත්‍රැ",
+    "කෘමිරෝගයෙහි",
     "කොකුම් පොතු",
     "කොතල හිඹුටු",
+    "ග්‍රහණියෙහි",
     "ගුඩූවී සත්ව",
     "ගොන් කැකිරි",
     "චාල්මුග්‍රා",
@@ -15983,33 +21091,53 @@
     "දොඩම් ඇඹුල්",
     "නිල් මානෙල්",
     "නිල්කටුකරඬු",
+    "පරිණාම ශූලය",
+    "ප්ලීහවෘද්ධි",
     "ප්‍රතිශ්‍යා",
+    "පාර්ශ්ව ශූල",
+    "පාර්ශ්වරුජා",
+    "පිත්තජ්වරයට",
     "පෘෂ්ණිපර්ණී",
     "පෙරුම්කායම්",
     "පොකුරු මුල්",
+    "මණ්ඩල කුෂ්ඨ",
     "මණ්ඩුකපර්ණී",
     "මල්කහ බැබිල",
     "මිලිග්‍රෑම්",
     "මීගව මූත්‍ර",
     "මුකුණුවැන්න",
+    "මුත්‍රා ඝාත",
+    "මුත්‍රාඝාතය",
     "මුදිරප්පලම්",
+    "රක්ත ප්‍රදර",
+    "රක්ත පිත්තය",
     "රතු කොබෝලීල",
     "රතු මුරුංගා",
     "රාස්නා අරතත",
     "ලුණුදෙහි ඇට",
     "ලුණුමිදෙල්ල",
     "වල් කිඩාරම්",
+    "වාතරක්තයෙහි",
     "වැල්මුරුංගා",
+    "විෂමජ්වරයනට",
     "වුරුනු තෙල්",
     "වෙනිවැල්ගිට",
     "වේදනාස්ථාපන",
     "වෛදූර්‍ය්‍ය",
     "ශල්ලකීත්වක්",
+    "ශ්වේතප්‍රදර",
     "ශාලාමිශ්‍රී",
     "ශීත ප්‍රශමන",
+    "ශුක්‍ර ක්ෂය",
+    "ශුක්‍ර මේහය",
     "ශුක්‍ර ශෝධන",
+    "ශුක්‍රමේහයට",
     "ශූල ප්‍රශමන",
     "ශොණිතස්ථාපන",
+    "සන්ධිගත වාත",
+    "සන්නිපාත උණ",
+    "සර්වාංග රෝග",
+    "සර්වාංග වාත",
     "ස්තන්‍ය ජනන",
     "සියඹලා ගොරක",
     "සිහින් මිදී",
@@ -16017,30 +21145,42 @@
     "සුදු බිංතල්",
     "සුදු මානෙල්",
     "හීරැස්ස පලු",
+    "හෘද්‍රෝගවලට",
     "අක්කරපට්ටා",
     "අණ්ඩවෘද්ධි",
+    "අතීසාරයෙහි",
     "අනුවාසනෝපග",
+    "අපතන්ත්‍රක",
     "අභින්‍යාසය",
+    "අභිෂ්‍යන්ද",
+    "අම්ල පිත්ත",
+    "අම්ලපිත්තය",
     "අමු නෙල්ලි",
     "අරළුප්පිටි",
+    "ආර්තව ක්ෂය",
     "ආස්ථාපනෝපග",
     "ඇඹුල් මසන්",
     "ඉඟුරුපියලි",
+    "උන්මාදයෙහි",
+    "ඌරුස්තම්භය",
     "ඌසිකාන්දම්",
     "එළපිටවක්කා",
     "කටුවැල්බටු",
     "කපුකිනිස්ස",
+    "කඵජ්වරයෙහි",
     "කරුවාඅරිසි",
     "කලාඳුරු අල",
     "කලු ඉරමුසු",
     "කහ කටුකරඩු",
     "කළු ඉරමුසු",
     "කළු බිංතල්",
+    "ක්‍රිමිරෝග",
     "ක්‍රිමිස්න",
     "කිඩාරම් අල",
     "කිරි කවෙලු",
     "කිහිරිපොතු",
     "කුංකුමප්පු",
+    "කුක්ෂි ශූල",
     "කුකුරුමාන්",
     "කුප්පමේනිය",
     "කුළුබඩු පස",
@@ -16059,7 +21199,9 @@
     "තිරස්සවාලු",
     "තීක්ෂ්යලෞහ",
     "තුත්තනාගම්",
+    "දණ්ඩාපතානක",
     "දියමිදෙල්ල",
+    "නාඩි ව්‍රණ",
     "නිදිකුම්බා",
     "නිල් අවරිය",
     "නිල්කටරොළු",
@@ -16067,9 +21209,15 @@
     "නෙළුම්ගේණු",
     "පංක පර්පටී",
     "පන්නා භස්ම",
+    "පරිණම ශූලය",
+    "පරිණාමශූලය",
     "ප්‍රවාහිකා",
+    "පාණ්ඩු රෝග",
     "පාර්ශ්වශූල",
+    "පාරිගර්භික",
     "පැඟිරිමාන්",
+    "පිත්ත ජ්වර",
+    "පිත්තජ්වරය",
     "පූඩලු දෙහි",
     "පෘශ්ණපර්ණි",
     "පෘෂ්ණපර්ණී",
@@ -16080,14 +21228,26 @@
     "බේත් අනෝදා",
     "බේදානම් ඇට",
     "බොරළුදමුනු",
+    "භගන්දරයෙහි",
     "මකුළුවැන්න",
+    "මණ්ඩලකුෂ්ඨ",
+    "මධුමේහ වලට",
+    "මධුමේහයෙහි",
+    "මන්දාග්නිය",
     "මාඑරමිණියා",
+    "මුත්‍රාඝාත",
     "මුද්ගපර්ණී",
     "මුද්‍රාශංඛ",
     "මුරුංගා ඇට",
     "මුහුදු පෙණ",
     "මුහුදු පෙන",
+    "මූත්‍ර කෘය",
+    "මූත්‍රාඝතය",
     "මූත්‍රාඝාත",
+    "රක්ත පිත්ත",
+    "රක්තපිත්තය",
+    "රක්තාතීසාර",
+    "රක්තාර්ශස්",
     "රත්කිහිරිය",
     "රතු නෙළුම්",
     "රසකිඳ පිටි",
@@ -16095,10 +21255,16 @@
     "රුක් අත්තන",
     "ලුණු අඹ ඇට",
     "වඳුරුමෑ ඇට",
+    "ව්‍රණයන්හි",
+    "වාත රක්තයට",
+    "වාත වෘද්ධි",
     "වාරාහීකන්ද",
     "වැටකේ අරළු",
+    "විෂමජ්වරයට",
     "වෛක්‍රාන්ත",
+    "ශිරෝ ග්‍රහ",
     "ශුක්‍ර ජනන",
+    "ශුක්‍රක්ෂය",
     "සංඥාස්ථාපන",
     "සන්නිනායම්",
     "සල්මැලියම්",
@@ -16111,7 +21277,12 @@
     "සුදුකිහිරි",
     "සුවඳ කොට්ට",
     "සූකිරි බවට",
+    "සූතිකා රෝග",
+    "සූතීකා රෝග",
+    "සූර්යාවර්ත",
     "සෙම්කොල්ලං",
+    "හනුස්තම්භය",
+    "හස්ති මේහය",
     "හීනටි හාල්",
     "හීන් අරත්ත",
     "හීන් ගොකටු",
@@ -16122,17 +21293,25 @@
     "අඤ්ජන කැට",
     "අට්ටික්කා",
     "අතිවිඩයම්",
+    "අන්තරායාම",
+    "අපස්මාරයට",
+    "අම්ලපිත්ත",
     "අමු ඉඟුරු",
+    "අර්ධවභේදක",
     "අලුකෙසෙල්",
     "අලුපුහුල්",
+    "ආමවාතයෙහි",
     "ඇට මිදුළු",
+    "උදර රෝගයට",
     "උඳුපියලිය",
+    "ඌරුස්තම්භ",
     "එරඬු තෙල්",
     "එළුමූත්‍ර",
     "කකුලුසුඟු",
     "කකුළුසුඟු",
     "කබරස මුල්",
     "කර්දමුංගු",
+    "කලාය ඛඤ්ජ",
     "කලු අත්තන",
     "කලුකොල්ලු",
     "ක්ෂුද්‍රා",
@@ -16149,8 +21328,10 @@
     "කොටදිඹුලා",
     "කොට්ටම්බා",
     "කොබෝවක්කා",
+    "ගණ්ඩ මාලා",
     "ගණ්ඩීරශාක",
     "ගම්මිරිස්",
+    "ග්‍රහණියට",
     "ග්‍රෑන්ස්",
     "ග්‍රෑම්ස්",
     "ගැටනෙටුල්",
@@ -16164,6 +21345,7 @@
     "චෝරපුෂ්පි",
     "චෝරපුෂ්පී",
     "ජලවේතස හණ",
+    "ජ්වරයන්හි",
     "තිත්තවැල්",
     "තුන්දුරුක",
     "තෘප්තිස්න",
@@ -16172,23 +21354,33 @@
     "දිමි බිජු",
     "දුටුසතුටු",
     "දුම්මැල්ල",
+    "ධාතුගත උණ",
     "නවසි පොල්",
+    "නාඩිව්‍රණ",
     "නාපිරිත්ත",
     "නාමල්දෙණු",
+    "පක්ෂාඝාතය",
     "පත්පාඩගම්",
     "පද්මකාෂ්ඨ",
+    "පරිණාමශූල",
+    "ප්ලීහ රෝග",
     "ප්ලීහෝදරය",
     "ප්‍රසාරණී",
     "ප්‍රියංගු",
+    "පාංගුල්‍ය",
+    "පාණ්ඩුරෝග",
+    "පිත්තජ්වර",
     "පුස්වැන්න",
     "බළල් ලුණු",
     "බ්‍රාහ්මී",
     "බාදාම් ඇට",
+    "බාහිරායාම",
     "බැමිතිරිය",
     "බිම්තඹුරු",
     "බොරඑදමුනු",
     "මදු බැබිල",
-    "මනෝව්‍යථා",
+    "මධු මේහයට",
+    "මන්දාග්නි",
     "මහඑන්සාල්",
     "මාදම් කොළ",
     "මානෙල් අල",
@@ -16196,7 +21388,8 @@
     "මිලිලීටර්",
     "මුං වැන්න",
     "මුරාමාංසි",
-    "මූත්‍රදෝෂ",
+    "මූත්‍ර කෘ",
+    "රක්තපිත්ත",
     "රත්නිටුල්",
     "රත්නෙටුල්",
     "රත්නෙටොල්",
@@ -16206,21 +21399,32 @@
     "රාජයක්ෂ්ම",
     "රුක්අත්තන",
     "රුචක ලුණු",
+    "ලාලා මේහය",
     "ලේවා ලුණු",
     "වන මීපැණි",
     "වයඃස්ථාපන",
     "වල් ඉඟුරු",
+    "වාත රක්තය",
+    "වාතරක්තයට",
     "වාල්මොළඟු",
     "වැටකෙයියා",
+    "විචර්චිකා",
+    "විචර්විකා",
     "විරේචනෝපග",
     "විශ්වදේවා",
+    "විෂම ජ්වර",
     "විෂමජ්වරය",
     "වෘක්ෂරුහා",
     "වෘක්ෂාම්ල",
     "වෘද්ධදාරක",
     "වෙඩි ලුණු",
     "ශාරංගෂ්ඨා",
+    "ශිරඃකම්පය",
+    "ශිරොග්‍රහ",
+    "ශීත පිත්ත",
     "ශීතපිත්තය",
+    "ශීර්ෂ ශූල",
+    "ශුක්‍රමේහ",
     "සැවැන්දරා",
     "සීනක්කාරං",
     "සුගන්ධවචා",
@@ -16231,11 +21435,15 @@
     "සුරත්මැටි",
     "සුවඳකොට්ට",
     "සෙප්පාඩිය",
+    "හනුස්තම්භ",
     "හාතාවාරිය",
     "හීන් දෙමට",
+    "හෘද්‍රෝගය",
     "හෙළනිටුල්",
     "හෙළනෙළුම්",
     "අක්මැල්ල",
+    "අතීසාරයට",
+    "අපස්මාරය",
     "අපාමාර්ග",
     "අම්ලවෙතස",
     "අම්ලවේතස",
@@ -16246,22 +21454,31 @@
     "අශ්මන්තක",
     "අසමෝදගම්",
     "අස්වැන්න",
+    "ආමශූලයනට",
     "ඇට්ටේරිය",
     "ඇඹරැල්ලා",
     "ඉඟිනි ඇට",
     "ඉරිවේරිය",
     "උක්හකුරු",
     "උගුරැස්ස",
+    "උදර රුජා",
+    "උදාවර්‍ත",
+    "උන්මාදයට",
     "උනු වතුර",
     "ඌරු තෙල්",
     "එරඬුතෙල්",
     "එලගව ගොම",
     "එළකටරොළු",
     "ඒකාවේරිය",
+    "කටී ශූලය",
+    "කටීග්‍රහ",
     "කටුකරෝසන",
     "කණ්ඩුස්න",
     "කම්පිල්ල",
     "කරල්රුබෝ",
+    "කර්ණ ශූල",
+    "කර්ණනාදය",
+    "කලායඛඤ්ජ",
     "කලුඅගිල්",
     "කලුවා අල",
     "කසඹිලියා",
@@ -16278,22 +21495,34 @@
     "කීන අරටු",
     "කුඩාමසන්",
     "කුරිඤ්ඤං",
+    "කුෂ්ඨවලට",
     "කුෂ්ඨස්න",
+    "කෘමිරෝගය",
     "කෙම්වැල්",
     "කොරාසානි",
     "කෝමාරිකා",
+    "ඛාලිත්‍ය",
+    "ගණ්ඩමාලා",
     "ගස්කෑලිය",
     "ගස්පෙනෙල",
+    "ග්‍රන්ථි",
+    "ග්‍රහණිය",
     "ගෘද්ධරනඛ",
+    "ගෘධ්‍රසි",
     "ගොඩකදුරු",
     "ගෝමූත්‍ර",
     "චාතුර්ථක",
-    "ත්‍රිදෝෂ",
+    "ජ්වරයෙහි",
+    "තන්ද්‍රා",
+    "තමකශ්වාස",
     "තිත්තලබු",
     "තිප්පිලි",
     "තිලෝගුරු",
     "තෙලකීරිය",
     "තේජපත්‍ර",
+    "දන්ත භේද",
+    "දන්තහර්ෂ",
+    "දාහයන්හි",
     "දිය හබරල",
     "දියපරඬලා",
     "දියමන්ති",
@@ -16302,6 +21531,9 @@
     "දෝර වැලි",
     "නිල් කැට",
     "නුග අරළු",
+    "පක්ෂාඝාත",
+    "ප්ලීහරෝග",
+    "ප්‍රදරයට",
     "ප්‍රමේහය",
     "ප්‍රසෘති",
     "පාංශුලවණ",
@@ -16310,13 +21542,19 @@
     "පීතකරෝසන",
     "පුෂ්පරාග",
     "පුස්වැල්",
+    "පූතිකර්ණ",
     "බඹර පැණි",
+    "බහිරායාම",
+    "බාධිර්යය",
+    "බාධීර්යය",
     "බිංකොහොඹ",
     "මකුළු ඇට",
     "මඟුල්කරඳ",
     "මඩපුෂ්කර",
     "මද්‍යසාර",
+    "මදාත්‍යය",
     "මදුරුතලා",
+    "මධුමේහයට",
     "මයිල මල්",
     "මල බුලත්",
     "මලිත මල්",
@@ -16326,6 +21564,7 @@
     "මහ අසමෝද",
     "මහ බැබිල",
     "මාංස මස්",
+    "මාංසක්ෂය",
     "මාණික්‍ය",
     "මාත්‍රාව",
     "මාෂපර්ණි",
@@ -16334,8 +21573,10 @@
     "මීමුරුවට",
     "මුංවැන්න",
     "මුවකීරිය",
+    "මූත්‍රකෘ",
     "මූදුලුණු",
     "යක්ටේරිය",
+    "රක්තක්ෂය",
     "රත්හඳුන්",
     "රතු සාරණ",
     "රන් රිදී",
@@ -16347,15 +21588,27 @@
     "වඳුරු මෑ",
     "වර්ණකාරක",
     "වල් දෙල්",
+    "වාත රක්ත",
+    "වාතකණ්ටක",
+    "වාතරක්තය",
     "විඩ් ලවණ",
     "විද්‍රධි",
     "විද්‍රැම",
+    "විප්ලුතා",
+    "විශ්වාචි",
+    "විශ්වාචී",
     "විෂමජ්වර",
+    "විසූචිකා",
     "ශත පුෂ්ප",
+    "ශ්විත්‍ර",
     "ශාලපර්ණි",
     "ශාලපර්ණී",
+    "ශිරඃ ශූල",
+    "ශිරඃකම්ප",
     "ශීතපිත්ත",
     "ශීතලචීනි",
+    "ශුක්ලමේහ",
+    "ශෝථයන්හි",
     "සංස්කරණය",
     "සන්ධානීය",
     "සවුකෙන්ද",
@@ -16363,6 +21616,7 @@
     "ස්වරකාරක",
     "ස්වේදෝපග",
     "සාදික්කා",
+    "සිකතාමේහ",
     "සිඳුලුණු",
     "සිවංගුරු",
     "සීහලීජටා",
@@ -16373,15 +21627,28 @@
     "සුවසලුණු",
     "සෙංකොට්ට",
     "සේපාලිකා",
+    "හනුග්‍රහ",
+    "හික්කාවට",
     "හීතණ ඊතණ",
+    "හෘද් රෝග",
+    "හෘද්‍රෝග",
     "හෙල්මැලි",
     "අංකෙන්ද",
     "අක්කපාන",
+    "අජීර්ණය",
+    "අතීසාරය",
     "අන්නාසි",
     "අඳු ඇටු",
+    "අපස්මාර",
     "අර්ධගඤව",
     "අරිමේදා",
+    "අවබාහුක",
     "අෂ්ටපදී",
+    "අසෘද්දර",
+    "ආක්ෂේපක",
+    "ආම ශූලය",
+    "ආමජ ශූල",
+    "ආමවාතයට",
     "ඇත්අඟුන",
     "ඇත්කිරි",
     "ඇද්දෙමට",
@@ -16391,7 +21658,11 @@
     "උක්මුල්",
     "උක්සීනි",
     "උණකපුරු",
+    "උදර රෝග",
+    "උදර ශූල",
+    "උදාවර්ත",
     "උදුම්බර",
+    "උන්මාදය",
     "උනුවතුර",
     "උළුහාල්",
     "එන්සාල්",
@@ -16399,31 +21670,43 @@
     "ඕලු මල්",
     "කයිප්පු",
     "කරපිංචා",
+    "කර්ණනාද",
+    "කර්ණපාක",
+    "කර්ණශූල",
     "කලාඳුරු",
     "කලුදුරු",
     "කස්තුරි",
     "කළු උක්",
     "කළුදුරු",
     "කළුලුණු",
+    "ක්‍රිමි",
     "කාන්දම්",
     "කාමරංගා",
     "කිරිබදු",
     "කුණුකරඳ",
     "කුළුරෑණ",
+    "කෘමිරෝග",
     "කොට්ටම්",
     "කොබුගස්",
     "කොබෝලීල",
     "කොල්ලන්",
     "කොවක්කා",
     "ගංසූරිය",
+    "ගණ්ඩමාල",
     "ගම්මාලු",
+    "ගලග්‍රහ",
     "ගල්ලුණු",
+    "ග්‍රහණි",
     "ග්‍රහණී",
     "ග්‍රෑම්",
+    "ගිරෝරෝග",
     "ගුරුල්ල",
     "ගූරැන්ද",
+    "ගෘඩ්රසි",
     "ගොටුකොළ",
     "ජටාමාංස",
+    "ජ්වරයනට",
+    "ජ්වරයන්",
     "ජීවන්ති",
     "ජීවන්නී",
     "තන කිරි",
@@ -16439,6 +21722,8 @@
     "ප්‍රයෝග",
     "ප්‍රවාල",
     "ප්‍රසෘත",
+    "ප්‍රසෙක",
+    "ප්‍රසේක",
     "පාෂාණම්",
     "පැපිලිය",
     "පැපිළිය",
@@ -16447,11 +21732,13 @@
     "පොල් රා",
     "පොල්පලා",
     "බඹර ඉටි",
+    "බාහුශෝෂ",
     "බිම්නිඹ",
     "බුරුල්ල",
     "බොලිද්ද",
     "භල්ලාතක",
     "මංචාඩිය",
+    "මක්කල්ල",
     "මධුරිකා",
     "මලිතමල්",
     "මසන් ඇට",
@@ -16460,6 +21747,7 @@
     "මහාමේදා",
     "මාසක්කා",
     "මිදෙල්ල",
+    "මින්මින",
     "මී කිරි",
     "මී තෙල්",
     "මී පැණි",
@@ -16469,6 +21757,8 @@
     "යකුවනසු",
     "රත් ඇල්",
     "රත්තිකා",
+    "රත්පිතට",
+    "රත්පිත්",
     "රතුලූනු",
     "රතුසාරණ",
     "රසාඤ්ජන",
@@ -16483,20 +21773,26 @@
     "ලුණුවරණ",
     "ලුණුවිල",
     "වරාකිරි",
+    "වලිප්පු",
     "වසාවාසි",
     "වසාවාසී",
     "වළඟසාල්",
+    "වාතරක්ත",
     "වැල්මදට",
+    "වෘද්ධිය",
     "වෘධදාරක",
     "ශතපුෂ්ප",
+    "ශ්වාසයට",
     "ශ්වාසහර",
     "ශ්‍රමහර",
-    "ශාන්තිය",
     "ශිරෝරෝග",
     "ශිලාජතු",
+    "ශෛත්‍යය",
+    "ශෝථයෙහි",
     "සක් හක්",
     "සමන්මල්",
     "සවරලොත්",
+    "ස්වරභේද",
     "සැටදාවී",
     "සින්දුර",
     "සිරිවටු",
@@ -16504,17 +21800,30 @@
     "සුදු අබ",
     "සුවඳ තණ",
     "හංසපාදී",
+    "හික්කාව",
     "හිරියල්",
+    "හිසරුජා",
     "හීන්දම්",
+    "හෘද්රෝග",
     "අක්මොට",
+    "අජිර්ණ",
+    "අජීර්ණ",
     "අතිබලා",
+    "අතිසාර",
+    "අතීසාර",
     "අනුපාන",
+    "අපතානක",
     "අබතෙල්",
     "අඹඇටමද",
+    "අර්දිත",
+    "අර්බුද",
     "අර්ශස්",
     "අරිමේද",
+    "අරුචිය",
     "අශ්මරී",
     "ආඩතෝඩා",
+    "ආම වාත",
+    "ආම ශූල",
     "ඇත්තෝර",
     "ඇප්සොඬ",
     "ඇල් වී",
@@ -16523,6 +21832,7 @@
     "ඉන්සල්",
     "ඉරමුසු",
     "උදත්තා",
+    "උන්මාද",
     "එලකිරී",
     "එල්වලු",
     "එළඔළිඳ",
@@ -16530,14 +21840,17 @@
     "එළුමස්",
     "කක්කෝල",
     "කටරොළු",
+    "කටීශූල",
     "කටුපෙඳ",
     "කපු ඇට",
     "කඵජ්වර",
     "කරිවිල",
     "කලඤ්චු",
     "කහ්ලාර",
+    "කාසයනට",
     "කැකිරි",
     "කැලෑහණ",
+    "කැස්සට",
     "කිතුල්",
     "කිහිරි",
     "කුමුදු",
@@ -16549,10 +21862,12 @@
     "කොල්ලු",
     "කොළොම්",
     "ගණ්ඩීර",
+    "ගලගණ්ඩ",
     "ගල්කිර",
     "ගැටතුඹ",
     "ගිතෙල්",
     "ගුඤ්ජා",
+    "ගුල්මය",
     "ගූගුල්",
     "ගෝරොචන",
     "ගෝලෝමී",
@@ -16560,6 +21875,7 @@
     "ඡර්දිය",
     "ජයන්තී",
     "ජලවේතස",
+    "ජ්වරයට",
     "ජ්වරහර",
     "ජීවණීය",
     "තනකිරි",
@@ -16570,6 +21886,7 @@
     "තිඹිරි",
     "තිරිඟු",
     "තුවරලා",
+    "තෘෂ්ණා",
     "ද්‍රෝණ",
     "දෑසමන්",
     "දිඹුල්",
@@ -16586,13 +21903,17 @@
     "නවසාරං",
     "නාගබලා",
     "නියඟලා",
+    "නීලිකා",
     "නෙරංචි",
     "නෙල්ලි",
     "නෙළුණු",
     "නෙළුම්",
     "පංචලවණ",
-    "ප්‍රබල",
+    "ප්‍රදර",
+    "පාණ්ඩු",
     "පාවට්ට",
+    "පිපාසය",
+    "පිපාසා",
     "පුහුල්",
     "බදුල්ල",
     "බබ්බුල",
@@ -16602,8 +21923,11 @@
     "බැබිලි",
     "බිංතල්",
     "බින්දු",
+    "බිහිරි",
     "බෙහෙරු",
     "බේඳුරු",
+    "භගන්දර",
+    "භ්‍රමය",
     "භාරංගී",
     "භාර්හී",
     "භේදනීය",
@@ -16619,13 +21943,17 @@
     "මී ඉටි",
     "මීකිරි",
     "මීපැණි",
+    "මුඛශෝෂ",
+    "මුච්ඡා",
     "මුඩමහණ",
     "මුර්වා",
     "මුරුවා",
     "මුව අං",
+    "මූච්ඡා",
     "මූනමල්",
     "මූර්වා",
     "යක්ෂ්ම",
+    "රත්පිත",
     "රත්රන්",
     "රතුවරා",
     "රසතැල්",
@@ -16635,15 +21963,19 @@
     "වන කපු",
     "වමනෝපග",
     "වල් අබ",
+    "ව්‍යංග",
     "වැල්මී",
     "වැලුක්",
+    "විබන්ධ",
     "විෂස්න",
+    "විසර්ප",
     "වෘද්ධි",
     "වෘහණීය",
     "ශංඛිණී",
     "ශඞඛිණී",
     "ශර්කරා",
     "ශල්ලකි",
+    "ශ්ලීපද",
     "ශ්වාසය",
     "සප්තලා",
     "සහදේවා",
@@ -16652,6 +21984,7 @@
     "හරන්කහ",
     "හරේණුක",
     "හිංගුල",
+    "හික්කා",
     "හීන්දද",
     "හෘද්‍ය",
     "ratti",
@@ -16663,19 +21996,28 @@
     "අන්දර",
     "අබපලා",
     "අබින්",
+    "අමදෝෂ",
     "අමුකහ",
     "අඹ ඇට",
     "අඹකොළ",
     "අරත්ත",
     "අරලිය",
+    "අරුචි",
+    "අරෝචක",
     "අවරිය",
     "අහ්රක",
+    "ආමදෝෂ",
+    "ආමවාත",
     "ආමශූල",
+    "ඇදුමට",
     "ඇල්වී",
     "ඉඟුරු",
     "ඉලුක්",
     "උණගොබ",
     "උත්පල",
+    "උදරයට",
+    "උදර්ද",
+    "උපදංශ",
     "එරබදු",
     "එල අබ",
     "එළ අබ",
@@ -16684,16 +22026,20 @@
     "ඔසබිය",
     "කංකෝල",
     "කට්වල",
+    "කණ්ඩු",
     "කනේරු",
     "කපුරු",
     "කර්ෂා",
     "කරාබු",
     "කවෙලු",
-    "ක්ෂයජ",
     "ක්ෂවක",
     "ක්ෂවත",
+    "කාමලා",
+    "කාසයට",
     "කාසහර",
     "කැකුණ",
+    "කැස්ස",
+    "කිටිභ",
     "කුඩුව",
     "කුශතණ",
     "කුෂ්ඨ",
@@ -16702,17 +22048,22 @@
     "කොට්ට",
     "කොහොඹ",
     "ගඩොලු",
+    "ගරවිෂ",
     "ගලිස්",
     "ග්‍රෑ",
+    "ගුල්ම",
     "ගොකටු",
     "ගොඩපර",
     "චිරතා",
     "ඡර්දි",
     "ජයපාල",
+    "ජලෝදර",
     "ජ්වරය",
     "තකුල්",
     "තළාටු",
+    "තිමිර",
     "තුවරී",
+    "තෘෂ්ණ",
     "තේක්ක",
     "තොටිල",
     "තොලබෝ",
@@ -16722,10 +22073,16 @@
     "නාරම්",
     "නිකුච",
     "පඹුරු",
+    "පරිදර",
     "පරූෂක",
     "පළොල්",
+    "ප්ලීහ",
     "පිච්ච",
+    "පිඩකා",
+    "පිපාස",
     "පිලිල",
+    "පීනසට",
+    "පීනස්",
     "පුපුල",
     "පුලිල",
     "පුලිළ",
@@ -16737,12 +22094,14 @@
     "බර්පර",
     "බැබිල",
     "බුලත්",
+    "භ්‍රම",
     "මදටිය",
     "මලබටු",
     "මාදම්",
     "මි.ලී",
     "මුවහං",
     "මෙවන්",
+    "මේහයට",
     "මොණරා",
     "යවකාර",
     "යසුණු",
@@ -16762,9 +22121,13 @@
     "වී ඇට",
     "වෙඬරු",
     "ශ්වාස",
+    "ශිතාද",
     "ශූර්ප",
+    "ශූලයට",
     "ශෛලෙය",
+    "ශෝථයට",
     "ශෝථහර",
+    "සන්තත",
     "සඳුන්",
     "සමදරා",
     "සමභාග",
@@ -16775,45 +22138,61 @@
     "සෘෂභක",
     "හණ ඇට",
     "හපුෂා",
+    "හලීමක",
     "අඩපල",
     "අතසි",
     "අනෝද",
+    "අපචී",
     "අබිං",
     "අරළු",
     "අශෝක",
     "ආඛාක",
+    "ආනාහ",
+    "ඇදුම",
     "ඇසතු",
     "ඉද්ද",
+    "උදරය",
     "එරඩු",
     "එරඬු",
     "ඔන්ස",
     "ඔළිඳ",
     "කංසා",
+    "කම්ප",
     "කර්ෂ",
     "කලන්",
     "කවඩි",
+    "ක්ලම",
+    "ක්ෂය",
+    "කාසය",
     "කිරි",
     "කිලෝ",
     "කුඩව",
+    "කෘමි",
     "කොසඹ",
+    "ඛඤ්ජ",
     "චොරක",
     "ජ්වර",
     "ජීවක",
     "ටංගණ",
     "තැල්",
     "තුලා",
+    "තූනී",
     "තෙබු",
     "තෝලා",
+    "දාලන",
+    "දාහය",
     "දිව්",
     "දුරු",
     "දෙමට",
     "දෙහි",
     "නියඳ",
+    "පංගු",
     "පටෝල",
     "පතඟි",
     "පබලු",
     "පලම්",
     "පැටී",
+    "පීනස",
     "බාලක",
     "බුලු",
     "බුළු",
@@ -16845,12 +22224,14 @@
     "වානේ",
     "විලඳ",
     "ශරාව",
+    "ශූලය",
     "ශෝථය",
     "සාරණ",
     "සීනි",
     "සුරා",
     "සේර්",
     "සේරු",
+    "හතිය",
     "හබරල",
     "හැඳි",
     "හික්",
@@ -16867,13 +22248,15 @@
     "ඉඳි",
     "ඊතණ",
     "උක්",
+    "උදර",
     "උඳු",
-    "කඵජ",
     "කඵල",
     "කරද",
     "කරඳ",
     "කරඹ",
     "කලං",
+    "කාච",
+    "කාස",
     "කෑල",
     "කොඳ",
     "කෝඨ",
@@ -16884,6 +22267,7 @@
     "තෝර",
     "තෝල",
     "දම්",
+    "දාහ",
     "දැව",
     "දොඹ",
     "නබී",
@@ -16896,6 +22280,7 @@
     "භාග",
     "මල්",
     "මාෂ",
+    "මේහ",
     "මොර",
     "රෝස",
     "ලෞහ",
@@ -16906,6 +22291,7 @@
     "ශථී",
     "ශයී",
     "ශාණ",
+    "ශූල",
     "ශෝථ",
     "සපු",
     "සමව",
@@ -16916,7 +22302,6 @@
     "අබ",
     "අඹ",
     "උණ",
-    "කඵ",
     "කහ",
     "ගණ",
     "තඹ",
@@ -16929,6 +22314,7 @@
     "මී",
     "යව",
     "ලී",
+    "වණ",
     "වේ"
   ],
   "suffixes": [

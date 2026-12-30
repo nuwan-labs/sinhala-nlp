@@ -138,7 +138,7 @@ def layer1_shacl(data_graph, shapes_ttl_path, out_violations):
     }
 
 
-def layer1_anchors(nodes, anchors):
+def layer1_anchors(nodes, edges, anchors):
     out = {"positive_disease_tm2": [], "positive_plant_powo": [],
            "negative_unresolved_vernacular": []}
 
@@ -152,6 +152,8 @@ def layer1_anchors(nodes, anchors):
     plant_by_si = {n.get("canonical_si"): n
                    for n in nodes.values()
                    if n.get("@type") == "Plant" and n.get("canonical_si")}
+
+    treated = {e["to"] for e in edges if e["@type"] == "TREATS"}
 
     # Positive disease checks
     for a in anchors.get("positive_disease_tm2", []):
@@ -169,7 +171,8 @@ def layer1_anchors(nodes, anchors):
             "expected_tm2": a["expected_tm2"],
             "actual_tm2": ext.get("icd11_tm2"),
             "rubric_match": ok_rub,
-            "pass": bool(ok_tm2 and ok_rub),
+            "has_treats_edge": n["@id"] in treated,
+            "pass": bool(ok_tm2 and ok_rub and n["@id"] in treated),
         })
 
     # Positive plant checks
@@ -563,7 +566,7 @@ def main():
     print("  SHACL …")
     shacl = layer1_shacl(turtle, args.shapes, out_dir / "shacl_violations.ttl")
     print("  anchors …")
-    anchor_res = layer1_anchors(nodes, anchors)
+    anchor_res = layer1_anchors(nodes, edges, anchors)
     print("  provenance + ID format …")
     prov = layer1_provenance_id(nodes, edges,
                                 anchors["required_node_provenance"],

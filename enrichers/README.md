@@ -20,7 +20,7 @@ identifies as the *external-ID-binding stage* (§7).
 
 ```bash
 # extra deps beyond the resolver venv
-.venv/bin/pip install requests rapidfuzz
+.venv/bin/pip install requests aksharamukha
 ```
 
 For ICD-11, register at `https://icd.who.int/icdapi` and put your
@@ -57,7 +57,7 @@ ICD_CLIENT_SECRET=…
 | Enricher | Coverage | Notes |
 |---|---|---|
 | POWO botanical | **69 / 85 (81 %)** — 36 already-modern names + 33 19th-century synonyms resolved to modern accepted names. 14 no-match (mostly false-positive gloss fragments like "Magadha country", "Vedic inf"). 2 zoological (Columba, Coluber) correctly rejected. | First run end-to-end took ~25 s. |
-| ICD-11 TM2 mapper | **49 / 56 (88 %)** matched. Of 10 anchor terms (`jvara, kāsa, śvāsa, kuṣṭha, gulma, arśas, meha, aśmarī, udāvarta, ānāha`), 9 map to the correct TM2 code. Match-method breakdown: 20 sanskrit_exact · 4 sanskrit_fuzzy_high · 8 sanskrit_prefix · 8 sanskrit_compound_head · 10 english_keyword · 7 unmatched. | First crawl ~30 s; subsequent runs offline. |
+| ICD-11 TM2 mapper | **182 disease terms** (130 WHO ICD-11 Traditional Medicine Module 2 codes) found in the indication texts; 158 by exact match with the Sanskrit names the WHO lists, 24 through a reviewed list. All 10 anchor terms have the expected code. In a blind check of 45 random indication texts, 133 of the 134 terms it linked were confirmed, and it linked 134 of the 251 conditions the annotator listed (the earlier mapper: 46). | First crawl ~30 s; subsequent runs offline. |
 
 ## How matching works (ICD-11 TM2)
 
@@ -75,37 +75,30 @@ For example, `SL41` (Cough disorder) has the indexTerm
 (a) kāsaḥ  (b) Irumal nōy  (c) Su‘āl-o-Surfa
 ```
 
-The mapper parses these, builds a separate index for the Ayurveda
-column, and matches in five tiers:
+The mapper reads every indication text (`ප්‍රයෝග`), transliterates each word
+and word pair, and compares it with the Ayurveda column:
 
-1. **Sanskrit exact** — sandhi-stripped deburred lemma equals the
-   indexed Sanskrit term. Confidence 1.00.
-2. **Sanskrit high-fuzzy** (rapidfuzz ratio ≥ 88) — catches
-   singular/plural variants like `arśas` ↔ `arśaḥ`. Confidence 0.85–1.0.
-3. **Sanskrit prefix or compound-head** — Sanskrit compounds have
-   their head on the right, so `kuṣṭha` is the head of
-   `dhātugatakuṣṭha`. Multiple matching variants vote for the parent
-   entity, which keeps `kuṣṭha` → SN49 (Integumentary disorder)
-   rather than a specific sub-type. Confidence 0.85.
-4. **Sanskrit low-fuzzy** (ratio 85–87) — secondary fuzzy. Confidence
-   0.85–0.87.
-5. **English-gloss keyword** — last resort: the Monier-Williams gloss
-   contains a disease keyword (fever, cough, …) that matches a TM2
-   entity's English title. Confidence 0.55.
+1. **`sanskrit_exact`** (confidence 1.00) — the term is in the WHO list.
+   Sinhala case endings and vowel length are ignored; consonants are not.
+   Pairs are tried first, so `විෂම ජ්වර` is intermittent fever, not fever.
+2. **`reviewed`** (confidence 0.80) — Sinhala words (`උණ`), synonyms and OCR
+   spellings listed in `data/lexicons/indication_overrides.json`, each with a
+   note. These choices have not been checked by an Ayurvedic physician.
 
-The lower-confidence tiers are flagged in the `matched_via` field, so
-downstream consumers can filter on `confidence ≥ τ`.
+The same file lists look-alikes to skip (`වර්ධනය` "increase"). Sentences that
+say "not suitable for" (`අහිත`, `නොයෙදේ`) are left out. When the WHO lists a
+term under several codes, the others are in `tm2_alternatives`.
+
+`indication_terms.py` holds the text search; the KG builder and the gazetteer
+use it too, so all three agree.
 
 ## Known limits
 
-- Some less-common Ayurvedic conditions don't yet have a TM2 code (TM2
-  prioritises India's most-common nosology). 7/56 of our terms fall
-  here — flagged as `matched_via: null` in the output.
-- The English-keyword tier (tier 5) can over-fire on glosses with
-  multiple disease keywords (e.g. `ānāha` whose gloss mentions
-  "urinary" matches `SR82 Excessive urine pattern` incorrectly). The
-  Sanskrit tiers fire first when possible; the English tier is only
-  used when all Sanskrit tiers fail.
+- Many plain Sinhala phrases for symptoms ("redness of the eyes",
+  fractures, poisons) are not linked yet, nor are conditions without a
+  TM2 entry.
+- A TREATS edge means that the text names the condition as an indication.
+  It says nothing about whether the formula works.
 - POWO no-matches include false positives from the upstream resolver's
   botanical-Latin extractor — gloss fragments like `Magadha country`
   that *look* like Latin binomials. Real plant binomials nearly all

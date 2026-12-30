@@ -46,13 +46,13 @@ report.
 ## Current v1 build
 
 ```
-Nodes  4 143 total
+Nodes  4 276 total
   ── Plant            3 113
         310 resolved to Sanskrit (with the resolver's lemma + gloss)
       2 803 unresolved (Sinhala surface forms only — awaiting R3/R4
             lexicons for tadbhava + vernacular normalisation)
   ── Formulation        846   (Vol I structured + Yogamālāva)
-  ── Disease             49   (47 with ICD-11 TM2 codes from the enricher)
+  ── Disease            182   (all with ICD-11 TM2 codes from the enricher)
   ── Mineral             52   (e.g. saindhava-lavaṇa, gandhaka, bhasma family)
   ── PharmacologicalProperty  50   (mahā-kaṣāya groups)
   ── AnimalOrigin        18
@@ -60,9 +60,9 @@ Nodes  4 143 total
                                 gulika, ariṣṭa, avaleha, bhasma)
   ── Route                5   (oral, anuvāsana, nasya, basti, abhyaṅga)
 
-Edges 12 018 total
+Edges 13 734 total
   ── CONTAINS         10 268   one per ingredient cell (Vol I)
-  ── TREATS              562   formula → disease, mapped via prose-lexicon
+  ── TREATS            2 278   formula → disease, terms found in the indication text
                                 resolution + ICD-11 TM2 lookup
   ── HAS_PROPERTY        436   substance → mahā-kaṣāya group
   ── DOSED_WITH          217   formula → vehicle (madhu, ghṛta, sesame oil,

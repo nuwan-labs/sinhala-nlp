@@ -9,34 +9,26 @@ international standard for Ayurveda/Siddha/Unani disease classification
 (released February 2025, 529 codes across 18 chapters).
 
 This script:
-  1. Authenticates against the WHO ICD-11 API (OAuth2 client_credentials).
-     Credentials read from environment variables ICD_CLIENT_ID and
-     ICD_CLIENT_SECRET (or a .env file in the working directory).
-  2. Walks the TM2 hierarchy once and caches every entity to disk
-     (data/lexicons/icd11_tm2_cache.json). Subsequent runs are offline
-     unless --refresh is passed.
-  3. Builds an in-memory index of TM2 entities keyed on lower-cased
-     ASCII forms of their titles, synonyms, and definition keywords.
-  4. Walks our resolver outputs (prose_lexicon, ingredients_lexicon,
-     names_lexicon) to find Sanskrit indication terms (i.e. directly
-     resolved tatsama with disease-related MW glosses).
-  5. For each indication term, attempts to match in order:
-        a) exact (case-insensitive, deburred) match on TM2 title or
-           synonym
-        b) substring match on TM2 title or synonym
-        c) fuzzy match (rapidfuzz partial_ratio ≥ 85) — flagged as
-           low-confidence
-        d) English-gloss-keyword match against TM2 definition
+  1. Walks the TM2 hierarchy once and caches every entity to disk
+     (data/lexicons/icd11_tm2_cache.json). Later runs are offline unless
+     --refresh is passed. The crawl needs ICD_CLIENT_ID and
+     ICD_CLIENT_SECRET (environment, or a .env file).
+  2. Indexes the entities by the Sanskrit names the WHO lists for them.
+  3. Reads every indication text (`ප්‍රයෝග`), transliterates its words and
+     word pairs, and keeps those whose Sanskrit form is in the index
+     ("sanskrit_exact").
+  4. Applies data/lexicons/indication_overrides.json: Sinhala words, OCR
+     spellings and synonyms ("reviewed"), and look-alikes to skip.
+
+There is no fuzzy or gloss-keyword matching: it linked prabala "strong" to
+neck pain and kaphaja "phlegm-born" to a urinary disorder.
 
 WRITES
   data/lexicons/icd11_tm2_cache.json         crawl cache (re-usable)
   data/lexicons/indication_icd11_tm2.json    the actual mapping output
 
 USAGE
-  python enrichers/icd11_tm2_mapper.py [--refresh] [--anchors-only]
-
-  --refresh        force re-crawl of TM2 hierarchy
-  --anchors-only   run only on the 10 anchor terms (smoke test)
+  python enrichers/icd11_tm2_mapper.py [--refresh]
 """
 import argparse
 import json
@@ -53,12 +45,9 @@ try:
 except ImportError:
     sys.exit("requests is required:  pip install requests")
 
-# Optional fuzzy matcher
-try:
-    from rapidfuzz import fuzz
-    HAS_FUZZY = True
-except ImportError:
-    HAS_FUZZY = False
+from aksharamukha import transliterate
+
+from indication_terms import find_terms, nfc, stems
 
 
 # ── config ───────────────────────────────────────────────────────────────────
@@ -68,23 +57,11 @@ USER_AGENT = "sinhala-medicine-nlp/1.0"
 
 RATE_LIMIT_S = 0.10
 TIMEOUT_S    = 20
-FUZZY_THRESHOLD = 85   # 0–100
 
 # Anchor list — well-known Sanskrit indication terms; the 10 of these
 # should all map to specific TM2 codes (smoke-test).
 ANCHORS = ["jvara", "kāsa", "śvāsa", "kuṣṭha", "gulma",
            "arśas", "meha", "aśmarī", "udāvarta", "ānāha"]
-
-# MW gloss keywords that mark a term as a disease/condition.
-DISEASE_KEYWORDS = re.compile(
-    r"\b(fever|disease|disorder|cough|pain|ulcer|swelling|inflammation|"
-    r"piles|asthma|haemorrhoid|consumption|leprosy|spleen|urin\w*|"
-    r"colic|diarrhoea|dropsy|stone|jaundice|gout|bile|phlegm|wind|"
-    r"tumour|distension|wound|haemorrhage|abscess|leucoderma|"
-    r"breathing|panting|syndrome|obstruction|constipation|catarrh|"
-    r"flatulence|vomiting|loss\s+of\s+appetite)\b",
-    re.IGNORECASE,
-)
 
 
 # ── helpers ──────────────────────────────────────────────────────────────────
@@ -248,39 +225,22 @@ def crawl_tm2(cache_path: Path) -> dict:
     return entities
 
 
-# ── indication-term collection from our lexicons ────────────────────────────
-def collect_indication_terms(repo_root: Path) -> list[dict]:
-    """Return list of {lemma_iast, sinhala_surface, gloss, freq}."""
-    lex_dir = repo_root / "data/lexicons"
-    seen_lemmas = {}
-    for fname in ["prose_lexicon.json", "ingredients_lexicon.json",
-                  "names_lexicon.json"]:
-        path = lex_dir / fname
-        if not path.exists():
-            continue
-        d = json.load(open(path, encoding="utf-8"))
-        for sur, rec in d.items():
-            if not rec.get("resolved"):
-                continue
-            for w in rec.get("words", []):
-                if w.get("method") != "direct":
-                    continue
-                lemma = w.get("lemma")
-                gloss = w.get("gloss") or ""
-                if not lemma or not gloss:
-                    continue
-                if not DISEASE_KEYWORDS.search(gloss):
-                    continue
-                if lemma in seen_lemmas:
-                    seen_lemmas[lemma]["freq"] += rec.get("freq", 0)
-                    continue
-                seen_lemmas[lemma] = {
-                    "lemma_iast": lemma,
-                    "sinhala_surface": w.get("word"),
-                    "gloss": gloss,
-                    "freq": rec.get("freq", 0),
-                }
-    return sorted(seen_lemmas.values(), key=lambda x: -x["freq"])
+# ── Sanskrit keys ────────────────────────────────────────────────────────────
+def iast_key(s: str) -> str:
+    """Comparison key for an IAST term: no hyphens, spaces or case ending, and
+    no vowel length, which Sinhala spelling often gets wrong. The consonants
+    stay distinct, so sandhi ('joint') does not match ṣaṇḍhī."""
+    s = unicodedata.normalize("NFC", (s or "").lower())
+    s = re.sub(r"[\s\-]", "", s)
+    s = re.sub(r"[ḥṁṃm]+$", "", s)
+    return s.translate(str.maketrans("āīūṝōŏēĕṃṁ", "aiuṛooeeṅṅ"))
+
+
+def lemma_of(label: str) -> str:
+    """'kāsaḥ' → 'kāsa', 'dhātugata-jvaraḥ' → 'dhātugatajvara'."""
+    s = unicodedata.normalize("NFC", label.lower())
+    s = re.sub(r"[\s\-]", "", s).replace("ō", "o").replace("ē", "e")
+    return re.sub(r"[ḥṁṃm]+$", "", s)
 
 
 # ── match a Sanskrit lemma to a TM2 entity ──────────────────────────────────
@@ -326,120 +286,89 @@ def build_match_index(entities):
     return sa_idx, en_idx
 
 
-def match(lemma, gloss, entities, sa_idx, en_idx):
-    """Return best match or None.
-    Tiers (in this order):
-      A. Sanskrit exact (sandhi-stripped deburred) match
-      B. Fuzzy (rapidfuzz.ratio ≥ 90) on a sandhi-stripped key — catches
-         singular/plural variants ('arśas' vs 'arśaḥ' → 'arsas' vs 'arsa')
-      C. Sanskrit compound head-or-prefix, with vote-by-entity
-      D. Lower-confidence fuzzy (85 ≤ ratio < 90)
-      E. English gloss keyword on title (last resort)
-    """
-    lemma_strip = sandhi_strip(deburr(lemma))
-    lemma_d = deburr(lemma)
-
-    # A — Sanskrit exact (sandhi-stripped)
-    if lemma_strip and lemma_strip in sa_idx:
-        uri, label, fref = sa_idx[lemma_strip][0]
+def build_term_index(entities, sa_idx):
+    """{iast_key: record}. If several entities list a term, one that names a
+    disorder wins over a pattern or an "Other specified …" one; the rest are kept in
+    tm2_alternatives."""
+    by_key = {}
+    for hits in sa_idx.values():
+        for uri, label, fref in hits:
+            by_key.setdefault(iast_key(label), []).append((uri, label, fref))
+    index = {}
+    for key, hits in by_key.items():
+        hits.sort(key=lambda h: (
+            entities[h[0]]["title"].startswith("Other specified"),
+            "disorder" not in entities[h[0]]["title"]))
+        uri, label, fref = hits[0]
         e = entities[uri]
-        return {"tm2_code":    e["code"] or None,
-                "tm2_uri":     e["uri"],
-                "tm2_title_en": e["title"],
-                "tm2_traditional_label": label,
-                "tm2_foundation_ref": fref,
-                "matched_via": "sanskrit_exact",
-                "confidence": 1.00}
+        index[key] = {
+            "lemma":        lemma_of(label),
+            "tm2_code":     e["code"] or None,
+            "tm2_uri":      e["uri"],
+            "tm2_title_en": e["title"],
+            "tm2_traditional_label": label,
+            "tm2_foundation_ref": fref,
+            "matched_via":  "sanskrit_exact",
+            "confidence":   1.00,
+        }
+        others = sorted({entities[u]["code"] for u, _, _ in hits} - {e["code"], ""})
+        if others:
+            index[key]["tm2_alternatives"] = others
+    return index
 
-    # B — High-confidence fuzzy (≥ 90). Catches singular/plural variants
-    # like 'arśas' vs 'arsa' that differ by one character.
-    if HAS_FUZZY and len(lemma_strip) >= 4:
-        best = (0.0, None, None)
-        for k, hits in sa_idx.items():
-            score = fuzz.ratio(lemma_strip, k)
-            if score > best[0]:
-                best = (score, k, hits[0])
-        if best[0] >= 88 and best[2]:
-            uri, label, fref = best[2]
-            e = entities[uri]
-            return {"tm2_code":    e["code"] or None,
-                    "tm2_uri":     e["uri"],
-                    "tm2_title_en": e["title"],
-                    "tm2_traditional_label": label,
-                    "tm2_foundation_ref": fref,
-                    "matched_via": "sanskrit_fuzzy_high",
-                    "confidence": round(best[0] / 100, 2)}
 
-    # B — Sanskrit head-of-compound match. In Sanskrit nominal compounds
-    # (samāsa) the semantic head is typically on the right, so 'kuṣṭha'
-    # is the head of 'dhātugatakuṣṭha' / 'aruṇakuṣṭha' / etc. We accept
-    # keys that startswith OR endswith the lemma, with a length cap to
-    # rule out coincidental substring matches.
-    #
-    # When multiple TM2 entities have matching variants, prefer the
-    # entity with the MOST matching variants (typically the parent
-    # category, which lists every sub-type). This corrects the obvious
-    # failure mode where a specific sub-type wins over the parent group.
-    if lemma_strip and len(lemma_strip) >= 4:
-        max_key_len = len(lemma_strip) * 3 + 5
-        candidates = [(k, hits) for k, hits in sa_idx.items()
-                      if (k.startswith(lemma_strip) or k.endswith(lemma_strip))
-                      and len(k) <= max_key_len]
-        if candidates:
-            # Vote per URI across all matching keys
-            uri_votes = Counter()
-            uri_first = {}
-            for k, hits in candidates:
-                for h in hits:
-                    uri_votes[h[0]] += 1
-                    uri_first.setdefault(h[0], (k, h))
-            best_uri, n_votes = uri_votes.most_common(1)[0]
-            k, h = uri_first[best_uri]
-            uri, label, fref = h
-            e = entities[uri]
-            via = "sanskrit_prefix" if k.startswith(lemma_strip) else "sanskrit_compound_head"
-            return {"tm2_code":    e["code"] or None,
-                    "tm2_uri":     e["uri"],
-                    "tm2_title_en": e["title"],
-                    "tm2_traditional_label": label,
-                    "tm2_foundation_ref": fref,
-                    "matched_via": via,
-                    "match_variants_count": n_votes,
-                    "confidence": 0.85}
+def load_reviewed(overrides, entities, index):
+    """{Sinhala form: record} for the reviewed terms."""
+    by_code = {e["code"]: e for e in entities.values() if e["code"]}
+    out = {}
+    for lemma, rule in overrides["terms"].items():
+        if "code" in rule:
+            e = by_code[rule["code"]]
+            rec = {"lemma": lemma, "tm2_code": e["code"], "tm2_uri": e["uri"],
+                   "tm2_title_en": e["title"]}
+        else:
+            rec = dict(index[iast_key(lemma)])     # KeyError = typo in the file
+        rec.update(matched_via="reviewed", confidence=0.80, note=rule["note"])
+        for form in rule["forms"]:
+            out[nfc(form)] = rec
+    return out
 
-    # D — Fuzzy match (move before C: high-confidence Sanskrit match
-    # beats English-keyword inference)
-    if HAS_FUZZY and len(lemma_strip) >= 4:
-        best = (0.0, None, None)
-        for k, hits in sa_idx.items():
-            score = fuzz.ratio(lemma_strip, k)
-            if score > best[0]:
-                best = (score, k, hits[0])
-        if best[0] >= FUZZY_THRESHOLD and best[2]:
-            uri, label, fref = best[2]
-            e = entities[uri]
-            return {"tm2_code":    e["code"] or None,
-                    "tm2_uri":     e["uri"],
-                    "tm2_title_en": e["title"],
-                    "tm2_traditional_label": label,
-                    "tm2_foundation_ref": fref,
-                    "matched_via": "sanskrit_fuzzy",
-                    "confidence": round(best[0] / 100, 2)}
 
-    # C — English-gloss-keyword last-resort match on English title
-    g = gloss.lower()
-    for kw_m in DISEASE_KEYWORDS.finditer(g):
-        kw = deburr(kw_m.group(0))
-        if not kw:
-            continue
-        for uri, e in entities.items():
-            if kw in deburr(e["title"]):
-                return {"tm2_code": e["code"] or None,
-                        "tm2_uri":  e["uri"],
-                        "tm2_title_en": e["title"],
-                        "matched_via": f"english_keyword:{kw}",
-                        "confidence": 0.55}
-    return None
+def collect_terms(formulas, index, reviewed, ignored):
+    """Find every disease term in the indication texts.
+    Returns {lemma: record with the surface forms seen and their counts}."""
+    cache = {}
+
+    def lookup(surface):
+        if surface not in cache:
+            cache[surface] = None
+            for stem in stems(surface):
+                if stem in ignored:
+                    break
+                hit = reviewed.get(stem) or index.get(
+                    iast_key(transliterate.process("Sinhala", "IAST",
+                                                   stem.replace(" ", ""))))
+                if hit:
+                    cache[surface] = hit
+                    break
+        return cache[surface]
+
+    mapping = {}
+    for entry in formulas:
+        for surface, hit in find_terms(entry.get("ප්‍රයෝග"), lookup, ignored):
+            rec = mapping.setdefault(hit["lemma"], {
+                **{k: v for k, v in hit.items() if k != "lemma"},
+                "surfaces": Counter()})
+            # The lemma as a whole is as certain as its best form.
+            if hit["confidence"] > rec["confidence"]:
+                rec.pop("note", None)
+                rec.update((k, v) for k, v in hit.items() if k != "lemma")
+            rec["surfaces"][surface] += 1
+    for rec in mapping.values():
+        rec["freq"] = sum(rec["surfaces"].values())
+        rec["sinhala_surface"] = rec["surfaces"].most_common(1)[0][0]
+        rec["surfaces"] = dict(rec["surfaces"].most_common())
+    return dict(sorted(mapping.items(), key=lambda kv: -kv[1]["freq"]))
 
 
 # ── main ─────────────────────────────────────────────────────────────────────
@@ -452,8 +381,6 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--refresh", action="store_true",
                     help="force re-crawl of TM2 hierarchy")
-    ap.add_argument("--anchors-only", action="store_true",
-                    help="smoke-test against ANCHORS list only")
     args = ap.parse_args()
 
     # 1. crawl or load cache
@@ -469,49 +396,29 @@ def main():
     sa_idx, en_idx = build_match_index(entities)
     print(f"index: {len(sa_idx)} Sanskrit keys, {len(en_idx)} English/other keys")
 
-    # 3. collect indication terms
-    if args.anchors_only:
-        terms = [{"lemma_iast": a, "sinhala_surface": "", "gloss": "", "freq": 0}
-                 for a in ANCHORS]
-        print(f"using {len(terms)} anchor terms for smoke-test")
-    else:
-        terms = collect_indication_terms(here)
-        # always include anchors so we know they hit
-        existing_lemmas = {t["lemma_iast"] for t in terms}
-        for a in ANCHORS:
-            if a not in existing_lemmas:
-                terms.append({"lemma_iast": a, "sinhala_surface": "",
-                              "gloss": "anchor (manual)", "freq": 0})
-        print(f"collected {len(terms)} indication terms from lexicons + anchors")
+    # 3. read the reviewed exceptions and the corpus
+    overrides = json.load(open(here / "data/lexicons/indication_overrides.json",
+                               encoding="utf-8"))
+    index = build_term_index(entities, sa_idx)
+    reviewed = load_reviewed(overrides, entities, index)
+    ignored = {nfc(s) for s in overrides["ignore"]}
+    formulas = []
+    for path in [*sorted((here / "data/structured").glob("*_structured.json")),
+                 here / "data/structured/yogamalawa/yogamalawa_structured_v2.json"]:
+        formulas += json.load(open(path, encoding="utf-8"))["entries"]
 
     # 4. match
-    mapping = {}
-    methods = Counter()
-    for t in terms:
-        m = match(t["lemma_iast"], t["gloss"], entities, sa_idx, en_idx)
-        if m:
-            mapping[t["lemma_iast"]] = {
-                **m,
-                "sinhala_surface": t["sinhala_surface"],
-                "gloss": t["gloss"][:200],
-                "freq":  t["freq"],
-            }
-            methods[m["matched_via"].split(":")[0]] += 1
-        else:
-            mapping[t["lemma_iast"]] = {"matched_via": None,
-                                        "sinhala_surface": t["sinhala_surface"],
-                                        "gloss": t["gloss"][:200],
-                                        "freq":  t["freq"]}
-            methods["unmatched"] += 1
+    mapping = collect_terms(formulas, index, reviewed, ignored)
 
     # 5. write
-    json.dump(mapping, open(out_path, "w", encoding="utf-8"),
-              ensure_ascii=False, indent=2)
-    n_ok = sum(1 for v in mapping.values() if v.get("matched_via"))
-    print(f"\nmatched {n_ok}/{len(terms)} ({100*n_ok/max(len(terms),1):.0f} %)")
-    for k, v in methods.most_common():
+    out_path.write_text(json.dumps(mapping, ensure_ascii=False, indent=2),
+                        encoding="utf-8")
+    print(f"\n{len(mapping)} disease terms, "
+          f"{sum(r['freq'] for r in mapping.values())} mentions "
+          f"in {len(formulas)} formulas")
+    for k, v in Counter(r["matched_via"] for r in mapping.values()).most_common():
         print(f"  {k:25s}: {v}")
-    print(f"\nwrote {out_path}")
+    print(f"wrote {out_path}")
 
     # 6. anchor smoke-test report
     print("\n=== anchor results ===")

@@ -7,7 +7,6 @@ INPUTS (read-only)
   data/structured/*_structured.json                  Vol I (tabular) entries
   data/structured/yogamalawa/yogamalawa_structured_v2.json  Yogamālāva (verse) entries
   data/lexicons/ingredients_lexicon.json             Sanskrit resolution per Sinhala ingredient
-  data/lexicons/prose_lexicon.json                   Sanskrit resolution for prose terms
   data/lexicons/names_lexicon.json                   Sanskrit resolution for formula-name words
   data/lexicons/botanical_candidates.json            Latin binomials extracted from MW glosses
   data/lexicons/botanical_powo.json                  Latin → POWO IPNI LSID + modern name
@@ -48,7 +47,10 @@ from datetime import datetime, timezone
 from pathlib import Path
 from itertools import combinations
 
-EXTRACTOR_VERSION = "kg_build_v1.5"
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "enrichers"))
+from indication_terms import find_terms, load_lookup                # noqa: E402
+
+EXTRACTOR_VERSION = "kg_build_v1.6"
 SCHEMA_VERSION    = "1.1"
 
 # Dosage normaliser (optional). Loaded once if the unit registry is present.
@@ -168,18 +170,6 @@ VEHICLE_HINTS = {
     "උනුවතුර":     ("uṣṇodaka",     "Warm water"),
 }
 
-# Disease-keyword regex (reused from icd11_tm2_mapper) — used to limit
-# which prose-lexicon lemmas we even attempt to match to TM2 codes.
-DISEASE_GLOSS = re.compile(
-    r"\b(fever|disease|disorder|cough|pain|ulcer|swelling|inflammation|"
-    r"piles|asthma|haemorrhoid|consumption|leprosy|spleen|urin\w*|"
-    r"colic|diarrhoea|dropsy|stone|jaundice|gout|bile|phlegm|wind|"
-    r"tumour|distension|wound|haemorrhage|abscess|leucoderma|"
-    r"breathing|panting|syndrome|obstruction|constipation|catarrh|"
-    r"flatulence|vomiting|loss\s+of\s+appetite)\b",
-    re.IGNORECASE,
-)
-
 
 # ── load inputs ──────────────────────────────────────────────────────────────
 def load_inputs(repo_root: Path, include_yogamalawa: bool):
@@ -212,7 +202,6 @@ def load_inputs(repo_root: Path, include_yogamalawa: bool):
 
     lex_dir = repo_root / "data/lexicons"
     ingredients_lex = jload(lex_dir / "ingredients_lexicon.json")
-    prose_lex       = jload(lex_dir / "prose_lexicon.json")
     names_lex       = jload(lex_dir / "names_lexicon.json")
     botanical_seed  = jload(lex_dir / "botanical_candidates.json")
     powo            = jload(lex_dir / "botanical_powo.json")
@@ -228,7 +217,7 @@ def load_inputs(repo_root: Path, include_yogamalawa: bool):
     return {
         "formulas": structured,
         "ingredients_lex": ingredients_lex,
-        "prose_lex": prose_lex,
+        "disease_lookup": load_lookup(lex_dir),
         "names_lex": names_lex,
         "botanical_seed": botanical_seed,
         "powo": powo,
@@ -452,7 +441,6 @@ def build_kg(inputs, max_cooccurrence=200, min_cooccurrence=3):
 
     # ── 4. Walk formulas ──
     ing_lex   = inputs["ingredients_lex"]
-    prose_lex = inputs["prose_lex"]
     mm_lookup = inputs.get("materia_medica", {})
     mm_stats  = {"confirmed": 0, "override": Counter(), "unresolved_classified": 0}
 
@@ -575,30 +563,19 @@ def build_kg(inputs, max_cooccurrence=200, min_cooccurrence=3):
                              provenance={**provenance, "matched_phrase": phrase})
                     seen_vehicles.append(v_id)
 
-        # 4d. TREATS — tokenize prayoga, match each token against prose_lex
-        #              + TM2 mapping
-        prayoga = nfc(e.get("ප්‍රයෝග") or "")
-        if prayoga:
-            seen_diseases = set()
-            for tok in prayoga.split():
-                tok = nfc(tok.strip(" ,.;:!?\"\'"))
-                rec = prose_lex.get(tok)
-                if not rec:
-                    continue
-                for w in rec.get("words", []):
-                    lemma = w.get("lemma")
-                    if not lemma or w.get("method") != "direct":
-                        continue
-                    if lemma in tm2_index:
-                        d_id = tm2_index[lemma]
-                        if d_id in seen_diseases:
-                            continue
-                        seen_diseases.add(d_id)
-                        add_edge("TREATS", f_id, d_id,
-                                 evidence_level="canonical_text",
-                                 provenance={**provenance,
-                                             "matched_lemma": lemma,
-                                             "matched_surface": tok})
+        # 4d. TREATS — disease terms in the indication text
+        seen_diseases = set()
+        for surface, lemma in find_terms(e.get("ප්‍රයෝග"), *inputs["disease_lookup"]):
+            d_id = tm2_index[lemma]
+            if d_id in seen_diseases:
+                continue
+            seen_diseases.add(d_id)
+            add_edge("TREATS", f_id, d_id,
+                     evidence_level="canonical_text",
+                     confidence=inputs["tm2"][lemma]["confidence"],
+                     provenance={**provenance,
+                                 "matched_lemma": lemma,
+                                 "matched_surface": surface})
 
         # 4e. CO_OCCURS — record plant-pairs for this formula
         for a, b in combinations(sorted(plant_ids_in_formula), 2):

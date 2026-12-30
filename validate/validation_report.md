@@ -1,17 +1,17 @@
 # KG Validation Report
 
-Generated: 2026-12-30T02:29:45+00:00
+Generated: 2026-12-30T02:40:31+00:00
 Schema version: v1.1
-Total nodes: 4143 · edges: 12018
+Total nodes: 4276 · edges: 13734
 
 ## Summary
 
 | Layer | Pass | Total | % |
 |---|---:|---:|---:|
 | 1 — anchor probe                          | 13 | 16 | 81.2 % |
-| 1 — provenance present (nodes)            | 4143 | 4143 | 100.0 % |
-| 1 — provenance present (edges)            | 12018 | 12018 | 100.0 % |
-| 1 — ID format                             | 4143 | 4143 | 100.0 % |
+| 1 — provenance present (nodes)            | 4276 | 4276 | 100.0 % |
+| 1 — provenance present (edges)            | 13734 | 13734 | 100.0 % |
+| 1 — ID format                             | 4276 | 4276 | 100.0 % |
 | 1 — Turtle file readable and complete     | YES | — | — |
 | 1 — JSON-LD file readable and complete    | YES | — | — |
 | 1 — SHACL conformance                     | YES | — | violations: 0 |
@@ -47,8 +47,8 @@ Total nodes: 4143 · edges: 12018
 {
   "edge_counts": {
     "CONTAINS": 10268,
+    "TREATS": 2278,
     "DOSED_WITH": 217,
-    "TREATS": 562,
     "IS_TYPE": 180,
     "HAS_PROPERTY": 436,
     "SUBSTITUTES_FOR": 155,
@@ -83,14 +83,15 @@ Total nodes: 4143 · edges: 12018
 
 ### ICD-11 TM2 re-verification (WHO authority)
 {
-  "carried_over_from": "2026-05-24T11:21:29+00:00 (not re-run; external IDs unchanged since)",
+  "carried_over_from": "2026-05-24T11:21:29+00:00 (not re-run)",
   "sample_size": 20,
   "agree": 20,
   "disagree": 0,
   "errors": 0,
   "agreement_pct": 100.0,
   "samples_disagree": [],
-  "samples_error": []
+  "samples_error": [],
+  "note": "Checked the earlier 49-term mapping; the new terms have not been re-checked against the live WHO API."
 }
 
 ## Layer 3 — Expert spot-check (sample for human review)

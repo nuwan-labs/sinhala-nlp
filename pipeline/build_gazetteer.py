@@ -15,7 +15,7 @@ INPUTS (read-only, from data/lexicons/)
                              → Ingredient  [NOT rhs_si — those are *substitutes*]
   mahakashaya_groups.json    substances → Ingredient ; gaṇa names → PharmacologicalProperty
   unit_equivalences.json     symbols (+ aliases) → Unit
-  indication_icd11_tm2.json  + prose_lexicon.json → Indication (Sinhala surface whose
+  indication_icd11_tm2.json  → Indication (Sinhala surface whose
                              resolved Sanskrit lemma maps to an ICD-11 TM2 code)
   botanical_powo.json        Latin binomials (kept in a SEPARATE latin index, not by_surface)
   VEHICLE_HINTS              (knowledge_graph/build.py) → Vehicle
@@ -191,22 +191,15 @@ def build():
     for label in LABEL_TO_STATE:
         g.add(label, "FieldLabel", f"field:{LABEL_TO_STATE[label]}", "LABEL_TO_STATE")
 
-    # 7. Indications — Sinhala prose surfaces whose resolved lemma maps to TM2.
-    tm2 = jload("indication_icd11_tm2.json")
-    prose = jload("prose_lexicon.json")
-    tm2_lemmas = {k for k, v in tm2.items() if (v or {}).get("matched_via")}
+    # 7. Indications — the disease terms the TM2 mapper found in the corpus.
     n_ind = 0
-    for surf, rec in (prose.items() if isinstance(prose, dict) else []):
-        for w in (rec.get("words") or []):
-            lemma = w.get("lemma")
-            if lemma and lemma in tm2_lemmas and w.get("method") == "direct":
-                code = (tm2.get(lemma) or {}).get("tm2_code")
-                g.add(surf, "Indication", f"disease:{slug(lemma)}", "icd11_tm2")
-                r = g.by_surface.get(nfc(surf).strip())
-                if r is not None:
-                    r.setdefault("icd11_tm2", code)
-                n_ind += 1
-                break
+    for lemma, rec in jload("indication_icd11_tm2.json").items():
+        for surf in rec["surfaces"]:
+            g.add(surf, "Indication", f"disease:{slug(lemma)}", "icd11_tm2")
+            r = g.by_surface.get(nfc(surf).strip())
+            if r is not None:
+                r.setdefault("icd11_tm2", rec["tm2_code"])
+            n_ind += 1
 
     by_surface = g.finalise()
 

@@ -1,26 +1,26 @@
 {
   "schema_version": "1.1",
-  "extractor_version": "kg_build_v1.5",
-  "built_at": "2026-12-30T02:26:36+00:00",
+  "extractor_version": "kg_build_v1.6",
+  "built_at": "2026-12-30T02:39:57+00:00",
   "nodes": {
-    "total": 4143,
+    "total": 4276,
     "by_type": {
       "PreparationType": 10,
       "Route": 5,
       "AnimalOrigin": 18,
       "Plant": 3113,
-      "Disease": 49,
+      "Disease": 182,
       "Formulation": 846,
       "Mineral": 52,
       "PharmacologicalProperty": 50
     }
   },
   "edges": {
-    "total": 12018,
+    "total": 13734,
     "by_type": {
       "CONTAINS": 10268,
+      "TREATS": 2278,
       "DOSED_WITH": 217,
-      "TREATS": 562,
       "IS_TYPE": 180,
       "HAS_PROPERTY": 436,
       "SUBSTITUTES_FOR": 155,
@@ -37,8 +37,8 @@
     "Plant_with_POWO_LSID": 35,
     "Plant_with_latin_name": 35,
     "Plant_with_POWO_pct_of_resolved": 11.3,
-    "Disease_with_ICD11_TM2": 47,
-    "Disease_total": 49
+    "Disease_with_ICD11_TM2": 182,
+    "Disease_total": 182
   },
   "materia_medica_authority": {
     "ingredients_confirmed": 3860,

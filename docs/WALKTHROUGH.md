@@ -135,7 +135,7 @@ final graph — every entity in the KG is grounded in one of them.
 | 3 | `mahakashaya_groups.json` | 82–90 | 50 ganas, 436 substance mentions | Caraka's therapeutic-action groupings — feeds `HAS_PROPERTY` edges |
 | 4 | `unit_equivalences.json` | 65–68 + 472–477 + 480–481 + 487–488 | 43 symbols, 6 systems | Multi-system mass/volume conversion to grams |
 | 5 | `ingredients_lexicon.json` etc. | computed from formula corpus | 983/256/1 040 terms | Sinhala→Sanskrit lemma map per field |
-| 6 | `botanical_powo.json` + `indication_icd11_tm2.json` | external APIs | 69 + 49 mappings | External-authority binding |
+| 6 | `botanical_powo.json` + `indication_icd11_tm2.json` | external APIs | 69 + 182 mappings | External-authority binding |
 
 Each lexicon is a separate atomic build step (steps **§9.1–§9.6**
 below). All produce machine-readable JSON; no manual annotation.
@@ -498,7 +498,7 @@ PROCESS   POWO: pykew API → IPNI LSID + modern accepted name + family.
           ICD-11 TM2: WHO OAuth2 + entity-tree crawl + 5-tier matcher
                        (exact / fuzzy_high / prefix / fuzzy_low / english).
 OUTPUT    data/lexicons/botanical_powo.json  →  69/85 (81 %) LSIDs
-          data/lexicons/indication_icd11_tm2.json  →  49/56 (88 %) TM2 codes
+          data/lexicons/indication_icd11_tm2.json  →  182 disease terms, 130 TM2 codes
 ```
 
 This is the **interoperability layer**. POWO LSIDs make our plants
@@ -550,8 +550,9 @@ STEP D  DOSED_WITH from anupāna:
             vehicle is typed AnimalOrigin (madhu/ghṛta/kṣīra) or Plant
             (sesame oil, castor oil, warm water).
 STEP E  TREATS from prayoga:
-            tokenise ප්‍රයෝග text; for each token, prose_lexicon →
-            Sanskrit lemma → tm2 lookup → emit TREATS(formulation, disease).
+            find the mapped disease terms in the ප්‍රයෝග text (word pairs
+            first; "not suitable for" sentences skipped) →
+            emit TREATS(formulation, disease).
 STEP F  CO_OCCURS:
             for every pair of Plant ingredients in this formula,
             increment co_pairs[(a,b)].
@@ -592,13 +593,13 @@ OUTPUT    knowledge_graph/{kg.jsonld, kg.cypher, kg.ttl, build_report.json}
 ### §10.4 Latest measured KG
 
 ```
-4 143 nodes  ·  12 018 edges
+4 276 nodes  ·  13 734 edges
 
 Nodes by type:
   Plant                       3 113
   Formulation                   846
   PharmacologicalProperty        50
-  Disease                        49
+  Disease                       182
   Mineral                        52
   AnimalOrigin                   18
   PreparationType                10
@@ -606,7 +607,7 @@ Nodes by type:
 
 Edges by type:
   CONTAINS                   10 268    (46.9% with quantity_grams, 6.5% with quantity_ml)
-  TREATS                        562
+  TREATS                      2 278
   HAS_PROPERTY                  436
   DOSED_WITH                    217
   CO_OCCURS                     200
@@ -1007,9 +1008,9 @@ sinhala-traditional-medicine-nlp/
 | Closed-vocabulary substances catalogued | 771 + 143 + 279 |
 | Sinhala-Sanskrit bridge resolution rate | 81 % / 77 % / 67 % |
 | POWO LSIDs assigned | 69 / 85 (81 %) |
-| ICD-11 TM2 codes assigned | 49 / 56 (88 %) |
-| KG nodes | 4 143 |
-| KG edges | 12 018 |
+| Disease terms with an ICD-11 TM2 code | 182 (130 codes) |
+| KG nodes | 4 276 |
+| KG edges | 13 734 |
 | CONTAINS edges with grams or ml | 53.4 % |
 | SHACL conformance | 100 % (0 violations) |
 | Provenance complete | 100 % (0 missing) |
@@ -1021,7 +1022,7 @@ sinhala-traditional-medicine-nlp/
 ## §18. The one-paragraph version
 
 A 525-page Sinhala medical reference becomes a queryable graph of
-**4 143 nodes and 12 018 edges**, bound to **WHO ICD-11 TM2** disease
+**4 276 nodes and 13 734 edges**, bound to **WHO ICD-11 TM2** disease
 codes and **POWO** plant identifiers. The pipeline is fully
 deterministic, fully audited, fully provenance-tracked. Everything in
 the graph traces back to a source page and a source span. The

@@ -1,30 +1,30 @@
 {
-  "generated_at": "2026-12-30T02:29:45+00:00",
+  "generated_at": "2026-12-30T02:40:31+00:00",
   "schema_version": "v1.1",
   "kg_size": {
-    "nodes": 4143,
-    "edges": 12018
+    "nodes": 4276,
+    "edges": 13734
   },
   "layer1": {
     "exports": {
       "turtle": {
         "ok": true,
-        "nodes": 4143,
-        "edges": 12018,
-        "triples": 193504
+        "nodes": 4276,
+        "edges": 13734,
+        "triples": 217277
       },
       "jsonld": {
         "ok": true,
-        "nodes": 4143,
-        "edges": 12018,
-        "triples": 181844
+        "nodes": 4276,
+        "edges": 13734,
+        "triples": 203901
       }
     },
     "shacl": {
       "conforms": true,
       "violation_count": 0,
       "report_text_summary": "Validation Report\nConforms: True\n",
-      "data_triples": 193504
+      "data_triples": 217277
     },
     "anchors": {
       "per_check": {
@@ -34,6 +34,7 @@
             "expected_tm2": "SP51",
             "actual_tm2": "SP51",
             "rubric_match": true,
+            "has_treats_edge": true,
             "pass": true
           },
           {
@@ -41,6 +42,7 @@
             "expected_tm2": "SL41",
             "actual_tm2": "SL41",
             "rubric_match": true,
+            "has_treats_edge": true,
             "pass": true
           },
           {
@@ -48,6 +50,7 @@
             "expected_tm2": "SL42",
             "actual_tm2": "SL42",
             "rubric_match": true,
+            "has_treats_edge": true,
             "pass": true
           },
           {
@@ -55,6 +58,7 @@
             "expected_tm2": "SN49",
             "actual_tm2": "SN49",
             "rubric_match": true,
+            "has_treats_edge": true,
             "pass": true
           },
           {
@@ -62,6 +66,7 @@
             "expected_tm2": "SM3K",
             "actual_tm2": "SM3K",
             "rubric_match": true,
+            "has_treats_edge": true,
             "pass": true
           },
           {
@@ -69,6 +74,7 @@
             "expected_tm2": "SM53",
             "actual_tm2": "SM53",
             "rubric_match": true,
+            "has_treats_edge": true,
             "pass": true
           },
           {
@@ -76,6 +82,7 @@
             "expected_tm2": "SM8C",
             "actual_tm2": "SM8C",
             "rubric_match": true,
+            "has_treats_edge": true,
             "pass": true
           },
           {
@@ -83,6 +90,7 @@
             "expected_tm2": "SM8D",
             "actual_tm2": "SM8D",
             "rubric_match": true,
+            "has_treats_edge": true,
             "pass": true
           }
         ],
@@ -142,9 +150,9 @@
       "pct": 81.2
     },
     "prov": {
-      "nodes_total": 4143,
+      "nodes_total": 4276,
       "nodes_with_missing_provenance": 0,
-      "edges_total": 12018,
+      "edges_total": 13734,
       "edges_with_missing_provenance": 0,
       "ids_failing_format": 0,
       "sample_bad_node_ids": [],
@@ -154,8 +162,8 @@
     "edges": {
       "edge_counts": {
         "CONTAINS": 10268,
+        "TREATS": 2278,
         "DOSED_WITH": 217,
-        "TREATS": 562,
         "IS_TYPE": 180,
         "HAS_PROPERTY": 436,
         "SUBSTITUTES_FOR": 155,
@@ -193,14 +201,15 @@
       "samples_error": []
     },
     "icd11": {
-      "carried_over_from": "2026-05-24T11:21:29+00:00 (not re-run; external IDs unchanged since)",
+      "carried_over_from": "2026-05-24T11:21:29+00:00 (not re-run)",
       "sample_size": 20,
       "agree": 20,
       "disagree": 0,
       "errors": 0,
       "agreement_pct": 100.0,
       "samples_disagree": [],
-      "samples_error": []
+      "samples_error": [],
+      "note": "Checked the earlier 49-term mapping; the new terms have not been re-checked against the live WHO API."
     }
   },
   "layer3": {
