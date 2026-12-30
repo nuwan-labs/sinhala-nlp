@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-05-24T11:21:29+00:00",
+  "generated_at": "2026-12-30T01:45:16+00:00",
   "schema_version": "v1.1",
   "kg_size": {
-    "nodes": 4089,
+    "nodes": 4303,
     "edges": 12754
   },
   "layer1": {
@@ -10,7 +10,7 @@
       "conforms": true,
       "violation_count": 0,
       "report_text_summary": "Validation Report\nConforms: True\n",
-      "data_triples": 37181
+      "data_triples": 39582
     },
     "anchors": {
       "per_check": {
@@ -128,7 +128,7 @@
       "pct": 81.2
     },
     "prov": {
-      "nodes_total": 4089,
+      "nodes_total": 4303,
       "nodes_with_missing_provenance": 0,
       "edges_total": 12754,
       "edges_with_missing_provenance": 0,
@@ -151,24 +151,25 @@
       "samples": {}
     },
     "cardinality": {
-      "formulation_total": 628,
-      "formulation_with_no_CONTAINS": 135,
-      "formulation_pct_with_contains": 78.5,
+      "formulation_total": 846,
+      "formulation_with_no_CONTAINS": 150,
+      "formulation_pct_with_contains": 82.3,
       "sample_no_CONTAINS": [
-        "formula:201-to-250/109",
-        "formula:201-to-250/167",
-        "formula:yogamalawa/2",
-        "formula:yogamalawa/3",
-        "formula:yogamalawa/30",
-        "formula:yogamalawa/32",
-        "formula:yogamalawa/4",
-        "formula:yogamalawa/36"
+        "formula:201-to-250/p205/109",
+        "formula:201-to-250/p217/167",
+        "formula:251-to-300/p260/13",
+        "formula:301-to-350/p332/11",
+        "formula:401-to-450/p439/4",
+        "formula:yogamalawa/p2/2",
+        "formula:yogamalawa/p2/3",
+        "formula:yogamalawa/p2/30"
       ],
       "note": "Yogamālāva formulas have no separately-extracted ingredient list, so 'no CONTAINS' is expected for verse-form formulations."
     }
   },
   "layer2": {
     "powo": {
+      "carried_over_from": "2026-05-24T11:21:29+00:00 (not re-run; external IDs unchanged since)",
       "sample_size": 30,
       "agree": 30,
       "disagree": 0,
@@ -178,6 +179,7 @@
       "samples_error": []
     },
     "icd11": {
+      "carried_over_from": "2026-05-24T11:21:29+00:00 (not re-run; external IDs unchanged since)",
       "sample_size": 20,
       "agree": 20,
       "disagree": 0,
@@ -189,6 +191,6 @@
   },
   "layer3": {
     "sample_size": 96,
-    "out_path": "/home/nuwan/Documents/penbackup/D/Pipeline/sinhala-traditional-medicine-nlp/validate/expert_sample.tsv"
+    "out_path": "validate/expert_sample.tsv"
   }
 }

@@ -1,97 +1,97 @@
 kind	type	id	display_a	display_b	correct	notes
 node	PreparationType	prep:gulika	gulika			
-node	PreparationType	prep:kvātha	kvātha			
-node	PreparationType	prep:ariṣṭa	ariṣṭa			
 node	PreparationType	prep:bhasma	bhasma			
+node	PreparationType	prep:kvātha	kvātha			
 node	PreparationType	prep:taila	taila			
-node	PreparationType	prep:kaṣāya	kaṣāya			
-node	Route	route:nasya	nasya			
-node	Route	route:oral	oral			
+node	PreparationType	prep:kalka	kalka			
+node	PreparationType	prep:ghṛta	ghṛta			
 node	Route	route:basti	basti			
-node	Route	route:abhyaṅga	abhyaṅga			
+node	Route	route:nasya	nasya			
 node	Route	route:anuvāsana	anuvāsana			
-node	AnimalOrigin	animal:_si_ගිතෙල්	ගිතෙල්			
+node	Route	route:abhyaṅga	abhyaṅga			
+node	Route	route:oral	oral			
 node	AnimalOrigin	animal:_si_එළුකිරි	එළුකිරි			
-node	AnimalOrigin	animal:_si_එළුමස්	එළුමස්			
+node	AnimalOrigin	animal:_si_ගිතෙල්	ගිතෙල්			
+node	AnimalOrigin	animal:_si_බඹර_ඉටි	බඹර ඉටි			
 node	AnimalOrigin	vehicle:kṣīra	kṣīra			
+node	AnimalOrigin	animal:_si_දීපෙරලි_දිය	දීපෙරලි දිය			
 node	AnimalOrigin	vehicle:ghṛta	ghṛta			
-node	AnimalOrigin	animal:_si_තනකිරි	තනකිරි			
-node	Plant	plant:_si_මහදද_කීරිය_මුල්	මහදද කීරිය මුල්			
-node	Plant	plant:_si_දලුක්_මුල්	දලුක් මුල්			
-node	Plant	plant:_si_වියලිමිදි	වියලිමිදි			
-node	Plant	plant:_si_නෙල්ලි_උක්හකුරු	නෙල්ලි උක්හකුරු			
-node	Plant	plant:_si_වැටක්_අරළු_යුෂ	වැටක් අරළු යුෂ			
-node	Plant	plant:_si_යවකාරලුණු	යවකාරලුණු			
-node	Disease	disease:kāsa	kāsa	Cough disorder (TM2)		
-node	Disease	disease:aśmarī	aśmarī	Urinary stone disorder (TM2)		
-node	Disease	disease:yakṣma	yakṣma	Consumptive disorder (TM2)		
+node	Plant	plant:_si_වදකහ_කොට්ට	වදකහ කොට්ට			
+node	Plant	plant:_si_මහදුරු	මහදුරු			
+node	Plant	plant:_si_ලොත්සුඹුලු	ලොත්සුඹුලු			
+node	Plant	plant:_si_ජීවන්නී	ජීවන්නී			
+node	Plant	plant:_si_16	16			
+node	Plant	plant:_si_වෙනිවැල්	වෙනිවැල්			
+node	Disease	disease:madhumeha	madhumeha	Diabetes mellitus disorder (TM2)		
+node	Disease	disease:vraṇa	vraṇa	Ulcer disorder (TM2)		
+node	Disease	disease:gulma	gulma	Abdominal lumps disorder (TM2)		
+node	Disease	disease:śotha	śotha	Generalised oedema disorder (TM2)		
+node	Disease	disease:ānāha	ānāha	Other specified bone, joint and muscle disorders (TM2)		
 node	Disease	disease:kukṣiśūla	kukṣiśūla	Renal colic disorder (TM2)		
-node	Disease	disease:pratiśyā	pratiśyā	Rhinitis disorder (TM2)		
-node	Disease	disease:pravāhikā	pravāhikā	Dysentery disorder (TM2)		
-node	Formulation	formula:yogamalawa/207				
-node	Formulation	formula:yogamalawa/93				
-node	Formulation	formula:yogamalawa/178				
-node	Formulation	formula:301-to-350/45				
-node	Formulation	formula:401-to-450/88				
-node	Formulation	formula:201-to-250/94				
+node	Formulation	formula:301-to-350/p334/1				
+node	Formulation	formula:351-to-400/p383/27				
+node	Formulation	formula:151-to-200/p198/71				
+node	Formulation	formula:251-to-300/p280/10				
+node	Formulation	formula:301-to-350/p315/66				
+node	Formulation	formula:251-to-300/p262/19				
 node	Mineral	min:kāntalauha	kāntalauha	kānta—lauha n. cast-iron (cf. loha-kānta), L.		
-node	Mineral	min:_si_බළල්_ලුණු	බළල් ලුණු			
-node	Mineral	min:abhra+bhasma	abhra+bhasma	abhra=abhra/ n. (sometimes spelt abbhra, according to the derivati | bhasma=bhas		
-node	Mineral	min:_si_තඹ	තඹ			
-node	Mineral	min:gandhaka	gandhaka	gandhaka mf(ikā)n. ifc. ‘having the smell of, scenting’, see aja-, avi-		
-node	Mineral	min:tāmra+bhasma	tāmra+bhasma	tāmra=tāmra/ mf(ā)n. (√ tam, Uṇ.) of a coppery red colour, VS. xvi | bhasma=bhas		
-node	PharmacologicalProperty	prop:karma:අර්ගෝස්න	අර්ගෝස්න			
-node	PharmacologicalProperty	prop:karma:කුෂ්ඨස්න	කුෂ්ඨස්න			
-node	PharmacologicalProperty	prop:karma:වයඃස්ථාපන	වයඃස්ථාපන			
-node	PharmacologicalProperty	prop:karma:ලේඛනීය	ලේඛනීය			
-node	PharmacologicalProperty	prop:karma:ශ්රමහර	ශ්‍රමහර			
-node	PharmacologicalProperty	prop:karma:උදර්ද_ප්රශමන	උදර්ද ප්‍රශමන			
-edge	CONTAINS		formula:251-to-300/12	plant:_si_උණකපුරු		
-edge	CONTAINS		formula:351-to-400/25	plant:_si_තලතෙල්		
-edge	CONTAINS		formula:151-to-200/81	plant:_si_ඉඟුරු		
-edge	CONTAINS		formula:201-to-250/128	plant:_si_කටුවැල්බටු		
-edge	CONTAINS		formula:201-to-250/186	plant:madhuyaṣṭī		
-edge	CONTAINS		formula:201-to-250/29	plant:hapuṣā		
-edge	CONTAINS		formula:151-to-200/29	plant:madhuyaṣṭī		
-edge	DOSED_WITH		formula:151-to-200/11	vehicle:madhu		
-edge	DOSED_WITH		formula:301-to-350/56	vehicle:madhu		
-edge	DOSED_WITH		formula:401-to-450/20	vehicle:kṣīra		
-edge	DOSED_WITH		formula:251-to-300/16	vehicle:kṣīra		
-edge	DOSED_WITH		formula:301-to-350/44	vehicle:kṣīra		
-edge	DOSED_WITH		formula:201-to-250/40	vehicle:ghṛta		
-edge	DOSED_WITH		formula:401-to-450/26	vehicle:kṣīra		
-edge	TREATS		formula:401-to-450/20	disease:kuṣṭha		
-edge	TREATS		formula:251-to-300/6	disease:prameha		
-edge	TREATS		formula:401-to-450/16	disease:śvāsa		
-edge	TREATS		formula:251-to-300/17	disease:śotha		
-edge	TREATS		formula:251-to-300/4	disease:mūtrāghāta		
-edge	TREATS		formula:351-to-400/6	disease:jvara		
-edge	TREATS		formula:251-to-300/5	disease:aśmarī		
-edge	IS_TYPE		formula:201-to-250/57	prep:cūrṇa		
-edge	IS_TYPE		formula:351-to-400/11	prep:taila		
-edge	IS_TYPE		formula:401-to-450/97	prep:taila		
-edge	IS_TYPE		formula:401-to-450/76	prep:taila		
-edge	IS_TYPE		formula:201-to-250/179	prep:kvātha		
-edge	IS_TYPE		formula:151-to-200/34	prep:kvātha		
-edge	IS_TYPE		formula:201-to-250/166	prep:kaṣāya		
-edge	HAS_PROPERTY		plant:_si_මදුරුතලා	prop:karma:ශ්වාසහර		
-edge	HAS_PROPERTY		plant:_si__ගොන්_කැකිරි	prop:karma:බලකාරක		
-edge	HAS_PROPERTY		plant:_si_බාලක	prop:karma:තෘෂ්ණානිග්රහණ		
-edge	HAS_PROPERTY		plant:_si_නෙල්ලි	prop:karma:කාසහර		
-edge	HAS_PROPERTY		plant:_si_කටුවැල්බටු	prop:karma:ශෝථහර		
-edge	HAS_PROPERTY		plant:_si__මුද්දරප්පලම්	prop:karma:ස්නේහෝපග		
-edge	HAS_PROPERTY		plant:_si_හාතාවාරිය	prop:karma:වයඃස්ථාපන		
-edge	SUBSTITUTES_FOR		plant:_si_මීකිරි	plant:_si_ගොදුග්ධ		
-edge	SUBSTITUTES_FOR		plant:_si_වෘක්ෂාම්ල	plant:_si_දෙළුම්		
-edge	SUBSTITUTES_FOR		animal:_si_ගෝමූත්ර	plant:_si_එළුමූත්ර		
-edge	SUBSTITUTES_FOR		plant:_si_නෙළුණු	plant:_si_නාගකේශර		
-edge	SUBSTITUTES_FOR		plant:_si_ඇත්දෙමට_පොතු	plant:_si_කඵල		
-edge	SUBSTITUTES_FOR		plant:_si_ලවංග	plant:_si_සමන්මල්		
-edge	SUBSTITUTES_FOR		plant:_si_යාම_සතරක්_අව්වේ_වියලා_ගත්_ගුඩ	plant:_si_පුරාතණ_ගුඩ		
-edge	CO_OCCURS		plant:_si_වදකහ	plant:lavaṃga		
-edge	CO_OCCURS		plant:_si_කටුකරෝසන	plant:dhānya		
-edge	CO_OCCURS		plant:_si_එන්සාල්	plant:_si_කුරුඳු_පොතු		
-edge	CO_OCCURS		plant:_si_තිප්පිලි	plant:madhuyaṣṭī		
-edge	CO_OCCURS		plant:_si_දේවදාර	plant:_si_වදකහ		
-edge	CO_OCCURS		plant:_si_ඉඟුරු	plant:dhānya		
-edge	CO_OCCURS		plant:_si_කුරුඳු_පොතු	plant:kamala+keśara		
+node	Mineral	min:trilavaṇa	trilavaṇa	tri—lavaṇa n. = -paṭu, L.		
+node	Mineral	min:_si_සිවංගුරු	සිවංගුරු			
+node	Mineral	min:_si_යවකාර	යවකාර			
+node	Mineral	min:tāmra	tāmra	tāmra/ mf(ā)n. (√ tam, Uṇ.) of a coppery red colour, VS. xvi (Naigh. iii, 7), MB		
+node	Mineral	min:saindhava	saindhava	saindhava/ mf(ī)n. (fr. sindhu) relating to the sea, oceanic, marine, aquatic, B		
+node	PharmacologicalProperty	prop:karma:මූත්ර_විරජනීය	මූත්‍ර විරජනීය			
+node	PharmacologicalProperty	prop:karma:ස්තන්ය_ජනන	ස්තන්‍ය ජනන			
+node	PharmacologicalProperty	prop:karma:භේදනීය	භේදනීය			
+node	PharmacologicalProperty	prop:karma:කාසහර	කාසහර			
+node	PharmacologicalProperty	prop:karma:ජීවණීය	ජීවණීය			
+node	PharmacologicalProperty	prop:karma:අග්නිදීපක	අග්නිදීපක			
+edge	CONTAINS		formula:351-to-400/p351/4	plant:_si_480_යි_._)		
+edge	CONTAINS		formula:401-to-450/p440/13	plant:_si_අනෝද_කොළ		
+edge	CONTAINS		formula:401-to-450/p425/1	plant:_si_රසකිඳ		
+edge	CONTAINS		formula:151-to-200/p172/5	plant:_si_අමු_ඉඟුරු		
+edge	CONTAINS		formula:401-to-450/p420/93	plant:_si_මඟුල්කරද_කොළ_,_පොතු		
+edge	CONTAINS		formula:351-to-400/p388/38	plant:_si_කීකිරිඳිය		
+edge	CONTAINS		formula:301-to-350/p322/84	plant:_si_බුළු		
+edge	DOSED_WITH		formula:201-to-250/p213/147	vehicle:tila_taila		
+edge	DOSED_WITH		formula:301-to-350/p315/66	vehicle:kṣīra		
+edge	DOSED_WITH		formula:201-to-250/p227/12	vehicle:ghṛta		
+edge	DOSED_WITH		formula:301-to-350/p311/58	vehicle:madhu		
+edge	DOSED_WITH		formula:151-to-200/p181/11	vehicle:madhu		
+edge	DOSED_WITH		formula:201-to-250/p206/116	vehicle:madhu		
+edge	DOSED_WITH		formula:251-to-300/p267/30	vehicle:eraṇḍa_taila		
+edge	TREATS		formula:251-to-300/p270/6	disease:rājayakṣma		
+edge	TREATS		formula:251-to-300/p274/17	disease:kuṣṭha		
+edge	TREATS		formula:201-to-250/p237/42	disease:tridoṣa		
+edge	TREATS		formula:401-to-450/p438/3	disease:śotha		
+edge	TREATS		formula:351-to-400/p364/25	disease:prameha		
+edge	TREATS		formula:201-to-250/p216/163	disease:arśas		
+edge	TREATS		formula:201-to-250/p209/128	disease:śvāsa		
+edge	IS_TYPE		formula:201-to-250/p216/160	prep:kvātha		
+edge	IS_TYPE		formula:351-to-400/p379/17	prep:taila		
+edge	IS_TYPE		formula:351-to-400/p375/9	prep:taila		
+edge	IS_TYPE		formula:151-to-200/p193/50	prep:kvātha		
+edge	IS_TYPE		formula:201-to-250/p214/155	prep:kvātha		
+edge	IS_TYPE		formula:351-to-400/p384/29	prep:taila		
+edge	IS_TYPE		formula:201-to-250/p213/150	prep:kvātha		
+edge	HAS_PROPERTY		plant:_si_වදකහ	prop:karma:ශීත_ප්රශමන		
+edge	HAS_PROPERTY		plant:_si__රත්හඳුන්	prop:karma:වර්ණකාරක		
+edge	HAS_PROPERTY		plant:_si_බෝ	prop:karma:මූත්ර_සංග්රහණ		
+edge	HAS_PROPERTY		plant:_si_ඉකිරි_කතුරුමුරුංගා_සැවැන්දරා	prop:karma:ශුක්ර_ශෝධන		
+edge	HAS_PROPERTY		plant:_si_කඵල	prop:karma:සංඥාස්ථාපන		
+edge	HAS_PROPERTY		plant:_si_පුලිළ	prop:karma:මූත්ර_සංග්රහණ		
+edge	HAS_PROPERTY		plant:_si_අතිවිඩයම්	prop:karma:අර්ගෝස්න		
+edge	SUBSTITUTES_FOR		plant:_si_වෛක්රාන්ත_භස්ම	plant:_si_දියමන්ති		
+edge	SUBSTITUTES_FOR		plant:_si_පකපර්පටී	plant:_si_සෞරාෂ්ට්ර_මෘත්තිකා		
+edge	SUBSTITUTES_FOR		plant:_si_සුදු_ඉරමුසු	plant:_si_කලු_ඉරමුසු		
+edge	SUBSTITUTES_FOR		plant:_si_කලාඳුරු_සැවැන්දරා_ලංකාවේ_ඉරිවේරිය	plant:_si_සුගන්ධබාලා		
+edge	SUBSTITUTES_FOR		plant:_si_සීනි_පුරාණ_ගුඩ	plant:_si_සූකිරි		
+edge	SUBSTITUTES_FOR		plant:_si_නාමල්දෙණු	plant:_si_නෙළුම්ගේණු		
+edge	SUBSTITUTES_FOR		animal:_si_කුකුළු_බිත්තර	plant:_si_හංස_ඩිම්බ_බිත්තර		
+edge	CO_OCCURS		plant:_si_අරළු	plant:_si_අසමෝදගම්		
+edge	CO_OCCURS		plant:_si_තලතෙල්	plant:madhuyaṣṭī		
+edge	CO_OCCURS		plant:_si_බුළු	plant:_si_රසකිඳ		
+edge	CO_OCCURS		plant:_si_ඉඟුරු	plant:_si_බුළු		
+edge	CO_OCCURS		plant:_si_කටුකරෝසන	plant:_si_කලාඳුරු_අල		
+edge	CO_OCCURS		plant:_si_කළුදුරු	plant:_si_සාදික්කා		
+edge	CO_OCCURS		plant:_si_තිප්පිලි	plant:dhānya		

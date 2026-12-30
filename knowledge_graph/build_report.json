@@ -1,17 +1,17 @@
 {
   "schema_version": "1.1",
-  "extractor_version": "kg_build_v1.2",
-  "built_at": "2026-05-24T11:20:23+00:00",
+  "extractor_version": "kg_build_v1.3",
+  "built_at": "2026-12-30T01:45:11+00:00",
   "nodes": {
-    "total": 4089,
+    "total": 4303,
     "by_type": {
       "PreparationType": 10,
       "Route": 5,
-      "AnimalOrigin": 19,
-      "Plant": 3277,
+      "AnimalOrigin": 18,
+      "Plant": 3273,
       "Disease": 49,
-      "Formulation": 628,
-      "Mineral": 51,
+      "Formulation": 846,
+      "Mineral": 52,
       "PharmacologicalProperty": 50
     }
   },
@@ -28,15 +28,15 @@
     }
   },
   "plant_resolution": {
-    "Plant_resolved_to_sanskrit": 301,
-    "Plant_unresolved_sinhala_only": 2976,
-    "Plant_total": 3277,
+    "Plant_resolved_to_sanskrit": 311,
+    "Plant_unresolved_sinhala_only": 2962,
+    "Plant_total": 3273,
     "note": "Unresolved plant nodes are Sinhala surface forms that the resolver did not map to a Sanskrit lemma — typically tadbhava or vernacular terms awaiting R3/R4 lexicons."
   },
   "external_id_coverage": {
     "Plant_with_POWO_LSID": 35,
     "Plant_with_latin_name": 35,
-    "Plant_with_POWO_pct_of_resolved": 11.6,
+    "Plant_with_POWO_pct_of_resolved": 11.3,
     "Disease_with_ICD11_TM2": 47,
     "Disease_total": 49
   },
@@ -47,20 +47,20 @@
       "mm_override:Plant→Mineral": 97,
       "mm_override:Mineral→Plant": 21
     },
-    "unresolved_classified_by_mm": 200,
-    "nodes_tagged_with_mm_authority": 411,
+    "unresolved_classified_by_mm": 202,
+    "nodes_tagged_with_mm_authority": 404,
     "note": "Counts ingredient surface-forms where the Sri Lankan Ayurvedic Pharmacopoeia's categorised raw-materials list (pp. 444–453) confirmed or corrected the resolver's Plant/Mineral assignment, including new AnimalOrigin classifications."
   },
   "mahakashaya_coverage": {
     "PharmacologicalProperty_nodes": 50,
     "HAS_PROPERTY_edges": 436,
-    "substances_already_in_kg": 252,
-    "substances_introduced_new": 184,
+    "substances_already_in_kg": 256,
+    "substances_introduced_new": 180,
     "note": "Caraka's 50 mahā-kaṣāya substance groups from pp. 82–90 of the source. Each gana → one PharmacologicalProperty (axis=karma); each listed substance → one HAS_PROPERTY edge."
   },
   "pratinidhi_substitutes": {
     "SUBSTITUTES_FOR_edges": 155,
-    "new_substitute_nodes_added": 226,
+    "new_substitute_nodes_added": 214,
     "note": "Abhāva-pratinidhi substitute relationships from pp. 77–81 of the source. The substitute substance (rhs_si) is a DIFFERENT substance from the source (lhs_si) — use it only when the source is unavailable. Modelled in the KG as SUBSTITUTES_FOR edges, NOT as a same-meaning alias."
   },
   "dosage_normalisation": {

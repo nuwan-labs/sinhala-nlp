@@ -48,7 +48,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from itertools import combinations
 
-EXTRACTOR_VERSION = "kg_build_v1.2"
+EXTRACTOR_VERSION = "kg_build_v1.3"
 SCHEMA_VERSION    = "1.1"
 
 # Dosage normaliser (optional). Loaded once if the unit registry is present.
@@ -172,13 +172,18 @@ DISEASE_GLOSS = re.compile(
 # ── load inputs ──────────────────────────────────────────────────────────────
 def load_inputs(repo_root: Path, include_yogamalawa: bool):
     structured = []
+
+    def rel(p):
+        # Repo-relative, so provenance does not depend on the machine.
+        return Path(p).relative_to(repo_root).as_posix()
+
     for path in sorted(glob.glob(str(repo_root / "data/structured/*_structured.json"))):
         d = json.load(open(path, encoding="utf-8"))
-        # Vol I entry numbers reset per 50-page batch, so we must
-        # namespace the Formulation ID by batch to avoid collisions.
+        # Batch is the first component of the Formulation ID (see
+        # formulation_id).
         batch = d.get("batch") or Path(path).stem.replace("_structured", "")
         for e in d.get("entries", []):
-            structured.append({"entry": e, "source_doc": path,
+            structured.append({"entry": e, "source_doc": rel(path),
                                "batch": batch,
                                "source_register": "tabular"})
     if include_yogamalawa:
@@ -186,7 +191,7 @@ def load_inputs(repo_root: Path, include_yogamalawa: bool):
         if ypath.exists():
             d = json.load(open(ypath, encoding="utf-8"))
             for e in d.get("entries", []):
-                structured.append({"entry": e, "source_doc": str(ypath),
+                structured.append({"entry": e, "source_doc": rel(ypath),
                                    "batch": "yogamalawa",
                                    "source_register": "verse"})
 
@@ -328,6 +333,24 @@ def detect_prep_type(name_sa: str) -> str | None:
     return None
 
 
+# ── Formulation IDs ─────────────────────────────────────────────────────────
+def formulation_id(batch, page, num, used):
+    """Return a unique ID `formula:<batch>/p<page>/<num>` and add it to `used`.
+
+    Entry numbers restart in every section of the book, several times per
+    batch, so batch + number is not unique. The page separates the sections.
+    A number printed (or OCR-read) twice on one page gets a `-2`, `-3`, …
+    suffix in document order.
+    """
+    base = f"formula:{batch}/p{page}/{num}"
+    f_id, n = base, 1
+    while f_id in used:
+        n += 1
+        f_id = f"{base}-{n}"
+    used.add(f_id)
+    return f_id
+
+
 # ── KG assembly ──────────────────────────────────────────────────────────────
 def build_kg(inputs, max_cooccurrence=200, min_cooccurrence=3):
     nodes = {}      # id → node dict
@@ -421,6 +444,7 @@ def build_kg(inputs, max_cooccurrence=200, min_cooccurrence=3):
     mm_lookup = inputs.get("materia_medica", {})
     mm_stats  = {"confirmed": 0, "override": Counter(), "unresolved_classified": 0}
 
+    used_formula_ids = set()
     for fobj in inputs["formulas"]:
         e = fobj["entry"]
         register = fobj["source_register"]
@@ -430,9 +454,8 @@ def build_kg(inputs, max_cooccurrence=200, min_cooccurrence=3):
         if num is None:
             continue
 
-        # Formulation IDs are namespaced by batch to avoid collisions
-        # (Vol I entry numbers reset per 50-page batch).
-        f_id = f"formula:{batch}/{num}"
+        f_id = formulation_id(batch, e.get("source_page"), num,
+                              used_formula_ids)
         name_sa = nfc(e.get("යෝග නාමය") or "")
         provenance = {"source_doc": source_doc, "source_record_id": str(num),
                       "register": register}

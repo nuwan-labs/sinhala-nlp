@@ -1,17 +1,17 @@
 # KG Validation Report
 
-Generated: 2026-05-24T11:21:29+00:00
+Generated: 2026-12-30T01:45:16+00:00
 Schema version: v1.1
-Total nodes: 4089 · edges: 12754
+Total nodes: 4303 · edges: 12754
 
 ## Summary
 
 | Layer | Pass | Total | % |
 |---|---:|---:|---:|
 | 1 — anchor probe                          | 13 | 16 | 81.2 % |
-| 1 — provenance present (nodes)            | 4089 | 4089 | 100.0 % |
+| 1 — provenance present (nodes)            | 4303 | 4303 | 100.0 % |
 | 1 — provenance present (edges)            | 12754 | 12754 | 100.0 % |
-| 1 — ID format                             | 4089 | 4089 | 100.0 % |
+| 1 — ID format                             | 4303 | 4303 | 100.0 % |
 | 1 — SHACL conformance                     | YES | — | violations: 0 |
 
 ## Layer 1 — Programmatic
@@ -57,7 +57,7 @@ Total nodes: 4089 · edges: 12754
 }
 
 ### Cardinality sanity
-- Formulations with no CONTAINS edges: 135 / 628  (78.5 % do have ingredients)
+- Formulations with no CONTAINS edges: 150 / 846  (82.3 % do have ingredients)
 - Note: Yogamālāva formulas have no separately-extracted ingredient list, so 'no CONTAINS' is expected for verse-form formulations.
 
 ### SHACL validation
@@ -69,6 +69,7 @@ Total nodes: 4089 · edges: 12754
 
 ### POWO re-verification (botanical taxonomy)
 {
+  "carried_over_from": "2026-05-24T11:21:29+00:00 (not re-run; external IDs unchanged since)",
   "sample_size": 30,
   "agree": 30,
   "disagree": 0,
@@ -80,6 +81,7 @@ Total nodes: 4089 · edges: 12754
 
 ### ICD-11 TM2 re-verification (WHO authority)
 {
+  "carried_over_from": "2026-05-24T11:21:29+00:00 (not re-run; external IDs unchanged since)",
   "sample_size": 20,
   "agree": 20,
   "disagree": 0,

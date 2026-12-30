@@ -41,38 +41,42 @@ report.
 ## Current v1 build
 
 ```
-Nodes  3 642 total
-  ── Plant            2 926
-        297 resolved to Sanskrit (with the resolver's lemma + gloss)
-      2 629 unresolved (Sinhala surface forms only — awaiting R3/R4
+Nodes  4 303 total
+  ── Plant            3 273
+        311 resolved to Sanskrit (with the resolver's lemma + gloss)
+      2 962 unresolved (Sinhala surface forms only — awaiting R3/R4
             lexicons for tadbhava + vernacular normalisation)
-  ── Formulation        628   (Vol I structured + Yogamālāva)
+  ── Formulation        846   (Vol I structured + Yogamālāva)
   ── Disease             49   (47 with ICD-11 TM2 codes from the enricher)
-  ── Mineral             24   (e.g. saindhava-lavaṇa, gandhaka, bhasma family)
+  ── Mineral             52   (e.g. saindhava-lavaṇa, gandhaka, bhasma family)
+  ── PharmacologicalProperty  50   (mahā-kaṣāya groups)
+  ── AnimalOrigin        18
   ── PreparationType     10   (kaṣāya, kvātha, taila, ghṛta, cūrṇa, kalka,
                                 gulika, ariṣṭa, avaleha, bhasma)
   ── Route                5   (oral, anuvāsana, nasya, basti, abhyaṅga)
 
-Edges 12 163 total
+Edges 12 754 total
   ── CONTAINS         11 007   one per ingredient cell (Vol I)
   ── TREATS              562   formula → disease, mapped via prose-lexicon
                                 resolution + ICD-11 TM2 lookup
+  ── HAS_PROPERTY        436   substance → mahā-kaṣāya group
   ── DOSED_WITH          215   formula → vehicle (madhu, ghṛta, sesame oil,
                                 castor oil, milk, warm water, …)
   ── CO_OCCURS           200   plant-pair co-occurrence within formulas
                                 (capped at top 200 by count, min count 3)
   ── IS_TYPE             179   formula → preparation type by name suffix
+  ── SUBSTITUTES_FOR     155   from the pratinidhi glossary
 ```
 
 ### External-ID coverage
 
 | | n |
 |---|---:|
-| `Plant` with POWO IPNI LSID | 33 (11.1 % of resolved Plants) |
-| `Plant` with Latin binomial | 33 |
+| `Plant` with POWO IPNI LSID | 35 (11.3 % of resolved Plants) |
+| `Plant` with Latin binomial | 35 |
 | `Disease` with ICD-11 TM2 code | 47 / 49 |
 
-The 33 POWO-bound Plants are limited by how many Sanskrit lemmas have
+The 35 POWO-bound Plants are limited by how many Sanskrit lemmas have
 an explicit Latin binomial in their Monier-Williams gloss. The full
 botanical seed (`../data/lexicons/botanical_candidates.json`) contains
 87 binomials but most aren't extracted via the gloss-regex path
@@ -90,7 +94,7 @@ valid instance under [`../docs/context.jsonld`](../docs/context.jsonld):
 
 | KG-schema concept | Where in build.py |
 |---|---|
-| Internal IDs `formula:<batch>/<num>`, `plant:<lemma>`, etc. | id-construction in main loop |
+| Internal IDs `formula:<batch>/p<page>/<num>`, `plant:<lemma>`, etc. | id-construction in main loop |
 | Provenance per node and edge | every `ensure_node` / `add_edge` carries `extractor_version`, `created_at`, `provenance` |
 | External authority IDs (POWO, ICD-11 TM2) | `attach_powo_external`, Disease node `external{}` block |
 | Schema-constrained edges | builder only emits the 6 edge types defined in §5 of `kg_schema.md` |
