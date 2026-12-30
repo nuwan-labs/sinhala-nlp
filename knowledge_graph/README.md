@@ -60,9 +60,9 @@ Nodes  4 276 total
                                 gulika, ariṣṭa, avaleha, bhasma)
   ── Route                5   (oral, anuvāsana, nasya, basti, abhyaṅga)
 
-Edges 13 734 total
+Edges 13 735 total
   ── CONTAINS         10 268   one per ingredient cell (Vol I)
-  ── TREATS            2 278   formula → disease, terms found in the indication text
+  ── TREATS            2 279   formula → disease, terms found in the indication text
                                 resolution + ICD-11 TM2 lookup
   ── HAS_PROPERTY        436   substance → mahā-kaṣāya group
   ── DOSED_WITH          217   formula → vehicle (madhu, ghṛta, sesame oil,

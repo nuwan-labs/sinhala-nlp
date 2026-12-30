@@ -83,7 +83,9 @@ and word pair, and compares it with the Ayurveda column:
    Pairs are tried first, so `විෂම ජ්වර` is intermittent fever, not fever.
 2. **`reviewed`** (confidence 0.80) — Sinhala words (`උණ`), synonyms and OCR
    spellings listed in `data/lexicons/indication_overrides.json`, each with a
-   note. These choices have not been checked by an Ayurvedic physician.
+   note and a source. They were checked against WHO, NAMASTE and dictionary
+   sources ([`docs/DISEASE_TERM_REVIEW.md`](../docs/DISEASE_TERM_REVIEW.md)),
+   not yet by an Ayurvedic physician.
 
 The same file lists look-alikes to skip (`වර්ධනය` "increase"). Sentences that
 say "not suitable for" (`අහිත`, `නොයෙදේ`) are left out. When the WHO lists a

@@ -1,7 +1,7 @@
 {
   "metadata": {
     "extractor_version": "gazetteer_v1",
-    "built_at": "2026-12-30T02:39:56+00:00",
+    "built_at": "2026-12-30T03:07:46+00:00",
     "n_surface_forms": 1444,
     "n_by_type": {
       "FieldLabel": 5,
@@ -14197,35 +14197,7 @@
       "icd11_tm2": "SL42",
       "primary": "Indication"
     },
-    "ඇදුම": {
-      "types": [
-        "Indication"
-      ],
-      "ids": {
-        "Indication": "disease:śvāsa"
-      },
-      "sources": [
-        "icd11_tm2"
-      ],
-      "subtype": null,
-      "icd11_tm2": "SL42",
-      "primary": "Indication"
-    },
     "ශ්වාසය": {
-      "types": [
-        "Indication"
-      ],
-      "ids": {
-        "Indication": "disease:śvāsa"
-      },
-      "sources": [
-        "icd11_tm2"
-      ],
-      "subtype": null,
-      "icd11_tm2": "SL42",
-      "primary": "Indication"
-    },
-    "ඇදුමට": {
       "types": [
         "Indication"
       ],
@@ -16423,6 +16395,48 @@
       "icd11_tm2": "SM8D",
       "primary": "Indication"
     },
+    "ඇදුම": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:tamakaśvāsa"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SL40",
+      "primary": "Indication"
+    },
+    "ඇදුමට": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:tamakaśvāsa"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SL40",
+      "primary": "Indication"
+    },
+    "තමකශ්වාස": {
+      "types": [
+        "Indication"
+      ],
+      "ids": {
+        "Indication": "disease:tamakaśvāsa"
+      },
+      "sources": [
+        "icd11_tm2"
+      ],
+      "subtype": null,
+      "icd11_tm2": "SL40",
+      "primary": "Indication"
+    },
     "ආනාහ": {
       "types": [
         "Indication"
@@ -18607,20 +18621,6 @@
       "icd11_tm2": "SN43",
       "primary": "Indication"
     },
-    "තමකශ්වාස": {
-      "types": [
-        "Indication"
-      ],
-      "ids": {
-        "Indication": "disease:tamakaśvāsa"
-      },
-      "sources": [
-        "icd11_tm2"
-      ],
-      "subtype": null,
-      "icd11_tm2": "SL40",
-      "primary": "Indication"
-    },
     "ශිරෝ ග්‍රහ": {
       "types": [
         "Indication"
@@ -18982,7 +18982,7 @@
         "icd11_tm2"
       ],
       "subtype": null,
-      "icd11_tm2": "SP90",
+      "icd11_tm2": "SL0Y",
       "primary": "Indication"
     },
     "කටීග්‍රහ": {

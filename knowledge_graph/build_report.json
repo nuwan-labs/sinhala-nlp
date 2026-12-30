@@ -1,7 +1,7 @@
 {
   "schema_version": "1.1",
   "extractor_version": "kg_build_v1.6",
-  "built_at": "2026-12-30T02:39:57+00:00",
+  "built_at": "2026-12-30T03:07:46+00:00",
   "nodes": {
     "total": 4276,
     "by_type": {
@@ -16,10 +16,10 @@
     }
   },
   "edges": {
-    "total": 13734,
+    "total": 13735,
     "by_type": {
       "CONTAINS": 10268,
-      "TREATS": 2278,
+      "TREATS": 2279,
       "DOSED_WITH": 217,
       "IS_TYPE": 180,
       "HAS_PROPERTY": 436,

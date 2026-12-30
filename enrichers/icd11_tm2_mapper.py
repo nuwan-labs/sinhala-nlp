@@ -328,7 +328,8 @@ def load_reviewed(overrides, entities, index):
                    "tm2_title_en": e["title"]}
         else:
             rec = dict(index[iast_key(lemma)])     # KeyError = typo in the file
-        rec.update(matched_via="reviewed", confidence=0.80, note=rule["note"])
+        rec.update(matched_via="reviewed", confidence=0.80, note=rule["note"],
+                   evidence=rule["evidence"])
         for form in rule["forms"]:
             out[nfc(form)] = rec
     return out
@@ -362,6 +363,7 @@ def collect_terms(formulas, index, reviewed, ignored):
             # The lemma as a whole is as certain as its best form.
             if hit["confidence"] > rec["confidence"]:
                 rec.pop("note", None)
+                rec.pop("evidence", None)
                 rec.update((k, v) for k, v in hit.items() if k != "lemma")
             rec["surfaces"][surface] += 1
     for rec in mapping.values():

@@ -22,12 +22,12 @@ node	Plant	plant:_si_සවුක්කාරං	සවුක්කාරං
 node	Plant	plant:_si_පෘෂ්ණිපර්ණී	පෘෂ්ණිපර්ණී			
 node	Plant	plant:arkakṣīra	arkakṣīra	arka—kṣīra n. the milky juice of the Arka plant, Suśr.		
 node	Plant	plant:_si_දෙබටු	දෙබටු			
-node	Disease	disease:gaṇḍamālā	gaṇḍamālā	Lymphadenopathy in throat region disorder (TM2)		
+node	Disease	disease:bādhirya	bādhirya	Deafness disorder (TM2)		
 node	Disease	disease:vraṇa	vraṇa	Ulcer disorder (TM2)		
 node	Disease	disease:kāmalā	kāmalā	Jaundice disorder (TM2)		
 node	Disease	disease:paṅgu	paṅgu	Paraplegia disorder (TM2)		
-node	Disease	disease:ślīpada	ślīpada	Elephantiasis disorder (TM2)		
-node	Disease	disease:mukhaśoṣa	mukhaśoṣa	Xerostomia disorder (TM2)		
+node	Disease	disease:viśvācī	viśvācī	Cervicobrachial pain disorder (TM2)		
+node	Disease	disease:cāturthaka	cāturthaka	Intermittent fever disorder (TM2)		
 node	Formulation	formula:351-to-400/p383/27				
 node	Formulation	formula:151-to-200/p198/71				
 node	Formulation	formula:251-to-300/p280/10				
@@ -53,13 +53,13 @@ edge	CONTAINS		formula:351-to-400/p398/57	plant:_si_ට
 edge	CONTAINS		formula:301-to-350/p324/89	plant:śodhita		
 edge	CONTAINS		formula:251-to-300/p274/17	min:_si_බළල්_ලුණු		
 edge	CONTAINS		formula:301-to-350/p320/79	plant:_si_ජටාමාංස		
-edge	TREATS		formula:201-to-250/p202/90	disease:pīnasa		
-edge	TREATS		formula:251-to-300/p251/15	disease:arśas		
-edge	TREATS		formula:251-to-300/p268/1	disease:śotha		
-edge	TREATS		formula:251-to-300/p274/16	disease:kuṣṭha		
-edge	TREATS		formula:201-to-250/p234/34	disease:atisāra		
-edge	TREATS		formula:401-to-450/p436/25	disease:antarāyāma		
-edge	TREATS		formula:351-to-400/p375/9	disease:śītāda		
+edge	TREATS		formula:201-to-250/p202/90	disease:kāsa		
+edge	TREATS		formula:251-to-300/p251/15	disease:āmavāta		
+edge	TREATS		formula:251-to-300/p268/1	disease:bhagandara		
+edge	TREATS		formula:251-to-300/p274/16	disease:amlapitta		
+edge	TREATS		formula:201-to-250/p234/34	disease:arśas		
+edge	TREATS		formula:401-to-450/p436/25	disease:apatānaka		
+edge	TREATS		formula:351-to-400/p375/9	disease:vidradhi		
 edge	DOSED_WITH		formula:151-to-200/p187/18	vehicle:madhu		
 edge	DOSED_WITH		formula:151-to-200/p186/11	vehicle:madhu		
 edge	DOSED_WITH		formula:201-to-250/p224/6	vehicle:kṣīra		

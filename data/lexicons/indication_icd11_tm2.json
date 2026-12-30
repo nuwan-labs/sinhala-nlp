@@ -49,13 +49,11 @@
     "confidence": 1.0,
     "surfaces": {
       "ශ්වාස": 84,
-      "ඇදුම": 8,
       "ශ්වාසය": 5,
-      "ඇදුමට": 3,
       "හතිය": 2,
       "ශ්වාසයට": 2
     },
-    "freq": 104,
+    "freq": 93,
     "sinhala_surface": "ශ්වාස"
   },
   "grahaṇī": {
@@ -83,6 +81,7 @@
     "matched_via": "reviewed",
     "confidence": 0.8,
     "note": "the WHO lists only its subtypes, most of them under SN49",
+    "evidence": "open",
     "surfaces": {
       "කුෂ්ඨ": 66,
       "කුෂ්ඨය": 1,
@@ -130,6 +129,7 @@
     "matched_via": "reviewed",
     "confidence": 0.8,
     "note": "listed as arśaḥ",
+    "evidence": "official",
     "surfaces": {
       "අර්ශස්": 64
     },
@@ -143,6 +143,7 @@
     "matched_via": "reviewed",
     "confidence": 0.8,
     "note": "listed as śothaḥ",
+    "evidence": "official",
     "surfaces": {
       "ශෝථ": 56,
       "ශෝථය": 3,
@@ -254,6 +255,7 @@
     "matched_via": "reviewed",
     "confidence": 0.8,
     "note": "synonym of rājayakṣmā when used alone in a disease list",
+    "evidence": "reference",
     "surfaces": {
       "ක්ෂය": 48
     },
@@ -562,7 +564,8 @@
     "tm2_foundation_ref": "http://id.who.int/icd/entity/1472822825",
     "matched_via": "reviewed",
     "confidence": 0.8,
-    "note": "OCR spellings",
+    "note": "printed අග්නිමාන්ද්‍ය or අග්නිමාද්‍ය",
+    "evidence": "official",
     "surfaces": {
       "අග්නිමාද්‍ය": 10,
       "අග්නිමාන්ඩ්‍ය": 8,
@@ -580,7 +583,8 @@
     "tm2_foundation_ref": "",
     "matched_via": "reviewed",
     "confidence": 0.8,
-    "note": "the OCR drops the rare last letter group",
+    "note": "printed මූත්‍රකෘච්ඡ්‍ර; the OCR drops the last letter group",
+    "evidence": "official",
     "surfaces": {
       "මූත්‍රකෘ": 13,
       "මූත්‍ර කෘ": 6,
@@ -738,12 +742,29 @@
     "matched_via": "reviewed",
     "confidence": 0.8,
     "note": "synonym of prameha",
+    "evidence": "reference",
     "surfaces": {
       "මේහ": 13,
       "මේහයට": 2
     },
     "freq": 15,
     "sinhala_surface": "මේහ"
+  },
+  "tamakaśvāsa": {
+    "tm2_code": "SL40",
+    "tm2_uri": "http://id.who.int/icd/release/11/2025-01/mms/1252530838",
+    "tm2_title_en": "Bronchial asthma disorder (TM2)",
+    "tm2_traditional_label": "tamakaśvāsaḥ",
+    "tm2_foundation_ref": "",
+    "matched_via": "sanskrit_exact",
+    "confidence": 1.0,
+    "surfaces": {
+      "ඇදුම": 8,
+      "ඇදුමට": 3,
+      "තමකශ්වාස": 2
+    },
+    "freq": 13,
+    "sinhala_surface": "ඇදුම"
   },
   "ānāha": {
     "tm2_code": "SM31",
@@ -752,6 +773,7 @@
     "matched_via": "reviewed",
     "confidence": 0.8,
     "note": "abdominal distension; the WHO lists pratyānāha there",
+    "evidence": "official",
     "surfaces": {
       "ආනාහ": 13
     },
@@ -765,6 +787,7 @@
     "matched_via": "reviewed",
     "confidence": 0.8,
     "note": "diarrhoea with fever; coded as diarrhoea",
+    "evidence": "official",
     "surfaces": {
       "ජ්වරාතීසාර": 6,
       "ජ්වරාතීසාරයෙහි": 3,
@@ -797,6 +820,7 @@
     "matched_via": "reviewed",
     "confidence": 0.8,
     "note": "synonym of asṛgdara",
+    "evidence": "reference",
     "surfaces": {
       "ප්‍රදර": 11,
       "ප්‍රදරයට": 1
@@ -813,6 +837,7 @@
     "matched_via": "reviewed",
     "confidence": 0.8,
     "note": "short form",
+    "evidence": "official",
     "surfaces": {
       "පිත්ත ජ්වර": 5,
       "පිත්තජ්වර": 4,
@@ -830,7 +855,8 @@
     "tm2_foundation_ref": "",
     "matched_via": "reviewed",
     "confidence": 0.8,
-    "note": "OCR spellings",
+    "note": "printed මූර්ච්ඡා; OCR spelling",
+    "evidence": "official",
     "surfaces": {
       "මූච්ඡා": 6,
       "මුච්ඡා": 5
@@ -948,6 +974,7 @@
     "matched_via": "reviewed",
     "confidence": 0.8,
     "note": "diarrhoea with blood; coded as diarrhoea",
+    "evidence": "official",
     "surfaces": {
       "රක්තාතීසාර": 3,
       "රක්තාතීසාරයෙහි": 3,
@@ -1032,6 +1059,7 @@
     "matched_via": "reviewed",
     "confidence": 0.8,
     "note": "WHO spelling is Raktapradar",
+    "evidence": "official",
     "surfaces": {
       "රක්ත ප්‍රදර": 5,
       "රක්ත ප්‍රදරයෙහි": 3
@@ -1209,6 +1237,7 @@
     "matched_via": "reviewed",
     "confidence": 0.8,
     "note": "bleeding piles",
+    "evidence": "official",
     "surfaces": {
       "රක්තාර්ශස්": 6
     },
@@ -1402,6 +1431,7 @@
     "matched_via": "reviewed",
     "confidence": 0.8,
     "note": "spelling variant",
+    "evidence": "official",
     "surfaces": {
       "ප්ලීහ වෘද්ධි": 3,
       "ප්ලීහවෘද්ධි": 2
@@ -1478,6 +1508,7 @@
     "matched_via": "reviewed",
     "confidence": 0.8,
     "note": "short form",
+    "evidence": "official",
     "surfaces": {
       "කඵජ්වර": 3,
       "කඵජ්වරයෙහි": 1
@@ -1625,7 +1656,8 @@
     "tm2_title_en": "Cephalalgia disorder (TM2)",
     "matched_via": "reviewed",
     "confidence": 0.8,
-    "note": "diseases of the head",
+    "note": "diseases of the head; ගිරෝරෝග is the book's misprint",
+    "evidence": "official",
     "surfaces": {
       "ශිරෝරෝග": 3,
       "ගිරෝරෝග": 1
@@ -1880,6 +1912,7 @@
     "matched_via": "reviewed",
     "confidence": 0.8,
     "note": "quartan fever, listed as caturthaka-viṣamajvara",
+    "evidence": "official",
     "surfaces": {
       "චාතුර්ථක": 3
     },
@@ -1973,20 +2006,6 @@
     "freq": 2,
     "sinhala_surface": "විචර්චිකා"
   },
-  "tamakaśvāsa": {
-    "tm2_code": "SL40",
-    "tm2_uri": "http://id.who.int/icd/release/11/2025-01/mms/1252530838",
-    "tm2_title_en": "Bronchial asthma disorder (TM2)",
-    "tm2_traditional_label": "tamakaśvāsaḥ",
-    "tm2_foundation_ref": "",
-    "matched_via": "sanskrit_exact",
-    "confidence": 1.0,
-    "surfaces": {
-      "තමකශ්වාස": 2
-    },
-    "freq": 2,
-    "sinhala_surface": "තමකශ්වාස"
-  },
   "śirograha": {
     "tm2_code": "SK5Y",
     "tm2_uri": "http://id.who.int/icd/release/11/2025-01/mms/627880448/other",
@@ -2024,7 +2043,8 @@
     "tm2_foundation_ref": "",
     "matched_via": "reviewed",
     "confidence": 0.8,
-    "note": "OCR spelling",
+    "note": "printed අසෘග්දර; OCR spelling",
+    "evidence": "official",
     "surfaces": {
       "අසෘද්දර": 2
     },
@@ -2237,6 +2257,7 @@
     "matched_via": "reviewed",
     "confidence": 0.8,
     "note": "short form of rājayakṣmā",
+    "evidence": "reference",
     "surfaces": {
       "යක්ෂ්ම": 1
     },
@@ -2306,6 +2327,7 @@
     "matched_via": "reviewed",
     "confidence": 0.8,
     "note": "a type of sannipāta fever",
+    "evidence": "official",
     "surfaces": {
       "අභින්‍යාසය": 1
     },
@@ -2327,12 +2349,13 @@
     "sinhala_surface": "අපචී"
   },
   "galavidradhi": {
-    "tm2_code": "SP90",
-    "tm2_uri": "http://id.who.int/icd/release/11/2025-01/mms/2136477741",
-    "tm2_title_en": "Abscess disorder (TM2)",
+    "tm2_code": "SL0Y",
+    "tm2_uri": "http://id.who.int/icd/release/11/2025-01/mms/1857550376/other",
+    "tm2_title_en": "Other specified neck and throat disorders (TM2)",
     "matched_via": "reviewed",
     "confidence": 0.8,
     "note": "abscess in the throat",
+    "evidence": "official",
     "surfaces": {
       "ගලවිද්‍රධි": 1
     },
@@ -2430,6 +2453,7 @@
     "matched_via": "reviewed",
     "confidence": 0.8,
     "note": "a type of udara",
+    "evidence": "official",
     "surfaces": {
       "ප්ලීහෝදරය": 1
     },

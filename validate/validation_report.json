@@ -1,30 +1,30 @@
 {
-  "generated_at": "2026-12-30T02:40:31+00:00",
+  "generated_at": "2026-12-30T03:08:19+00:00",
   "schema_version": "v1.1",
   "kg_size": {
     "nodes": 4276,
-    "edges": 13734
+    "edges": 13735
   },
   "layer1": {
     "exports": {
       "turtle": {
         "ok": true,
         "nodes": 4276,
-        "edges": 13734,
-        "triples": 217277
+        "edges": 13735,
+        "triples": 217290
       },
       "jsonld": {
         "ok": true,
         "nodes": 4276,
-        "edges": 13734,
-        "triples": 203901
+        "edges": 13735,
+        "triples": 203913
       }
     },
     "shacl": {
       "conforms": true,
       "violation_count": 0,
       "report_text_summary": "Validation Report\nConforms: True\n",
-      "data_triples": 217277
+      "data_triples": 217290
     },
     "anchors": {
       "per_check": {
@@ -152,7 +152,7 @@
     "prov": {
       "nodes_total": 4276,
       "nodes_with_missing_provenance": 0,
-      "edges_total": 13734,
+      "edges_total": 13735,
       "edges_with_missing_provenance": 0,
       "ids_failing_format": 0,
       "sample_bad_node_ids": [],
@@ -162,7 +162,7 @@
     "edges": {
       "edge_counts": {
         "CONTAINS": 10268,
-        "TREATS": 2278,
+        "TREATS": 2279,
         "DOSED_WITH": 217,
         "IS_TYPE": 180,
         "HAS_PROPERTY": 436,
