@@ -125,7 +125,7 @@ prefix is the type slug.
 | 3 | **Phytochemical** | `chem:<inchikey>` | PubChem CID | ChEBI ID, CAS RN |
 | 4 | **Mineral** | `min:<canonical_iast>` (e.g. `min:saindhava_lavaṇa`) | — | ChEBI ID, PubChem CID |
 | 5 | **AnimalOrigin** | `animal:<canonical_iast_or_si>` (e.g. `animal:madhu`, `animal:_si_ඇත්කිරි`) | — | NCBI Taxonomy ID (of the producing species), FoodOn ID |
-| 6 | **Formulation** | `formula:<source>/<entry_no>` (e.g. `formula:vol1/44`) | source citation (book + page) | AyurKOSH ID, GRAYU formulation ID |
+| 6 | **Formulation** | `formula:<batch>/p<page>/<entry_no>` (e.g. `formula:151-to-200/p184/1`). The page is required because entry numbers restart in every section; a number repeated on one page gets a `-2` suffix | source citation (book + page) | AyurKOSH ID, GRAYU formulation ID |
 | 7 | **PreparationType** | `prep:<sanskrit>` (e.g. `prep:taila`, `prep:kaṣāya`, `prep:bhasma`) | — (closed enum, ~15 types) | NAMASTE Portal code |
 | 8 | **Route** | `route:<sanskrit>` (e.g. `route:anuvāsana`, `route:oral`, `route:nasya`) | — (closed enum, ~10 routes) | — |
 | 9 | **Disease** | `disease:<canonical_iast>` (e.g. `disease:udāvarta`) | **ICD-11 TM2 code** | MONDO, DOID, MeSH C-tree |
@@ -263,7 +263,7 @@ Format: `<type_slug>:<lowercased_iast_or_enum>`.
 |---|---|
 | Plant | `plant:pippalī`, `plant:devadāru`, `plant:śatapuṣpa` |
 | Mineral | `min:saindhava_lavaṇa`, `min:gandhaka` |
-| Formulation | `formula:vol1/44`, `formula:yogamalawa/49`, `formula:example_input/7` |
+| Formulation | `formula:151-to-200/p184/1`, `formula:yogamalawa/p8/49`, `formula:example_input/7` |
 | Disease | `disease:jvara`, `disease:gulma`, `disease:udāvarta` |
 | PreparationType | `prep:kaṣāya`, `prep:taila`, `prep:bhasma` |
 | Route | `route:oral`, `route:anuvāsana`, `route:nasya` |
@@ -514,7 +514,7 @@ Key references for this schema:
   borrowed from here).
 - **AyurKOSH** — Mirasdar et al. (2026), source of the pharmacological-
   property axis design.
-- **HerbKG** — Lin et al. (2022), entity-types pattern.
+- **HerbKG** — Zhu, Gu and Xiao (2022), entity-types pattern.
 - **ICD-11 TM2** — WHO (Feb 2025), required external ID for diseases.
 - **POWO** — Kew (n.d.), required external ID for plants.
 - **ChEBI** — EBI (Hastings et al. 2013), optional external ID for chemicals.

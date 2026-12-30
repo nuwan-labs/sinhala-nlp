@@ -26,7 +26,7 @@ References for the project. BibTeX machine-readable version in
   — Source of the Rasa/Guna/Virya/Vipaka/Karma pharmacological-property
     axes in our PharmacologicalProperty node type.
 
-- **HerbKG** — Lin, X., Quan, Z., Wang, Z-J., Huang, H., Zeng, X.
+- **HerbKG** — Zhu, X., Gu, Y. and Xiao, Z.
   (2022). *HerbKG: Constructing a Herbal-Molecular Medicine Knowledge
   Graph Using a Two-Stage Framework Based on Deep Transfer Learning.*
   Frontiers in Genetics, 13: 799349.
@@ -43,7 +43,7 @@ References for the project. BibTeX machine-readable version in
     a valid alternative to large noisy ones.
 
 - **Semantic Annotation and Querying Framework based on Semi-structured
-  Ayurvedic Text** — Singhal, N. and Sharma, A. (2022). arXiv:2202.00216.
+  Ayurvedic Text** — Terdalkar, H. et al. (2022). arXiv:2202.00216.
   [link](https://arxiv.org/abs/2202.00216)
 
 ---
@@ -89,28 +89,28 @@ References for the project. BibTeX machine-readable version in
 
 ## Methods (schema-constrained extraction)
 
-- **LLM-empowered knowledge graph construction: A survey** — Zhong, L.
-  et al. (2025). arXiv:2510.20345.
+- **LLM-empowered knowledge graph construction: A survey** — Bian, H.
+  (2025). arXiv:2510.20345.
   [link](https://arxiv.org/abs/2510.20345)
   — Establishes schema-constrained extraction as the dominant 2025
     paradigm.
 
 - **RELATE: Relation Extraction in Biomedical Abstracts with LLMs and
-  Ontology Constraints** — Li, W. et al. (2025). arXiv:2509.19057.
+  Ontology Constraints** — Olasunkanmi, O. et al. (2025). arXiv:2509.19057.
   [link](https://arxiv.org/abs/2509.19057)
   — Concrete method that aligns LLM extractions to ontology constraints;
     referenced in §9 of `kg_schema.md`.
 
 - **ODKE+: Ontology-Guided Open-Domain Knowledge Extraction with LLMs**
-  — Wang, B. et al. (2025). arXiv:2509.04696.
+  — Khorshidi, S. et al. (2025). arXiv:2509.04696.
   [link](https://arxiv.org/abs/2509.04696)
 
 - **Automated Construction of Medical Indicator Knowledge Graphs using
-  Retrieval Augmented LLMs** — Chen, Y. et al. (2025). arXiv:2511.13526.
+  Retrieval Augmented LLMs** — Wang, Z. et al. (2025). arXiv:2511.13526.
   [link](https://arxiv.org/abs/2511.13526)
 
 - **From Chaos to Clarity: Schema-Constrained AI for Auditable
-  Biomedical Evidence Extraction from Full-Text PDFs** (2025).
+  Biomedical Evidence Extraction from Full-Text PDFs** — Mortezaagha, P. et al. (2026).
   arXiv:2601.14267.
   [link](https://arxiv.org/abs/2601.14267)
   — Articulates the "schema-constrained, auditable" paradigm adopted in
@@ -143,16 +143,16 @@ implementation in [`../validate/`](../validate).
   — The OBO Foundry's biomedical-ontology QA tool; inspires the
     "report = categorised SPARQL queries" pattern.
 
-- **xpSHACL** (2025). *Explainable SHACL Validation using
+- **Publio, G. C. and Labra Gayo, J. E.** (2025). *xpSHACL*. *Explainable SHACL Validation using
   Retrieval-Augmented Generation and Large Language Models.*
   arXiv:2507.08432.
   [link](https://arxiv.org/abs/2507.08432)
 
-- **SHACLens** (2026). *A visualization workflow for SHACL violation
+- **Steinparz, C. A.** et al. (2026). *SHACLens*. *A visualization workflow for SHACL violation
   exploration in knowledge graphs.* Frontiers in Bioinformatics.
   [link](https://www.frontiersin.org/journals/bioinformatics/articles/10.3389/fbinf.2026.1756507/full)
 
-- **Lavrinovics, E.** et al. (2025). *Hallucination to truth: a review
+- **Rahman, S. S.** et al. (2025). *Hallucination to truth: a review
   of fact-checking and factuality evaluation in large language models.*
   Artificial Intelligence Review.
   [link](https://link.springer.com/article/10.1007/s10462-025-11454-w)
@@ -162,7 +162,7 @@ implementation in [`../validate/`](../validate).
   Educational and Psychological Measurement 20(1), 37–46.
   — The Layer 3 inter-annotator-agreement metric.
 
-- **Counting on Consensus** (2025). *Selecting the Right
+- **James, J.** (2026). *Counting on Consensus: Selecting the Right
   Inter-annotator Agreement Metric for NLP Annotation and Evaluation.*
   arXiv:2603.06865.
   [link](https://arxiv.org/abs/2603.06865)
@@ -173,7 +173,7 @@ implementation in [`../validate/`](../validate).
   — Calibrating context: state-of-the-art F1 = 0.55–0.66 on
     BioPortal/UMLS ontology mapping benchmarks.
 
-- **Solimando, A.** et al. (2014). *Towards Annotating Potential
+- **Faria, D.** et al. (2014). *Towards Annotating Potential
   Incoherences in BioPortal Mappings.* ISWC.
   [link](https://link.springer.com/chapter/10.1007/978-3-319-11915-1_2)
   — The "22 % of BioPortal mappings have logical errors" finding.
@@ -190,3 +190,5 @@ annotated markdown.
 
 All entries above have been verified against the original source page
 where the URL is provided. Last verified: 2026-05-23.
+Authors of entries with an arXiv ID or DOI were re-checked and corrected
+against arXiv, Crossref and DataCite on 2026-12-30.

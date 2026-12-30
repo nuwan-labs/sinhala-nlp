@@ -16,11 +16,11 @@ Sri Lankan traditional medicine is documented across thousands of books and ola-
 
 This project sets out to build a reusable, reproducible extraction system that can take arbitrary free-style Sinhala traditional-medicine text as input and produce a schema-constrained, provenance-grounded knowledge graph as output. The system is trained on the *Ayurvedic Pharmacopoeia, Volume I* (525 pages; published by the Department of Ayurveda, Government of Sri Lanka), which serves as a structured training corpus: its tabular formula section yields structured entity–relation pairs through spatial layout, its reference tables supply closed-vocabulary lexicons, and its terminology seeds a cross-lingual Sinhala-to-Sanskrit resolver. Once calibrated, the system is intended to generalise, without retraining, to unseen traditional-medicine prose from other books in the same tradition.
 
-Several factors make this problem particularly challenging. Sinhala is classified among the world's most under-resourced languages for natural language processing (Joshi *et al.*, 2020) and is excluded from the AI4Bharat Indic-NLP ecosystem (Gala *et al.*, 2023). No medical Sinhala NER corpus or model exists. The Universal Dependencies treebank for Sinhala contains only 100 sentences (Liyanage and Sarveswaran, 2023). The source text employs a dense mixture of native Sinhala vocabulary and a Sanskrit-derived (*tatsama*) layer for which no computational classifier has been published. These constraints rule out standard supervised approaches and motivate the proposed rule-based, closed-vocabulary-first architecture.
+Several factors make this problem particularly challenging. Sinhala is classified among the world's most under-resourced languages for natural language processing (Joshi *et al.*, 2020) and is excluded from the AI4Bharat Indic-NLP ecosystem (Gala *et al.*, 2023). No medical Sinhala NER corpus or model exists. The Universal Dependencies treebank for Sinhala contains only 100 sentences (Liyanage *et al.*, 2023). The source text employs a dense mixture of native Sinhala vocabulary and a Sanskrit-derived (*tatsama*) layer for which no computational classifier has been published. These constraints rule out standard supervised approaches and motivate the proposed rule-based, closed-vocabulary-first architecture.
 
 The project addresses five coupled sub-problems: (i) structural recovery of training data from a tabular printed source; (ii) cross-lingual lexical bridging from Sinhala to Sanskrit NLP resources; (iii) schema-constrained information extraction from free-style prose under hard reproducibility requirements; (iv) knowledge-graph construction with triple-level provenance and external-authority binding; and (v) empirical validation that the system generalises to unseen documents and that its knowledge graph improves downstream entity recognition.
 
-The work is positioned against the 2025 schema-constrained-extraction literature (Wang *et al.*, 2025; Wang *et al.*, 2026; Zhong *et al.*, 2025). Where those systems prioritise recall through LLM-driven generation, this project prioritises two guarantees they do not offer: byte-identical reproducibility and verbatim source-span binding on every emitted triple, properties essential in a low-resource biomedical domain where auditability takes precedence over coverage.
+The work is positioned against the 2025 schema-constrained-extraction literature (Khorshidi *et al.*, 2025; Mortezaagha *et al.*, 2026; Bian, 2025). Where those systems prioritise recall through LLM-driven generation, this project prioritises two guarantees they do not offer: byte-identical reproducibility and verbatim source-span binding on every emitted triple, properties essential in a low-resource biomedical domain where auditability takes precedence over coverage.
 
 ---
 
@@ -28,7 +28,7 @@ The work is positioned against the 2025 schema-constrained-extraction literature
 
 ### 2.1 Sinhala as a target language for NLP
 
-Sinhala (ISO 639-3 `sin`) is an Insular Indo-Aryan language with approximately 17 million speakers, whose sole living close relative is Dhivehi (Gair, 1998; Chandralal, 2010). Joshi *et al.* (2020) classify it in their lowest resource tier alongside Nepali and Igbo. The Universal Dependencies treebank covers only 100 sentences and 880 tokens (Liyanage and Sarveswaran, 2023), effectively precluding supervised dependency parsing. Sinhala is excluded from the AI4Bharat ecosystem: IndicBERT, IndicTrans2, MuRIL and the BPCC parallel corpus all cover only the 22 constitutionally scheduled Indian languages (Gala *et al.*, 2023; Khanuja *et al.*, 2021).
+Sinhala (ISO 639-3 `sin`) is an Insular Indo-Aryan language with approximately 17 million speakers, whose sole living close relative is Dhivehi (Gair, 1998; Chandralal, 2010). Joshi *et al.* (2020) classify it in their lowest resource tier alongside Nepali and Igbo. The Universal Dependencies treebank covers only 100 sentences and 880 tokens (Liyanage *et al.*, 2023), effectively precluding supervised dependency parsing. Sinhala is excluded from the AI4Bharat ecosystem: IndicBERT, IndicTrans2, MuRIL and the BPCC parallel corpus all cover only the 22 constitutionally scheduled Indian languages (Gala *et al.*, 2023; Khanuja *et al.*, 2021).
 
 Within the Sinhala-specific landscape, the canonical survey is de Silva (2019, rev. 2026). Pre-trained models include SinBERT (Dhananjaya *et al.*, 2022) and SinLlama (Aravinda *et al.*, 2025), though both are trained on news and web data. No medical or Ayurvedic Sinhala NLP work has been published. The SinhalaMMLU benchmark (Pramodya *et al.*, 2025) demonstrates that frontier language models achieve only 67% on Sinhala cultural domains, motivating caution against reliance on LLM-only extraction in the Ayurvedic register.
 
@@ -42,13 +42,13 @@ No published system connects Sinhala to Sanskrit lexical resources computational
 
 ### 2.3 Schema-constrained information extraction
 
-The prevailing paradigm in biomedical KG construction defines a target schema as a hard constraint prior to extraction (Wang *et al.*, 2025; Wang *et al.*, 2026; Zhong *et al.*, 2025). ODKE+ (Wang *et al.*, 2025) reports 98.8% precision over 19 million facts under ontology-snippet constraints. GLiNER (Zaratiana *et al.*, 2024) provides zero-shot schema-driven entity extraction but with limited Sinhala coverage. Snorkel-style weak supervision (Ratner *et al.*, 2017) offers a formal framework for combining multiple labelling functions.
+The prevailing paradigm in biomedical KG construction defines a target schema as a hard constraint prior to extraction (Khorshidi *et al.*, 2025; Mortezaagha *et al.*, 2026; Bian, 2025). ODKE+ (Khorshidi *et al.*, 2025) reports 98.8% precision over 19 million facts under ontology-snippet constraints. GLiNER (Zaratiana *et al.*, 2024) provides zero-shot schema-driven entity extraction but with limited Sinhala coverage. Snorkel-style weak supervision (Ratner *et al.*, 2017) offers a formal framework for combining multiple labelling functions.
 
-Comparable traditional-medicine knowledge graphs include GRAYU (Joshi *et al.*, 2026; 157,000 nodes), HerbKG (Lin *et al.*, 2022; 53,000 relations), AyurKOSH (Mirasdar *et al.*, 2026), and Āyurjñānam (Terdalkar, 2023). WHO ICD-11 TM2, released February 2025, provides 529 codes specifically for Ayurveda, Siddha and Unani. No analogous knowledge graph exists for Sri Lankan traditional medicine.
+Comparable traditional-medicine knowledge graphs include GRAYU (Joshi *et al.*, 2026; 157,000 nodes), HerbKG (Zhu, Gu and Xiao, 2022; 53,000 relations), AyurKOSH (Mirasdar *et al.*, 2026), and Āyurjñānam (Terdalkar, 2023). WHO ICD-11 TM2, released February 2025, provides 529 codes specifically for Ayurveda, Siddha and Unani. No analogous knowledge graph exists for Sri Lankan traditional medicine.
 
 ### 2.4 Evaluation without a gold standard
 
-Sample-based precision estimation with Bayesian credible intervals (Gao *et al.*, 2019; Marchesin and Silvello, 2025) and capture-recapture recall estimation constitute the applicable evaluation paradigm for unlabelled KGs. Gwet's AC1 (Gwet, 2008; Sarsa *et al.*, 2026) is preferred over Cohen's kappa for inter-annotator agreement under skewed distributions.
+Sample-based precision estimation with Bayesian credible intervals (Gao *et al.*, 2019; Marchesin and Silvello, 2025) and capture-recapture recall estimation constitute the applicable evaluation paradigm for unlabelled KGs. Gwet's AC1 (Gwet, 2008; James, 2026) is preferred over Cohen's kappa for inter-annotator agreement under skewed distributions.
 
 ### 2.5 Research gap
 
@@ -60,11 +60,11 @@ Five gaps emerge from the literature: (i) no machine-readable Sri Lankan traditi
 
 **RQ1.** Can a cascade-based resolver bridge Sinhala-script tokens to Sanskrit Monier-Williams lemmas using orthographic signal and corpus-internal glossaries, and what coverage does it achieve on traditional-medicine terminology? (Nehrdich *et al.*, 2024; Borchert *et al.*, 2023; Gair, 1998)
 
-**RQ2.** Can a schema-constrained extraction system trained on a single structured pharmacopoeia satisfy three guarantees, byte-identical reproducibility, content-token completeness, and verbatim source-span binding, on unseen free-style traditional-medicine prose? (Wang *et al.*, 2025; Wang *et al.*, 2026; Hobbs *et al.*, 1997)
+**RQ2.** Can a schema-constrained extraction system trained on a single structured pharmacopoeia satisfy three guarantees, byte-identical reproducibility, content-token completeness, and verbatim source-span binding, on unseen free-style traditional-medicine prose? (Khorshidi *et al.*, 2025; Mortezaagha *et al.*, 2026; Hobbs *et al.*, 1997)
 
 **RQ3.** Does the system transfer with measurable precision and recall to unseen data (withheld formulas and, where available, distinct traditional-medicine documents) without retraining? (Shang *et al.*, 2018; Ratner *et al.*, 2017; Joshi *et al.*, 2020)
 
-**RQ4.** Does augmenting named-entity recognition with knowledge-graph-derived features improve F1 over gazetteer-only and distant-supervised CRF baselines on Ayurvedic entities? (Dhananjaya *et al.*, 2022; Ranathunga *et al.*, 2024; Kartchner *et al.*, 2024)
+**RQ4.** Does augmenting named-entity recognition with knowledge-graph-derived features improve F1 over gazetteer-only and distant-supervised CRF baselines on Ayurvedic entities? (Dhananjaya *et al.*, 2022; Ranathunga *et al.*, 2024; Kartchner *et al.*, 2023)
 
 **RQ5.** How should a traditional-medicine knowledge graph reconcile FAIR Principles for metadata with CARE Principles for formula-composition content in a jurisdiction lacking enacted traditional-knowledge legislation? (Carroll *et al.*, 2021; Wilkinson *et al.*, 2016; WIPO, 2024)
 
@@ -102,7 +102,7 @@ Five gaps emerge from the literature: (i) no machine-readable Sri Lankan traditi
 
 ## 6. Research Methodology
 
-The methodology adopts a rule-based, closed-vocabulary-first architecture. This choice is motivated by two considerations. First, empirical evidence shows that frontier language models perform poorly on culturally-rich Sinhala domains (Pramodya *et al.*, 2025; Sonavane *et al.*, 2024), making LLM-only extraction unreliable for this register. Second, the requirements of reproducibility, auditability and zero hallucination are better served by a system whose behaviour is fully determined by its inputs and rules than by one that relies on stochastic generation.
+The methodology adopts a rule-based, closed-vocabulary-first architecture. This choice is motivated by two considerations. First, empirical evidence shows that frontier language models perform poorly on culturally-rich Sinhala domains (Pramodya *et al.*, 2025; Jadhav *et al.*, 2024), making LLM-only extraction unreliable for this register. Second, the requirements of reproducibility, auditability and zero hallucination are better served by a system whose behaviour is fully determined by its inputs and rules than by one that relies on stochastic generation.
 
 The key insight underlying the methodology is that the Pharmacopoeia functions as a structured training corpus. Its tabular layout, where column position encodes semantic role, provides structured entity–relation pairs that the system absorbs as lexicons, resolver calibration data and extraction patterns. Once these components are in place, the system operates on any prose input from the same medical tradition.
 
@@ -190,7 +190,9 @@ All evaluation data derives from sources already in the candidate's possession o
 
 ## 11. List of References
 
-Aravinda, A. *et al.* (2025) 'SinLlama: a Sinhala-capable decoder LLM via continual pre-training' [Preprint]. arXiv:2508.09115.
+Aravinda, H.W.K. *et al.* (2025) 'SinLlama: a Sinhala-capable decoder LLM via continual pre-training' [Preprint]. arXiv:2508.09115.
+
+Bian, H. (2025) 'LLM-empowered knowledge graph construction: a survey' [Preprint]. arXiv:2510.20345.
 
 Borchert, F. *et al.* (2023) 'xMEN: a modular toolkit for cross-lingual medical entity normalization', *JAMIA Open*, 2025. arXiv:2310.11275.
 
@@ -214,19 +216,23 @@ Hobbs, J.R. *et al.* (1997) 'FASTUS: a cascaded finite-state transducer for extr
 
 Ishida, R. (2024) *Sinhala, an overview for developers*. W3C.
 
+Jadhav, S. *et al.* (2024) 'On limitations of LLM as annotator for low resource languages' [Preprint]. arXiv:2411.17637.
+
+James, J. (2026) 'Counting on consensus: selecting the right inter-annotator agreement metric for NLP annotation and evaluation' [Preprint]. arXiv:2603.06865.
+
 Joshi, P. *et al.* (2020) 'The state and fate of linguistic diversity and inclusion in the NLP world', in *Proceedings of ACL 2020*.
 
 Joshi, S. *et al.* (2026) 'GRAYU: a graph-based database integrating Ayurvedic formulations, plants, phytochemicals and diseases', *Frontiers in Pharmacology*, 16, 1727224.
 
-Kartchner, D. *et al.* (2024) 'A comprehensive evaluation of biomedical entity linking models'. PMC11097978.
+Kartchner, D. *et al.* (2023) 'A comprehensive evaluation of biomedical entity linking models', in *Proceedings of EMNLP 2023*, pp. 14462–14478. PMC11097978.
 
 Khanuja, S. *et al.* (2021) 'MuRIL: multilingual representations for Indian languages' [Preprint]. arXiv:2103.10730.
 
-Lin, X. *et al.* (2022) 'HerbKG: constructing a herbal-molecular medicine knowledge graph', *Frontiers in Genetics*, 13, 799349.
+Khorshidi, S. *et al.* (2025) 'ODKE+: ontology-guided open-domain knowledge extraction with LLMs' [Preprint]. arXiv:2509.04696.
 
 Liu, F. *et al.* (2021) 'Learning domain-specialised representations for cross-lingual biomedical entity linking', in *Proceedings of ACL 2021*.
 
-Liyanage, C. and Sarveswaran, K. (2023) 'Sinhala dependency treebank (UD_Sinhala-STB)', in *Proceedings of UDW 2023*.
+Liyanage, C. *et al.* (2023) 'Sinhala dependency treebank (STB)', in *Proceedings of UDW 2023*.
 
 Marchesin, S. and Silvello, G. (2025) 'Credible intervals for knowledge graph accuracy estimation', in *Proceedings of SIGMOD 2025*.
 
@@ -234,9 +240,11 @@ Mirasdar, S. *et al.* (2026) 'AyurKOSH dataset: a machine-readable Ayurvedic kno
 
 Monier-Williams, M. (1899) *A Sanskrit–English Dictionary*. Oxford: Clarendon Press.
 
-Nehrdich, S. *et al.* (2024) 'ByT5-Sanskrit: a multitask byte-level model for Sanskrit', in *Findings of EMNLP 2024*.
+Mortezaagha, P. *et al.* (2026) 'From chaos to clarity: schema-constrained AI for auditable biomedical evidence extraction' [Preprint]. arXiv:2601.14267.
 
-Pramodya, R. *et al.* (2025) 'SinhalaMMLU: a Sinhala curriculum benchmark for large language models', in *Proceedings of EMNLP 2025*.
+Nehrdich, S., Hellwig, O. and Keutzer, K. (2024) 'One model is all you need: ByT5-Sanskrit, a unified model for Sanskrit NLP tasks', in *Findings of EMNLP 2024*.
+
+Pramodya, A. *et al.* (2025) 'SinhalaMMLU: a comprehensive benchmark for evaluating multitask language understanding in Sinhala', in *Proceedings of EMNLP 2025*.
 
 Rajan, V. (2024) *Aksharamukha: a transliteration tool for Indian scripts*. Available at: https://github.com/virtualvinodh/aksharamukha.
 
@@ -246,21 +254,13 @@ Ratner, A. *et al.* (2017) 'Snorkel: rapid training data creation with weak supe
 
 Sandhan, J. *et al.* (2022) 'TransLIST: a transformer-based linguistically informed Sanskrit tokenizer', in *Findings of EMNLP 2022*.
 
-Saper, R.B. *et al.* (2008) 'Lead, mercury, and arsenic in Ayurvedic medicines', *JAMA*, 300(8), pp. 915–923.
-
-Sarsa, S. *et al.* (2026) 'Counting on consensus: selecting the right inter-annotator agreement metric' [Preprint]. arXiv:2603.06865.
+Saper, R.B. *et al.* (2008) 'Lead, mercury, and arsenic in US- and Indian-manufactured Ayurvedic medicines sold via the Internet', *JAMA*, 300(8), pp. 915–923.
 
 Shang, J. *et al.* (2018) 'Learning named entity tagger using domain-specific dictionary' [Preprint]. arXiv:1809.03599.
-
-Sonavane, O. *et al.* (2024) 'Limitations of LLMs as annotators for low-resource languages' [Preprint]. arXiv:2411.17637.
 
 Terdalkar, H. (2023) 'Āyurjñānam: exploring Āyurveda using knowledge graphs', in *Proceedings of NYCIKS 2023*.
 
 Vivek-Ananth, R.P. *et al.* (2023) 'IMPPAT 2.0: an enhanced phytochemical atlas of Indian medicinal plants', *ACS Omega*, 8(9), pp. 8827–8845.
-
-Wang, B. *et al.* (2025) 'ODKE+: ontology-guided open-domain knowledge extraction with LLMs' [Preprint]. arXiv:2509.04696.
-
-Wang, B. *et al.* (2026) 'From chaos to clarity: schema-constrained AI for auditable biomedical evidence extraction' [Preprint]. arXiv:2601.14267.
 
 Wilkinson, M.D. *et al.* (2016) 'The FAIR Guiding Principles for scientific data management', *Scientific Data*, 3, 160018.
 
@@ -272,7 +272,7 @@ World Health Organization (2025) *ICD-11, Module 2, Traditional Medicine*.
 
 Zaratiana, U. *et al.* (2024) 'GLiNER: generalist model for named entity recognition' [Preprint]. arXiv:2311.08526.
 
-Zhong, L. *et al.* (2025) 'LLM-empowered knowledge graph construction: a survey' [Preprint]. arXiv:2510.20345.
+Zhu, X., Gu, Y. and Xiao, Z. (2022) 'HerbKG: constructing a herbal-molecular medicine knowledge graph using a two-stage framework based on deep transfer learning', *Frontiers in Genetics*, 13, 799349.
 
 ---
 

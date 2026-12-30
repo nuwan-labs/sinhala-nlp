@@ -221,7 +221,7 @@ ontology standards, (5) Sinhala NLP landscape + code-mixing framing,
    precision / 44% recall** on biomedical BioRED-Verify and the authors
    conclude it "requires human oversight." So L4 can flag suspect edges
    for human review but must never certify correctness. Single-shot
-   judgments are unreliable even at temperature 0 (Kim et al.
+   judgments are unreliable even at temperature 0 (Schroeder & Wood-Doughty,
    arXiv:2412.12509) — use multi-sample consistency.
 
 3. **Cite ProVe (Semantic Web Journal 2024, 87.5% acc) for L1

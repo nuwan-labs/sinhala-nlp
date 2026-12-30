@@ -92,6 +92,13 @@ A frozen snapshot of these outputs lives at
 | Formula names | 325 / 915 (35.5 %) | **76 %** |
 | Prose | 1 231 / 4 825 (25.5 %) | **66 %** |
 
+"Resolved" means at least one word of the term matched. Requiring every
+word to match gives 25 % for ingredients (241 / 948), whose cells often
+hold several words; names and prose are single tokens, so are unaffected.
+
+Always run with `--with-parser`. A run without it overwrites the lexicons
+and drops the Tier-3 results.
+
 Also produces a 72→85 distinct Latin-binomial **botanical-Latin seed**
 extracted from Monier-Williams glosses, which feeds the planned
 botanical-normaliser (R3 in the project roadmap).

@@ -618,10 +618,9 @@ some issues and solutions'. Bhartiya Anuvad Parishad / Department of
 Sanskrit Studies, University of Hyderabad. Available at:
 https://sanskrit.uohyd.ac.in/faculty/amba/PUBLICATIONS/papers/bhk.pdf.
 
-Kumarasinghe, K. et al. (2021) 'SinMorphy: a morphological analyzer
+Kumarasinghe, K., Dias, G. and Herath, I. (2021) 'SinMorphy: a morphological analyzer
 for the Sinhala language', in *Proceedings of the IEEE conference*.
 IEEE Xplore document 9525636. DOI: 10.1109/MERCon52712.2021.9525636.
-*(verify full author list before submission)*
 
 Lakmal, D., Ranathunga, S., Peramuna, S. and Herath, I. (2020)
 'Word embedding evaluation for Sinhala', in *Proceedings of the

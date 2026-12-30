@@ -159,7 +159,7 @@ Maintained: A = active, S = stale, U = unknown.
 | FacebookDecadeCorpora [F] | 2025 | Sinhala-NLP | 364k FB posts | CC-BY-SA | A | No |
 | Sinhala Wikipedia (siwiki) [S] | rolling | WMF | ~25k articles, ~10–20 M tokens | CC-BY-SA-4.0 | A | Yes (small but clean) |
 | **SiDiaC** [F] | 2025 | Jayatilleke & de Silva (UoM) | **58k words, 46 works, 426–1944 CE**; diachronic | copyright-cleared | A | **Yes — closest classical register** |
-| **SiPaKosa** [F] | 2026 (preprint) | Gururatne & Jayatilleke (IIT/UoM) | **786k sents / 9.25 M words; 16 historical docs + Tripiṭaka** | copyright-cleared | A | **Yes — closest to Ayurvedic register** |
+| **SiPaKosa** [F] | 2026 (preprint) | Gurusinghe & Jayatilleke (IIT/UoM) | **786k sents / 9.25 M words; 16 historical docs + Tripiṭaka** | copyright-cleared | A | **Yes — closest to Ayurvedic register** |
 | pali-sinhala [F] | 2025 | Sinhala-NLP | 28.4k Pali-Sinhala pairs | open | A | Yes (Pali bridge) |
 | FLORES-200 (sin_Sinh) [S] | 2022 | Meta NLLB | 1012 dev + 1012 devtest sents EN↔SI | CC-BY-SA-4.0 | A | Yes (eval only) |
 | BPCC (AI4Bharat) [S] | 2023 | AI4Bharat | ~230M EN-Indic pairs; **Sinhala excluded** | CC-BY-4.0 | A | No |

@@ -107,7 +107,7 @@ For the medical register a fourth category is operationally relevant: **colonial
 
 Joshi *et al.* (2020) [F] propose a six-class taxonomy of language-resource availability (class 0 "Left-Behinds" to class 5 "Winners"); Sinhala is widely cited as **class 1 ("The Scraping-Bys")**, alongside Nepali, Igbo and Zulu — though the per-language assignment table was not directly verifiable from the primary source in this pass and rests on the paper's published `lang2tax` companion data [S]. The classification captures the asymmetry between Sinhala's modest raw-text presence (Common Crawl, OSCAR, mC4) and its near-absent labelled NLP data. Ranathunga and de Silva (2022) [S] sharpen this position with a quantitative comparison across multiple Indic languages, showing Sinhala lagging Hindi/Tamil/Bengali on every measured axis.
 
-The Universal Dependencies treebank for Sinhala (UD_Sinhala-STB; Liyanage and Sarveswaran, 2023) [F] contains only 100 sentences (880 tokens), making it one of the smallest treebanks in the UD ecosystem; this effectively rules out supervised training on UD-Sinhala labels. Equally consequential, Sinhala is **excluded from the entire AI4Bharat ecosystem** — IndicBERT (Kakwani *et al.*, 2020) [S], IndicTrans2 (Gala *et al.*, 2023) [F], MuRIL (Khanuja *et al.*, 2021) [S], and the BPCC parallel corpus — because Sinhala is not a constitutionally scheduled language of India (AI4Bharat, no date) [F]. It is, however, included as a low-resource language in FLORES-200 and NLLB-200 (Costa-jussà *et al.*, 2022) [S].
+The Universal Dependencies treebank for Sinhala (UD_Sinhala-STB; Liyanage *et al.*, 2023) [F] contains only 100 sentences (880 tokens), making it one of the smallest treebanks in the UD ecosystem; this effectively rules out supervised training on UD-Sinhala labels. Equally consequential, Sinhala is **excluded from the entire AI4Bharat ecosystem** — IndicBERT (Kakwani *et al.*, 2020) [S], IndicTrans2 (Gala *et al.*, 2023) [F], MuRIL (Khanuja *et al.*, 2021) [S], and the BPCC parallel corpus — because Sinhala is not a constitutionally scheduled language of India (AI4Bharat, no date) [F]. It is, however, included as a low-resource language in FLORES-200 and NLLB-200 (Costa-jussà *et al.*, 2022) [S].
 
 ### 2.5 The state of Sinhala NLP
 
@@ -118,7 +118,7 @@ A representative narrative of progress:
 - **Foundations, 2014–2018.** Rule-based and statistical work on POS tagging and morphology (Fernando *et al.*, 2016) [S], the first WordNet attempt (Wijesiri *et al.*, 2014) [S], and the first SMT system for Sinhala–Tamil (Si-Ta; Ranathunga *et al.*, 2018) [S].
 - **Neural turn, 2018–2021.** FastText vectors and the canonical evaluation establishing 300-dimensional fastText as the strongest static-embedding option, on an analogy set of 27,382 pairs and a relatedness set of 345 pairs (Lakmal *et al.*, 2020) [F]. Sinhala enters FLORES-101 (Guzmán *et al.*, 2019) [S]. On a four-class news-comment sentiment task, a stacked three-layer BiLSTM reaches F1 = 59.42 % (Senevirathne *et al.*, 2020) [F]. *(A frequently-cited higher figure of ≈84.6 % belongs to a separate binary-classification study using sentence-state LSTMs and should not be conflated with the four-class result.)*
 - **XLM-R/SinBERT era, 2021–2024.** Dhananjaya *et al.* (2022) ["BERTifying Sinhala"] [S] release SinBERT-small and SinBERT-large and benchmark XLM-R (Conneau *et al.*, 2020) as the strongest multilingual baseline for Sinhala. Ranasinghe *et al.* (2024) [S] release SOLD/SemiSOLD for offensive-language detection.
-- **Decoder LLMs, native benchmarks, domain corpora, 2024–2026.** SinLlama (Aravinda *et al.*, 2025) [F], the first decoder LLM with explicit Sinhala adaptation, is built by continual pre-training of Llama 3-8B on a cleaned ~10-million-item Sinhala corpus, after which it outperforms both the base and instruct variants of Llama 3-8B on three text-classification tasks. SinhalaMMLU (Pramodya *et al.*, 2025) [F] introduces a benchmark of over 7,000 native-curriculum MCQs across 30 subjects and 6 domains, on which Claude 3.5 Sonnet leads at 67 % and GPT-4o at 62 % average accuracy, with model performance collapsing on culturally-rich domains such as the humanities. Surya OCR is benchmarked zero-shot on a 6,969-pair synthetic Sinhala set with CER 0.76 % / WER 2.61 % (Jayatilleke and de Silva, 2025) [F]. SiPaKosa (Gururatne and Jayatilleke, 2026) [F] releases a 9.25 M-word Sinhala-Pali Buddhist corpus — the closest classical-register parallel to Ayurvedic Sinhala.
+- **Decoder LLMs, native benchmarks, domain corpora, 2024–2026.** SinLlama (Aravinda *et al.*, 2025) [F], the first decoder LLM with explicit Sinhala adaptation, is built by continual pre-training of Llama 3-8B on a cleaned ~10-million-item Sinhala corpus, after which it outperforms both the base and instruct variants of Llama 3-8B on three text-classification tasks. SinhalaMMLU (Pramodya *et al.*, 2025) [F] introduces a benchmark of over 7,000 native-curriculum MCQs across 30 subjects and 6 domains, on which Claude 3.5 Sonnet leads at 67 % and GPT-4o at 62 % average accuracy, with model performance collapsing on culturally-rich domains such as the humanities. Surya OCR is benchmarked zero-shot on a 6,969-pair synthetic Sinhala set with CER 0.76 % / WER 2.61 % (Jayatilleke and de Silva, 2025) [F]. SiPaKosa (Gurusinghe and Jayatilleke, 2026) [F] releases a 9.25 M-word Sinhala-Pali Buddhist corpus — the closest classical-register parallel to Ayurvedic Sinhala.
 
 Notably, **no medical or Ayurvedic Sinhala NLP work has been published** as of mid-2026; the closest adjacent specialist registers are Buddhist canonical (SiPaKosa) and legal (SinhaLegal). This gap is the principal opportunity the present project addresses.
 
@@ -132,7 +132,7 @@ Four published knowledge graphs of traditional medicine are directly comparable 
 
 - **GRAYU** (Joshi *et al.*, 2026) [S] is a graph-database integration of Ayurvedic formulations, medicinal plants, phytochemicals and diseases — 157,000 nodes / 1.52 million relationships — and notably includes an explicit disclaimer that no plant–metabolite–disease link is assigned mechanistic meaning and that no therapeutic efficacy is implied. This wording is the de facto template for responsible publication.
 - **AyurKOSH** (Mirasdar *et al.*, 2026) [S] is an IEEE DataPort release providing machine-readable Ayurvedic terminology including the Rasa-Guṇa-Vīrya-Vipāka-Karma pharmacological axes.
-- **HerbKG** (Lin *et al.*, 2022) [S] mines a herb–chemical–disease–gene graph (53,000 relations) from 500,000 PubMed abstracts using a two-stage deep-transfer-learning framework.
+- **HerbKG** (Zhu, Gu and Xiao, 2022) [S] mines a herb–chemical–disease–gene graph (53,000 relations) from 500,000 PubMed abstracts using a two-stage deep-transfer-learning framework.
 - **Āyurjñānam** (Terdalkar, 2023) [S] is a small, careful OWL-based KG of the Dhanyavarga chapter (~410 nodes / 764 edges) representing a quality-focused alternative to large noisy graphs.
 
 These four together justify our schema's tight typology (~10 node types) and demonstrate that bespoke schemas built from the comparable literature are accepted practice. None covers Sri Lankan Ayurveda specifically.
@@ -163,13 +163,13 @@ For quantity extraction from text, the **Comprehensive Quantity Extractor (CQE)*
 
 The literature on heavy-metal contamination of Ayurvedic preparations is unambiguous. The headline empirical studies are Saper *et al.* (2004) and Saper *et al.* (2008) [F], both in *JAMA*. The 2004 study found heavy metals (lead, mercury and/or arsenic) in **14 of 70 (20 %)** Boston-area herbal medicine products; the 2008 follow-up found toxic metals in **20.7 %** of US- and Indian-manufactured Ayurvedic medicines purchased over the Internet, with some samples yielding blood-lead-elevating doses.
 
-The 2024 review in *Chonnam Medical Journal* (Sikder, 2024) [F] consolidates the subsequent literature, reporting **at least 55 documented heavy-metal-intoxication cases linked to Ayurvedic products since 1978**; one cited survey found heavy metals in 42 of 43 tested remedies. A recent paediatric lead-poisoning case linked to Ayurvedic medicine was reported by Yu *et al.* (2025) [S]. The mechanistic debate over *bhasma* (calcined metal preparations) — proponents argue nanoparticulate forms are non-toxic; clinical evidence shows elevated blood lead in some cases — is reviewed in the same article. *(A "~40 % of rasa-śāstra products" figure cited in some secondary summaries could not be located verbatim in the primary and is omitted.)*
+The 2024 review in *Chonnam Medical Journal* (Sikder, 2024) [F] consolidates the subsequent literature, reporting **at least 55 documented heavy-metal-intoxication cases linked to Ayurvedic products since 1978**; one cited survey found heavy metals in 42 of 43 tested remedies. A recent paediatric lead-poisoning case linked to Ayurvedic medicine was reported by Cericola *et al.* (2025) [S]. The mechanistic debate over *bhasma* (calcined metal preparations) — proponents argue nanoparticulate forms are non-toxic; clinical evidence shows elevated blood lead in some cases — is reviewed in the same article. *(A "~40 % of rasa-śāstra products" figure cited in some secondary summaries could not be located verbatim in the primary and is omitted.)*
 
 For computational pharmacovigilance, the relevant resources are:
 
-- **HTINet2** (Zhang *et al.*, 2024) [F] — an open-source herb-target KG with 74,529 entities and 1.92 M triples, primarily Traditional Chinese Medicine.
-- **NP-KG** (Bhasuran and Lever, 2025) [F] — a 1.09-million-node natural-product–drug interaction KG built on 14 OBO ontologies with ComplEx embeddings for interaction prediction.
-- **NPASS 3.0** (Zhao *et al.*, 2026) [S] — 204,000 natural products with 34,975 quantitative toxicity records and ADMET annotations.
+- **HTINet2** (Duan *et al.*, 2024) [F] — an open-source herb-target KG with 74,529 entities and 1.92 M triples, primarily Traditional Chinese Medicine.
+- **NP-KG** (Taneja, Dilán-Pantojas and Boyce, 2025) [F] — a 1.09-million-node natural-product–drug interaction KG built on 14 OBO ontologies with ComplEx embeddings for interaction prediction.
+- **NPASS 3.0** (Lin *et al.*, 2026) [S] — 204,000 natural products with 34,975 quantitative toxicity records and ADMET annotations.
 - **DrugBank 6.0** (Knox *et al.*, 2024) [F] — the canonical schema for drug–drug interactions with severity, evidence-level, and management properties.
 
 The ethical position the literature converges on is GRAYU's wording (Joshi *et al.*, 2026): a traditional-medicine KG should *digitise* what classical texts assert, flag heavy-metal-bearing preparations, and explicitly disclaim therapeutic efficacy. The implication for the present project is that an explicit `SafetyFlag` node class and a verbatim disclaimer header are not optional polish but a minimum-bar ethical obligation.
@@ -178,9 +178,9 @@ The ethical position the literature converges on is GRAYU's wording (Joshi *et a
 
 The international landscape of traditional-medicine digitisation is dominated by two national ecosystems pursuing very different paradigms, with a global natural-product chemistry layer underneath and a long tail of regional efforts.
 
-**China** has the densest ecosystem: a two-decade accretion of network-pharmacology databases organised around *herb → ingredient → protein-target → disease* linkage for drug discovery — TCM-ID (Chen *et al.*, 2006) [F], TCMID (Xue *et al.*, 2013) [F], TCMSP (Ru *et al.*, 2014) [F], ETCM (Xu *et al.*, 2019) [F], SymMap (Wu *et al.*, 2019) [F], HERB (Fang *et al.*, 2020) [F], BATMAN-TCM 2.0 (Kong *et al.*, 2024) [S], and TCMBank (Lyu *et al.*, 2023) [S] — augmented by a newer wave of classical-text knowledge graphs such as the *Shanghan Lun* (Treatise on Febrile Diseases) KG (Yan *et al.*, 2022) [S]. Contrary to a common assumption that these databases have decayed, a 2024 critical assessment (Oprea *et al.*, 2024) [F] found the major reviewed TCM databases all currently live; the real problem is minimal cross-database harmonisation, not link rot.
+**China** has the densest ecosystem: a two-decade accretion of network-pharmacology databases organised around *herb → ingredient → protein-target → disease* linkage for drug discovery — TCM-ID (Chen *et al.*, 2006) [F], TCMID (Xue *et al.*, 2013) [F], TCMSP (Ru *et al.*, 2014) [F], ETCM (Xu *et al.*, 2019) [F], SymMap (Wu *et al.*, 2019) [F], HERB (Fang *et al.*, 2020) [F], BATMAN-TCM 2.0 (Kong *et al.*, 2024) [S], and TCMBank (Lv *et al.*, 2023) [S] — augmented by a newer wave of classical-text knowledge graphs such as the *Shanghan Lun* (Treatise on Febrile Diseases) KG (Yan *et al.*, 2022) [S]. Contrary to a common assumption that these databases have decayed, a 2024 critical assessment (Wang *et al.*, 2024) [F] found the major reviewed TCM databases all currently live; the real problem is minimal cross-database harmonisation, not link rot.
 
-**India** is the clear leader for Ayurveda-as-such and the most directly comparable to the present project. It spans defensive transcription — the **Traditional Knowledge Digital Library** (TKDL; CSIR, no date) [S], approximately 500,000 formulations transcribed and classified for patent-office access but explicitly *not open* — through terminology standardisation feeding the WHO (the NAMASTE Portal → ICD-11 TM2 crosswalk; Ministry of AYUSH, 2025), phytochemical atlases (IMPPAT 2.0; Vivek-Ananth *et al.*, 2023 [F]; OSADHI; Mohanraj *et al.*, 2022 [S]), to genuine knowledge graphs (GRAYU, 157,010 nodes / 1,520,687 edges, Joshi *et al.*, 2026 [F]; AyurKOSH, Mirasdar *et al.*, 2026; and the text-derived Āyurjñānam over the *Bhāvaprakāśa-nighaṇṭu*, Terdalkar, 2023). India also hosts the **WHO Global Centre for Traditional Medicine** (Jamnagar, established 2022) [S].
+**India** is the clear leader for Ayurveda-as-such and the most directly comparable to the present project. It spans defensive transcription — the **Traditional Knowledge Digital Library** (TKDL; CSIR, no date) [S], approximately 500,000 formulations transcribed and classified for patent-office access but explicitly *not open* — through terminology standardisation feeding the WHO (the NAMASTE Portal → ICD-11 TM2 crosswalk; Ministry of AYUSH, 2025), phytochemical atlases (IMPPAT 2.0; Vivek-Ananth *et al.*, 2023 [F]; OSADHI; Kiewhuo *et al.*, 2022 [S]), to genuine knowledge graphs (GRAYU, 157,010 nodes / 1,520,687 edges, Joshi *et al.*, 2026 [F]; AyurKOSH, Mirasdar *et al.*, 2026; and the text-derived Āyurjñānam over the *Bhāvaprakāśa-nighaṇṭu*, Terdalkar, 2023). India also hosts the **WHO Global Centre for Traditional Medicine** (Jamnagar, established 2022) [S].
 
 **Korea and Japan** are smaller and target-prediction-oriented: KIOM ontologies and the OASIS literature portal in Korea, and KampoDB (Sawada *et al.*, 2018) [F] in Japan, covering 42 Kampo formulas and ~1,230 compounds. **Africa** contributes regional natural-compound chemistry databases — SANCDB (Hatherley *et al.*, 2015) [F], NANPDB/EANPDB, AfroDb — rather than formula KGs. A cross-cutting **global natural-product layer** supplies the chemical backbone most KGs reuse: NAPRALERT (legacy, paywalled), Dr Duke's Phytochemical and Ethnobotanical Databases (open; US Department of Agriculture), COCONUT (Sorokina *et al.*, 2021) [S], LOTUS (Rutz *et al.*, 2022) [S], and CMAUP (Hou *et al.*, 2024) [S].
 
@@ -208,7 +208,7 @@ This section reviews the literature in the order the pipeline executes: layout a
 
 ### 4.1 Document layout analysis
 
-The 2024–2026 state of the art in document layout has moved firmly to layout-aware transformers: **LayoutLMv3** (Huang *et al.*, 2022) [S], **DocFormer** (Appalaraju *et al.*, 2021) [S], **TableFormer** (Nassar *et al.*, 2022) [S], and the table-structure-recognition model **TFLOP** (Lee *et al.*, 2024) [S] for complex tabular extraction. For real-time use, **DocLayout-YOLO** (Wang *et al.*, 2024) [S] reaches CPU-deployable inference with YOLOv10 architecture.
+The 2024–2026 state of the art in document layout has moved firmly to layout-aware transformers: **LayoutLMv3** (Huang *et al.*, 2022) [S], **DocFormer** (Appalaraju *et al.*, 2021) [S], **TableFormer** (Nassar *et al.*, 2022) [S], and the table-structure-recognition model **TFLOP** (Khang and Hong, 2024) [S] for complex tabular extraction. For real-time use, **DocLayout-YOLO** (Zhao *et al.*, 2024) [S] reaches CPU-deployable inference with YOLOv10 architecture.
 
 For a single-print-run, fixed-column source these models are demonstrably overkill: their value emerges on heterogeneous multi-document corpora with variable layouts. Hand-tuned column-zone heuristics over Google-Cloud-Vision-style word-level bounding-box outputs remain a defensible choice for a single book (Surya in Jayatilleke and de Silva, 2025 [F] bundles layout, reading-order and table recognition with its OCR — a more useful upgrade than LayoutLM for our scale).
 
@@ -216,7 +216,7 @@ For a single-print-run, fixed-column source these models are demonstrably overki
 
 The decisive benchmark for printed Sinhala is Jayatilleke and de Silva (2025) [F]. Their zero-shot comparison of six engines on a 6,969-pair synthetic Sinhala/Tamil dataset placed **Surya** (Paruchuri, 2024) [S] at character-error-rate (CER) 0.76 % / word-error-rate (WER) 2.61 %, beating Google Cloud Vision (WER 7.67 %), Document AI, Subasa OCR (a Tesseract-fine-tune for Sinhala), Tesseract 5, and EasyOCR. Surya's models are also bundled with layout, reading-order and table recognition — collapsing several pipeline stages.
 
-For OCR *post-correction* in low-resource scripts, the 2024–2025 consensus is byte-level seq2seq. ByT5-based OCR post-correction reduces CER by approximately 56 % without gold pairs (Maheshwari *et al.*, 2024) [S], and the **RoundTripOCR** method (Vyawahare *et al.*, 2024) [S] shows how to synthesize error/correct pairs for Brahmic scripts via round-trip MT. A Sanskrit-specific OCR-post-correction ByT5 (`chronbmm/sanskrit-byt5-ocr-postcorrection`; Nehrdich *et al.*, 2024) [F] is directly relevant.
+For OCR *post-correction* in low-resource scripts, the 2024–2025 consensus is byte-level seq2seq. ByT5-based OCR post-correction reduces CER by approximately 56 % without gold pairs (Maheshwari *et al.*, 2024) [S], and the **RoundTripOCR** method (Kashid and Bhattacharyya, 2024) [S] shows how to synthesize error/correct pairs for Brahmic scripts via round-trip MT. A Sanskrit-specific OCR-post-correction ByT5 (`chronbmm/sanskrit-byt5-ocr-postcorrection`; Nehrdich *et al.*, 2024) [F] is directly relevant.
 
 Real-world Sinhala scans present an additional challenge documented in Sri Lankan engineering practice (Vasantharajan and Thayasivam, 2022) [S]: pre-2010 publications often use legacy non-Unicode fonts (DL-Manel, FM Abhaya, Kaputa) with private code-point mappings that defeat off-the-shelf OCR. The widely-cited IskoolaPota mis-decoding issue (Help Centre, no date; Ishida, no date) [F] is not solved by any current OCR engine. This justifies the present project's experimental PDF-direct text-extraction path (`pdf_pipeline/`) as a deterministic alternative to OCR error.
 
@@ -242,46 +242,46 @@ For Sanskrit morphological analysis, the recent SOTA is **ByT5-Sanskrit** (Nehrd
 
 The previously canonical tool, `sanskrit_parser` (Goyal and Huet, 2016) [S], is a wrapper around the Sanskrit Heritage Engine. It produces SOTA-level output for vowel-junction sandhi but leaks memory at scale — a well-known property that motivated the present project's memory-isolated-subprocess pattern (`RLIMIT_AS` + `SIGALRM` + worker recycling). Replacing Heritage with ByT5-Sanskrit eliminates this engineering hack entirely.
 
-Other Sanskrit tools worth noting: **SanskritShala** (Sandhan *et al.*, 2023) [S], a neural toolkit for segmentation, morphological analysis, and dependency parsing; **CharSS / LEVOS** (Yenduri *et al.*, 2024) [S], a character-level Transformer for Sanskrit word-segmentation; and the **Sandarśana** survey (Sandhan *et al.*, 2025) [S], the most recent comprehensive review of Sanskrit computational infrastructure.
+Other Sanskrit tools worth noting: **SanskritShala** (Sandhan *et al.*, 2023) [S], a neural toolkit for segmentation, morphological analysis, and dependency parsing; **CharSS / LEVOS** (Karthika *et al.*, 2024) [S], a character-level Transformer for Sanskrit word-segmentation; and the **Sandarśana** survey (Pradeep and Mamidi, 2025) [S], the most recent comprehensive review of Sanskrit computational infrastructure.
 
 ### 4.6 Entity linking and normalisation
 
 The literature on biomedical entity linking (EL) splits into two major paradigms: dictionary-based (MetaMap and MetaMapLite; Aronson, 2017 [S]; scispaCy's UMLS linker; QuickUMLS; Soldaini and Goharian, 2016 [S]) and neural (SapBERT; Liu *et al.*, 2021a [F]) (BioSyn; Sung *et al.*, 2020 [S]) (KRISSBERT; Zhang *et al.*, 2022 [S]) (autoregressive: GENRE; De Cao, Aziz and Titov, 2021 [S]).
 
-A comprehensive evaluation by Kartchner *et al.* (2024) [F] confirms that neural EL (SapBERT) beats dictionary EL (MetaMap) by ~6.9 percentage points on MedMentions ST21PV (Mohan and Li, 2019) [S] and ~5.5 points on BC5CDR (Li *et al.*, 2016) [S] @1 — though the gap narrows to ~2.3 points on MedMentions Full. They also report ~82 % *mention overlap* between train and test on MedMentions Full, a confound that inflates apparent neural performance. For closed, curated vocabularies the precision gap narrows further.
+A comprehensive evaluation by Kartchner *et al.* (2023) [F] confirms that neural EL (SapBERT) beats dictionary EL (MetaMap) by ~6.9 percentage points on MedMentions ST21PV (Mohan and Li, 2019) [S] and ~5.5 points on BC5CDR (Li *et al.*, 2016) [S] @1 — though the gap narrows to ~2.3 points on MedMentions Full. They also report ~82 % *mention overlap* between train and test on MedMentions Full, a confound that inflates apparent neural performance. For closed, curated vocabularies the precision gap narrows further.
 
 The **cross-lingual SapBERT** (Liu *et al.*, 2021b) [F] extends self-alignment pretraining to 10 languages: Chinese, English, Finnish, German, Japanese, Korean, Russian, Spanish, Thai and Turkish. **No Indic language is included**, and Sinhala is therefore unvalidated for SapBERT-class neural EL. The present project's dictionary-based EL is consequently defensible on precision, auditability, and zero-hallucination, with neural EL retained only as an optional second-oracle re-ranker for residual unresolved mentions.
 
 Specific patterns worth borrowing from the EL literature for our pipeline:
 
-- **Explicit NIL detection** (Ruas and Couto, 2023 — NILINKER) [S] — emit `{status: NIL, mention, char_span}` rather than silently dropping unresolved mentions.
+- **Explicit NIL detection** (Ruas and Couto, 2022 — NILINKER) [S] — emit `{status: NIL, mention, char_span}` rather than silently dropping unresolved mentions.
 - **Composite-mention decomposition** (Wei *et al.*, 2015 — SimConcept) [S] — directly applicable to Ayurvedic compounds (*Triphalā* → three constituent fruits; *Trikaṭu* → three pungents).
 
-A related question is whether **cross-lingual NER transfer** could supply a neural second oracle. The transfer *machinery* is mature — projection-based methods now match or beat zero-shot model transfer for low-resource targets (Garcia-Ferrero *et al.*, 2025 — projection-based transfer; Chen *et al.*, 2023 — contextual label projection) [F/S]. But the only labelled Sinhala NER data — the multi-way parallel English-Tamil-Sinhala corpus of 3,835 government-document sentences with CoNLL tags (Senevirathne *et al.*, 2024) [F] — is **fatally domain-mismatched** for Ayurvedic ingredients, doses and preparation verbs, and cross-lingual transfer degrades sharply when source and target share few entity chunks. The conclusion is that news/government Sinhala NER is *not* usefully transferable to our register; if a neural oracle is wanted, the right path is label projection from an English/Hindi *herbal/Ayurvedic* NER source, not reuse of the government corpus.
+A related question is whether **cross-lingual NER transfer** could supply a neural second oracle. The transfer *machinery* is mature — projection-based methods now match or beat zero-shot model transfer for low-resource targets (Politov *et al.*, 2025 — projection-based transfer; Parekh *et al.*, 2023 — contextual label projection) [F/S]. But the only labelled Sinhala NER data — the multi-way parallel English-Tamil-Sinhala corpus of 3,835 government-document sentences with CoNLL tags (Ranathunga *et al.*, 2024) [F] — is **fatally domain-mismatched** for Ayurvedic ingredients, doses and preparation verbs, and cross-lingual transfer degrades sharply when source and target share few entity chunks. The conclusion is that news/government Sinhala NER is *not* usefully transferable to our register; if a neural oracle is wanted, the right path is label projection from an English/Hindi *herbal/Ayurvedic* NER source, not reuse of the government corpus.
 
 ### 4.7 Schema-constrained information extraction
 
 The 2025 design paradigm in biomedical information extraction (IE) is **schema-constrained extraction**: define a target schema first as a hard constraint, then any extractor — rule-based, CRF, or LLM — produces only schema-valid triples. Invalid triples are rejected at emission with their source span logged. The principal sources are:
 
-- **RELATE** (Li *et al.*, 2025) [S], which aligns LLM extractions to ontology constraints in biomedical abstracts.
-- **ODKE+** (Wang *et al.*, 2025) [F], which runs pattern-based and LLM extractors in parallel, generates per-type "ontology snippets" as hard schema constraints, grounds every triple against its source span and rejects ungrounded ones, ingesting 19 million high-confidence facts at **98.8 % precision**. *(A "35 % hallucination reduction" figure that appeared in early secondary summaries could not be located in the primary and has been dropped.)*
-- **Schema-Constrained AI for Auditable Biomedical Evidence Extraction** ("From Chaos to Clarity"; Wang *et al.*, 2026) [F], which articulates the schema-constrained, controlled-vocabulary, evidence-gated, sentence-level-provenance framing marketed explicitly on **auditability**.
-- The **2025 LLM-empowered KG construction survey** (Zhong *et al.*, 2025) [S] reviews 60+ papers and identifies schema-constrained generation as the field's emerging standard.
+- **RELATE** (Olasunkanmi *et al.*, 2025) [S], which aligns LLM extractions to ontology constraints in biomedical abstracts.
+- **ODKE+** (Khorshidi *et al.*, 2025) [F], which runs pattern-based and LLM extractors in parallel, generates per-type "ontology snippets" as hard schema constraints, grounds every triple against its source span and rejects ungrounded ones, ingesting 19 million high-confidence facts at **98.8 % precision**. *(A "35 % hallucination reduction" figure that appeared in early secondary summaries could not be located in the primary and has been dropped.)*
+- **Schema-Constrained AI for Auditable Biomedical Evidence Extraction** ("From Chaos to Clarity"; Mortezaagha *et al.*, 2026) [F], which articulates the schema-constrained, controlled-vocabulary, evidence-gated, sentence-level-provenance framing marketed explicitly on **auditability**.
+- The **2025 LLM-empowered KG construction survey** (Bian, 2025) [S] reviews 60+ papers and identifies schema-constrained generation as the field's emerging standard.
 
 For *neural* span/relation extraction whose output can be checked against the schema rather than substituted for it:
 
 - **GLiNER** (Zaratiana *et al.*, 2024) [S] is the generalist lightweight NER backbone using BERT-style encoders for zero-shot custom-label NER.
-- **GLiNER2** (Stepanov *et al.*, 2025) [F], with 198,800 downloads on HuggingFace, extends GLiNER to relation extraction, structured/JSON extraction, and intent classification. Critically for this project, GLiNER2 supports **only English, French and Spanish** — Sinhala-script input is unsupported.
-- **GLiREL** (Maciejewski *et al.*, 2025) [S] applies the GLiNER paradigm specifically to zero-shot relation classification.
-- **REPaL** (Yi *et al.*, 2024) [S] performs definition-only zero-shot relation extraction by having an LLM synthesise training seeds from the relation's natural-language definition.
+- **GLiNER2** (Zaratiana *et al.*, 2025) [F], with 198,800 downloads on HuggingFace, extends GLiNER to relation extraction, structured/JSON extraction, and intent classification. Critically for this project, GLiNER2 supports **only English, French and Spanish** — Sinhala-script input is unsupported.
+- **GLiREL** (Boylan, Hokamp and Ghalandari, 2025) [S] applies the GLiNER paradigm specifically to zero-shot relation classification.
+- **REPaL** (Zhou *et al.*, 2024) [S] performs definition-only zero-shot relation extraction by having an LLM synthesise training seeds from the relation's natural-language definition.
 
 For distant-supervised low-resource NER — directly relevant to bootstrapping a CRF on our 11,007 already-structured ingredient mentions — the principled framing is **Snorkel-style programmatic weak supervision** (Ratner *et al.*, 2017) [S], in which the rule extractor and the ML extractor are two labelling functions whose agreement/disagreement is consumed by a label model.
 
 ### 4.8 Knowledge-graph construction
 
-The four-node typology adopted in the present project (Plant, Phytochemical, Disease, Formulation) follows the synthesis pattern documented in GRAYU (Joshi *et al.*, 2026), HerbKG (Lin *et al.*, 2022), and AyurKOSH (Mirasdar *et al.*, 2026), augmented by Mineral, AnimalOrigin (for the *jāntava* substance class — see §3.4), PlantPart, PreparationType, Route, Symptom and PharmacologicalProperty to reach 11 node types and 13 edges.
+The four-node typology adopted in the present project (Plant, Phytochemical, Disease, Formulation) follows the synthesis pattern documented in GRAYU (Joshi *et al.*, 2026), HerbKG (Zhu, Gu and Xiao, 2022), and AyurKOSH (Mirasdar *et al.*, 2026), augmented by Mineral, AnimalOrigin (for the *jāntava* substance class — see §3.4), PlantPart, PreparationType, Route, Symptom and PharmacologicalProperty to reach 11 node types and 13 edges.
 
-The KG is serialised in four interoperable views (Bizer, Heath and Berners-Lee, 2009) [S]: Neo4j Cypher for canonical write, JSON-LD (Sporny *et al.*, 2020) [S] for linked-data publication, RDF/Turtle (Beckett *et al.*, 2014) [S] for semantic-web tooling, and JSONL for streaming IE pipelines.
+The KG is serialised in four interoperable views (Bizer, Heath and Berners-Lee, 2009) [S]: Neo4j Cypher for canonical write, JSON-LD (Kellogg, Champin and Longley, 2020) [S] for linked-data publication, RDF/Turtle (Beckett *et al.*, 2014) [S] for semantic-web tooling, and JSONL for streaming IE pipelines.
 
 ### 4.9 Knowledge-graph validation
 
@@ -293,9 +293,9 @@ For the *implementation* of validation:
 - **ProVe** (Amaral *et al.*, 2024) [S] is the canonical automated provenance-verification pipeline for KGs (87.5 % accuracy / 82.9 % macro-F1 on Wikidata text-rich subset).
 - **ROBOT** (Jackson *et al.*, 2019) [S] is the OBO Foundry's biomedical-ontology workflow QA tool — the inspiration for our "validation report = categorised SPARQL queries" pattern.
 
-For inter-annotator agreement on small skewed samples (the regime of our 100-item expert spot-check), Cohen's κ (Cohen, 1960) [S] is widely used but suffers the well-documented prevalence/kappa paradox under class imbalance. The IAA-metric selection survey (Sarsa *et al.*, 2026) [F] recommends **Gwet's AC1** (Gwet, 2008) [S] for our regime and mandates bootstrap confidence intervals at small sample sizes.
+For inter-annotator agreement on small skewed samples (the regime of our 100-item expert spot-check), Cohen's κ (Cohen, 1960) [S] is widely used but suffers the well-documented prevalence/kappa paradox under class imbalance. The IAA-metric selection survey (James, 2026) [F] recommends **Gwet's AC1** (Gwet, 2008) [S] for our regime and mandates bootstrap confidence intervals at small sample sizes.
 
-For LLM-as-judge — a candidate fourth validation layer — the recent empirical literature is sobering. Adam and Kliegr (2025) [F] benchmark a *grounded* LLM judge on biomedical BioRED-Verify and report **88 % precision but only 44 % recall**, concluding that "the method requires human oversight." Kim *et al.* (2024) [S] demonstrate that single-shot LLM judgments are unreliable even at temperature 0, requiring multi-sample consistency checks. The implication is that LLM-judge can serve as a triage / error-flagging layer but cannot certify correctness.
+For LLM-as-judge — a candidate fourth validation layer — the recent empirical literature is sobering. Adam and Kliegr (2025) [F] benchmark a *grounded* LLM judge on biomedical BioRED-Verify and report **88 % precision but only 44 % recall**, concluding that "the method requires human oversight." Schroeder and Wood-Doughty (2024) [S] demonstrate that single-shot LLM judgments are unreliable even at temperature 0, requiring multi-sample consistency checks. The implication is that LLM-judge can serve as a triage / error-flagging layer but cannot certify correctness.
 
 For biomedical eval norms specifically, BioRED / BioCreative VIII (Luo *et al.*, 2024) [S] establishes triple-level precision/recall/F1 plus separate entity-linking accuracy as the standard report split, and reports inter-annotator agreement (~78 % on relations) as the practical ceiling against which extractor precision should be framed.
 
@@ -319,7 +319,7 @@ The modern bridge — and a clean novelty framing for the determinism claim — 
 
 ### 5.1 Code-mixing and register variation
 
-The lexical strata of Sinhala (tatsama, tadbhava, deśya; §2.3) are best framed for the linguistic literature as **borrowing-layer stratification under diglossia** (Gair, 1998; Ferguson, 1959) rather than as code-switching: by Poplack's (1980) [S] morphosyntactic-integration criterion, tatsama terms are integrated into Sinhala grammar in one script and qualify as established borrowings, not code-switches. However, the *computational task* of classifying tokens by lexical stratum (the present project's Module A) is formally **word-level language identification** — the canonical task in code-mixed Indic NLP (Solorio *et al.*, 2014) [S]. Recent code-mixed Indic NER results show domain-specific code-mixed pretraining beats monolingual encoders and outperforms LLMs (Pandey, Sinha and Singh, 2025) [S].
+The lexical strata of Sinhala (tatsama, tadbhava, deśya; §2.3) are best framed for the linguistic literature as **borrowing-layer stratification under diglossia** (Gair, 1998; Ferguson, 1959) rather than as code-switching: by Poplack's (1980) [S] morphosyntactic-integration criterion, tatsama terms are integrated into Sinhala grammar in one script and qualify as established borrowings, not code-switches. However, the *computational task* of classifying tokens by lexical stratum (the present project's Module A) is formally **word-level language identification** — the canonical task in code-mixed Indic NLP (Solorio *et al.*, 2014) [S]. Recent code-mixed Indic NER results show domain-specific code-mixed pretraining beats monolingual encoders and outperforms LLMs (Shirke *et al.*, 2025) [S].
 
 This dual framing — borrowing/diglossia for the linguistic claim, word-level language identification for the computational method — is the citable, defensible position for the thesis.
 
@@ -337,7 +337,7 @@ For publication venues, the **Journal of Open Humanities Data** (JOHD; openhuman
 
 ### 5.3 Reproducibility and determinism
 
-The reproducibility literature largely targets *environment* reproducibility (containers, pinned versions) and *reporting* reproducibility (checklists) rather than byte-identical output. The canonical scaffolding is the **ACL/NLP Reproducibility Checklist**, whose 2023 analysis of 10,405 responses found that code-sharing is the single strongest lever on reproducibility scores (+8 %) (Reproducibility-in-NLP analysis, 2023) [F]; the **"Ten Simple Rules for Reproducible Computational Research"** (Sandve *et al.*, 2013) [S] and the container-specific **"Ten Simple Rules for Dockerfiles for Reproducible Data Science"** (Nüst *et al.*, 2020) [S]; and rootless scientific containers via **Apptainer/Singularity** (Kurtzer *et al.*, 2017) [S]. A workflow manager such as Snakemake or Make supplies the single-command, pinned-version guarantee.
+The reproducibility literature largely targets *environment* reproducibility (containers, pinned versions) and *reporting* reproducibility (checklists) rather than byte-identical output. The canonical scaffolding is the **ACL/NLP Reproducibility Checklist**, whose 2023 analysis of 10,405 responses found that code-sharing is the single strongest lever on reproducibility scores (+8 %) (Magnusson, Smith and Dodge, 2023) [F]; the **"Ten Simple Rules for Reproducible Computational Research"** (Sandve *et al.*, 2013) [S] and the container-specific **"Ten Simple Rules for Dockerfiles for Reproducible Data Science"** (Nüst *et al.*, 2020) [S]; and rootless scientific containers via **Apptainer/Singularity** (Kurtzer *et al.*, 2017) [S]. A workflow manager such as Snakemake or Make supplies the single-command, pinned-version guarantee.
 
 The present project's *byte-identical output reproducibility* claim is **stronger** than the seed-based statistical reproducibility the checklist assumes — most ML reproducibility only promises statistically-similar results under fixed seeds, whereas the deterministic rule pipeline promises identical bytes. That contrast is a genuine thesis hook. It is achievable through stable sorts, `sorted(set(...))` iteration in output paths, fixed seeds where any sampling occurs, and caching of neural-model outputs once produced; it should be *verified* with a committed SHA-256 manifest of all `*_structured.json` outputs, and supported by a pinned environment (the project's zero-external-dependency core makes a Docker/Apptainer + hashed-`requirements.txt` story trivially defensible) plus a Makefile that runs the whole pp.151–500 pipeline in one command.
 
@@ -353,7 +353,7 @@ The deeper critique literature sharpens this. The recurring finding is that defe
 
 ### 5.5 Annotation efficiency and active learning
 
-The project's binding constraint is annotation: there is no labelled NER corpus and at most ~100 expert spot-check annotations. The active-learning literature is decisive that at very small budgets uncertainty sampling is unreliable (the cold-start problem — there is no model yet to be uncertain) and **diversity / representativeness sampling wins** (Yuan, Lin and Boyd-Graber, 2020 — cold-start NER; DEUCE, 2024) [S]. The 2024–2026 frontier is **LLM-in-the-loop active learning**, where a frontier LLM acts as selector and/or low-cost annotator — one clinical study reports 42–53× cost reduction over human labelling with inter-annotator agreement of 0.979 (Kholodna *et al.*, 2024) [F]; an ACL 2025 survey taxonomises the selector designs (Wang *et al.*, 2025b) [S].
+The project's binding constraint is annotation: there is no labelled NER corpus and at most ~100 expert spot-check annotations. The active-learning literature is decisive that at very small budgets uncertainty sampling is unreliable (the cold-start problem — there is no model yet to be uncertain) and **diversity / representativeness sampling wins** (Yuan, Lin and Boyd-Graber, 2020 — cold-start NER; DEUCE, 2024) [S]. The 2024–2026 frontier is **LLM-in-the-loop active learning**, where a frontier LLM acts as selector and/or low-cost annotator — one clinical study reports 42–53× cost reduction over human labelling with inter-annotator agreement of 0.979 (Kholodna *et al.*, 2024) [F]; an ACL 2025 survey taxonomises the selector designs (Xia *et al.*, 2025) [S].
 
 For the present project the recommended pattern is therefore *not* train-then-sample but: embed candidate ingredient/dose/preparation strings with any multilingual encoder (CPU-cheap), cluster, and spend the ~100 human checks on one representative per cluster plus every rule-vs-LLM disagreement — maximising lexicon and template-grammar coverage per annotation, mirroring the JAMIA clinical-NER hybrid-sampling model (2024) [S].
 
@@ -363,9 +363,9 @@ The project's intended annotation pipeline is a three-stage cascade: (1) **dicti
 
 **Stage 1 — dictionary pre-annotation** has a characteristic profile: high precision, low recall. On a standard distant-supervision baseline, dictionary matching scores ≈ 93.93 % precision / 58.35 % recall (Shang *et al.*, 2018) [S] — which matches our closed-vocabulary gazetteers and explains why stage 2 is needed for recall. Pre-annotation also measurably speeds human annotation: a clinical-NER study found 13.85–21.5 % time saving per entity with *no measurable bias* when the auto-dictionary was large, and that a bigger automatic dictionary (3,708 terms) beat a small manual one (Lingren *et al.*, 2014) [F]. The caveat from earlier work is that *low-quality* pre-annotation can hurt — adequate gazetteer coverage is the precondition, which the present project has.
 
-**Stage 2 — LLM silver annotation** is the weakest link for our register. LLM-as-annotator quality trails fine-tuned encoders on harder, non-English tasks: on Marathi, GPT-4o and Llama-3.1-405B trailed a fine-tuned BERT by 10.2 % / 14.1 %, with the gap widening on complex multi-class tasks (Sonavane *et al.*, 2024) [F]; and SinhalaMMLU shows even Claude 3.5 Sonnet hits only 67 % on Sinhala, collapsing on culturally-rich domains (Pramodya *et al.*, 2025) — precisely the Ayurvedic register. The implication is to *not* auto-accept LLM labels on culturally-loaded fields (formula names, preparation prose) and to harden stage 2 with **multi-prompt self-consistency, an LLM-as-judge QC pass, and confidence-based routing** (auto-accept high-confidence spans; route low-confidence to the human) (Li *et al.*, 2024 — LLM-as-judge survey; confidence-routing work, 2025) [S] — all GPU-free, which fits the project's budget.
+**Stage 2 — LLM silver annotation** is the weakest link for our register. LLM-as-annotator quality trails fine-tuned encoders on harder, non-English tasks: on Marathi, GPT-4o and Llama-3.1-405B trailed a fine-tuned BERT by 10.2 % / 14.1 %, with the gap widening on complex multi-class tasks (Jadhav *et al.*, 2024) [F]; and SinhalaMMLU shows even Claude 3.5 Sonnet hits only 67 % on Sinhala, collapsing on culturally-rich domains (Pramodya *et al.*, 2025) — precisely the Ayurvedic register. The implication is to *not* auto-accept LLM labels on culturally-loaded fields (formula names, preparation prose) and to harden stage 2 with **multi-prompt self-consistency, an LLM-as-judge QC pass, and confidence-based routing** (auto-accept high-confidence spans; route low-confidence to the human) (Li *et al.*, 2024 — LLM-as-judge survey; confidence-routing work, 2025) [S] — all GPU-free, which fits the project's budget.
 
-**The dominant risk is anchoring / automation bias in stage 3.** The strongest recent evidence shows that humans who see model suggestions shift from ~40 % to **81–87 % agreement with the model** and inflate downstream F1 by **+0.32–0.35** — a "homogenization" effect in which verifiers rubber-stamp model errors (Anonymous, 2025 — LLM-assisted annotation of subjective tasks) [F]. Because our annotated corpus exists to train/validate a *second oracle*, this contamination would propagate. The mitigation, and the single most valuable improvement to the pipeline, is to carve a **blind double-annotated gold subset** out of the ~100 expert checks — annotated *without* seeing any pre-labels — compute inter-annotator agreement on it, and measure silver-layer precision/recall against that truly-independent gold rather than against itself.
+**The dominant risk is anchoring / automation bias in stage 3.** The strongest recent evidence shows that humans who see model suggestions shift from ~40 % to **81–87 % agreement with the model** and inflate downstream F1 by **+0.32–0.35** — a "homogenization" effect in which verifiers rubber-stamp model errors (Schroeder, Roy and Kabbara, 2025 — LLM-assisted annotation of subjective tasks) [F]. Because our annotated corpus exists to train/validate a *second oracle*, this contamination would propagate. The mitigation, and the single most valuable improvement to the pipeline, is to carve a **blind double-annotated gold subset** out of the ~100 expert checks — annotated *without* seeing any pre-labels — compute inter-annotator agreement on it, and measure silver-layer precision/recall against that truly-independent gold rather than against itself.
 
 **Complementary methodologies** worth knowing: distant-supervised NER taggers that handle dictionary noise (AutoNER's "Tie-or-Break", BOND; Shang *et al.*, 2018) [S] if a tagger is later trained from the noisy labels; self-training / pseudo-labelling and tri-training for scaling the second oracle (multiple views vote, reducing error accumulation); and the **MAMA (Model-Annotate-Model-Annotate) curation cycle** with a dedicated adjudicator stage. For specialist medical/Ayurvedic semantics, expert (not crowd) annotation is mandatory.
 
@@ -391,11 +391,11 @@ The four-survey review supports the following claims, each backed by an absence 
 
 The literature surveyed supports the following methodological positions:
 
-- **Rule-based + closed-vocabulary + schema-constrained extraction**, with neural extractors as second oracles whose float-nondeterminism never touches the canonical KG. Justified by ODKE+ (Wang *et al.*, 2025), "From Chaos to Clarity" (Wang *et al.*, 2026), and the SinhalaMMLU finding that even Claude 3.5 Sonnet reaches only 67 % on Sinhala MCQs with humanities-domain performance collapsing (Pramodya *et al.*, 2025).
+- **Rule-based + closed-vocabulary + schema-constrained extraction**, with neural extractors as second oracles whose float-nondeterminism never touches the canonical KG. Justified by ODKE+ (Khorshidi *et al.*, 2025), "From Chaos to Clarity" (Mortezaagha *et al.*, 2026), and the SinhalaMMLU finding that even Claude 3.5 Sonnet reaches only 67 % on Sinhala MCQs with humanities-domain performance collapsing (Pramodya *et al.*, 2025).
 - **Replacing the Heritage-Engine-based sandhi parser with ByT5-Sanskrit** (Nehrdich *et al.*, 2024), which eliminates the memory-isolated-subprocess hack and beats Heritage on every published benchmark.
 - **Piloting Surya OCR against Google Cloud Vision** (Jayatilleke and de Silva, 2025), with a benchmark-derived expectation of approximately three-fold WER improvement on clean Sinhala print.
-- **Cohen's κ → Gwet's AC1** as the headline inter-annotator-agreement metric (Sarsa *et al.*, 2026; Gwet, 2008), with bootstrap confidence intervals.
-- **LLM-as-judge as triage, not validation** (Adam and Kliegr, 2025; Kim *et al.*, 2024).
+- **Cohen's κ → Gwet's AC1** as the headline inter-annotator-agreement metric (James, 2026; Gwet, 2008), with bootstrap confidence intervals.
+- **LLM-as-judge as triage, not validation** (Adam and Kliegr, 2025; Schroeder and Wood-Doughty, 2024).
 - **Borrowing-under-diglossia for linguistic framing, word-level language identification for the computational task** (Gair, 1998; Poplack, 1980; Solorio *et al.*, 2014).
 - **Bespoke schema with external IRI bindings to ICD-11 TM2, POWO, ChEBI, and Plant Ontology** (World Health Organization, 2025; Royal Botanic Gardens, Kew, no date; Hastings *et al.*, 2013; Cooper *et al.*, 2013).
 - **A SafetyFlag node class and verbatim disclaimer header** as the ethical minimum for a traditional-medicine KG containing heavy-metal-bearing preparations (Saper *et al.*, 2004, 2008; Park *et al.*, 2024; Joshi *et al.*, 2026).
@@ -406,10 +406,10 @@ The literature surveyed supports the following methodological positions:
 
 Three directions remain explicitly out of scope for the MSc deliverable but follow naturally from the surveyed literature:
 
-1. **Quantitative herb–drug-interaction prediction** by binding our Plant nodes to NP-KG (Bhasuran and Lever, 2025), HTINet2 (Zhang *et al.*, 2024), and DrugBank 6.0 schema (Knox *et al.*, 2024).
+1. **Quantitative herb–drug-interaction prediction** by binding our Plant nodes to NP-KG (Taneja, Dilán-Pantojas and Boyce, 2025), HTINet2 (Duan *et al.*, 2024), and DrugBank 6.0 schema (Knox *et al.*, 2024).
 2. **Fine-grained Sinhala biomedical NER**, either by distant-supervision CRF on the project's 11,007 structured ingredient mentions or by fine-tuning multilingual SapBERT (Liu *et al.*, 2021b) on our closed vocabulary — though with the explicit caveat that XL-BEL does not cover Sinhala.
 3. **A TEI scholarly-edition export** of the structured corpus, with stable CTS URN citation (Smith and Blackwell, ongoing) and submission to JOHD as a data paper — positioning the corpus as a citable scholarly artefact alongside the NLP and KG deliverables.
-4. **A domain-adapted Sinhala neural backbone for the second-oracle NER.** The settled cost-effective recipe is vocabulary extension + continual pre-training + LoRA, exactly the path SinLlama took on Llama-3-8B (Aravinda *et al.*, 2025). Given no in-house GPU budget, the practical route is to LoRA-adapt SinLlama (or XLM-R/MuRIL with adapters) on a mixed corpus of the project's Ayurvedic extractions plus the **Medical-genre slice of SiDiaC** (Jayatilleke and de Silva, 2025b) [S] and the **SiPaKosa** classical/Pali-Sinhala corpus (Gururatne and Jayatilleke, 2026) as register-matched replay against catastrophic forgetting — a single rented GPU session (LoRA is hours, not weeks), and strictly as a validation oracle rather than a replacement for the deterministic extractor.
+4. **A domain-adapted Sinhala neural backbone for the second-oracle NER.** The settled cost-effective recipe is vocabulary extension + continual pre-training + LoRA, exactly the path SinLlama took on Llama-3-8B (Aravinda *et al.*, 2025). Given no in-house GPU budget, the practical route is to LoRA-adapt SinLlama (or XLM-R/MuRIL with adapters) on a mixed corpus of the project's Ayurvedic extractions plus the **Medical-genre slice of SiDiaC** (Jayatilleke and de Silva, 2025b) [S] and the **SiPaKosa** classical/Pali-Sinhala corpus (Gurusinghe and Jayatilleke, 2026) as register-matched replay against catastrophic forgetting — a single rented GPU session (LoRA is hours, not weeks), and strictly as a validation oracle rather than a replacement for the deterministic extractor.
 
 ---
 
@@ -431,7 +431,7 @@ Entries alphabetised by first author surname. Where a work has been cited in thi
 
 **Apte, V.S.** (1957) *The Practical Sanskrit–English Dictionary*. Revised and enlarged edition. Poona: Prasad Prakashan. [§4.4]
 
-**Aravinda, A. et al.** (2025) 'SinLlama: a Sinhala-capable decoder LLM via continual pre-training' [Preprint]. arXiv:2508.09115. Available at: https://arxiv.org/abs/2508.09115. [§2.5]
+**Aravinda, H.W.K. et al.** (2025) 'SinLlama: a Sinhala-capable decoder LLM via continual pre-training' [Preprint]. arXiv:2508.09115. Available at: https://arxiv.org/abs/2508.09115. [§2.5]
 
 **Aronson, A.R.** (2017) *Effective mapping of biomedical text to the UMLS Metathesaurus: the MetaMap program*. National Library of Medicine. [§4.6]
 
@@ -439,9 +439,9 @@ Entries alphabetised by first author surname. Where a work has been cited in thi
 
 **Bender, E.M. and Friedman, B.** (2018) 'Data statements for natural language processing: toward mitigating system bias and enabling better science', *Transactions of the ACL*, 6, pp. 587–604. [§5.3]
 
-**Bhasuran, B. and Lever, J.** (2025) 'NP-KG: a knowledge graph for natural product–drug interactions', *PLOS Computational Biology*. PMC12150722. [§3.4]
-
 **Bhattacharyya, P.** (2010) 'IndoWordNet', in *Proceedings of LREC 2010*. [§6.1]
+
+**Bian, H.** (2025) 'LLM-empowered knowledge graph construction: a survey' [Preprint]. arXiv:2510.20345. [§4.7]
 
 **Bizer, C., Heath, T. and Berners-Lee, T.** (2009) 'Linked Data – the story so far', *International Journal on Semantic Web and Information Systems*, 5(3), pp. 1–22. [§4.8]
 
@@ -453,6 +453,8 @@ Entries alphabetised by first author surname. Where a work has been cited in thi
 
 **Bordes, A. et al.** (2013) 'Translating embeddings for modeling multi-relational data', in *Proceedings of NeurIPS 2013*. [§4.10]
 
+**Boylan, J., Hokamp, C. and Ghalandari, D.G.** (2025) 'GLiREL – generalist model for zero-shot relation extraction' [Preprint]. arXiv:2501.03172. [§4.7]
+
 **Buddhilive** (2025) *SLTK: Sinhala Language Tool Kit*. v1.0.0. Available at: https://github.com/buddhilive/sltk (Accessed: May 2026). [§4.3]
 
 **Burnard, L.** (2014) *What is the Text Encoding Initiative? How to Add Intelligent Markup to Digital Resources*. Marseille: OpenEdition Press. [§5.2]
@@ -461,13 +463,15 @@ Entries alphabetised by first author surname. Where a work has been cited in thi
 
 **Centre for Research in Ayurvedic Sciences and the National Resource Centre for EHR Standards** (ongoing) *SNOMED-CT AYUSH extension*. India: AYUSH Ministry. [§3.2]
 
+**Cericola, G. et al.** (2025) 'Case report: severe lead poisoning due to exposure to ayurvedic herbal medicine', *Frontiers in Pediatrics*. doi:10.3389/fped.2025.1692561. [§3.4]
+
 **Chandralal, D.** (2010) *Sinhala*. London Oriental and African Language Library 15. Amsterdam: John Benjamins. [§2.1]
 
 **Cohen, J.** (1960) 'A coefficient of agreement for nominal scales', *Educational and Psychological Measurement*, 20(1), pp. 37–46. [§4.9]
 
-**Connelly, E.A. et al.** (2020) 'Pathways to identifying anti-microbial compounds: investigating *The Lylye of Medicynes*', *mBio*, 11(6). [§5.2]
-
 **Conneau, A. et al.** (2020) 'Unsupervised cross-lingual representation learning at scale', in *Proceedings of ACL 2020*. [§2.5]
+
+**Connelly, E.A. et al.** (2020) 'Pathways to identifying anti-microbial compounds: investigating *The Lylye of Medicynes*', *mBio*, 11(6). [§5.2]
 
 **Cooper, L. et al.** (2013) 'The Plant Ontology as a tool for comparative plant anatomy and genomic analyses', *Plant and Cell Physiology*, 54(2), e1. [§3.2]
 
@@ -479,9 +483,11 @@ Entries alphabetised by first author surname. Where a work has been cited in thi
 
 **Dettmers, T. et al.** (2018) 'Convolutional 2D knowledge graph embeddings', in *Proceedings of AAAI 2018*. [§4.10]
 
+**Dhananjaya, V. et al.** (2022) 'BERTifying Sinhala – a comprehensive analysis of pre-trained language models for Sinhala text classification', in *Proceedings of LREC 2022*. [§2.5]
+
 **Dharmamitra** (ongoing) *dharmamitra-sanskrit-grammar* [Python package]. Available at: https://pypi.org/project/dharmamitra-sanskrit-grammar/ (Accessed: May 2026). [§4.5]
 
-**Dhananjaya, V. et al.** (2022) 'BERTifying Sinhala – a comprehensive analysis of pre-trained language models for Sinhala text classification', in *Proceedings of LREC 2022*. [§2.5]
+**Duan, P. et al.** (2024) 'HTINet2: herb–target prediction via knowledge graph embedding and residual-like graph neural network', *Briefings in Bioinformatics*. PMC11341278. [§3.4]
 
 **Eberhard, D.M., Simons, G.F. and Fennig, C.D. (eds.)** (2024) *Ethnologue: Languages of the World*. 27th edn. Dallas: SIL International. Available at: https://www.ethnologue.com. [§2.1]
 
@@ -501,21 +507,21 @@ Entries alphabetised by first author surname. Where a work has been cited in thi
 
 **Goyal, P. and Huet, G.** (2016) 'Design and analysis of a lean interface for Sanskrit corpus annotation', *Journal of Language Modelling*, 4(2), pp. 145–182. [§4.5]
 
-**Gururatne, K. and Jayatilleke, N.** (2026) 'SiPaKosa: a Sinhala-Pali Buddhist corpus' [Preprint]. arXiv:2603.29221. [§2.5]
+**Gurusinghe, R. and Jayatilleke, N.** (2026) 'SiPaKosa: a comprehensive corpus of canonical and classical Buddhist texts in Sinhala and Pali' [Preprint]. arXiv:2603.29221. [§2.5]
 
 **Guzmán, F. et al.** (2019) 'The FLORES evaluation datasets for low-resource machine translation: Nepali-English and Sinhala-English' [Preprint]. arXiv:1902.01382. [§2.5]
 
 **Gwet, K.L.** (2008) 'Computing inter-rater reliability and its variance in the presence of high agreement', *British Journal of Mathematical and Statistical Psychology*, 61(1), pp. 29–48. [§4.9]
 
-**Han, M. et al.** (2024) 'Knowledge graph construction for the *Treatise on Febrile Diseases*: from text to disease–syndrome–herb–prescription'. PMC12502320. [§5.2]
+**Han, M. et al.** (2024) 'Knowledge graph construction for the *Treatise on Febrile Diseases*: from text to disease–syndrome–herb–prescription'. PMC12502320. [§5.2] **[CITATION NOT VERIFIED: PMC12502320 is a different paper, Xiang et al. (2025), "Integrating knowledge graphs with ancient Chinese medicine classics".]**
 
 **Hastings, J. et al.** (2013) 'The ChEBI reference database and ontology for biologically relevant chemistry: enhancements for 2013', *Nucleic Acids Research*, 41(D1), pp. D456–D463. [§1.1]
 
 **Hellwig, P. et al.** (ongoing) *SARIT: Search and Retrieval of Indic Texts* [Online project]. Available at: https://sarit.indology.info. [§5.2]
 
-**Henadeerage, K.** (2002) *Topics in Sinhala Syntax*. PhD thesis, Australian National University. [§2.1]
-
 **Help Centre** (no date) *Rendering Issues Due to ZWJ in Sinhala Strings and how IDNA 2003/2008 Affects Sinhala* [Online]. Available at: https://helpcentre.lk/knowledgebase/rendering-issues-due-to-zwj-in-sinhala-strings-and-how-idna-2003-2008-affects-sinhala/ (Accessed: May 2026). [§4.2]
+
+**Henadeerage, K.** (2002) *Topics in Sinhala Syntax*. PhD thesis, Australian National University. [§2.1]
 
 **Hettiarachchi, H. et al.** (2024) 'NSINA: a news corpus for Sinhala', in *Proceedings of LREC-COLING 2024*. [§5.3]
 
@@ -527,6 +533,8 @@ Entries alphabetised by first author surname. Where a work has been cited in thi
 
 **Jackson, R.C. et al.** (2019) 'ROBOT: a tool for automating ontology workflows', *BMC Bioinformatics*, 20, 407. [§4.9]
 
+**James, J.** (2026) 'Counting on consensus: selecting the right inter-annotator agreement metric for NLP annotation and evaluation' [Preprint]. arXiv:2603.06865. [§4.9]
+
 **Jayatilleke, N. and de Silva, N.** (2025) 'Zero-shot OCR accuracy of low-resourced languages: a comparative analysis on Sinhala and Tamil' [Preprint]. arXiv:2507.18264. Available at: https://arxiv.org/abs/2507.18264. [§2.5]
 
 **Joshi, P. et al.** (2020) 'The state and fate of linguistic diversity and inclusion in the NLP world', in *Proceedings of ACL 2020*. Available at: https://aclanthology.org/2020.acl-main.560/. [§1.1]
@@ -537,9 +545,19 @@ Entries alphabetised by first author surname. Where a work has been cited in thi
 
 **Kapp, D.** (ongoing) *GRETIL: Göttingen Register of Electronic Texts in Indian Languages* [Online project]. Available at: http://gretil.sub.uni-goettingen.de. [§5.2]
 
+**Kartchner, D. et al.** (2023) 'A comprehensive evaluation of biomedical entity linking models'. PMC11097978. [§4.6] *(verified [F]: SapBERT vs MetaMap, MedMentions ST21PV 0.637 vs 0.568; BC5CDR 0.883 vs 0.828; MedMentions-Full mention-overlap 0.8221. Previously mis-attributed to "Sevgili et al." in the v0.1 draft.)*
+
+**Karthika, N.J. et al.** (2024) 'LEVOS: leveraging vocabulary overlaps with Sanskrit to generate technical lexicons in Indian languages' [Preprint]. arXiv:2407.06331. [§4.5]
+
+**Kashid, H. and Bhattacharyya, P.** (2024) 'RoundTripOCR: a data generation technique for enhancing post-OCR error correction in low-resource Devanagari languages' [Preprint]. arXiv:2412.15248. [§4.2]
+
+**Kellogg, G., Champin, P.-A. and Longley, D.** (2020) *JSON-LD 1.1: A JSON-based Serialization for Linked Data*. W3C Recommendation. Available at: https://www.w3.org/TR/json-ld11/. [§4.8]
+
+**Khang, M. and Hong, T.** (2024) 'TFLOP: table-structure recognition framework using layout pointer mechanism', in *Proceedings of IJCAI 2024*. Available at: https://www.ijcai.org/proceedings/2024/105. [§4.1]
+
 **Khanuja, S. et al.** (2021) 'MuRIL: multilingual representations for Indian languages' [Preprint]. arXiv:2103.10730. [§2.4]
 
-**Kim, S. et al.** (2024) 'On the reliability of LLM-as-a-judge: temperature, sampling, and consistency' [Preprint]. arXiv:2412.12509. [§4.9]
+**Khorshidi, S. et al.** (2025) 'ODKE+: ontology-guided open-domain knowledge extraction with LLMs' [Preprint]. arXiv:2509.04696. [§4.7]
 
 **Klug, H. (ed.)** (ongoing) *CoReMA: Cooking Recipes of the Middle Ages* [Online project]. Austrian Academy of Sciences. Available at: https://dha.acdh.oeaw.ac.at/en/corema-cooking-recipes-middle-ages-corpus-analysis-visualisation. [§5.2]
 
@@ -549,25 +567,19 @@ Entries alphabetised by first author surname. Where a work has been cited in thi
 
 **Lakmal, D. et al.** (2020) 'Word embedding evaluation for Sinhala', in *Proceedings of LREC 2020*. [§2.5]
 
-**Lee, J. et al.** (2024) 'TFLOP: table-structure recognition framework using layout pointer mechanism', in *Proceedings of IJCAI 2024*. Available at: https://www.ijcai.org/proceedings/2024/105. [§4.1]
-
 **Li, J. et al.** (2016) 'BioCreative V CDR task corpus: a resource for chemical disease relation extraction', *Database*, 2016, baw068. [§4.6]
 
-**Li, W. et al.** (2025) 'RELATE: relation extraction in biomedical abstracts with LLMs and ontology constraints' [Preprint]. arXiv:2509.19057. [§4.7]
-
-**Lin, X. et al.** (2022) 'HerbKG: constructing a herbal-molecular medicine knowledge graph using a two-stage framework based on deep transfer learning', *Frontiers in Genetics*, 13, 799349. [§3.1]
+**Lin, H. et al.** (2026) 'NPASS database update 2026: comprehensive quantitative composition, bioactivity, and ADME-Tox data of natural products for biomedical research', *Nucleic Acids Research*, 54(D1), pp. D1519–D1527. [§3.4]
 
 **Liu, F. et al.** (2021a) 'Self-alignment pretraining for biomedical entity representations', in *Proceedings of NAACL 2021*. [SapBERT.] [§4.6]
 
 **Liu, F. et al.** (2021b) 'Learning domain-specialised representations for cross-lingual biomedical entity linking', in *Proceedings of ACL 2021*. [Cross-lingual SapBERT, XL-BEL benchmark.] arXiv:2105.14398. [§4.6]
 
-**Liyanage, C. and Sarveswaran, K.** (2023) 'Sinhala dependency treebank (UD_Sinhala-STB)', in *Proceedings of the Sixth Workshop on Universal Dependencies (UDW 2023)*. Available at: https://aclanthology.org/2023.udw-1.3/. [§2.4]
+**Liyanage, C. et al.** (2023) 'Sinhala dependency treebank (STB)', in *Proceedings of the Sixth Workshop on Universal Dependencies (UDW 2023)*. Available at: https://aclanthology.org/2023.udw-1.3/. [§2.4]
 
 **Luo, L. et al.** (2024) 'BioRED: a comprehensive biomedical relation extraction dataset', *Database*, 2024, baad067. [§4.9]
 
-**Maciejewski, J. et al.** (2025) 'GLiREL: a generalist lightweight model for zero-shot relation extraction' [Preprint]. arXiv:2501.03172. [§4.7]
-
-**Maheshwari, A. et al.** (2024) 'Byte-level OCR post-correction for low-resource Indian languages' [Preprint]. arXiv:2502.01205. [§4.2]
+**Maheshwari, A. et al.** (2024) 'Byte-level OCR post-correction for low-resource Indian languages' [Preprint]. arXiv:2502.01205. [§4.2] **[CITATION NOT VERIFIED: arXiv:2502.01205 is a different paper, Kanerva et al. (2025) on historical documents. Possibly meant: Maheshwari et al. (2022), "A Benchmark and Dataset for Post-OCR text correction in Sanskrit".]**
 
 **Ministry of AYUSH** (2025) *NAMASTE Portal: National AYUSH Morbidity & Standardized Electronic Health Records Terminologies*. Government of India. Available at: https://namaste.ayush.gov.in. [§3.2]
 
@@ -577,23 +589,25 @@ Entries alphabetised by first author surname. Where a work has been cited in thi
 
 **Monier-Williams, M.** (1899) *A Sanskrit–English Dictionary, Etymologically and Philologically Arranged*. Oxford: Clarendon Press. [§4.4]
 
+**Mortezaagha, P. et al.** (2026) 'From chaos to clarity: schema-constrained AI for auditable biomedical evidence extraction from full-text PDFs' [Preprint]. arXiv:2601.14267. [§4.7]
+
 **Nassar, A. et al.** (2022) 'TableFormer: table structure understanding with transformers', in *Proceedings of CVPR 2022*. [§4.1]
 
 **Nehrdich, S. et al.** (2024) 'ByT5-Sanskrit: a multitask byte-level model for Sanskrit', in *Findings of EMNLP 2024*. arXiv:2409.13920. Available at: https://aclanthology.org/2024.findings-emnlp.805/. [§4.5]
 
 **OBO Foundry** (no date) *OBO Foundry: Ontologies* [Online registry]. Available at: https://obofoundry.org (Accessed: May 2026). [§3.2]
 
-**Pandey, S., Sinha, A. and Singh, A.** (2025) 'Code-mixed Indic NER: domain-pretrained encoders versus LLMs' [Preprint]. arXiv:2509.02514. [§5.1]
+**Olasunkanmi, O. et al.** (2025) 'RELATE: relation extraction in biomedical abstracts with LLMs and ontology constraints' [Preprint]. arXiv:2509.19057. [§4.7]
 
 **Paolillo, J.C.** (1997) 'Sinhala diglossia: discrete or continuous?', *Anthropological Linguistics*, 39(4), pp. 568–600. [§2.3]
-
-**Sikder, M.M.** (2024) 'Ayurvedic medicine: a traditional medical system and its heavy metal poisoning', *Chonnam Medical Journal*, 60(2), pp. 97–104. PMC11148304. [§3.4] *(verified [F]: "at least 55 cases of heavy metal intoxication related to Ayurvedic HMPs … reported since 1978." Previously mis-attributed to "Park et al." in the v0.1 draft.)*
 
 **Paruchuri, V.** (2024) *Surya OCR: multilingual document analysis* [Open-source software]. Available at: https://github.com/VikParuchuri/surya (Accessed: May 2026). [§4.2]
 
 **Poplack, S.** (1980) 'Sometimes I'll start a sentence in Spanish y termino en español: toward a typology of code-switching', *Linguistics*, 18(7–8), pp. 581–618. [§2.3]
 
-**Pramodya, R. et al.** (2025) 'SinhalaMMLU: a Sinhala curriculum benchmark for large language models', in *Proceedings of EMNLP 2025*. Available at: https://aclanthology.org/2025.emnlp-main.1673/. [§2.5]
+**Pradeep, A. and Mamidi, R.** (2025) 'Sandarśana: a survey on Sanskrit computational linguistics and digital infrastructure for Sanskrit', *ACM Computing Surveys*, 57(3). doi:10.1145/3729530. [§4.5]
+
+**Pramodya, A. et al.** (2025) 'SinhalaMMLU: a comprehensive benchmark for evaluating multitask language understanding in Sinhala', in *Proceedings of EMNLP 2025*. Available at: https://aclanthology.org/2025.emnlp-main.1673/. [§2.5]
 
 **QUDT.org** (2026) *QUDT Quantities, Units, Dimensions and Types Ontology*. v3.1.4. Available at: https://qudt.org/doc/DOC_VOCAB-UNITS.html (Accessed: May 2026). [§3.3]
 
@@ -603,7 +617,7 @@ Entries alphabetised by first author surname. Where a work has been cited in thi
 
 **Ranathunga, S. and de Silva, N.** (2022) 'Some languages are more equal than others: probing deeper into the linguistic disparity in the NLP world', in *Proceedings of AACL-IJCNLP 2022*. [§2.4]
 
-**Ranathunga, S. et al.** (2018) 'Neural machine translation for Sinhala–Tamil official documents', in *Proceedings of LREC 2018*. [Si-Ta system.] [§2.5]
+**Ranathunga, S. et al.** (2018) 'Neural machine translation for Sinhala–Tamil official documents', in *Proceedings of LREC 2018*. [Si-Ta system.] [§2.5] **[CITATION NOT VERIFIED: no such paper found. Closest: Tennage, P. et al. (2018), "Handling Rare Word Problem using Synthetic Training Data for Sinhala and Tamil Neural Machine Translation", LREC 2018.]**
 
 **Ratner, A. et al.** (2017) 'Snorkel: rapid training data creation with weak supervision', *Proceedings of VLDB*, 11(3), pp. 269–282. [§4.7]
 
@@ -613,7 +627,7 @@ Entries alphabetised by first author surname. Where a work has been cited in thi
 
 **Royal Botanic Gardens, Kew** (no date) *Plants of the World Online (POWO)* [Online database]. Available at: https://powo.science.kew.org (Accessed: May 2026). [§1.1]
 
-**Ruas, P. and Couto, F.M.** (2023) 'NILINKER: attention-based approach to NIL entity linking' [Preprint]. arXiv:2302.07189. [§4.6]
+**Ruas, P. and Couto, F.M.** (2022) 'NILINKER: attention-based approach to NIL entity linking', *Journal of Biomedical Informatics*, 132, 104137. doi:10.1016/j.jbi.2022.104137. [§4.6]
 
 **Safavi, T., Koutra, D. and Meij, E.** (2020) 'Evaluating the calibration of knowledge graph embeddings for trustworthy link prediction', in *Proceedings of EMNLP 2020*. arXiv:2004.01168. [§4.10]
 
@@ -621,15 +635,13 @@ Entries alphabetised by first author surname. Where a work has been cited in thi
 
 **Sandhan, J. et al.** (2023) 'SanskritShala: a neural Sanskrit NLP toolkit with web-based interface', in *Proceedings of ACL 2023 (Demonstrations)*. [§4.5]
 
-**Sandhan, J. et al.** (2025) 'Sandarśana: a survey of computational Sanskrit', *ACM Computing Surveys*, 57(3). doi:10.1145/3729530. [§4.5]
-
 **Sanskrit Library** (ongoing) *Cologne Digital Sanskrit Dictionaries (CDSL)*. Available at: https://sanskritlibrary.org/cologne.html. [§4.4]
 
 **Saper, R.B. et al.** (2004) 'Heavy metal content of Ayurvedic herbal medicine products', *JAMA*, 292(23), pp. 2868–2873. Available at: https://jamanetwork.com/journals/jama/fullarticle/1108395. [§3.4] *(verified [F]: "14 (20%) of 70 HMPs … contained lead, mercury, and/or arsenic.")*
 
 **Saper, R.B. et al.** (2008) 'Lead, mercury, and arsenic in US- and Indian-manufactured Ayurvedic medicines sold via the Internet', *JAMA*, 300(8), pp. 915–923. [§3.4]
 
-**Sarsa, S. et al.** (2026) 'Counting on consensus: selecting the right inter-annotator agreement metric for NLP annotation and evaluation' [Preprint]. arXiv:2603.06865. [§4.9]
+**Schroeder, K. and Wood-Doughty, Z.** (2024) 'Can you trust LLM judgments? Reliability of LLM-as-a-judge' [Preprint]. arXiv:2412.12509. [§4.9]
 
 **Senarath, Y.** (2020) *Sinling: a Sinhala language tool kit* [Open-source software]. Available at: https://github.com/ysenarath/sinling. [§4.3]
 
@@ -639,7 +651,9 @@ Entries alphabetised by first author surname. Where a work has been cited in thi
 
 **Sennrich, R., Haddow, B. and Birch, A.** (2016) 'Neural machine translation of rare words with subword units', in *Proceedings of ACL 2016*. [§4.3]
 
-**Kartchner, D. et al.** (2024) 'A comprehensive evaluation of biomedical entity linking models'. PMC11097978. [§4.6] *(verified [F]: SapBERT vs MetaMap, MedMentions ST21PV 0.637 vs 0.568; BC5CDR 0.883 vs 0.828; MedMentions-Full mention-overlap 0.8221. Previously mis-attributed to "Sevgili et al." in the v0.1 draft.)*
+**Shirke, M. et al.** (2025) 'Comparative study of pre-trained BERT and large language models for code-mixed named entity recognition' [Preprint]. arXiv:2509.02514. [§5.1]
+
+**Sikder, M.M.** (2024) 'Ayurvedic medicine: a traditional medical system and its heavy metal poisoning', *Chonnam Medical Journal*, 60(2), pp. 97–104. PMC11148304. [§3.4] *(verified [F]: "at least 55 cases of heavy metal intoxication related to Ayurvedic HMPs … reported since 1978." Previously mis-attributed to "Park et al." in the v0.1 draft.)*
 
 **Smith, B. et al.** (2007) 'The OBO Foundry: coordinated evolution of ontologies to support biomedical data integration', *Nature Biotechnology*, 25(11), pp. 1251–1255. [§3.2]
 
@@ -647,13 +661,11 @@ Entries alphabetised by first author surname. Where a work has been cited in thi
 
 **Solorio, T. et al.** (2014) 'Overview for the first shared task on language identification in code-switched data', in *Proceedings of the First Workshop on Computational Approaches to Code Switching*. [§5.1]
 
-**Sporny, M. et al.** (2020) *JSON-LD 1.1: A JSON-based Serialization for Linked Data*. W3C Recommendation. Available at: https://www.w3.org/TR/json-ld11/. [§4.8]
-
-**Stepanov, K. et al.** (2025) 'GLiNER2: an efficient multi-task information extraction system with schema-driven interface' [Preprint]. arXiv:2507.18546. [§4.7]
-
 **Sun, Z. et al.** (2019) 'RotatE: knowledge graph embedding by relational rotation in complex space', in *Proceedings of ICLR 2019*. [§4.10]
 
 **Sung, M. et al.** (2020) 'Biomedical entity representations with synonym marginalization', in *Proceedings of ACL 2020*. [BioSyn.] [§4.6]
+
+**Taneja, S.B., Dilán-Pantojas, I.O. and Boyce, R.D.** (2025) 'Predicting natural product–drug interactions with knowledge graph embeddings', *AMIA Joint Summits on Translational Science Proceedings*, 2025, pp. 556–565. PMC12150722. [§3.4]
 
 **Terdalkar, H.** (2023) 'Āyurjñānam: exploring Āyurveda using knowledge graphs', in *Proceedings of NYCIKS 2023*. Available at: https://hrishikeshrt.github.io/publication/nyciks2023/abstract.pdf. [§3.1]
 
@@ -667,14 +679,6 @@ Entries alphabetised by first author surname. Where a work has been cited in thi
 
 **Vasantharajan, C. and Thayasivam, U.** (2022) 'Adapting the Tesseract Open-Source OCR engine for tamil and sinhala legacy fonts and creating a parallel corpus for Tamil-Sinhala-English', in *Proceedings of ICTer 2022*. [§4.2]
 
-**Vyawahare, R. et al.** (2024) 'RoundTripOCR: a data generation technique for enhancing post-OCR text correction in low-resource languages' [Preprint]. arXiv:2412.15248. [§4.2]
-
-**Wang, B. et al.** (2024) 'DocLayout-YOLO: enhancing document layout analysis through diverse synthetic data and global-to-local adaptive perception' [Preprint]. arXiv:2410.12628. [§4.1]
-
-**Wang, B. et al.** (2025) 'ODKE+: ontology-guided open-domain knowledge extraction with LLMs' [Preprint]. arXiv:2509.04696. [§4.7]
-
-**Wang, B. et al.** (2026) 'From chaos to clarity: schema-constrained AI for auditable biomedical evidence extraction from full-text PDFs' [Preprint]. arXiv:2601.14267. [§4.7]
-
 **Wei, C.-H. et al.** (2015) 'SimConcept: a hybrid approach for simplifying composite named entities in biomedical text', *IEEE Journal of Biomedical and Health Informatics*, 19(4), pp. 1385–1391. PMC4543296. [§4.6]
 
 **Wijesiri, I. et al.** (2014) 'Building a WordNet for Sinhala', in *Proceedings of the Seventh Global WordNet Conference (GWC 2014)*. [§2.5]
@@ -683,23 +687,19 @@ Entries alphabetised by first author surname. Where a work has been cited in thi
 
 **World Health Organization** (2025) *International Classification of Diseases 11th Revision, Module 2 — Traditional Medicine* [Online]. Geneva: World Health Organization. Available at: https://icd.who.int/browse/2025-01/mms/en (Accessed: May 2026). [§1.1]
 
-**Yenduri, G. et al.** (2024) 'LEVOS: leveraging vocabulary overlaps with Sanskrit to generate technical lexicons in Indian languages' [Preprint]. arXiv:2407.06331. [§4.5]
-
-**Yi, F. et al.** (2024) 'REPaL: grasping the essentials — definition-only zero-shot relation extraction', in *Proceedings of EMNLP 2024*. Available at: https://aclanthology.org/2024.emnlp-main.747/. [§4.7]
-
-**Yu, X. et al.** (2025) 'Severe lead poisoning from Ayurvedic medicine: a case report', *Frontiers in Pediatrics*. doi:10.3389/fped.2025.1692561. [§3.4]
-
 **Zaratiana, U. et al.** (2024) 'GLiNER: generalist model for named entity recognition using bidirectional transformer' [Preprint]. arXiv:2311.08526. [§4.7]
+
+**Zaratiana, U. et al.** (2025) 'GLiNER2: an efficient multi-task information extraction system with schema-driven interface' [Preprint]. arXiv:2507.18546. [§4.7]
 
 **Zaveri, A. et al.** (2016) 'Quality assessment for Linked Data: a survey', *Semantic Web*, 7(1), pp. 63–93. doi:10.3233/SW-150175. [§4.9]
 
 **Zhang, S. et al.** (2022) 'Knowledge-rich self-supervision for biomedical entity linking' [Preprint]. arXiv:2112.07887. [KRISSBERT.] [§4.6]
 
-**Zhang, X. et al.** (2024) 'HTINet2: a herb–target interaction prediction model via knowledge graph embedding', *Briefings in Bioinformatics*. PMC11341278. [§3.4]
+**Zhao, Z. et al.** (2024) 'DocLayout-YOLO: enhancing document layout analysis through diverse synthetic data and global-to-local adaptive perception' [Preprint]. arXiv:2410.12628. [§4.1]
 
-**Zhao, Z. et al.** (2026) 'NPASS 3.0: natural product activity and species source database with quantitative toxicity', *Nucleic Acids Research*, 54(D1), pp. D1519–D1528. [§3.4]
+**Zhou, S. et al.** (2024) 'Grasping the essentials: tailoring large language models for zero-shot relation extraction', in *Proceedings of EMNLP 2024*. Available at: https://aclanthology.org/2024.emnlp-main.747/. [§4.7]
 
-**Zhong, L. et al.** (2025) 'LLM-empowered knowledge graph construction: a survey' [Preprint]. arXiv:2510.20345. [§4.7]
+**Zhu, X., Gu, Y. and Xiao, Z.** (2022) 'HerbKG: constructing a herbal-molecular medicine knowledge graph using a two-stage framework based on deep transfer learning', *Frontiers in Genetics*, 13, 799349. [§3.1]
 
 ### 8.1 Bibliography additions (v0.2 — §3.5 global landscape)
 
@@ -717,13 +717,11 @@ Entries alphabetised by first author surname. Where a work has been cited in thi
 
 **Kartchner, D. et al.** — *see corrected entry in main list (replaces "Sevgili").* [§4.6]
 
+**Kiewhuo, K. et al.** (2022) 'OSADHI – an online structural and analytics-based database for herbs of India' [Preprint]. (North East Institute of Science and Technology). [§3.5] [S]
+
 **Kong, X. et al.** (2024) 'BATMAN-TCM 2.0: an enhanced integrative database for known and predicted interactions between traditional Chinese medicine ingredients and target proteins', *Nucleic Acids Research*, 52(D1). [§3.5] [S]
 
-**Lyu, M. et al.** (2023) 'TCMBank: the largest TCM database provides deep learning-based Chinese-Western medicine exclusion prediction', *Signal Transduction and Targeted Therapy*, 8, 127. [§3.5] [S]
-
-**Mohanraj, K. et al.** (2022) 'OSADHI – an online structural and analytics-based database for herbs of India' [Preprint]. (North East Institute of Science and Technology). [§3.5] [S]
-
-**Oprea, T.I. et al.** (2024) 'A critical assessment of traditional Chinese medicine databases', *Frontiers in Pharmacology*. PMC11082401. [§3.5] [F]
+**Lv, Q. et al.** (2023) 'TCMBank: the largest TCM database provides deep learning-based Chinese-Western medicine exclusion prediction', *Signal Transduction and Targeted Therapy*, 8, 127. [§3.5] [S]
 
 **Royal Botanic Gardens, Kew** (no date) — *see POWO entry in main list.* [§3.5]
 
@@ -739,13 +737,15 @@ Entries alphabetised by first author surname. Where a work has been cited in thi
 
 **Vivek-Ananth, R.P. et al.** (2023) 'IMPPAT 2.0: an enhanced and expanded phytochemical atlas of Indian medicinal plants', *ACS Omega*, 8(9), pp. 8827–8845. [§3.5] [F]
 
+**Wang, Y. et al.** (2024) 'A critical assessment of traditional Chinese medicine databases as a source for drug discovery', *Frontiers in Pharmacology*. PMC11082401. [§3.5] [F]
+
 **Wu, Y. et al.** (2019) 'SymMap: an integrative database of traditional Chinese medicine enhanced by symptom mapping', *Nucleic Acids Research*, 47(D1), pp. D1110–D1117. [§3.5] [F]
 
 **Xu, H.-Y. et al.** (2019) 'ETCM: an encyclopaedia of traditional Chinese medicine', *Nucleic Acids Research*, 47(D1), pp. D976–D982. [§3.5] [F]
 
 **Xue, R. et al.** (2013) 'TCMID: traditional Chinese medicine integrative database for herb molecular mechanism analysis', *Nucleic Acids Research*, 41(D1), pp. D1089–D1095. [§3.5] [F]
 
-**Yan, D. et al.** (2022) 'Construction of a knowledge graph for the *Treatise on Febrile Diseases* (Shanghan Lun)'. [Knowledge graph from a single classical medical text.] [§3.5] [S]
+**Yan, D. et al.** (2022) 'Construction of a knowledge graph for the *Treatise on Febrile Diseases* (Shanghan Lun)'. [Knowledge graph from a single classical medical text.] [§3.5] [S] **[CITATION NOT VERIFIED: no such paper found. Possibly meant: Liu, D. et al. (2022), "Construction and application of knowledge graph of Treatise on Febrile Diseases", Digital Chinese Medicine, 5(4).]**
 
 ### 8.2 Bibliography additions (v0.3 — §§4.6, 5.3–5.5, 7)
 
@@ -755,11 +755,7 @@ Entries alphabetised by first author surname. Where a work has been cited in thi
 
 **Carroll, S.R. et al.** (2021) 'Operationalizing the CARE and FAIR Principles for Indigenous data futures', *Scientific Data*, 8, 108. [§5.4] [S]
 
-**Chen, T. et al.** (2023) 'Contextual label projection for cross-lingual structured prediction' [Preprint]. arXiv:2309.08943. [§4.6] [S]
-
-**Garcia-Ferrero, I. et al.** (2025) 'Revisiting projection-based data transfer for cross-lingual named entity recognition in low-resource languages' [Preprint]. [§4.6] [F]
-
-**Gururatne, K. and Jayatilleke, N.** (2026) — *see SiPaKosa entry in main list (§2.5).* [§7]
+**Gurusinghe, R. and Jayatilleke, N.** (2026) — *see SiPaKosa entry in main list (§2.5).* [§7]
 
 **Jayatilleke, N. and de Silva, N.** (2025b) 'SiDiaC: a diachronic corpus of Sinhala (with a medical-genre layer)' [Preprint]. arXiv:2509.17912. [§7] [S]
 
@@ -767,19 +763,23 @@ Entries alphabetised by first author surname. Where a work has been cited in thi
 
 **Kurtzer, G.M. et al.** (2017) 'Singularity: scientific containers for mobility of compute', *PLOS ONE*, 12(5), e0177459. [§5.3] [S]
 
+**Magnusson, I., Smith, N.A. and Dodge, J.** (2023) 'Reproducibility in NLP: what have we learned from the checklist?', in *Findings of ACL 2023*. [§5.3] [F] *(verified [F]: code-sharing = strongest reproducibility lever, +8 %, across 10,405 checklist responses.)*
+
 **Nüst, D. et al.** (2020) 'Ten simple rules for writing Dockerfiles for reproducible data science', *PLOS Computational Biology*, 16(11), e1008316. [§5.3] [S]
 
-**Reproducibility-in-NLP analysis** (2023) 'Reproducibility in NLP: what have we learned from the checklist?', in *Findings of ACL 2023*. [§5.3] [F] *(verified [F]: code-sharing = strongest reproducibility lever, +8 %, across 10,405 checklist responses.)*
+**Parekh, T. et al.** (2023) 'Contextual label projection for cross-lingual structured prediction' [Preprint]. arXiv:2309.08943. [§4.6] [S]
+
+**Politov, A. et al.** (2025) 'Revisiting projection-based data transfer for cross-lingual named entity recognition in low-resource languages' [Preprint]. [§4.6] [F]
+
+**Ranathunga, S. et al.** (2024) 'A multi-way parallel named entity annotated corpus for English, Tamil and Sinhala' [Preprint]. (3,835 sentences/language, government domain; XLM-R Sinhala macro-F1 88.3.) [§4.6] [F]
 
 **Sandve, G.K. et al.** (2013) 'Ten simple rules for reproducible computational research', *PLOS Computational Biology*, 9(10), e1003285. [§5.3] [S]
-
-**Senevirathne, S. et al.** (2024) 'A multi-way parallel named entity annotated corpus for English, Tamil and Sinhala' [Preprint]. (3,835 sentences/language, government domain; XLM-R Sinhala macro-F1 88.3.) [§4.6] [F]
-
-**Wang, X. et al.** (2025b) 'A survey of LLM-based active learning', in *Proceedings of ACL 2025*. [§5.5] [S]
 
 **WIPO** (2024) *WIPO Treaty on Intellectual Property, Genetic Resources and Associated Traditional Knowledge*. Geneva: World Intellectual Property Organization. Adopted 24 May 2024. [§5.4] [S]
 
 **WIPO Lex** (no date) *Sri Lanka: Intellectual Property Act and traditional-knowledge provisions* [Online]. Available at: https://wipolex.wipo.int (Accessed: May 2026). [§5.4] [S]
+
+**Xia, Y. et al.** (2025) 'From selection to generation: a survey of LLM-based active learning', in *Proceedings of ACL 2025*. [§5.5] [S]
 
 **Yuan, M., Lin, H.-T. and Boyd-Graber, J.** (2020) 'Cold-start active learning through self-supervised language modeling', in *Proceedings of EMNLP 2020*. [§5.5] [S]
 
@@ -787,7 +787,7 @@ Entries alphabetised by first author surname. Where a work has been cited in thi
 
 *Added with the §5.6 annotation-methodologies section. Alphabetised among themselves; merge into the main list in a future pass.*
 
-**Anonymous** (2025) 'On the effects of LLM-assisted annotation of subjective tasks' [Preprint]. arXiv:2507.15821. [§5.6] [F] *(verified [F]: human–model agreement rises 40 %→81–87 %; downstream F1 inflated +0.32–0.35; "homogenization" of labels.)*
+**Jadhav, S. et al.** (2024) 'On limitations of LLM as annotator for low resource languages' [Preprint]. arXiv:2411.17637. [§5.6] [F] *(verified [F]: GPT-4o / Llama-3.1-405B trail fine-tuned BERT by 10.2 % / 14.1 %.)*
 
 **Klie, J.-C. et al.** (2018) 'The INCEpTION platform: machine-assisted and knowledge-oriented interactive annotation', in *Proceedings of COLING 2018 (System Demonstrations)*. Available at: https://aclanthology.org/C18-2002/. [§5.6] [F]
 
@@ -795,9 +795,9 @@ Entries alphabetised by first author surname. Where a work has been cited in thi
 
 **Lingren, T. et al.** (2014) 'Evaluating the impact of pre-annotation on annotation speed and potential bias: natural language processing gold standard development for clinical named entity recognition in clinical trial announcements', *Journal of the American Medical Informatics Association*, 21(3), pp. 406–413. PMC3994857. [§5.6] [F] *(verified [F]: 13.85–21.5 % time saving per entity; no measurable bias with a large auto-dictionary.)*
 
-**Shang, J. et al.** (2018) 'Learning named entity tagger using domain-specific dictionary' [AutoNER] [Preprint]. arXiv:1809.03599. [§5.6] [S] *(dictionary-match baseline ≈ 93.93 % P / 58.35 % R.)*
+**Schroeder, H., Roy, D. and Kabbara, J.** (2025) 'Just put a human in the loop? Investigating LLM-assisted annotation for subjective tasks' [Preprint]. arXiv:2507.15821. [§5.6] [F] *(verified [F]: human–model agreement rises 40 %→81–87 %; downstream F1 inflated +0.32–0.35; "homogenization" of labels.)*
 
-**Sonavane, O. et al.** (2024) 'Limitations of LLMs as annotators for low-resource languages: a study on Marathi' [Preprint]. arXiv:2411.17637. [§5.6] [F] *(verified [F]: GPT-4o / Llama-3.1-405B trail fine-tuned BERT by 10.2 % / 14.1 %.)*
+**Shang, J. et al.** (2018) 'Learning named entity tagger using domain-specific dictionary' [AutoNER] [Preprint]. arXiv:1809.03599. [§5.6] [S] *(dictionary-match baseline ≈ 93.93 % P / 58.35 % R.)*
 
 ### 8.4 Bibliography additions (v0.4 — §§4.9, 4.11, 5.4 deeper)
 
@@ -823,9 +823,9 @@ Entries alphabetised by first author surname. Where a work has been cited in thi
 
 **Marchesin, S. and Silvello, G.** (2025) 'Credible intervals for knowledge graph accuracy estimation', in *Proceedings of SIGMOD 2025*. [§4.9] [F] *(Bayesian credible intervals; up to 47 % annotation savings; better-behaved than frequentist CIs at small n.)*
 
-**WIPO Lex** (2009) *A legal framework for the protection of traditional knowledge in Sri Lanka* [Draft, unenacted]. Available at: https://wipolex.wipo.int (Accessed: May 2026). [§5.4] [F]
-
 **Willard, B.T. and Louf, R.** (2023) 'Efficient guided generation for large language models' [Outlines] [Preprint]. arXiv:2307.09702. [§4.11] [S]
+
+**WIPO Lex** (2009) *A legal framework for the protection of traditional knowledge in Sri Lanka* [Draft, unenacted]. Available at: https://wipolex.wipo.int (Accessed: May 2026). [§5.4] [F]
 
 ---
 

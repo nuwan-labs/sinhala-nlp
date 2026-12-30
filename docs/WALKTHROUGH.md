@@ -527,7 +527,7 @@ For each formula entry:
 
 ```
 STEP A  Create the Formulation node:
-            formula:vol1/<batch>/<num>  type=Formulation
+            formula:<batch>/p<page>/<num>  type=Formulation
             name_si, source_register=tabular/verse, source_page
 STEP B  Detect IS_TYPE via name-suffix:
             "ත්‍රිකටු චූර්ණය" → suffix "චූර්ණය" → IS_TYPE → prep:cūrṇa
@@ -592,15 +592,15 @@ OUTPUT    knowledge_graph/{kg.jsonld, kg.cypher, kg.ttl, build_report.json}
 ### §10.4 Latest measured KG
 
 ```
-4 089 nodes  ·  12 754 edges
+4 303 nodes  ·  12 754 edges
 
 Nodes by type:
-  Plant                       3 277
-  Formulation                   628
+  Plant                       3 273
+  Formulation                   846
   PharmacologicalProperty        50
   Disease                        49
-  Mineral                        51
-  AnimalOrigin                   19
+  Mineral                        52
+  AnimalOrigin                   18
   PreparationType                10
   Route                           5
 
@@ -614,7 +614,7 @@ Edges by type:
   SUBSTITUTES_FOR               155
 
 External-ID coverage:
-  Plant_with_POWO_LSID           35  (11.6% of resolved plants)
+  Plant_with_POWO_LSID           35  (11.3% of resolved plants)
   Disease_with_ICD11_TM2         47  (96 % of disease nodes)
 ```
 
