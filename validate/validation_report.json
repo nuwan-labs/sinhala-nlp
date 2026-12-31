@@ -1,30 +1,30 @@
 {
-  "generated_at": "2026-12-30T17:19:18+00:00",
+  "generated_at": "2026-12-31T03:28:39+00:00",
   "schema_version": "v1.1",
   "kg_size": {
-    "nodes": 4190,
-    "edges": 13731
+    "nodes": 3697,
+    "edges": 13564
   },
   "layer1": {
     "exports": {
       "turtle": {
         "ok": true,
-        "nodes": 4190,
-        "edges": 13731,
-        "triples": 216860
+        "nodes": 3697,
+        "edges": 13564,
+        "triples": 212359
       },
       "jsonld": {
         "ok": true,
-        "nodes": 4190,
-        "edges": 13731,
-        "triples": 203498
+        "nodes": 3697,
+        "edges": 13564,
+        "triples": 198974
       }
     },
     "shacl": {
       "conforms": true,
       "violation_count": 0,
       "report_text_summary": "Validation Report\nConforms: True\n",
-      "data_triples": 216860
+      "data_triples": 212359
     },
     "anchors": {
       "per_check": {
@@ -126,33 +126,36 @@
             "pass": true
           },
           {
-            "sinhala": "කොත්තමල්ලි",
-            "is_unresolved": true,
-            "canonical_iast": null,
-            "pass": true
-          },
-          {
             "sinhala": "එන්සාල්",
             "is_unresolved": true,
             "canonical_iast": null,
             "pass": true
+          }
+        ],
+        "ingredient_names": [
+          {
+            "check": "කොත්තමල්ලි = dhānya, one node",
+            "pass": true
           },
           {
-            "sinhala": "වැල්මී",
-            "is_unresolved": true,
-            "canonical_iast": null,
+            "check": "වැල්මී = madhuyaṣṭī, one node",
+            "pass": true
+          },
+          {
+            "check": "no general word is an ingredient",
+            "found": [],
             "pass": true
           }
         ]
       },
-      "n_pass": 13,
-      "n_total": 16,
-      "pct": 81.2
+      "n_pass": 14,
+      "n_total": 17,
+      "pct": 82.4
     },
     "prov": {
-      "nodes_total": 4190,
+      "nodes_total": 3697,
       "nodes_with_missing_provenance": 0,
-      "edges_total": 13731,
+      "edges_total": 13564,
       "edges_with_missing_provenance": 0,
       "ids_failing_format": 0,
       "sample_bad_node_ids": [],
@@ -161,7 +164,7 @@
     },
     "edges": {
       "edge_counts": {
-        "CONTAINS": 10211,
+        "CONTAINS": 10044,
         "TREATS": 2327,
         "DOSED_WITH": 219,
         "IS_TYPE": 182,
@@ -174,17 +177,17 @@
     },
     "cardinality": {
       "formulation_total": 846,
-      "formulation_with_no_CONTAINS": 148,
-      "formulation_pct_with_contains": 82.5,
+      "formulation_with_no_CONTAINS": 149,
+      "formulation_pct_with_contains": 82.4,
       "sample_no_CONTAINS": [
         "formula:201-to-250/p205/109",
         "formula:251-to-300/p260/13",
         "formula:301-to-350/p332/11",
+        "formula:301-to-350/p336/2",
         "formula:yogamalawa/p2/2",
         "formula:yogamalawa/p2/3",
         "formula:yogamalawa/p2/30",
-        "formula:yogamalawa/p2/32",
-        "formula:yogamalawa/p2/4"
+        "formula:yogamalawa/p2/32"
       ],
       "note": "Yogamālāva formulas have no separately-extracted ingredient list, so 'no CONTAINS' is expected for verse-form formulations."
     }

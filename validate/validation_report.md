@@ -1,24 +1,24 @@
 # KG Validation Report
 
-Generated: 2026-12-30T17:19:18+00:00
+Generated: 2026-12-31T03:28:39+00:00
 Schema version: v1.1
-Total nodes: 4190 · edges: 13731
+Total nodes: 3697 · edges: 13564
 
 ## Summary
 
 | Layer | Pass | Total | % |
 |---|---:|---:|---:|
-| 1 — anchor probe                          | 13 | 16 | 81.2 % |
-| 1 — provenance present (nodes)            | 4190 | 4190 | 100.0 % |
-| 1 — provenance present (edges)            | 13731 | 13731 | 100.0 % |
-| 1 — ID format                             | 4190 | 4190 | 100.0 % |
+| 1 — anchor probe                          | 14 | 17 | 82.4 % |
+| 1 — provenance present (nodes)            | 3697 | 3697 | 100.0 % |
+| 1 — provenance present (edges)            | 13564 | 13564 | 100.0 % |
+| 1 — ID format                             | 3697 | 3697 | 100.0 % |
 | 1 — Turtle file readable and complete     | YES | — | — |
 | 1 — JSON-LD file readable and complete    | YES | — | — |
 | 1 — SHACL conformance                     | YES | — | violations: 0 |
 
 ## Layer 1 — Programmatic
 
-### Anchor probe (81.2 %)
+### Anchor probe (82.4 %)
 
 **Positive disease → TM2 assertions**:
 - ✓ `jvara` → expected SP51, actual SP51
@@ -38,15 +38,18 @@ Total nodes: 4190 · edges: 13731
 
 **Negative vernacular → unresolved**:
 - ✓ `තිප්පිලි` is_unresolved=True, canonical_iast=None
-- ✓ `කොත්තමල්ලි` is_unresolved=True, canonical_iast=None
 - ✓ `එන්සාල්` is_unresolved=True, canonical_iast=None
-- ✓ `වැල්මී` is_unresolved=True, canonical_iast=None
+
+**Ingredient names**:
+- ✓ කොත්තමල්ලි = dhānya, one node
+- ✓ වැල්මී = madhuyaṣṭī, one node
+- ✓ no general word is an ingredient
 
 
 ### Edge domain/range integrity
 {
   "edge_counts": {
-    "CONTAINS": 10211,
+    "CONTAINS": 10044,
     "TREATS": 2327,
     "DOSED_WITH": 219,
     "IS_TYPE": 182,
@@ -59,7 +62,7 @@ Total nodes: 4190 · edges: 13731
 }
 
 ### Cardinality sanity
-- Formulations with no CONTAINS edges: 148 / 846  (82.5 % do have ingredients)
+- Formulations with no CONTAINS edges: 149 / 846  (82.4 % do have ingredients)
 - Note: Yogamālāva formulas have no separately-extracted ingredient list, so 'no CONTAINS' is expected for verse-form formulations.
 
 ### SHACL validation

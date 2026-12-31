@@ -215,6 +215,17 @@ def layer1_anchors(nodes, edges, anchors):
             "pass": ok,
         })
 
+    # A substance under one name only, and no node for a word that is none
+    out["ingredient_names"] = [
+        {"check": f"{a['sinhala']} = {a['lemma']}, one node",
+         "pass": a["sinhala"] not in plant_by_si and a["lemma"] in plant_by_iast}
+        for a in anchors.get("one_node_per_substance", [])]
+    contained = {e["to"] for e in edges if e["@type"] == "CONTAINS"}
+    wrong = sorted(i for i in contained
+                   if nodes[i].get("canonical_iast") in anchors.get("never_an_ingredient", []))
+    out["ingredient_names"].append(
+        {"check": "no general word is an ingredient", "found": wrong, "pass": not wrong})
+
     # Aggregate
     n_pass  = sum(1 for v in out.values() for r in v if r.get("pass"))
     n_total = sum(len(v) for v in out.values())
@@ -489,6 +500,10 @@ Total nodes: {L['kg_size']['nodes']} · edges: {L['kg_size']['edges']}
     for r in L['layer1']['anchors']['per_check']['negative_unresolved_vernacular']:
         mark = '✓' if r.get('pass') else '✗'
         s += f"- {mark} `{r['sinhala']}` is_unresolved={r.get('is_unresolved')}, canonical_iast={r.get('canonical_iast')}\n"
+
+    s += "\n**Ingredient names**:\n"
+    for r in L['layer1']['anchors']['per_check'].get('ingredient_names', []):
+        s += f"- {'✓' if r['pass'] else '✗'} {r['check']}\n"
 
     s += f"""
 

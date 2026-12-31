@@ -191,7 +191,7 @@ provenance:       <see §6>
 
 | # | Edge | Domain → Range | Edge properties |
 |---|---|---|---|
-| 1 | `CONTAINS` | Formulation → Plant ∨ Mineral ∨ AnimalOrigin | `parts:int`, `quantity_text:str`, `quantity_unit:enum`, `is_substitute:bool` |
+| 1 | `CONTAINS` | Formulation → Plant ∨ Mineral ∨ AnimalOrigin | `parts:int`, `quantity_text:str`, `quantity_unit:enum`, `is_substitute:bool`, `form:enum` (`purified`, `powder`, `juice`, `decoction`, `paste`) |
 | 2 | `USES_PART` | Formulation → PlantPart (composed with a Plant) | — |
 | 3 | `CONSISTS_OF` | Plant → Phytochemical | `concentration:float?`, `evidence_source:str` |
 | 4 | `IS_TYPE` | Formulation → PreparationType | — |

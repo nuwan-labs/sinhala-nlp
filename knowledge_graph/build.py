@@ -50,7 +50,10 @@ from itertools import combinations
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "enrichers"))
 from indication_terms import find_terms, load_lookup                # noqa: E402
 
-EXTRACTOR_VERSION = "kg_build_v1.7"
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import substance                                                   # noqa: E402
+
+EXTRACTOR_VERSION = "kg_build_v1.8"
 SCHEMA_VERSION    = "1.1"
 
 # Dosage normaliser (optional). Loaded once if the unit registry is present.
@@ -229,18 +232,6 @@ def load_inputs(repo_root: Path, include_yogamalawa: bool):
 
 
 # ── ingredient resolution (Sinhala → Plant/Mineral node ID) ──────────────────
-def head_lemma(words):
-    """For a multi-word Sinhala ingredient, return the head lemma.
-    Convention: the rightmost word's lemma if resolved; else None."""
-    if not words:
-        return None, None, None
-    # walk right-to-left and pick the first resolved
-    for w in reversed(words):
-        if w.get("lemma"):
-            return w["lemma"], (w.get("gloss") or ""), w.get("method")
-    return None, None, None
-
-
 def classify_ingredient(lemma, gloss):
     """Return ('Plant' | 'Mineral', canonical_id) for a resolved lemma."""
     if not lemma:
@@ -292,19 +283,6 @@ def apply_materia_medica(surf, kind, internal, lemma, mm_lookup):
     reason = f"mm_override:{kind or 'unresolved'}→{new_kind}"
     return new_kind, new_internal, reason
 
-
-def resolve_ingredient(surface_si, lex):
-    """Look up an ingredient's Sinhala surface form in ingredients_lexicon.
-    Returns (kind, internal_id, lemma, gloss, method) or (None, None, None, None, None).
-    """
-    rec = lex.get(nfc(surface_si)) or lex.get(surface_si)
-    if not rec or not rec.get("words"):
-        return None, None, None, None, None
-    lemma, gloss, method = head_lemma(rec["words"])
-    if not lemma:
-        return None, None, None, None, None
-    kind, internal = classify_ingredient(lemma, gloss)
-    return kind, internal, lemma, gloss, method
 
 
 # ── Latin binomial detection (reused for plant external IDs) ─────────────────
@@ -440,7 +418,12 @@ def build_kg(inputs, max_cooccurrence=200, min_cooccurrence=3):
         tm2_index[lemma] = node_id
 
     # ── 4. Walk formulas ──
-    ing_lex   = inputs["ingredients_lex"]
+    ing_index = substance.word_index(inputs["ingredients_lex"])
+    known_names = substance.common_names(
+        ing.get("ද්‍රව්‍යය") or "" for f in inputs["formulas"]
+        if f["source_register"] == "tabular" for ing in f["entry"].get("යෝගය") or [])
+    ing_stats = Counter()
+    node_of_name = {}  # printed substance name → node id
     mm_lookup = inputs.get("materia_medica", {})
     mm_stats  = {"confirmed": 0, "override": Counter(), "unresolved_classified": 0}
 
@@ -484,73 +467,87 @@ def build_kg(inputs, max_cooccurrence=200, min_cooccurrence=3):
                 grams = printed_number(ing.get("ග්‍රෑ"))
                 litres = printed_number(ing.get("ලී"))
                 printed_ml = round(litres * 1000, 3) if litres else None
-                kind, internal, lemma, gloss, method = resolve_ingredient(surf, ing_lex)
-                unresolved = False
-                if not internal:
-                    # No Sanskrit lemma. Default to Plant; materia_medica
-                    # may correct the section below.
-                    internal = f"plant:_si_{slug(surf)}"
-                    kind = "Plant"
-                    lemma = None
-                    unresolved = True
-                # ── apply materia_medica authority ─────────────────────────
-                pre_kind = kind
-                kind, internal, mm_reason = apply_materia_medica(
-                    surf, kind, internal, lemma, mm_lookup)
-                if mm_reason == "mm_confirmed":
-                    mm_stats["confirmed"] += 1
-                elif mm_reason and mm_reason.startswith("mm_override"):
-                    mm_stats["override"][mm_reason] += 1
-                    if unresolved:
-                        mm_stats["unresolved_classified"] += 1
-                node = ensure_node(internal, kind,
-                                   canonical_si=surf if not lemma else None,
-                                   canonical_iast=lemma,
-                                   sanskrit=lemma,
-                                   gloss=(gloss or "")[:200],
-                                   is_unresolved=unresolved or None,
-                                   mm_section=(mm_lookup.get(nfc(surf))
-                                               if mm_reason else None),
-                                   mm_authority=("pharmacopoeia_pp444-453"
-                                                 if mm_reason else None))
-                if kind == "Plant" and lemma and gloss:
-                    attach_powo_external(node, lemma, gloss)
-                # If the structured JSON didn't already carry a metric
-                # weight, try to derive one from the raw quantity text via
-                # the dosage normaliser (Sri Lankan unit system by default).
-                derived_grams = None
-                derived_unit  = None
-                derived_ml    = None
-                if not grams and not printed_ml and qty_text and _has_amount(qty_text):
-                    derived_grams, derived_unit, _system, derived_ml = \
-                        _to_grams(qty_text)
-                final_grams = grams or derived_grams
-                # quantity_unit reflects what we ACTUALLY recorded:
-                # parts (relative), gram (numeric), or the source unit-iast.
-                if final_grams:
-                    qty_unit_label = "gram"
-                elif printed_ml:
-                    qty_unit_label = "millilitre"
-                elif qty_text and derived_unit:
-                    qty_unit_label = derived_unit
-                elif qty_text:
-                    qty_unit_label = "text_only"
-                else:
-                    qty_unit_label = "parts"
-                add_edge("CONTAINS", f_id, internal,
-                         parts=1 if not final_grams and not qty_text else None,
-                         quantity_text=qty_text or None,
-                         quantity_unit=qty_unit_label,
-                         quantity_grams=final_grams or None,
-                         quantity_ml=printed_ml or derived_ml or None,
-                         quantity_source=("structured_metric" if grams or printed_ml
-                                          else "dosage_normaliser"
-                                          if derived_grams else None),
-                         resolver_method=method,
-                         provenance={**provenance,
-                                     "ingredient_surface": surf})
-                if kind == "Plant":
-                    plant_ids_in_formula.add(internal)
+                items = substance.read(surf, known_names)
+                if not items:
+                    ing_stats["lines_without_a_substance"] += 1
+                if len(items) > 1:
+                    # Several names on one line: its amount cannot be shared out.
+                    ing_stats["lines_split"] += 1
+                    qty_text, grams, printed_ml = "", None, None
+                for item in items:
+                    name = item["name"]
+                    lemma, gloss, method = substance.lemma_of(item, ing_index)
+                    kind, internal = classify_ingredient(lemma, gloss)
+                    if item["ash"] and lemma:
+                        kind, internal = "Mineral", f"min:{slug(lemma)}"
+                    unresolved = False
+                    if not internal:
+                        # No Sanskrit lemma. Default to Plant; materia_medica
+                        # may correct the section below.
+                        kind, prefix = ("Mineral", "min") if item["ash"] else ("Plant", "plant")
+                        internal = f"{prefix}:_si_{slug(name)}"
+                        lemma = None
+                        unresolved = True
+                    # ── apply materia_medica authority ─────────────────────────
+                    pre_kind = kind
+                    kind, internal, mm_reason = apply_materia_medica(
+                        name, kind, internal, lemma, mm_lookup)
+                    if mm_reason == "mm_confirmed":
+                        mm_stats["confirmed"] += 1
+                    elif mm_reason and mm_reason.startswith("mm_override"):
+                        mm_stats["override"][mm_reason] += 1
+                        if unresolved:
+                            mm_stats["unresolved_classified"] += 1
+                    node = ensure_node(internal, kind,
+                                       canonical_si=name if not lemma else None,
+                                       canonical_iast=lemma,
+                                       sanskrit=lemma,
+                                       gloss=(gloss or "")[:200],
+                                       is_unresolved=unresolved or None,
+                                       mm_section=(mm_lookup.get(name)
+                                                   if mm_reason else None),
+                                       mm_authority=("pharmacopoeia_pp444-453"
+                                                     if mm_reason else None))
+                    node_of_name.setdefault(name, internal)
+                    if kind == "Plant" and lemma and gloss:
+                        attach_powo_external(node, lemma, gloss)
+                    # If the structured JSON didn't already carry a metric
+                    # weight, try to derive one from the raw quantity text via
+                    # the dosage normaliser (Sri Lankan unit system by default).
+                    derived_grams = None
+                    derived_unit  = None
+                    derived_ml    = None
+                    if not grams and not printed_ml and qty_text and _has_amount(qty_text):
+                        derived_grams, derived_unit, _system, derived_ml = \
+                            _to_grams(qty_text)
+                    final_grams = grams or derived_grams
+                    # quantity_unit reflects what we ACTUALLY recorded:
+                    # parts (relative), gram (numeric), or the source unit-iast.
+                    if final_grams:
+                        qty_unit_label = "gram"
+                    elif printed_ml:
+                        qty_unit_label = "millilitre"
+                    elif qty_text and derived_unit:
+                        qty_unit_label = derived_unit
+                    elif qty_text:
+                        qty_unit_label = "text_only"
+                    else:
+                        qty_unit_label = "parts"
+                    add_edge("CONTAINS", f_id, internal,
+                             parts=1 if not final_grams and not qty_text else None,
+                             quantity_text=qty_text or None,
+                             quantity_unit=qty_unit_label,
+                             quantity_grams=final_grams or None,
+                             quantity_ml=printed_ml or derived_ml or None,
+                             quantity_source=("structured_metric" if grams or printed_ml
+                                              else "dosage_normaliser"
+                                              if derived_grams else None),
+                             resolver_method=method,
+                             form=item["form"],
+                             provenance={**provenance,
+                                         "ingredient_surface": surf})
+                    if kind == "Plant":
+                        plant_ids_in_formula.add(internal)
 
         # 4c. DOSED_WITH — scan the anupāna text for known vehicles
         anupana = nfc(e.get("අනුපාන") or "")
@@ -585,7 +582,8 @@ def build_kg(inputs, max_cooccurrence=200, min_cooccurrence=3):
     # Used by Block-3 / Block-2 KG enrichment below.  Maps every known
     # Sinhala alias (canonical_si on unresolved nodes; sanskrit/iast on
     # resolved nodes via the ingredients lexicon) to its node id.
-    surface_to_node: dict[str, str] = {}
+    mm_stats["lines"] = dict(ing_stats)
+    surface_to_node: dict[str, str] = dict(node_of_name)
     for node_id, n in nodes.items():
         if n["type"] not in ("Plant", "Mineral", "AnimalOrigin"):
             continue
@@ -919,6 +917,7 @@ def build_report(nodes, edges, mm_stats, mk_stats, pr_stats):
             "ingredients_confirmed":       mm_stats["confirmed"],
             "ingredients_overridden":      dict(mm_stats["override"]),
             "unresolved_classified_by_mm": mm_stats["unresolved_classified"],
+            **mm_stats["lines"],
             "nodes_tagged_with_mm_authority": mm_tagged,
             "note": ("Counts ingredient surface-forms where the Sri Lankan "
                      "Ayurvedic Pharmacopoeia's categorised raw-materials "

@@ -25,6 +25,19 @@ its quantities and its provenance. `validate/validate_kg.py` parses both and
 checks that no node or edge is missing. The Cypher script was imported into
 Neo4j 5.26 and every node, edge and property matched the JSON-LD.
 
+## How an ingredient gets its node
+
+`substance.py` reads the printed line: "ශෝධිත ටංකණ" is borax, "ලෞහ භස්මය" is
+iron ash, "සමභාගව ගත යුතු ය" ("take in equal parts") is nothing. Preparation
+words go to the edge as `form` (purified, powder, juice, decoction, paste). A
+Sanskrit name is used only if it covers the whole name. The earlier rule took one
+word of the line, so iron, copper and silver ash met in one node "bhasma".
+
+In a blind check of 100 random lines of two or more words, 84 were read as the
+annotator read them; no difference joined two substances under a general word.
+Spelling variants (ශඨි / ශඨී / ශටී) still have separate nodes. A line that lists
+several names gives each a link but no amount.
+
 ---
 
 ## How to build (or rebuild)
@@ -46,10 +59,10 @@ report.
 ## Current v1 build
 
 ```
-Nodes  4 190 total
-  ── Plant            3 022
-        293 resolved to Sanskrit (with the resolver's lemma + gloss)
-      2 729 unresolved (Sinhala surface forms only — awaiting R3/R4
+Nodes  3 697 total
+  ── Plant            2 492
+        175 resolved to Sanskrit (with the resolver's lemma + gloss)
+      2 317 unresolved (Sinhala surface forms only — awaiting R3/R4
             lexicons for tadbhava + vernacular normalisation)
   ── Formulation        846   (Vol I structured + Yogamālāva)
   ── Disease            188   (all with ICD-11 TM2 codes from the enricher)
@@ -60,8 +73,8 @@ Nodes  4 190 total
                                 gulika, ariṣṭa, avaleha, bhasma)
   ── Route                5   (oral, anuvāsana, nasya, basti, abhyaṅga)
 
-Edges 13 731 total
-  ── CONTAINS         10 211   one per ingredient cell (Vol I)
+Edges 13 564 total
+  ── CONTAINS         10 044   one per substance named on an ingredient line (Vol I)
   ── TREATS            2 327   formula → disease, terms found in the indication text
                                 resolution + ICD-11 TM2 lookup
   ── HAS_PROPERTY        436   substance → mahā-kaṣāya group

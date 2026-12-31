@@ -1,24 +1,24 @@
 {
   "schema_version": "1.1",
-  "extractor_version": "kg_build_v1.7",
-  "built_at": "2026-12-30T17:18:18+00:00",
+  "extractor_version": "kg_build_v1.8",
+  "built_at": "2026-12-31T03:25:39+00:00",
   "nodes": {
-    "total": 4190,
+    "total": 3697,
     "by_type": {
       "PreparationType": 10,
       "Route": 5,
-      "AnimalOrigin": 18,
-      "Plant": 3022,
+      "AnimalOrigin": 17,
+      "Plant": 2492,
       "Disease": 188,
       "Formulation": 846,
-      "Mineral": 51,
+      "Mineral": 89,
       "PharmacologicalProperty": 50
     }
   },
   "edges": {
-    "total": 13731,
+    "total": 13564,
     "by_type": {
-      "CONTAINS": 10211,
+      "CONTAINS": 10044,
       "TREATS": 2327,
       "DOSED_WITH": 219,
       "IS_TYPE": 182,
@@ -28,57 +28,59 @@
     }
   },
   "plant_resolution": {
-    "Plant_resolved_to_sanskrit": 293,
-    "Plant_unresolved_sinhala_only": 2729,
-    "Plant_total": 3022,
+    "Plant_resolved_to_sanskrit": 175,
+    "Plant_unresolved_sinhala_only": 2317,
+    "Plant_total": 2492,
     "note": "Unresolved plant nodes are Sinhala surface forms that the resolver did not map to a Sanskrit lemma — typically tadbhava or vernacular terms awaiting R3/R4 lexicons."
   },
   "external_id_coverage": {
-    "Plant_with_POWO_LSID": 36,
-    "Plant_with_latin_name": 36,
-    "Plant_with_POWO_pct_of_resolved": 12.3,
+    "Plant_with_POWO_LSID": 42,
+    "Plant_with_latin_name": 42,
+    "Plant_with_POWO_pct_of_resolved": 24.0,
     "Disease_with_ICD11_TM2": 188,
     "Disease_total": 188
   },
   "materia_medica_authority": {
-    "ingredients_confirmed": 3958,
+    "ingredients_confirmed": 4458,
     "ingredients_overridden": {
-      "mm_override:Plant→AnimalOrigin": 118,
-      "mm_override:Plant→Mineral": 97,
-      "mm_override:Mineral→Plant": 21
+      "mm_override:Plant→AnimalOrigin": 139,
+      "mm_override:Plant→Mineral": 161,
+      "mm_override:Mineral→Plant": 24
     },
-    "unresolved_classified_by_mm": 208,
-    "nodes_tagged_with_mm_authority": 405,
+    "unresolved_classified_by_mm": 291,
+    "lines_split": 50,
+    "lines_without_a_substance": 323,
+    "nodes_tagged_with_mm_authority": 416,
     "note": "Counts ingredient surface-forms where the Sri Lankan Ayurvedic Pharmacopoeia's categorised raw-materials list (pp. 444–453) confirmed or corrected the resolver's Plant/Mineral assignment, including new AnimalOrigin classifications."
   },
   "mahakashaya_coverage": {
     "PharmacologicalProperty_nodes": 50,
     "HAS_PROPERTY_edges": 437,
-    "substances_already_in_kg": 260,
-    "substances_introduced_new": 177,
+    "substances_already_in_kg": 276,
+    "substances_introduced_new": 161,
     "note": "Caraka's 50 mahā-kaṣāya substance groups from pp. 82–90 of the source. Each gana → one PharmacologicalProperty (axis=karma); each listed substance → one HAS_PROPERTY edge."
   },
   "pratinidhi_substitutes": {
     "SUBSTITUTES_FOR_edges": 155,
-    "new_substitute_nodes_added": 209,
+    "new_substitute_nodes_added": 163,
     "note": "Abhāva-pratinidhi substitute relationships from pp. 77–81 of the source. The substitute substance (rhs_si) is a DIFFERENT substance from the source (lhs_si) — use it only when the source is unavailable. Modelled in the KG as SUBSTITUTES_FOR edges, NOT as a same-meaning alias."
   },
   "dosage_normalisation": {
-    "total_CONTAINS": 10211,
-    "with_grams": 4858,
-    "pct_with_grams": 47.6,
+    "total_CONTAINS": 10044,
+    "with_grams": 4734,
+    "pct_with_grams": 47.1,
     "by_source": {
-      "none": 4680,
-      "dosage_normaliser": 309,
-      "structured_metric": 5222
+      "none": 4683,
+      "dosage_normaliser": 281,
+      "structured_metric": 5080
     },
     "by_unit_top": {
-      "gram": 4858,
-      "parts": 4280,
-      "millilitre": 673,
-      "bhāga": 288,
-      "text_only": 105,
-      "patha": 7
+      "gram": 4734,
+      "parts": 4316,
+      "millilitre": 627,
+      "bhāga": 281,
+      "text_only": 81,
+      "patha": 5
     },
     "note": "CONTAINS edges with their dosage parsed into grams. Sources: structured_metric (the original Stage-3 OCR extracted ග්‍රෑ/ලී directly); dosage_normaliser (grams derived via knowledge_graph/dosage.py from the raw quantity text, using the Sri Lankan unit system by default)."
   }

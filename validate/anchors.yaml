@@ -49,9 +49,20 @@ positive_plant_powo:
 #             as Plant with is_unresolved=true (no Sanskrit lemma)
 negative_unresolved_vernacular:
   - sinhala: "තිප්පිලි"
-  - sinhala: "කොත්තමල්ලි"
   - sinhala: "එන්සාල්"
+
+# ─── Vernacular names the book itself equates with a Sanskrit one (substitution
+#     table, nos. 63 and 102): one node, no separate Sinhala copy ───
+one_node_per_substance:
+  - sinhala: "කොත්තමල්ලි"
+    lemma: "dhānya"
   - sinhala: "වැල්මී"
+    lemma: "madhuyaṣṭī"
+
+# ─── Words that are no substance: no ingredient node may carry them ───
+never_an_ingredient: ["bhasma", "śodhita", "śuddha", "cūrṇa", "kaṣāya", "kvātha",
+  "kalka", "mul", "mūla", "ala", "phala", "bīja", "pratinidhi", "samabhāga",
+  "milita", "gata", "ya", "ve", "ho", "karṣa", "dravya", "miśra"]
 
 # ─── Provenance: every node and every edge MUST have these fields ───
 required_node_provenance:
