@@ -35,7 +35,8 @@ word of the line, so iron, copper and silver ash met in one node "bhasma".
 
 In a blind check of 100 random lines of two or more words, 84 were read as the
 annotator read them; no difference joined two substances under a general word.
-Spelling variants (ශඨි / ශඨී / ශටී) still have separate nodes. A line that lists
+Spelling variants (ශඨි / ශඨී / ශටී) and some synonyms (සිරිතේක්කු, භාර්ගී)
+still have separate nodes. A line that lists
 several names gives each a link but no amount.
 
 ---
@@ -66,9 +67,9 @@ Nodes  3 697 total
             lexicons for tadbhava + vernacular normalisation)
   ── Formulation        846   (Vol I structured + Yogamālāva)
   ── Disease            188   (all with ICD-11 TM2 codes from the enricher)
-  ── Mineral             52   (e.g. saindhava-lavaṇa, gandhaka, bhasma family)
+  ── Mineral             89   (e.g. saindhava-lavaṇa, gandhaka, bhasma family)
   ── PharmacologicalProperty  50   (mahā-kaṣāya groups)
-  ── AnimalOrigin        18
+  ── AnimalOrigin        17
   ── PreparationType     10   (kaṣāya, kvātha, taila, ghṛta, cūrṇa, kalka,
                                 gulika, ariṣṭa, avaleha, bhasma)
   ── Route                5   (oral, anuvāsana, nasya, basti, abhyaṅga)

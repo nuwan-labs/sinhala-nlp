@@ -600,8 +600,8 @@ Nodes by type:
   Formulation                   846
   PharmacologicalProperty        50
   Disease                       188
-  Mineral                        52
-  AnimalOrigin                   18
+  Mineral                        89
+  AnimalOrigin                   17
   PreparationType                10
   Route                           5
 
